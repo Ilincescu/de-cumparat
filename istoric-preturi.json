@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-11-28",
+ "actualizat": "2026-11-29",
  "note": "Istoric de preturi. Cheia e ID-ul de la capatul linkului. Fiecare intrare are linkul, titlul si lista de preturi observate, cu data. Se scrie o valoare noua doar cand pretul se schimba.",
  "anunturi": {
   "IDIFiL": {
@@ -7763,6 +7763,10 @@
     {
      "d": "2026-09-22",
      "p": 138000
+    },
+    {
+     "d": "2026-11-28",
+     "p": 139999
     }
    ]
   },
@@ -17435,6 +17439,10 @@
     {
      "d": "2026-10-04",
      "p": 82000
+    },
+    {
+     "d": "2026-11-29",
+     "p": 65000
     }
    ]
   },
@@ -20247,6 +20255,10 @@
     {
      "d": "2026-10-04",
      "p": 70000
+    },
+    {
+     "d": "2026-11-29",
+     "p": 89990
     }
    ]
   },
@@ -33831,6 +33843,10 @@
     {
      "d": "2026-10-30",
      "p": 80000
+    },
+    {
+     "d": "2026-11-29",
+     "p": 69000
     }
    ]
   },
@@ -35977,6 +35993,10 @@
     {
      "d": "2026-11-24",
      "p": 229400
+    },
+    {
+     "d": "2026-11-29",
+     "p": 229300
     }
    ]
   },
@@ -44473,6 +44493,126 @@
     {
      "d": "2026-11-27",
      "p": 249900
+    }
+   ]
+  },
+  "IDJoaz": {
+   "u": "https://www.storia.ro/ro/oferta/casa-tip-duplex-123-mp-utili-curte-200-mp-tropini-IDJoaz",
+   "t": "Casa tip duplex, 123 mp utili, curte 200 mp – Tropini",
+   "preturi": [
+    {
+     "d": "2026-11-29",
+     "p": 165000
+    }
+   ]
+  },
+  "IDFYSP": {
+   "u": "https://www.storia.ro/ro/oferta/casa-la-pret-de-apartament-in-gusterita-oportunitate-rara-IDFYSP",
+   "t": "Casa la pret de apartament in Gusterita – oportunitate rara!",
+   "preturi": [
+    {
+     "d": "2026-11-29",
+     "p": 145000
+    }
+   ]
+  },
+  "IDJofr": {
+   "u": "https://www.storia.ro/ro/oferta/garsoniera-decomandata-parter-IDJofr",
+   "t": "Garsoniera decomandata parter",
+   "preturi": [
+    {
+     "d": "2026-11-29",
+     "p": 60000
+    }
+   ]
+  },
+  "IDJoai": {
+   "u": "https://www.storia.ro/ro/oferta/ap-2-cam-nou-gradina-predare-imediata-dezvoltator-video-IDJoai",
+   "t": "Ap. 2 cam. | NOU | Gradina | Predare Imediata | DEZVOLTATOR |VIDEO",
+   "preturi": [
+    {
+     "d": "2026-11-29",
+     "p": 92680
+    }
+   ]
+  },
+  "IDJo7J": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-etajul-1-la-casa-cu-2-camere-in-zona-centrala-din-sibiu-IDJo7J",
+   "t": "Apartament etajul 1 la casa cu 2 camere in zona Centrala din Sibiu",
+   "preturi": [
+    {
+     "d": "2026-11-29",
+     "p": 72900
+    }
+   ]
+  },
+  "https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/case-vile/anunt/vand-casa-in-tocile/i9g756i3251976h01153969447ii8fd0.html": {
+   "u": "https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/case-vile/anunt/vand-casa-in-tocile/i9g756i3251976h01153969447ii8fd0.html",
+   "t": "Vând Casă în Tocile",
+   "preturi": [
+    {
+     "d": "2026-11-28",
+     "p": 162000
+    }
+   ]
+  },
+  "ID7HR7ci": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/volkswagen-t-cross-ver-1-0-tsi-dsg-style-ID7HR7ci.html",
+   "t": "Volkswagen T-Cross 1.0 TSI DSG Style",
+   "preturi": [
+    {
+     "d": "2026-11-28",
+     "p": 7300
+    }
+   ]
+  },
+  "https://www.autovit.ro/autoturisme/anunt/renault-captur-OLX_ID7HR7pi.html": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/renault-captur-OLX_ID7HR7pi.html",
+   "t": "Renault Captur",
+   "preturi": [
+    {
+     "d": "2026-11-28",
+     "p": 9999
+    }
+   ]
+  },
+  "https://www.autovit.ro/autoturisme/anunt/ford-ecosport-OLX_ID7HR7o9.html": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/ford-ecosport-OLX_ID7HR7o9.html",
+   "t": "Ford EcoSport",
+   "preturi": [
+    {
+     "d": "2026-11-28",
+     "p": 10490
+    }
+   ]
+  },
+  "https://www.autovit.ro/autoturisme/anunt/bmw-x6-OLX_ID7HR7ds.html": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/bmw-x6-OLX_ID7HR7ds.html",
+   "t": "BMW X6",
+   "preturi": [
+    {
+     "d": "2026-11-28",
+     "p": 11000
+    }
+   ]
+  },
+  "ID7HR7dE": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-ver-eco-g-100-mt6-extreme-ID7HR7dE.html",
+   "t": "Dacia Sandero Stepway ECO-G 100 MT6 Extreme",
+   "preturi": [
+    {
+     "d": "2026-11-28",
+     "p": 12290
+    }
+   ]
+  },
+  "https://www.autovit.ro/autoturisme/anunt/dacia-duster-OLX_ID7HR7ec.html": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-OLX_ID7HR7ec.html",
+   "t": "Dacia Duster",
+   "preturi": [
+    {
+     "d": "2026-11-28",
+     "p": 13200
     }
    ]
   }

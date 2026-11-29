@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-11-28 06:59",
+ "actualizat": "2026-11-29 06:58",
  "buget_total": 250000,
  "note": "Editeaza fisierul asta ca sa adaugi/stergi anunturi. Campuri: k = casa|ap, p = pret EUR, t = titlu, z = zona, r = camere, a = mp utili (null daca nu se stie), g = curte/teren (null daca nu se stie), c = proprie|comuna|null, af = true daca e in afara orasului Sibiu, src = storia|olx|facebook|publi24, u = link, d = data la care anuntul a fost vazut ultima oara. Criterii fixe: casa cu curte proprie si minim 50 mp utili; apartament de 2 camere, fara mansarda, fara apartamente de la dezvoltator (ansambluri noi, la alb, Magnolia/Residence si similare).",
  "observatii_casa": [
@@ -9359,21 +9359,6 @@
   },
   {
    "k": "ap",
-   "p": 103000,
-   "t": "Apartament 2 camere balcon si pivnita et 2  zona Rahovei",
-   "z": "Hipodrom III, Sibiu",
-   "r": 2,
-   "a": 50,
-   "g": null,
-   "gm": null,
-   "c": null,
-   "src": "storia",
-   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-balcon-si-pivnita-et-2-zona-rahovei-IDJ49X",
-   "warn": null,
-   "d": "2026-10-31"
-  },
-  {
-   "k": "ap",
    "p": 89999,
    "t": "Apartament ultracentral | 2 camere | balcon 20 Mp | Pod pe toata supra",
    "z": "Centrul Istoric, Sibiu",
@@ -9416,21 +9401,6 @@
    "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-central-sibiu-44-mp-IDI2hq",
    "warn": null,
    "d": "2026-11-09"
-  },
-  {
-   "k": "ap",
-   "p": 86500,
-   "t": "Apartament 2 camere de vanzare | boxa | lift | mobilat si utilat MODER",
-   "z": "Zona Industriala Est, Sibiu",
-   "r": 2,
-   "a": 33,
-   "g": null,
-   "gm": null,
-   "c": null,
-   "src": "storia",
-   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-de-vanzare-boxa-lift-mobilat-si-utilat-moder-IDHatZ",
-   "warn": null,
-   "d": "2026-11-10"
   },
   {
    "k": "ap",
@@ -9558,22 +9528,6 @@
   },
   {
    "k": "casa",
-   "p": 85000,
-   "t": "Casă de vânzare în Sibiu, la 300 m de Piața Mică",
-   "z": "Centrul Istoric",
-   "r": 1,
-   "a": 30,
-   "g": null,
-   "gm": null,
-   "c": null,
-   "src": "olx",
-   "u": "https://www.olx.ro/d/oferta/casa-de-vanzare-in-sibiu-la-300-m-de-piata-mica-IDl1pv9.html",
-   "warn": "Din olx; detalii neverificate in descriere.",
-   "d": "2026-11-01",
-   "dup": "IDJ4OV"
-  },
-  {
-   "k": "casa",
    "p": 179999,
    "t": "Vând duplex in Sibiu, singur in curte, zona Piața Cluj",
    "z": "Piata Cluj",
@@ -9603,7 +9557,7 @@
    "u": "https://www.storia.ro/ro/oferta/cas-2-camere-de-vnzare-sibiu-central-mansard-i-teras-IDJ4OV",
    "warn": null,
    "d": "2026-11-01",
-   "alte": 2
+   "alte": 1
   },
   {
    "k": "casa",
@@ -10191,7 +10145,7 @@
   },
   {
    "k": "casa",
-   "p": 229400,
+   "p": 229300,
    "t": "Casa individuala mobilata cu 4 camere 2 bai si garaj in Gusterita",
    "z": "Gusterita, Sibiu",
    "r": 4,
@@ -10202,7 +10156,7 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-mobilata-cu-4-camere-2-bai-si-garaj-in-gusterita-IDJ8aZ",
    "warn": null,
-   "d": "2026-11-24",
+   "d": "2026-11-29",
    "dup": "IDIrXe"
   },
   {
@@ -15496,6 +15450,51 @@
    "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-decomandate-zona-turnisor-IDIg2g",
    "warn": null,
    "d": "2026-11-28"
+  },
+  {
+   "k": "casa",
+   "p": 145000,
+   "t": "Casa la pret de apartament in Gusterita – oportunitate rara!",
+   "z": "Gusterita, Sibiu",
+   "r": 2,
+   "a": 77,
+   "g": "teren 200 mp",
+   "gm": null,
+   "c": "proprie",
+   "src": "storia",
+   "u": "https://www.storia.ro/ro/oferta/casa-la-pret-de-apartament-in-gusterita-oportunitate-rara-IDFYSP",
+   "warn": null,
+   "d": "2026-11-29"
+  },
+  {
+   "k": "ap",
+   "p": 72900,
+   "t": "Apartament etajul 1 la casa cu 2 camere in zona Centrala din Sibiu",
+   "z": "Centrul Istoric, Sibiu",
+   "r": 2,
+   "a": 49,
+   "g": null,
+   "gm": null,
+   "c": null,
+   "src": "storia",
+   "u": "https://www.storia.ro/ro/oferta/apartament-etajul-1-la-casa-cu-2-camere-in-zona-centrala-din-sibiu-IDJo7J",
+   "warn": null,
+   "d": "2026-11-29"
+  },
+  {
+   "k": "ap",
+   "p": 89900,
+   "t": "Apartament 2 camere de vânzare | Sibiu | Hipodrom 1 | 49 mp",
+   "z": "Hipodrom I, Sibiu",
+   "r": 2,
+   "a": 49,
+   "g": null,
+   "gm": null,
+   "c": null,
+   "src": "storia",
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-de-vnzare-sibiu-hipodrom-1-49-mp-IDJ1ZM",
+   "warn": null,
+   "d": "2026-11-29"
   }
  ]
 }
