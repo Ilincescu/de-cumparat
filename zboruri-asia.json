@@ -393,6 +393,59 @@
     "HAN-BKK": null,
     "BKK-SGN": null
    }
+  },
+  {
+   "data": "2026-11-29",
+   "sursa": "Playwright (tools/zboruri-asia.js), Google Flights, hl=en, curr=EUR, gl=RO, 1 adult, economy; fara SERPAPI_KEY",
+   "sensuri": {
+    "KUL-OTP-2027-03-07": {
+     "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20OTP%20from%20KUL%20on%202027-03-07&hl=en&curr=EUR&gl=RO",
+     "fail": "Google Flights: „Oops, something went wrong” (3 încercări)",
+     "incercari": 3
+    },
+    "KUL-OTP-2027-03-13": {
+     "pret": 469,
+     "companii": "Turkish Airlines",
+     "escala": "Istanbul",
+     "durata": "18 hr",
+     "escala_durata": "5 hr 15 min",
+     "rezultate_citite": 75,
+     "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20OTP%20from%20KUL%20on%202027-03-13&hl=en&curr=EUR&gl=RO",
+     "incercari": 1
+    },
+    "KUL-OTP-2027-03-20": {
+     "pret": 392,
+     "companii": "Turkish Airlines",
+     "escala": "Istanbul",
+     "durata": "18 hr",
+     "escala_durata": "5 hr 15 min",
+     "rezultate_citite": 72,
+     "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20OTP%20from%20KUL%20on%202027-03-20&hl=en&curr=EUR&gl=RO",
+     "incercari": 2
+    },
+    "KUL-OTP-2027-03-27": {
+     "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20OTP%20from%20KUL%20on%202027-03-27&hl=en&curr=EUR&gl=RO",
+     "fail": "captcha Google (pagina „unusual traffic”)",
+     "incercari": 1
+    }
+   },
+   "nota": "Captcha dupa 4 cautari (07:42-07:46 UTC); KUL->OTP 7 mar a picat cu 'Oops' dupa 3 incercari. Combinatia BKK-KUL foloseste dusul citit pe 27 nov (ultimele 4 zile).",
+   "cea_mai_buna_combinatie": {
+    "BKK-KUL": {
+     "pret": 897,
+     "dus": "OTP-BKK-2027-02-22",
+     "dus_citit": "2026-11-27",
+     "intors": "KUL-OTP-2027-03-20",
+     "intors_citit": "2026-11-29",
+     "zile": 26
+    },
+    "BKK-SIN": null,
+    "DPS-SIN": null,
+    "SIN-BKK": null,
+    "KUL-BKK": null,
+    "HAN-BKK": null,
+    "BKK-SGN": null
+   }
   }
  ]
 }

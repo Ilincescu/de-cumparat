@@ -77,7 +77,10 @@ function zboruri(labels) {
 
 async function citeste(page, url) {
   let ultim = 'necunoscut';
-  for (let incercare = 1; incercare <= 3; incercare++) {
+  // 29 noiembrie: fiecare reîncărcare consumă din cele ~7 pagini pe care le dă Google înainte de captcha;
+  // 3 încercări pe o căutare „Oops” au ars aproape jumătate. Acum: cel mult 2.
+  const MAX = 2;
+  for (let incercare = 1; incercare <= MAX; incercare++) {
     await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 60000 });
     const rej = page.locator('button:has-text("Reject all")');
     if (await rej.count()) { await rej.first().click(); await page.waitForTimeout(3000); }
@@ -96,10 +99,10 @@ async function citeste(page, url) {
     const labels = [...new Set(await page.evaluate(() => [...document.querySelectorAll('[aria-label]')]
       .map(e => e.getAttribute('aria-label')).filter(a => /euros\./.test(a) && /flight with/.test(a))))];
     if (!labels.length) { ultim = 'pagina s-a încărcat, dar rezultatele nu s-au putut citi'; await page.waitForTimeout(8000); continue; }
-    if (labels.length < PARTIAL_SUB && incercare < 3) { ultim = `listă parțială (${labels.length})`; await page.waitForTimeout(10000); continue; }
+    if (labels.length < PARTIAL_SUB && incercare < MAX) { ultim = `listă parțială (${labels.length})`; await page.waitForTimeout(10000); continue; }
     return { labels, incercari: incercare };
   }
-  return { fail: ultim + ' (3 încercări)', incercari: 3 };
+  return { fail: ultim + ` (${MAX} încercări)`, incercari: MAX };
 }
 
 (async () => {

@@ -49,6 +49,15 @@ care nu mai e adevărată în loc să adaugi una care o contrazice.
 - La combinare, ia pentru fiecare sens ultima citire din zboruri-asia.json din ultimele 4 zile, și
   scrie pe rând data citirii fiecărui sens. Altfel niciun traseu nu se completează.
 
+## Rularea din 29 noiembrie 2026
+
+- 4 min 13 s, captcha la a 4-a căutare (KUL→OTP, 27 mar). KUL→OTP 7 mar a picat cu „Oops” după 3
+  încercări; 13 mar (469 €) din prima, 20 mar (392 €) din a doua. Niciuna parțială.
+- Limita de ~7 e pe pagini încărcate, nu pe căutări: reîncercările o consumă. Reparat: cel mult 2
+  încercări pe căutare (erau 3). O căutare picată se reia la rularea următoare (e necitită, deci prima).
+- Prima combinare pe mai multe rulări: Bangkok → Kuala Lumpur 897 € (dus 22 feb citit pe 27 nov,
+  întors 20 mar azi). Celelalte 6 trasee au rămas pe cifrele din 22 noiembrie.
+
 ## Reper, 22 noiembrie 2026 (de persoană, din București)
 
 - OTP→BKK 505 € (Austrian prin Viena) pe 22–24 și 27 feb, 1–3 și 5–8 mar.
