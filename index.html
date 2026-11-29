@@ -773,10 +773,11 @@
             +'<h2>În dimineața asta</h2>'
             +'<p class="cand">'+esc(AZI.de_la)+' → '+esc(AZI.pana_la)+'</p></div>'
             +'<div class="surse">'+(AZI.surse||[]).map(function(s){
-                // Ora cand e de azi, data intreaga cand e mai veche.
-                var cand=!s.cand?'' : s.stare==="azi" ? s.cand.slice(11) : s.cand.slice(0,10);
+                // Data rularii, nu "azi"/"ieri": ca sa se vada ce zi e, nu sa trebuiasca sa ghicesti.
+                // Fara ora: cand e scrisa in cloud e in UTC, cu doua ore in urma fata de Romania.
+                var cand=!s.cand?'' : s.cand.slice(0,10);
                 return '<span'+(s.veche?' class="veche"':'')+' title="'+esc(s.ce||'')+'">'
-                  +esc(s.nume)+' <b>'+esc(s.stare)+(cand?' '+cand:'')+'</b>'
+                  +esc(s.nume)+' <b>'+esc(cand||s.stare)+'</b>'
                   +(s.gasite!=null?' · '+nr(s.gasite)+' găsite':'')+'</span>';
               }).join("")+'</div></div>'];
     if(!lista.length){

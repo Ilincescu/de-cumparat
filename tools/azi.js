@@ -605,7 +605,9 @@ if (fs.existsSync(mCale)) {
 
 console.log(`\nCE A MAI APĂRUT   ${referinta.data} → ${acum.data}`);
 console.log('='.repeat(62));
-surse().forEach(s => console.log(`  ${s.nume.padEnd(8)} ${s.cand || '—'}  ${s.stare}`
+// Data rularii, nu "azi"/"ieri" (Mihai, 2026-11-29: sa fie sigur ce inseamna azi). Ora din jurnal e in UTC
+// (cloud-ul scrie UTC), deci cu doua ore in urma fata de Romania: o las doar ca data.
+surse().forEach(s => console.log(`  ${s.nume.padEnd(8)} ${s.cand ? s.cand.slice(0, 10) : s.stare}${s.veche ? '  ! veche' : ''}`
   + (s.gasite != null ? `  ${s.gasite} găsite, ${s.potrivite} potrivite` : '')));
 
 console.log(`\nCASE — ${caseNoi.length} postate în interval, ${trec.length} trec de criterii\n`);
