@@ -50,8 +50,7 @@ care nu mai e adevărată în loc să adaugi una care o contrazice.
   încercări; 13 mar (469 €) din prima, 20 mar (392 €) din a doua. Niciuna parțială.
 - Limita de ~7 e pe pagini încărcate, nu pe căutări: reîncercările o consumă. Reparat: cel mult 2
   încercări pe căutare (erau 3). O căutare picată se reia la rularea următoare (e necitită, deci prima).
-- Prima combinare pe mai multe rulări: Bangkok → Kuala Lumpur 897 € (dus 22 feb citit pe 27 nov,
-  întors 20 mar azi). Celelalte 6 trasee au rămas pe cifrele din 22 noiembrie.
+- Prima combinare pe mai multe rulări: Bangkok → Kuala Lumpur 897 € (dus citit pe 27 nov). Restul: 22 nov.
 
 ## Reper, 22 noiembrie 2026 (de persoană, din București)
 
