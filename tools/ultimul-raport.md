@@ -1,36 +1,33 @@
-# Raport 29 nov 2026
+# Raport 30 nov 2026
 
 **Rulare din cloud** (sarcina programata, fara laptop). Au lipsit **imobiliare.ro** (403 din cloud) si **Facebook Marketplace** (cere login din cloud), adica pasii b), c), e) si f), case si chirii. Verificarea VPN cu ipinfo.io a fost sarita: iesirea e prin Google Cloud.
 
 **Surse citite:** Storia (case, apartamente, chirii), Autovit (plus dorintele), publi24, lajumate/homezz, agentiile, licitatiile si ANAF fara browser; OLX case si OLX chirii cu Playwright (script Node). Linkurile moarte au fost verificate.
 
 **Din browser:**
-- OLX case: 72 de anunturi OLX, 70 cu descriere. 16 in oras, 6 trec filtrele, 0 noi.
-- OLX chirii: 110 (109 deschise), 82 intrate in chirii-externe.
+- OLX case: 79 de anunturi OLX, 77 cu descriere. 16 in oras, 6 trec filtrele, 0 noi.
+- OLX chirii: 114 (113 deschise), 81 intrate in chirii-externe.
 
-**Liste:** case 436 -> 436, apartamente 582 -> 582, masini 998 -> 1.003, biciclete 25.
-- publica.js: 3 anunturi moarte scoase, 130 noi; curata.js a scos apoi 127 (date.json 1.145 -> 1.018).
-- Linkuri: date.json 700 vii, 3 moarte, 315 incerte (lasate in lista); masini.json 485 vii, 504 moarte, 14 incerte; biciclete 7 vii, 15 moarte, 3 incerte.
-- Surse fara browser: publi24 38 trec filtrele, lajumate 27, agentii 9, toate 0 noi; licitatii si ANAF 0 case. Chirii publi24: 231 (revenit de la 126 ieri).
-- Dorinte: Ford SUV verde 23 de anunturi (cel mai ieftin 19.500 €), MG EHS plug-in 18 (cel mai ieftin 16.490 €).
+**Liste:** case 436 -> 432, apartamente 582 -> 574, masini 1.003 -> 1.004, biciclete 25.
+- publica.js: 13 anunturi moarte scoase, 120 noi; curata.js a scos apoi 119 (date.json 1.125 -> 1.006).
+- Linkuri: date.json 690 vii, 13 moarte, 315 incerte (lasate in lista); masini.json 476 vii, 514 moarte, 14 incerte; biciclete 7 vii, 15 moarte, 3 incerte.
+- Surse fara browser: publi24 38 trec filtrele, lajumate 27, agentii 12, toate 0 noi; licitatii si ANAF 0 case.
+- Dorinte: Ford SUV verde 23 de anunturi (cel mai ieftin 19.500 €), MG EHS plug-in 21 (cel mai ieftin 16.490 €).
 
-**Storia, 28 -> 29 nov:** 7 anunturi noi, 9 disparute, 3 preturi schimbate (snapshot 1.479 -> 1.484).
-- casa noua, intrata direct pe locul 1: Gusterita, 77 mp, 145.000 € (vezi mai jos).
-- **dublura legata:** apartamentul la etajul 1 al unei case din Centrul Istoric a fost republicat cu alt ID (IDJo7J), acelasi pret de 72.900 € si aceleasi 9 poze (hash identic, 9 din 9). L-am legat in date.json cu `"dup": "IDIZ4M"` si un warn, ca sa nu ocupe doua locuri; dupa `node tools/azi.js --scrie` topul a ramas cu IDIZ4M.
-- pret: o garsoniera in Mihai Viteazu 82.000 -> 65.000 €; un 2 camere de 74 mp in Mihai Viteazu a crescut 70.000 -> 89.990 €.
+**Storia, 29 -> 30 nov:** 1 anunt nou (nu e casa), 41 disparute, 1 pret schimbat (-1 €). Snapshot 1.484 -> 1.444.
+- **Disparuta din top:** casa cu 4 camere din Gusterita, 146 mp, teren 326 mp, 199.000 € (IDI2JG). Pagina Storia raspunde acum HTTP 410 (anunt sters); linkuri.js a scos-o din date.json. Nu stiu daca s-a vandut sau doar a fost retras - de intrebat la MAAC daca mai intereseaza.
+- Alte case disparute: casa renovata cu 2 corpuri si hala, 230.000 €; casa cu 2 camere din Gusterita, 50 mp, 139.990 € (IDI2ZO).
 
 **Respinse azi: 0.**
 
-**Poze din top:**
-- **casa cu 2 camere din Gusterita, 77 mp utili, curte 200 mp (dupa agentie), 145.000 € (noua, locul 1)** - 13 din 13 poze, vazute la marime mare. Fara igrasie, fara scara interioara, fara demisol vizibil; interior renovat, doua dormitoare, bucatarie mare, baie cu dus si geam, camara; caramida si termopan dupa fisa; acoperis nou din tabla tip tigla. Se vinde mobilata. **De intrebat:** curtea din poze e toata pavata (nu gradina verde), iar peste curte e o cladire roz cu usa de garaj si inca o usa, cu acoperis vechi de tigla; in stanga se vede peretele unei case vecine. Nu e clar daca acea cladire e anexa casei sau a altei familii, adica daca omul e singur in curte. Agentie: GDN Imobiliare (exclusivitate) - https://www.storia.ro/ro/oferta/casa-la-pret-de-apartament-in-gusterita-oportunitate-rara-IDFYSP
-- casa cu 2 camere din Terezian (zona Marmelada), 90 mp, teren 450 mp, 180.000 € - 5 poze (aceleasi) - https://www.storia.ro/ro/oferta/cas-2-camere-de-vnzare-sibiu-terezian-90-mp-IDBsmy
-- casa cu 4 camere din Gusterita, 146 mp, 199.000 € - 9 poze (aceleasi) - https://www.storia.ro/ro/oferta/cas-4-camere-guteria-sibiu-146-mp-teren-326-mp-IDI2JG
-- apartamentul din Tiglari, 30 mp, 49.990 € (revenit in top) - 8 poze, aceleasi ca la verificarea din 22-23 nov.; doua camere de locuit, fara releveu - https://www.storia.ro/ro/oferta/apartament-de-vanzare-cu-2-camere-in-zona-tiglari-sibiu-IDJejJ
-- apartamentul din Lazaret, 36 mp, 54.000 € - 8 poze (aceleasi) - https://www.storia.ro/ro/oferta/apartament-2-camere-zona-lazaret-IDBcBD
-- apartamentul la etajul 1 al unei case din Centrul Istoric, 49 mp, 72.900 € - 9 poze (aceleasi) - https://www.storia.ro/ro/oferta/apartament-etajul-1-la-casa-cu-2-camere-in-zona-centrala-din-sibiu-IDIZ4M
+**Poze din top:** toate cele sase anunturi din top au fost deja verificate complet (22-29 nov.). Am verificat in pagina fiecarui anunt (`__NEXT_DATA__`) ca numarul de poze si pretul nu s-au schimbat: 13, 5, 7, 8, 8, 9 poze; aceleasi preturi.
+- casa cu 2 camere din Gusterita, 77 mp, curte 200 mp (dupa agentie), 145.000 € - curte pavata, cladire cu garaj peste curte; de intrebat daca e singur in curte. Strada declarata: Ceaikovski P. I. - https://www.storia.ro/ro/oferta/casa-la-pret-de-apartament-in-gusterita-oportunitate-rara-IDFYSP
+- casa cu 2 camere din Terezian (zona Marmelada), 90 mp, teren 450 mp, 180.000 € - sobe pe gaz, pivnita - https://www.storia.ro/ro/oferta/cas-2-camere-de-vnzare-sibiu-terezian-90-mp-IDBsmy
+- casa cu 2 camere ultracentral (Centrul Civic), 55 mp, 129.000 € (revenita in locul lui IDI2JG) - doua usi pe fatada dinspre curte, de intrebat - https://www.storia.ro/ro/oferta/cas-cu-curte-n-sibiu-ultracentral-82-mp-IDFPwD
+- apartamentul din Tiglari, 30 mp, 49.990 € - https://www.storia.ro/ro/oferta/apartament-de-vanzare-cu-2-camere-in-zona-tiglari-sibiu-IDJejJ
+- apartamentul din Lazaret, 36 mp, 54.000 € - https://www.storia.ro/ro/oferta/apartament-2-camere-zona-lazaret-IDBcBD
+- apartamentul la etajul 1 al unei case din Centrul Istoric, 49 mp, 72.900 € - https://www.storia.ro/ro/oferta/apartament-etajul-1-la-casa-cu-2-camere-in-zona-centrala-din-sibiu-IDIZ4M
 
-Casa ultracentrala de 129.000 € (IDFPwD) a iesit din top, impinsa de casa noua din Gusterita.
-
-**Masini, top:** VW T-Cross 1.0 TSI DSG 2022, 50.665 km, Bucuresti, 7.300 € (suspect de ieftin, de verificat leasing/avarie); Sandero Stepway 2020, 79.000 km, Selimbar, 6.690 €; Logan Stepway 2020, 24.240 km, Bucuresti, 8.500 €.
+**Masini, top:** Sandero Stepway 2020, 79.000 km, Selimbar, 6.690 €; Logan Stepway 2020, 24.240 km, Bucuresti, 8.500 €; Sandero Stepway Extreme 2023, 98.500 km, Pitesti, 9.300 € (nou). VW T-Cross-ul de 7.300 € de ieri nu mai e in top.
 
 **Ce a picat:** nimic; niciun script nu s-a oprit, update.js a urcat singur commit-ul de date. imobiliare.ro si Facebook n-au fost citite si raman in ultima-rulare.json ca lipsa_browser.
