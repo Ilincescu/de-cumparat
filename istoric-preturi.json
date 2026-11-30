@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-11-29",
+ "actualizat": "2026-11-30",
  "note": "Istoric de preturi. Cheia e ID-ul de la capatul linkului. Fiecare intrare are linkul, titlul si lista de preturi observate, cu data. Se scrie o valoare noua doar cand pretul se schimba.",
  "anunturi": {
   "IDIFiL": {
@@ -23559,6 +23559,10 @@
     {
      "d": "2026-11-27",
      "p": 71000
+    },
+    {
+     "d": "2026-11-30",
+     "p": 70999
     }
    ]
   },
@@ -44613,6 +44617,66 @@
     {
      "d": "2026-11-28",
      "p": 13200
+    }
+   ]
+  },
+  "IDJojf": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-semidecomandat-etaj-4-IDJojf",
+   "t": "Apartament 2 camere semidecomandat etaj 4",
+   "preturi": [
+    {
+     "d": "2026-11-30",
+     "p": 68500
+    }
+   ]
+  },
+  "ID7HR7q8": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-ver-eco-g-100-mt6-comfort-ID7HR7q8.html",
+   "t": "Dacia Sandero Stepway ECO-G 100 MT6 Comfort",
+   "preturi": [
+    {
+     "d": "2026-11-29",
+     "p": 11990
+    }
+   ]
+  },
+  "https://www.autovit.ro/autoturisme/anunt/dacia-duster-OLX_ID7HR7z6.html": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-OLX_ID7HR7z6.html",
+   "t": "Dacia Duster",
+   "preturi": [
+    {
+     "d": "2026-11-29",
+     "p": 13500
+    }
+   ]
+  },
+  "ID7HR7uN": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/peugeot-2008-ver-puretech-130-eat8-active-ID7HR7uN.html",
+   "t": "Peugeot 2008 PureTech 130 EAT8 Active",
+   "preturi": [
+    {
+     "d": "2026-11-29",
+     "p": 13790
+    }
+   ]
+  },
+  "ID7HQZy3": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/hyundai-tucson-ID7HQZy3.html",
+   "t": "Hyundai Tucson",
+   "preturi": [
+    {
+     "d": "2026-11-29",
+     "p": 29999
+    }
+   ]
+  },
+  "https://elicitatii.anaf.ro/publicitate/produs/12600039616000000048784-autoturism-marca-peugeot-407-6-rhr-6drhr-culoare-gri": {
+   "u": "https://elicitatii.anaf.ro/publicitate/produs/12600039616000000048784-autoturism-marca-peugeot-407-6-rhr-6drhr-culoare-gri",
+   "t": "PEUGEOT 407 6*RHR*",
+   "preturi": [
+    {
+     "d": "2026-11-29",
+     "p": 1173
     }
    ]
   }
