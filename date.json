@@ -52,22 +52,6 @@
   {
    "k": "casa",
    "p": 98000,
-   "t": "Casa individuala 2 camere decomandate, 50 mp utili, curte 140 mp, singur in curte, construita 1970 din caramida, un nivel. Gata de utilizare, se vinde mobilata si utilata, are garaj si centrala proprie.",
-   "z": "Turnisor",
-   "r": 2,
-   "a": 50,
-   "g": "curte 140 mp",
-   "c": "proprie",
-   "src": "storia",
-   "u": "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-2-camere-curte-140-mp-zona-turnisor-IDHgc3",
-   "d": "2026-09-18",
-   "gm": 140,
-   "warn": "E pe Strada Stavilarului, aceeasi strada cu cea de 108.000 care are drept de servitute. Anuntul zice singur in curte, dar verifica accesul la fata locului. Acelasi imobil mai apare pe Storia si cu ID-ul IDIi3V.",
-   "alte": 3
-  },
-  {
-   "k": "casa",
-   "p": 98000,
    "t": "Casa individuala 2 camere, 50 mp, curte 140 mp",
    "z": "Turnisor",
    "r": 2,
@@ -79,7 +63,7 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-mobilata-2-camere-275546173",
    "warn": "Acelasi imobil ca IDIBj0 de pe Storia - vezi acolo problema cu accesul vecinului din spate.",
    "d": "2026-09-23",
-   "dup": "IDHgc3"
+   "dup": "IDJh35"
   },
   {
    "k": "casa",
@@ -94,22 +78,6 @@
    "u": "https://www.olx.ro/d/oferta/casa-in-sibiu-str-prometeu-IDkvdon.html",
    "warn": "Doar 28 mp utili, sub pragul de 50 mp. Detalii neverificate in descriere.",
    "d": "2026-09-20"
-  },
-  {
-   "k": "casa",
-   "p": 108000,
-   "t": "Casa individuala 3 camere, 64 mp utili, teren 300 mp, construita 1970 din caramida, finisaje moderne, centrala proprie",
-   "z": "Turnisor",
-   "r": 3,
-   "a": 64,
-   "g": "teren 300 mp",
-   "c": "proprie",
-   "src": "storia",
-   "u": "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-3-camere-teren-300-mp-zona-turnisor-IDHAdu",
-   "d": "2026-09-18",
-   "gm": 300,
-   "warn": "In fata exista o alta casa, iar accesul se face comun, cu drept de servitute. Agentia ofera si varianta cumpararii ambelor case la un pret comun. Acelasi imobil mai apare pe Storia si cu ID-ul IDIia5.",
-   "alte": 4
   },
   {
    "k": "casa",
@@ -2303,21 +2271,6 @@
    "u": "https://www.storia.ro/ro/oferta/casa-de-vanzare-200-mp-cu-spatiu-comercial-la-parter-strada-lunga-IDHvT8",
    "warn": null,
    "d": "2026-10-26"
-  },
-  {
-   "k": "casa",
-   "p": 190000,
-   "t": "Casă cu 2 apartamente 140 mp utili pivnita si curte 289 mp in Turnișor",
-   "z": "Turnisor, Sibiu",
-   "r": 5,
-   "a": 140,
-   "g": "teren 495 mp",
-   "gm": null,
-   "c": "proprie",
-   "src": "storia",
-   "u": "https://www.storia.ro/ro/oferta/cas-cu-2-apartamente-140-mp-utili-pivnita-si-curte-289-mp-in-turnior-IDHlFB",
-   "warn": null,
-   "d": "2026-10-03"
   },
   {
    "k": "casa",
@@ -5659,7 +5612,7 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-3-camere-275652268",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "dup": "IDHAdu"
+   "alte": 2
   },
   {
    "k": "casa",
@@ -7272,7 +7225,7 @@
    "u": "https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/case-vile/anunt/casa-individuala-de-vanzare-2-camere-curte-160-mp-zona-turnisor/928045d1ifeh7gg21fg2962h9hhh5f38.html",
    "warn": "Din publi24; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "dup": "IDHgc3"
+   "dup": "IDJh35"
   },
   {
    "k": "casa",
@@ -7489,7 +7442,7 @@
    "u": "https://lajumate.ro/ad/casa-individuala-de-vanzare-3-camere-teren-300-mp-zona-turni-17071970",
    "warn": "Din lajumate; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "dup": "IDHAdu"
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-3-camere-275652268"
   },
   {
    "k": "casa",
@@ -9680,7 +9633,7 @@
    "u": "https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/case-vile/anunt/casa-individuala-de-vanzare-3-camere-curte-400-mp-zona-turnisor/5548298e59827e9d1h174d9216347255.html",
    "warn": "Din publi24; detalii neverificate in descriere.",
    "d": "2026-11-09",
-   "dup": "IDHAdu"
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-3-camere-275652268"
   },
   {
    "k": "casa",
@@ -13250,22 +13203,6 @@
   },
   {
    "k": "casa",
-   "p": 108000,
-   "t": "Casa individuala de vanzare 3 camere teren 300 mp zona Turnisor",
-   "z": "Turnisor, Sibiu",
-   "r": 3,
-   "a": 64,
-   "g": "teren 64 mp",
-   "gm": null,
-   "c": null,
-   "src": "storia",
-   "u": "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-3-camere-teren-300-mp-zona-turnisor-IDJhzQ",
-   "warn": null,
-   "d": "2026-11-20",
-   "dup": "IDHAdu"
-  },
-  {
-   "k": "casa",
    "p": 229500,
    "t": "Cas&#259; individual&#259; renovat&#259;, 4 camere, garaj &#537;i curt",
    "z": "Gusterita, Sibiu",
@@ -13294,7 +13231,7 @@
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-2-camere-curte-140-mp-zona-turnisor-IDJh35",
    "warn": null,
    "d": "2026-11-20",
-   "dup": "IDHgc3"
+   "alte": 2
   },
   {
    "k": "casa",

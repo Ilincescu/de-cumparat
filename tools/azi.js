@@ -36,7 +36,7 @@ const COMUNA = /curt[eiă][^.!?]{0,40}comun|comun[ăa][^.!?]{0,40}curt|cot[aă][
 // "Compartimentata in doua apartamente a cate 2 camere" e acelasi lucru cu
 // doua corpuri, scris altfel - asa a trecut casa din Moara de Scoarta.
 const CORPURI = /2 corpuri|dou[aă] corpuri|duplex|triplex|cvadruplex|garsonier|[iî]n[sș]iruit|dou[aă]\s+apartamente|2\s+apartamente|multifamilial|dou[aă]\s+locuin[tț]e|2\s+locuin[tț]e|dou[aă]\s+unit[aă][tț]i/i;
-const SERVITUTE = /servitute|drept de trecere|acces prin curtea/i;
+const { SERVITUTE } = require('./servitute');
 // Apartament la casa, etaj sau parter de vila: regula e in cladire-comuna.js
 const { CLADIRE_COMUNA } = require('./cladire-comuna');
 // Igrasia e blocker. Snapshotul are si excluderea din scan.js, dar doar din ziua
