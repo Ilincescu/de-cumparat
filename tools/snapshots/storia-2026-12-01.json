@@ -578,7 +578,8 @@
   "an": "1970",
   "nrImagini": 0,
   "exclus": [
-   "curte comuna"
+   "curte comuna",
+   "servitute"
   ],
   "descriere": "Doresti sa te muti intr-o zona mai linistita si retrasa? TABOO Imobiliare iti propune aceasta casa&nbsp;de vanzare cu 3 camere in zona Piata Cluj, Sibiu. Casa de vanzare din Sibiu&nbsp;are&nbsp;un regim de inaltime pivnita + parter + pod si curte comuna. Casa este compartimentata astfel: ~ Parter: hol, living, baie, bucatarie&nbsp;si 2 dormitoare; ~ Pivnita: 2 incaperi; ~ Pod depozitare. Casa a fost construita in anul 1970, cu o structura din caramida si sistem de incalzire cu sobe de teracota. Suprafata construita a casei este de 100 mp, suprafata utila 83 mp, iar terenul are o suprafata totala de 200 mp. Casa se vinde nemobilata. Accesul se face prin curtea comuna impartita cu&nbsp;vecinul&nbsp;din spatele curtii. Una dintre cele 3 incaperi aferente pivnitei apartine vecinului din spate. Casa are o curte libera 100 mp si suficient loc pentru zona de joaca a copiilor&nbsp;si pentru spatiu de depozitare. Finisajele interioare sunt clasice&nbsp;si necesita renovare: ~ Usa intrare: lemn; ~ Tamplarie ferestre: lemn; ~ Usi interioare: lemn; ~ Podele: parchet, gresie. Pret: 152.000€ Cod ofertă / ID: P24360 Sună-ne acum și află detalii despre această proprietate de vanzare din Sibiu, dar și despre alte proprietăți potrivite pentru tine."
  },
@@ -645,7 +646,9 @@
   "teren": 64,
   "an": "1970",
   "nrImagini": 0,
-  "exclus": null,
+  "exclus": [
+   "servitute"
+  ],
   "descriere": "Casa individuala &nbsp;de vanzare , 3 camere , 64 mp, zona Turnisor, Sibiu. TABOO Imobiliare propune&nbsp;spre vanzare aceasta casa cu 3 camere, situata in localitatea Sibiu, zona Turnisor, pe un singur nivel; anul constructiei 1970, structura caramida. Suprafata utila de&nbsp;64 mp, construita pe un teren de 300 mp. Casa&nbsp;este structurata astfel: &bull; Living; &bull; Baie; &bull; Dormitor; &bull; Dormitor &bull; Bucatarie Finisajele interioare sunt moderne &bull; Usa intrare: PVC; &bull; Usi interioare: lemn; &bull; Tamplarie ferestre: pvc, termopan; &bull; Pereti: vopsea lavabila, faianta; &bull; Podele: parchet, gresie. Utilitati si dotari: &bull; Bucatarie: nemobilata, neutilata; &bull; Mobilat: nemobialta; &bull; Utilitati: curent electric, apa, canalizare, gaz, catv, fibra optica; &bull; Izolatii: exterior; &bull; Contorizare: apometre, contor gaz, contor curent electric; &bull; Caracteristici casa: acoperis, curte. Casa&nbsp;se&nbsp;vinde nemobilata si neutilata Incalzirea se realizeaza prin centrala proprie, calorifere. In partea din fata exista o alta casa. Accesul se face comun cu drept de servitute. Pentru pretul comun, se pot achizitiona ambele case. Pret: 108.000€ Cod ofertă / ID: P27226 Sună-ne acum și află detalii despre această proprietate de vanzare din Sibiu, dar și despre alte proprietăți potrivite pentru tine."
  },
  {
@@ -778,9 +781,7 @@
   "pod": "unusable",
   "formaCladire": "detached",
   "nrImagini": 0,
-  "exclus": [
-   "in afara orasului"
-  ],
+  "exclus": null,
   "descriere": "Casă individuală cu 3 camere de vânzare în Gușterița, Sibiu, amplasată pe un teren de 525 mp. Are 80 mp utili, grădină și se vinde complet mobilată, fiind disponibilă imediat. Detalii proprietate: • Suprafață construită: 109 mp • 3 camere, 2 dormitoare, bucătărie și baie • Casă individuală finalizată în 1971 • Structură din cărămidă și acoperiș din țiglă • Stare interioară: finisat clasic • Centrală proprie • Baie cu geam și pod • Loc de parcare Zona Gușterița este liniștită și în dezvoltare, cu acces către oraș. Proprietatea poate fi folosită ca locuință pentru o familie sau ca locuință de vacanță. Contactează echipa MAAC pentru detalii despre acte și programarea unei vizionări. Cod anunț: CP3542030 Conținut optimizat cu AI, aprobat de agent uman."
  },
  {
@@ -1075,7 +1076,9 @@
   "pod": "unusable",
   "formaCladire": "semi_detached",
   "nrImagini": 13,
-  "exclus": null,
+  "exclus": [
+   "servitute"
+  ],
   "descriere": "Agenția Imobiliară Azura Estate vă propune spre vânzare o casă renovată, luminoasă și spațioasă, situată în cartierul Turnișor din Sibiu, într-o zonă apreciată pentru accesibilitate și atmosfera liniștită. Proprietatea beneficiază de o suprafață utilă de 140 mp și este compartimentată în două apartamente distincte, reprezentând o alegere excelentă atât pentru locuire multifamilială, cât și pentru investiție. Curtea proprietății îmbină zonele pavate cu spațiile verzi, creând un cadru practic și relaxant pentru întreaga familie. Compartimentare: • Apartamentul 1: living generos cu bucătărie open-space complet utilată 2 dormitoare luminoase baie modernă cu cada si geam de aerisire hol de acces • Apartamentul 2: living confortabil bucătărie amenajată la demisol dormitor baie cu cada si geam de aerisire hol de acces Beneficii și dotări: curte cu acces auto terasă pentru momente petrecute în aer liber pivniță cu spațiu suplimentar de depozitare proprietate renovată și bine întreținută posibilitate de utilizare atât pentru locuire, cât și pentru închiriere * Casa individuala, curte proprie cu drept de servitute (doar drept de trecere) pentru un vecin. Zona oferă acces rapid către magazine, școli, mijloace de transport și principalele puncte de interes ale orașului, păstrând în același timp confortul unei zone rezidențiale liniștite. Pentru mai multe informații sau programarea unei vizionări, nu ezitați să ne contactați."
  },
  {
@@ -1502,7 +1505,7 @@
  },
  {
   "tip": "casa",
-  "id": 9000062364,
+  "id": 9000062365,
   "titlu": "Casa renovata 2 camere, bucatarie separata, 60 mp - Piata Cluj Sibiu",
   "pret": 99500,
   "mpu": 60,
@@ -1564,6 +1567,29 @@
    "nefinisata"
   ],
   "descriere": "Casa noua cu 4 camere, terasa panoramica &ndash; Gusterita, Sibiu V&#259; propun spre vanzare o casa tip duplex noua, situata in zona Gusterita din Sibiu, dispusa pe Parter + Etaj + Etaj retras. Detalii: Suprafata utila: 112,10 mp Suprafata teren: 217 mp Curte libera: aproximativ 150 mp 4 camere: living, bucatarie si 3 dormitoare 2 bai Terase si balcoane, inclusiv terasa circulabila de 24,80 mp Stadiu de predare: interior la alb, exterior complet finisat. Casa ofera posibilitatea de personalizare a finisajelor interioare dupa preferintele viitorului proprietar. ID: 32913"
+ },
+ {
+  "tip": "casa",
+  "id": 10743294,
+  "titlu": "Casă 2 camere de vânzare | Sibiu, Central | mansardă și terasă",
+  "pret": 85000,
+  "mpu": 30,
+  "camere": "TWO",
+  "etaj": null,
+  "privat": false,
+  "agentie": "MAAC Imobiliare",
+  "zona": "Centrul Istoric, Sibiu",
+  "url": "https://www.storia.ro/ro/oferta/cas-2-camere-de-vnzare-sibiu-central-mansard-i-teras-IDJ4OV",
+  "creat": "2026-10-31",
+  "stare": "ready_to_use",
+  "teren": 17,
+  "an": "1980",
+  "ferestre": "plastic",
+  "pod": "unusable",
+  "formaCladire": "semi_detached",
+  "nrImagini": 0,
+  "exclus": null,
+  "descriere": "Casă de vânzare în Sibiu, în zona Central, la aproximativ 300 m de Piața Mică. Proprietatea are aproximativ 30 mp la parter, plus mansardă, și o terasă proprie împrejmuită de aproximativ 17 mp, fiind disponibilă imediat. Detalii proprietate: • Parter de aproximativ 30 mp, plus mansardă • 2 camere: living cu bucătărie open-space, mansardă și baie • Terasă proprie împrejmuită, de aproximativ 17 mp • Casă individuală finalizată • Centrală proprie pe gaz și izolație termică exterioară • Racordată la apă, canalizare, gaz și energie electrică • Acoperiș nou, renovare recentă, parțial mobilată și cu electrocasnice incluse Centrul istoric al Sibiului se află în apropiere. Proprietatea poate fi utilizată pentru închiriere în regim hotelier sau exploatare turistică. Contactează echipa MAAC pentru detalii despre proprietate, acte și programarea unei vizionări. Cod anunț: CP3512292 Conținut optimizat cu AI, aprobat de agent uman."
  },
  {
   "tip": "casa",
@@ -2409,7 +2435,8 @@
   "nrImagini": 19,
   "exclus": [
    "curte comuna",
-   "doua corpuri"
+   "doua corpuri",
+   "servitute"
   ],
   "descriere": "CASĂ DE VÂNZARE ÎN TURNISOR – 2 CORPURI | 140 MP UTILI | CURTE 290 MP Vă propunem spre vânzare o proprietate deosebită, formată din două corpuri de casă, cu o suprafață utilă totală de aproximativ 140 mp și o curte comună de 290 mp. Proprietatea beneficiază de drept de servitute, cu acces pentru trecere atât pietonală, cât și auto. În curte se mai află un singur vecin. Compartimentare: 5 camere, dintre care 3 dormitoare 2 bucătării – una amenajată în regim open-space cu livingul, iar cea de-a doua situată la demisol 2 băi, ambele prevăzute cu geam pentru aerisire naturală spații bine organizate și funcționale, potrivite pentru o familie numeroasă sau pentru două familii Casa se vinde complet mobilată și utilată, fiind pregătită pentru mutare. Printre dotări se regăsesc: geamuri termopan plase de insecte parchet băi cu aerisire naturală bucătării mobilate și utilate camere mobilate și pregătite pentru locuire Un avantaj important al proprietății este configurația celor două corpuri, care oferă flexibilitate și intimitate. Imobilul poate fi o alegere potrivită pentru două familii, dar și pentru un cuplu cu copii care își dorește spațiu generos și acces rapid către școli, centre comerciale, mall și principalele zone de interes din Turnisor TURNISOR 140 mp utili 290 mp curte comună 3 dormitoare 2 băi 2 bucătării acces auto și pietonal prin drept de servitute se vinde complet mobilată și utilată Preț: 195.000 € – ușor negociabil Proprietatea dispune de acte în regulă, documentația este disponibilă, iar vânzarea se poate realiza și prin credit ipotecar. Pentru detalii suplimentare și programarea unei vizionări, vă stăm la dispoziție."
  },
@@ -3103,6 +3130,26 @@
  },
  {
   "tip": "casa",
+  "id": 9000062365,
+  "titlu": "Vand casa moderna, 4 camere, cu terasa – Gusterita, Sibiu",
+  "pret": 245000,
+  "mpu": 112,
+  "camere": "FOUR",
+  "etaj": null,
+  "privat": false,
+  "agentie": "WELHOME",
+  "zona": "Gusterita, Sibiu",
+  "url": "https://www.storia.ro/ro/oferta/vand-casa-moderna-4-camere-cu-terasa-gusterita-sibiu-IDJ5gr",
+  "creat": "2026-11-02",
+  "teren": 220,
+  "an": "2025",
+  "ferestre": "plastic",
+  "nrImagini": 0,
+  "exclus": null,
+  "descriere": "Vand casa moderna, 4 camere, cu terasa &ndash; Gusterita, Sibiu Va prezint o casa noua, cu design contemporan, situata in Gusterita, ideala pentru o familie care isi doreste intimitate, spatiu si libertatea de a-si amenaja locuinta dupa propriul stil. Proprietatea este construita pe trei niveluri si beneficiaza de o compartimentare practica. Caracteristici principale: Suprafata utila: 112,10 mp Teren: 217 mp Curte libera: aproximativ 150 mp 3 dormitoare si living Bucatarie separata 2 bai Balcoane si terase Terasa circulabila de 24,80 mp la etajul retras Casa se vinde cu interiorul la stadiul de alb si exteriorul complet finisat, astfel incat iti poti amenaja interiorul exact asa cum iti doresti. ID: 32913"
+ },
+ {
+  "tip": "casa",
   "id": 10508796,
   "titlu": "Casă 5 camere de vânzare | Terezian, Sibiu | 130 mp",
   "pret": 219990,
@@ -3124,26 +3171,6 @@
    "curte comuna"
   ],
   "descriere": "Casă individuală cu 5 camere, de vânzare în Terezian, Sibiu, cu 130 mp utili și teren de 120 mp. Este finisată modern, renovată în 2022 și se vinde mobilată și utilată. Proprietatea este disponibilă imediat. Detalii proprietate: • Suprafață utilă: 130 mp; suprafață construită: 180 mp • Teren: 120 mp • 5 camere, 4 dormitoare, 2 băi și bucătărie • Regim de înălțime: parter și mansardă • Parter: living, bucătărie, dormitor, hol, baie, casa scării, terasă și cămară • Mansardă: 3 dormitoare, dressing, baie și hol • Două balcoane • Casă finalizată în 2008, izolată termic • Camere de supraveghere • Curte comună cu alte două proprietăți; casa este poziționată în plan secundar În apropiere sunt centre comerciale, unități de învățământ și stații de transport în comun. Contactează consultantul MAAC pentru detalii despre acte și programarea unei vizionări. Cod anunț: CP3286208"
- },
- {
-  "tip": "casa",
-  "id": 9000062364,
-  "titlu": "Vand casa moderna, 4 camere, cu terasa – Gusterita, Sibiu",
-  "pret": 245000,
-  "mpu": 112,
-  "camere": "FOUR",
-  "etaj": null,
-  "privat": false,
-  "agentie": "WELHOME",
-  "zona": "Gusterita, Sibiu",
-  "url": "https://www.storia.ro/ro/oferta/vand-casa-moderna-4-camere-cu-terasa-gusterita-sibiu-IDJ5gr",
-  "creat": "2026-11-02",
-  "teren": 220,
-  "an": "2025",
-  "ferestre": "plastic",
-  "nrImagini": 0,
-  "exclus": null,
-  "descriere": "Vand casa moderna, 4 camere, cu terasa &ndash; Gusterita, Sibiu Va prezint o casa noua, cu design contemporan, situata in Gusterita, ideala pentru o familie care isi doreste intimitate, spatiu si libertatea de a-si amenaja locuinta dupa propriul stil. Proprietatea este construita pe trei niveluri si beneficiaza de o compartimentare practica. Caracteristici principale: Suprafata utila: 112,10 mp Teren: 217 mp Curte libera: aproximativ 150 mp 3 dormitoare si living Bucatarie separata 2 bai Balcoane si terase Terasa circulabila de 24,80 mp la etajul retras Casa se vinde cu interiorul la stadiul de alb si exteriorul complet finisat, astfel incat iti poti amenaja interiorul exact asa cum iti doresti. ID: 32913"
  },
  {
   "tip": "casa",
@@ -3418,6 +3445,30 @@
  },
  {
   "tip": "casa",
+  "id": 10465068,
+  "titlu": "Casa individuala in Sibiu | Lazaret, Lupeni | D+P+Pod",
+  "pret": 249900,
+  "mpu": 100,
+  "camere": "FOUR",
+  "etaj": null,
+  "privat": false,
+  "agentie": "LUANA IMOBILIARE S.R.L.",
+  "zona": "Lupeni, Sibiu",
+  "url": "https://www.storia.ro/ro/oferta/casa-individuala-in-sibiu-lazaret-lupeni-d-p-pod-IDHUrq",
+  "creat": "2026-07-16",
+  "stare": "to_renovation",
+  "teren": 151,
+  "an": "1950",
+  "material": "wood",
+  "ferestre": "plastic",
+  "pod": "usable",
+  "formaCladire": "detached",
+  "nrImagini": 0,
+  "exclus": null,
+  "descriere": "Casa individuala de vanzare in Sibiu | Lazaret - zona Lupeni | Deschidere la 2 strazi | Pod mansardabil Luana Imobiliare Sibiu va prezinta la vanzare o casa individuala situata in cartierul Lazaret, zona Lupeni, amplasata pe o strada linistita de case. Proprietatea beneficiaza de deschidere la doua strazi si reprezinta o alegere excelenta pentru cei care isi doresc sa renoveze si sa personalizeze o locuinta dupa propriul stil. Casa are o suprafata utila de 100 mp si este amplasata pe un teren de 151 mp, beneficiind de aproximativ 80 mp de curte libera. Regimul de inaltime al imobilului este: Demisol + Parter + Pod si este astfel compartimentata: Demisol: hol, doua camere, bucatarie, baie si pivnita; Parter: hol, patru camere si baie. Pod: spatiu de depozitare pe intreaga suprafata a imobilului, cu posibilitate de mansardare, scara fiind deja pregatita, continua de la parter spre pod. Mod de predare: Casa se preda in stadiul actual, oferind viitorului proprietar posibilitatea de a o renova si amenaja integral dupa propriile preferinte si necesitati. Localizare: Imobilul este situat in cartierul Lazaret, in zona Lupeni, pe o strada linistita, ferita de traficul intens, oferind un echilibru excelent intre confortul unei locuinte retrase si accesul rapid catre principalele puncte de interes din Sibiu. In apropiere se regasesc magazine, scoli, gradinite, statii pentru transportul in comun si alte facilitati necesare vietii de zi cu zi, iar Centrul Istoric, Gara Sibiu si zona comerciala Promenada Mall sunt accesibile in doar cateva minute. Pozitionarea este ideala atat pentru familii, cat si pentru cei care isi doresc o locuinta intr-o zona bine conectata, dar cu un ambient calm si placut. Avantaje: casa individuala deschidere la doua strazi strada linistita pod mansardabil pivnita posibilitate de recompartimentare acces rapid spre Centrul Istoric aproape de gara si Promenada Mall ideala pentru locuinta sau investitie. ID intern: 1677."
+ },
+ {
+  "tip": "casa",
   "id": 10458423,
   "titlu": "Oportunitate de investitie in Turnisor – Casa cu teren de 500 mp si",
   "pret": 180000,
@@ -3688,7 +3739,9 @@
   "ferestre": "plastic",
   "formaCladire": "detached",
   "nrImagini": 10,
-  "exclus": null,
+  "exclus": [
+   "servitute"
+  ],
   "descriere": "Casa individuala &nbsp;de vanzare , 3 camere , 64 mp, zona Turnisor, Sibiu. TABOO Imobiliare propune&nbsp;spre vanzare aceasta casa cu 3 camere, situata in localitatea Sibiu, zona Turnisor, pe un singur nivel; anul constructiei 1970, structura caramida. Suprafata utila de&nbsp;64 mp, construita pe un teren de 300 mp. Casa&nbsp;este structurata astfel: &bull; Living; &bull; Baie; &bull; Dormitor; &bull; Dormitor &bull; Bucatarie Finisajele interioare sunt moderne &bull; Usa intrare: PVC; &bull; Usi interioare: lemn; &bull; Tamplarie ferestre: pvc, termopan; &bull; Pereti: vopsea lavabila, faianta; &bull; Podele: parchet, gresie. Utilitati si dotari: &bull; Bucatarie: nemobilata, neutilata; &bull; Mobilat: nemobialta; &bull; Utilitati: curent electric, apa, canalizare, gaz, catv, fibra optica; &bull; Izolatii: exterior; &bull; Contorizare: apometre, contor gaz, contor curent electric; &bull; Caracteristici casa: acoperis, curte. Casa&nbsp;se&nbsp;vinde nemobilata si neutilata Incalzirea se realizeaza prin centrala proprie, calorifere. In partea din fata exista o alta casa. Accesul se face comun cu drept de servitute. Pentru pretul comun, se pot achizitiona ambele case. Pret: 108.000€ Cod ofertă / ID: P27226 Sună-ne acum și află detalii despre această proprietate de vanzare din Sibiu, dar și despre alte proprietăți potrivite pentru tine."
  },
  {
@@ -4114,7 +4167,8 @@
   "formaCladire": "detached",
   "nrImagini": 0,
   "exclus": [
-   "curte comuna"
+   "curte comuna",
+   "servitute"
   ],
   "descriere": "MAAC Imobiliare vă prezintă spre vânzare o proprietate cu potențial investițional ridicat, situată în zona Zona Gării Sibiu, aproape de punctele principale de interes ale orașului Sibiu. Caracteristici: Casă cu 8 camere, ideală pentru investiție. Regim de înălțime Parter + Mansardă + Pod. Suprafață utilă: 215 mp. Mansarda este intabulată și a fost construită în anul 2000. Proprietatea este în prezent închiriată integral, generând venit constant. Compartimentare parter: Spațiu comercial separat, închiriat în prezent, care dispune de baie proprie și spațiu pentru depozitare. Apartament cu 2 camere, cu suprafață utilă de aproximativ 110 mp. Apartamentul are acces atât din curte, cât și direct din strada principală. Compartimentare apartament: living, dormitor, bucătărie, hol și două băi. Acest spațiu este în prezent închiriat. Compartimentare mansardă: 6 camere separate, fiecare cu baie proprie. Una dintre camere beneficiază și de balcon. Toate camerele sunt în prezent închiriate studenților. Curte și acces: Curte comună, utilizată împreună cu încă doi vecini care au drept de servitute. Acces facil din strada principală. Avantaje investiționale Proprietatea este complet ocupată cu chiriași. Venituri active din mai multe spații locative și comerciale. Posibilitatea preluării proprietății împreună cu afacerea existentă. Localizare excelentă, aproape de gară, transport public, magazine și instituții de învățământ. Pentru mai multe detalii precizati telefonic ca ati vazut anuntul cu ID: CP2962172"
  },
@@ -4627,6 +4681,30 @@
  },
  {
   "tip": "casa",
+  "id": 9000062365,
+  "titlu": "Casă 5 camere de vânzare | Terezian, Sibiu | 130 mp",
+  "pret": 219990,
+  "mpu": 130,
+  "camere": "FIVE",
+  "etaj": null,
+  "privat": false,
+  "agentie": "MAAC Imobiliare",
+  "zona": "Terezian, Sibiu",
+  "url": "https://www.storia.ro/ro/oferta/cas-5-camere-de-vnzare-terezian-sibiu-130-mp-IDI5OI",
+  "creat": "2026-08-04",
+  "stare": "ready_to_use",
+  "teren": 120,
+  "an": "2008",
+  "pod": "usable",
+  "formaCladire": "semi_detached",
+  "nrImagini": 0,
+  "exclus": [
+   "curte comuna"
+  ],
+  "descriere": "Casă individuală cu 5 camere, de vânzare în Terezian, Sibiu, cu 130 mp utili și teren de 120 mp. Este finisată modern, renovată în 2022 și se vinde mobilată și utilată. Proprietatea este disponibilă imediat. Detalii proprietate: • Suprafață utilă: 130 mp; suprafață construită: 180 mp • Teren: 120 mp • 5 camere, 4 dormitoare, 2 băi și bucătărie • Regim de înălțime: parter și mansardă • Parter: living, bucătărie, dormitor, hol, baie, casa scării, terasă și cămară • Mansardă: 3 dormitoare, dressing, baie și hol • Două balcoane • Casă finalizată în 2008, izolată termic • Camere de supraveghere • Curte comună cu alte două proprietăți; casa este poziționată în plan secundar În apropiere sunt centre comerciale, unități de învățământ și stații de transport în comun. Contactează consultantul MAAC pentru detalii despre acte și programarea unei vizionări. Cod anunț: CP3286208"
+ },
+ {
+  "tip": "casa",
   "id": 9943892,
   "titlu": "Casă spațioasă I 6 camere I Teren 845 mp I Zonă de Case I Priveliște S",
   "pret": 184990,
@@ -4668,32 +4746,10 @@
   "formaCladire": "detached",
   "nrImagini": 0,
   "exclus": [
-   "curte comuna"
+   "curte comuna",
+   "servitute"
   ],
   "descriere": "MAAC Imobiliare vă propune spre vânzare o casă complet renovată, cu predare la cheie, situată în zona Calea Șurii Mici din Sibiu, o locație apreciată pentru accesibilitate și dezvoltarea rezidențială continuă. Proprietatea reprezintă alegerea ideală pentru cei care își doresc o locuință modernizată integral, pregătită pentru mutare imediată, cu spații bine organizate și curte proprie. Casa dispune de o suprafață utilă de 102 mp, o curte privată de 120 mp și o cale de acces comună de 40 mp. Deschiderea proprietății este de 7 ml, oferind acces facil și o compartimentare eficientă a spațiilor interioare și exterioare. Compartimentarea locuinței este realizată astfel: -Parter – 70 mp, compus din hol și bucătărie cu suprafață de 17 mp, living spațios de 44 mp și baie de 7,5 mp -Etaj – 32 mp, reprezentând zona de mansardă Imobilul a fost renovat complet în anul 2024 și beneficiază de reabilitare integrală, cu accent pe confort, eficiență și calitatea finisajelor. Printre îmbunătățirile aduse se numără: -Ferestre și ușă de intrare marca Kommerling -Acoperiș complet nou, prevăzut cu ferestre de mansardă Roto -Instalații electrice, termice și de apă complet noi -Izolație exterioară realizată cu termosistem performant -Tencuieli, glet, vopsea lavabilă și finisaje exterioare decorative -Curte amenajată cu pavaj nou Proprietatea oferă multiple facilități și avantaje pentru confortul viitorilor proprietari: -Curte privată de 120 mp, cu posibilitatea amenajării unui spațiu verde -Două locuri de parcare private, cu posibilitate de extindere -Infrastructură pregătită pentru zonă de grill sau grătar, cu apă, electricitate și canalizare -Iluminat perimetral pregătit pentru montarea corpurilor de iluminat Datorită renovării complete, poziționării avantajoase și dotărilor moderne, această casă reprezintă o oportunitate excelentă pentru cei care caută o locuință confortabilă într-o zonă bine conectată din Sibiu. Pentru mai multe detalii, vă rugăm să precizați telefonic că ați văzut anunțul cu CP2427097."
- },
- {
-  "tip": "casa",
-  "id": 9000062364,
-  "titlu": "Casa de vânzare Sibiu | 2 camere | Gusterița, 50 mp, curte",
-  "pret": 139990,
-  "mpu": 50,
-  "camere": "TWO",
-  "etaj": null,
-  "privat": false,
-  "agentie": "MAAC Imobiliare",
-  "zona": "Gusterita, Sibiu",
-  "url": "https://www.storia.ro/ro/oferta/casa-de-vnzare-sibiu-2-camere-gusteria-50-mp-curte-IDI2ZO",
-  "creat": "2026-07-30",
-  "stare": "ready_to_use",
-  "teren": 105,
-  "an": "1960",
-  "material": "brick",
-  "pod": "unusable",
-  "formaCladire": "detached",
-  "nrImagini": 0,
-  "exclus": null,
-  "descriere": "Casă individuală cu 2 camere în Gusterița, Sibiu, amplasată singură în curte. Are 50 mp utili, teren de 105 mp și se predă complet mobilată și utilată. Detalii proprietate: • Casă individuală finalizată, cu finisaje clasice • Suprafață utilă: 50 mp • Teren: 105 mp, cu curte proprie • Compartimentare: living, dormitor, bucătărie, baie și hol • Disponibilă imediat Contactează consultantul MAAC pentru detalii despre acte și programarea unei vizionări. Cod anunț: CP3267362"
  },
  {
   "tip": "casa",
@@ -4965,7 +5021,8 @@
   "formaCladire": "residence",
   "nrImagini": 7,
   "exclus": [
-   "curte comuna"
+   "curte comuna",
+   "servitute"
   ],
   "descriere": "Doresti sa te muti intr-o zona mai linistita si retrasa? TABOO Imobiliare iti propune aceasta casa&nbsp;de vanzare cu 3 camere in zona Piata Cluj, Sibiu. Casa de vanzare din Sibiu&nbsp;are&nbsp;un regim de inaltime pivnita + parter + pod si curte comuna. Casa este compartimentata astfel: ~ Parter: hol, living, baie, bucatarie&nbsp;si 2 dormitoare; ~ Pivnita: 2 incaperi; ~ Pod depozitare. Casa a fost construita in anul 1970, cu o structura din caramida si sistem de incalzire cu sobe de teracota. Suprafata construita a casei este de 100 mp, suprafata utila 83 mp, iar terenul are o suprafata totala de 200mp. Casa se vinde nemobilata. Accesul se face prin curtea comuna impartita cu&nbsp;vecinul&nbsp;din spatele curtii. Una dintre cele 3 incaperi aferente pivnitei apartine vecinului din spate. Casa are o curte libera 100 mp si suficient loc pentru zona de joaca a copiilor&nbsp;si pentru spatiu de depozitare. Finisajele interioare sunt clasice&nbsp;si necesita renovare: ~ Usa intrare: lemn; ~ Tamplarie ferestre: lemn; ~ Usi interioare: lemn; ~ Usi interioare: lemn; ~ Podele: parchet, gresie. Pret: 152.000€ Cod ofertă / ID: P24360 Sună-ne acum și află detalii despre această proprietate de vanzare din Sibiu, dar și despre alte proprietăți potrivite pentru tine."
  },
@@ -5771,6 +5828,51 @@
   "descriere": "Intermed Casa va propune spre vanzare o casa cu 3 camere, in suprafata utila de 75 mp, situata in ZONA PIATA CIBIN - SIBIU . Casa este structurata D + P La demisol sunt - living , bucatarie cu loc de luat masa , camara, baie , casa scarii La parter sunt - 2camere, baie . Teren 135 mp,utilitati apa - canalizare , energie electrica , incalzire cu centrala. Pentru mai multe detalii si vizionari la numarul de telefon."
  },
  {
+  "tip": "casa",
+  "id": 9000062365,
+  "titlu": "Casă spațioasă I 6 camere I Teren 845 mp I Zonă de Case I Priveliște S",
+  "pret": 184990,
+  "mpu": 192,
+  "camere": "SIX",
+  "etaj": null,
+  "privat": false,
+  "agentie": "MAAC Imobiliare",
+  "zona": "Sibiu",
+  "url": "https://www.storia.ro/ro/oferta/cas-spaioas-i-6-camere-i-teren-845-mp-i-zon-de-case-i-privelite-s-IDFIRm",
+  "creat": "2025-11-27",
+  "teren": 845,
+  "an": "2003",
+  "material": "brick",
+  "ferestre": "plastic",
+  "pod": "usable",
+  "formaCladire": "detached",
+  "nrImagini": 0,
+  "exclus": null,
+  "descriere": "MAAC Imobiliare vă propune spre vânzare o proprietate deosebit de spațioasă, ideală pentru familiile care își doresc confort, lumină naturală și un ambient rezidențial de calitate, situata in Daia, la mai putin de 10 minute de Sibiu. Parter – spațiu și funcționalitate Living impresionant de 43,5 mp, cu înălțime pe două niveluri și deschidere spre etaj, oferind o atmosferă elegantă și aerisită. Bucătărie de 12 mp, open-space, cu posibilitate de închidere. Dormitor de 18 mp, potrivit ca birou, cameră de oaspeți sau dormitor principal. Baie foarte spațioasă, 14 mp, modernă și confortabilă. Etaj – zona de noapte bine organizată 3 dormitoare: 23 mp 18 mp 12,5 mp Hol de 17 mp, cu perspectivă directă către living datorită deschiderii verticale – un detaliu arhitectural elegant și rar întâlnit. Subsol – util și practic Garaj de 20 mp, cu acces facil. Spațiu tehnic de 13,5 mp, ce găzduiește centrala – ideal pentru depozitare și funcționalitate. Exterior & teren Teren generos: 845 mp Curte complet amenajată, proprietate împrejmuită. Amplasată într-o zonă de case foarte frumoasă, cu vecinătăți de calitate și acces facil. Pentru detalii suplimentare, consultanță sau programarea unei vizionări, va rugăm să ne contactati specificand ID: CP2831966."
+ },
+ {
+  "tip": "apartament",
+  "id": 10809146,
+  "titlu": "Apartament 2 camere 53 mp utili complet renovat pe Strada Rahovei",
+  "pret": 95000,
+  "mpu": 53,
+  "camere": "TWO",
+  "etaj": "GROUND",
+  "privat": false,
+  "agentie": "Azura-Estate",
+  "zona": "Hipodrom I, Sibiu",
+  "url": "https://www.storia.ro/ro/oferta/apartament-2-camere-53-mp-utili-complet-renovat-pe-strada-rahovei-IDJlX4",
+  "creat": "2026-11-25",
+  "stare": "ready_to_use",
+  "teren": null,
+  "an": "1990",
+  "material": "brick",
+  "formaCladire": "apartment",
+  "nrImagini": 0,
+  "exclus": null,
+  "descriere": "Azura Estate vă propune spre vânzare un apartament complet renovat, cu o suprafață utilă de 53,36 mp, format din living cu bucatarie open space, dormitor, hol si baie cu fereastra de aerisire, situat la parterul unui imobil edificat in 1990 din caramida, pe strada Rahovei. Localizare și facilități în proximitate: Shopping City Sibiu și alte zone comerciale; Farmacii și unități medicale; Școli și grădinițe; Magazine și supermarketuri; Bănci și diverse servicii; Stații de transport în comun, cu acces facil către alte zone ale orașului. Apartamentul beneficiază de un proces amplu de reamenajare și modernizare, urmând să fie predat cu următoarele îmbunătățiri: Instalație electrică nouă, cu corpuri de iluminat LED; Centrală termică nouă; Șapă autonivelantă în întregul apartament; Parchet și uși interioare noi; Baie modernă, amenajată cu cabină de duș; Bucătărie spațioasă, cu zonă dedicată pentru servirea mesei și spațiu pentru frigider; Nișă de depozitare generoasă, amplasată în proximitatea băii; Camere cu suprafețe generoase și compartimentare practică. Un atu important îl reprezintă poziționarea la parter, cu deschidere directă către strada Rahovei, aspect care oferă proprietății un grad ridicat de versatilitate. Pe lângă destinația rezidențială, apartamentul poate reprezenta o opțiune potrivită pentru amenajarea unui birou, cabinet sau a unui alt spațiu destinat activităților profesionale, în funcție de specificul activității și de autorizările necesare. Pentru informații suplimentare și programarea unei vizionări, vă invităm să contactați echipa AZURA ESTATE."
+ },
+ {
   "tip": "apartament",
   "id": 10819808,
   "titlu": "Vand apartament cu 2 camere,confort 1,semidecomandat, zona Tilișca,et1",
@@ -6015,28 +6117,6 @@
   "nrImagini": 6,
   "exclus": null,
   "descriere": "Apartament cu 2 camere de vânzare în Vasile Aaron, Sibiu, cu aproximativ 54 mp utili și 65 mp suprafață totală, situat la etajul 5 din 10 într-un bloc din cărămidă, izolat termic și dotat cu lift. Locuința este decomandată și se vinde complet mobilată și utilată. Un living luminos, o bucătărie separată și un dormitor în care să te retragi la finalul zilei. Dacă îți dorești un apartament deja pregătit pentru mutare, într-un cartier în care ai aproape lucrurile de care ai nevoie zi de zi, această locuință din Vasile Aaron merită văzută. Locuința cuprinde: - hol de acces; - bucătărie separată, complet mobilată și utilată; - living generos și luminos, deschis către zona balconului; - dormitor mobilat cu pat matrimonial; - baie spațioasă, cu cadă; - debara. Compartimentarea îți oferă camere separate pentru odihnă, gătit și relaxare, iar debaraua este utilă pentru lucrurile pe care vrei să le ai aproape, fără să încarci spațiul din camere. Apartamentul se vinde complet mobilat și utilat, cu plită electrică, hotă, cuptor, frigider, mașină de spălat vase, mașină de spălat rufe și televizor. Ai astfel dotările de bază pregătite pentru mutare. Parchetul din lemn masiv și ușile interioare din lemn dau locuinței un aer cald. Finisajele sunt completate de gresie și faianță, ferestre cu geam termopan pentru confort termic și fonic și ușă metalică la intrare. Poziționarea în Vasile Aaron este un avantaj pentru viața de zi cu zi: în imediata apropiere găsești școli, grădinițe, supermarketuri, farmacii, bănci și stații de transport public. O zonă practică atât pentru o familie, cât și pentru un cuplu care își dorește să rămână bine conectat la oraș. Dacă simți că ar putea fi locul potrivit pentru tine, sună-ne sau scrie-ne și stabilim o vizionare. iPrestige. Cu pasiune spre Acasă."
- },
- {
-  "tip": "apartament",
-  "id": 10809146,
-  "titlu": "Apartament 2 camere 53 mp utili complet renovat pe Strada Rahovei",
-  "pret": 95000,
-  "mpu": 53,
-  "camere": "TWO",
-  "etaj": "GROUND",
-  "privat": false,
-  "agentie": "Azura-Estate",
-  "zona": "Hipodrom I, Sibiu",
-  "url": "https://www.storia.ro/ro/oferta/apartament-2-camere-53-mp-utili-complet-renovat-pe-strada-rahovei-IDJlX4",
-  "creat": "2026-11-25",
-  "stare": "ready_to_use",
-  "teren": null,
-  "an": "1990",
-  "material": "brick",
-  "formaCladire": "apartment",
-  "nrImagini": 0,
-  "exclus": null,
-  "descriere": "Azura Estate vă propune spre vânzare un apartament complet renovat, cu o suprafață utilă de 53,36 mp, format din living cu bucatarie open space, dormitor, hol si baie cu fereastra de aerisire, situat la parterul unui imobil edificat in 1990 din caramida, pe strada Rahovei. Localizare și facilități în proximitate: Shopping City Sibiu și alte zone comerciale; Farmacii și unități medicale; Școli și grădinițe; Magazine și supermarketuri; Bănci și diverse servicii; Stații de transport în comun, cu acces facil către alte zone ale orașului. Apartamentul beneficiază de un proces amplu de reamenajare și modernizare, urmând să fie predat cu următoarele îmbunătățiri: Instalație electrică nouă, cu corpuri de iluminat LED; Centrală termică nouă; Șapă autonivelantă în întregul apartament; Parchet și uși interioare noi; Baie modernă, amenajată cu cabină de duș; Bucătărie spațioasă, cu zonă dedicată pentru servirea mesei și spațiu pentru frigider; Nișă de depozitare generoasă, amplasată în proximitatea băii; Camere cu suprafețe generoase și compartimentare practică. Un atu important îl reprezintă poziționarea la parter, cu deschidere directă către strada Rahovei, aspect care oferă proprietății un grad ridicat de versatilitate. Pe lângă destinația rezidențială, apartamentul poate reprezenta o opțiune potrivită pentru amenajarea unui birou, cabinet sau a unui alt spațiu destinat activităților profesionale, în funcție de specificul activității și de autorizările necesare. Pentru informații suplimentare și programarea unei vizionări, vă invităm să contactați echipa AZURA ESTATE."
  },
  {
   "tip": "apartament",
@@ -7268,28 +7348,25 @@
  },
  {
   "tip": "apartament",
-  "id": 9000062364,
-  "titlu": "Vand apartament cu 2 camere,confort 1,semidecomandat, zona Tilișca,et1",
-  "pret": 109000,
+  "id": 9000062365,
+  "titlu": "Apartament 2 camere 53 mp utili complet renovat pe Strada Rahovei",
+  "pret": 95000,
   "mpu": 53,
   "camere": "TWO",
-  "etaj": "FIRST",
+  "etaj": "GROUND",
   "privat": false,
-  "agentie": "Agentia Imobiliara Piedra",
-  "zona": "Valea Aurie, Sibiu",
-  "url": "https://www.storia.ro/ro/oferta/vand-apartament-cu-2-camere-confort-1-semidecomandat-zona-tilica-et1-IDJoJ2",
-  "creat": "2026-11-30",
+  "agentie": "Azura-Estate",
+  "zona": "Hipodrom I, Sibiu",
+  "url": "https://www.storia.ro/ro/oferta/apartament-2-camere-53-mp-utili-complet-renovat-pe-strada-rahovei-IDJlX4",
+  "creat": "2026-11-25",
   "stare": "ready_to_use",
   "teren": null,
-  "an": "2011",
+  "an": "1990",
   "material": "brick",
-  "ferestre": "plastic",
-  "formaCladire": "block",
+  "formaCladire": "apartment",
   "nrImagini": 0,
-  "exclus": [
-   "in afara orasului"
-  ],
-  "descriere": "Agentia imobiliara Piedra va propune spre vanzare un apartament cu 2 camere,confort 1, semidecomandat, situat în Sibiu, zona Tilișca, într-un imobil construit în anul 2014, la etajul 1 din 4. Apartamentul are o suprafață generoasă de 53 mp, orientare estică și se vinde complet mobilat și utilat, gata de mutare. ​ Compartimentare: ​ -Living open-space cu bucătăria, delimitate modern printr-un perete de sticlă care păstrează luminozitatea și separă vizual zonele -​Dormitor -​Baie spațioasă, prevăzută cu geam pentru aerisire naturală -​Balcon deschis de 10 mp Dotări și finisaje: ​ -Tâmplărie PVC cu geam termopan -​Pardoseli cu parchet, gresie și faianță ​ Se predă mobilat și utilat complet. ​Blocul este din 2011, cu regim mic de înălțime (P+4), iar poziționarea pe est oferă lumină naturală plăcută pe parcursul dimineții și confort termic pe timpul verii. ​ Preț: 109.000 Euro, negociabil. Pentru mai multe detalii si alte oferte vizitati si site-ul Agentiei Imobiliare Piedra"
+  "exclus": null,
+  "descriere": "Azura Estate vă propune spre vânzare un apartament complet renovat, cu o suprafață utilă de 53,36 mp, format din living cu bucatarie open space, dormitor, hol si baie cu fereastra de aerisire, situat la parterul unui imobil edificat in 1990 din caramida, pe strada Rahovei. Localizare și facilități în proximitate: Shopping City Sibiu și alte zone comerciale; Farmacii și unități medicale; Școli și grădinițe; Magazine și supermarketuri; Bănci și diverse servicii; Stații de transport în comun, cu acces facil către alte zone ale orașului. Apartamentul beneficiază de un proces amplu de reamenajare și modernizare, urmând să fie predat cu următoarele îmbunătățiri: Instalație electrică nouă, cu corpuri de iluminat LED; Centrală termică nouă; Șapă autonivelantă în întregul apartament; Parchet și uși interioare noi; Baie modernă, amenajată cu cabină de duș; Bucătărie spațioasă, cu zonă dedicată pentru servirea mesei și spațiu pentru frigider; Nișă de depozitare generoasă, amplasată în proximitatea băii; Camere cu suprafețe generoase și compartimentare practică. Un atu important îl reprezintă poziționarea la parter, cu deschidere directă către strada Rahovei, aspect care oferă proprietății un grad ridicat de versatilitate. Pe lângă destinația rezidențială, apartamentul poate reprezenta o opțiune potrivită pentru amenajarea unui birou, cabinet sau a unui alt spațiu destinat activităților profesionale, în funcție de specificul activității și de autorizările necesare. Pentru informații suplimentare și programarea unei vizionări, vă invităm să contactați echipa AZURA ESTATE."
  },
  {
   "tip": "apartament",
@@ -7474,7 +7551,7 @@
  {
   "tip": "apartament",
   "id": 10805864,
-  "titlu": "Apartament de vanzare - 2 camere, Rahovei, renovat, 53 mp - 95000 E",
+  "titlu": "Apartament de vanzare - 2 camere, Rahovei, renovat, 53 mp - 94900 E",
   "pret": 94900,
   "mpu": 53,
   "camere": "TWO",
@@ -7482,7 +7559,7 @@
   "privat": false,
   "agentie": "VIANTO Properties",
   "zona": "Hipodrom I, Sibiu",
-  "url": "https://www.storia.ro/ro/oferta/apartament-de-vanzare-2-camere-rahovei-renovat-53-mp-95000-e-IDJl68",
+  "url": "https://www.storia.ro/ro/oferta/apartament-de-vanzare-2-camere-rahovei-renovat-53-mp-94900-e-IDJl68",
   "creat": "2026-11-24",
   "stare": "ready_to_use",
   "teren": null,
@@ -8728,9 +8805,7 @@
   "material": "brick",
   "formaCladire": "apartment",
   "nrImagini": 0,
-  "exclus": [
-   "in afara orasului"
-  ],
+  "exclus": null,
   "descriere": "Va propunem spre vânzare un apartament cu 1 cameră (tip garsonieră / studio), cu farmec istoric autentic, situat la câțiva pași de Piața Mare – chiar în inima Sibiului. Amplasat la parterul unui imobil cu două etaje dintr-un ansamblu istoric cu origini în secolul al XV-lea, apartamentul păstrează elemente arhitecturale deosebite precum tavanele boltite și accentele de cărămidă aparentă. Se vinde complet mobilat și utilat, fiind ideal atât ca locuință de vacanță, cât și ca investiție „la cheie” pentru închiriere în regim hotelier. Compartimentare și suprafețe: Suprafață utilă: 30 mp Cameră primitoare cu zonă de dormit și zonă de relaxare Bucătărie separată, echipată, cu loc de luat masa Baie cu cabină de duș si geam aerisire Hol de acces Pivniță proprie de 4 mp Zonă de terasă amenajată cu masă și scaune în fața imobilului Avantaje pentru investiție (Regim Hotelier): Locație de top, ultracentrală (la câteva minute de mers pe jos de Piața Mare și principalele obiective turistice) Apartamentul funcționează deja în regim hotelier și beneficiază de rezervări pe tot parcursul anului Posibilitate de preluare a contului de Booking activ (cu istoric și recenzii), în condițiile stabilite la vânzare Pentru detalii suplimentare sau programarea unei vizionări, ne puteți contacta telefonic sau prin mesaj pe OLX. An construcție: 1845 Pentru detalii si vizionari va asteptam sa ne contactati."
  },
  {
@@ -8803,27 +8878,7 @@
  },
  {
   "tip": "apartament",
-  "id": 10793749,
-  "titlu": "Apartament 2 camere cu balcon Ciresica",
-  "pret": 72000,
-  "mpu": 37,
-  "camere": "TWO",
-  "etaj": "FOURTH",
-  "privat": false,
-  "agentie": "Smart Imobiliare",
-  "zona": "Hipodrom III, Sibiu",
-  "url": "https://www.storia.ro/ro/oferta/apartament-2-camere-cu-balcon-ciresica-IDJhVJ",
-  "creat": "2026-11-19",
-  "teren": null,
-  "an": "1980",
-  "formaCladire": "block",
-  "nrImagini": 0,
-  "exclus": null,
-  "descriere": "Smart Imobiliare va propune spre vanzare un apartament cu 2 camere situat la etajul 4 intr-un bloc cu 4 etaje si mansarda izolat. Apartamentul detine o suprafata utila de 37 mp si este compartimentat astfel: hol,bucatarie,baie,living ,balcon si dormitor. Zona in care se afla este foarte buna in imediata apropiere de magazine,mijloc de transport in comun . Pentru mai multe detalii precizati ca ati vazut oferta cu id S4167."
- },
- {
-  "tip": "apartament",
-  "id": 9000062364,
+  "id": 9000062365,
   "titlu": "Apartament 2 camere zona Tiglari",
   "pret": 60000,
   "mpu": 32,
@@ -8843,6 +8898,26 @@
   "nrImagini": 0,
   "exclus": null,
   "descriere": "Agentia imobiliara GRN Top Invest va ofera la vanzare un apartament recent renovat, cu 2 camere, situat in zona Tiglari. Imobilul are o suprafata construita de aproximativ 38 mp, din care suprafata utila este de 32 mp si se afla situat la parterul unui imobil cu 4 etaje, edificat din caramida si izolat termic. In ceea ce priveste compartimentarea, acesta dispune de un hol, living, dormitor, o bucatarie separata si o baie. Apartamentul se vinde cum este prezentat in imagini. Este recent renovat, inclusiv instalaria electrica. Este dotat cu parchet laminat, gresie, faianta, geamuri termopan, usi interioare de lemn, usa metalica la intrare, frigider etc. Imobilul este situat in zona Tiglari, fiind astfel in proximitatea mai multor puncte importante: scoli, gradinite, mijloace de transport in comun, supermarketuri, complexul de Agrement Lacul lui Binder, banci, zone comerciale etc. Apartamentul se vinde cum este prezentat in poze la pretul de 60.000 Euro. Pentru mai multe detalii si informatii precizati la telefon ca ati vazut oferta cu ID :GRN543"
+ },
+ {
+  "tip": "apartament",
+  "id": 10793749,
+  "titlu": "Apartament 2 camere cu balcon Ciresica",
+  "pret": 72000,
+  "mpu": 37,
+  "camere": "TWO",
+  "etaj": "FOURTH",
+  "privat": false,
+  "agentie": "Smart Imobiliare",
+  "zona": "Hipodrom III, Sibiu",
+  "url": "https://www.storia.ro/ro/oferta/apartament-2-camere-cu-balcon-ciresica-IDJhVJ",
+  "creat": "2026-11-19",
+  "teren": null,
+  "an": "1980",
+  "formaCladire": "block",
+  "nrImagini": 0,
+  "exclus": null,
+  "descriere": "Smart Imobiliare va propune spre vanzare un apartament cu 2 camere situat la etajul 4 intr-un bloc cu 4 etaje si mansarda izolat. Apartamentul detine o suprafata utila de 37 mp si este compartimentat astfel: hol,bucatarie,baie,living ,balcon si dormitor. Zona in care se afla este foarte buna in imediata apropiere de magazine,mijloc de transport in comun . Pentru mai multe detalii precizati ca ati vazut oferta cu id S4167."
  },
  {
   "tip": "apartament",
@@ -10369,6 +10444,26 @@
  },
  {
   "tip": "apartament",
+  "id": 9000062365,
+  "titlu": "Apartament 2 camere cu balcon Ciresica",
+  "pret": 72000,
+  "mpu": 37,
+  "camere": "TWO",
+  "etaj": "FOURTH",
+  "privat": false,
+  "agentie": "Smart Imobiliare",
+  "zona": "Hipodrom III, Sibiu",
+  "url": "https://www.storia.ro/ro/oferta/apartament-2-camere-cu-balcon-ciresica-IDJhVJ",
+  "creat": "2026-11-19",
+  "teren": null,
+  "an": "1980",
+  "formaCladire": "block",
+  "nrImagini": 0,
+  "exclus": null,
+  "descriere": "Smart Imobiliare va propune spre vanzare un apartament cu 2 camere situat la etajul 4 intr-un bloc cu 4 etaje si mansarda izolat. Apartamentul detine o suprafata utila de 37 mp si este compartimentat astfel: hol,bucatarie,baie,living ,balcon si dormitor. Zona in care se afla este foarte buna in imediata apropiere de magazine,mijloc de transport in comun . Pentru mai multe detalii precizati ca ati vazut oferta cu id S4167."
+ },
+ {
+  "tip": "apartament",
   "id": 10780495,
   "titlu": "Apartament de vanzare cu 2 camere in zona Orasului de Jos Sibiu",
   "pret": 63500,
@@ -10387,27 +10482,6 @@
    "curte comuna"
   ],
   "descriere": "Apartament&nbsp;2 camere de vanzare , nedecomandat, 45 mp, zona Orasul de Jos, Sibiu. Avantaje majore ale acestui apartament: &nbsp; &bull; 10 minute de mers pe jos pana in Piata Mare &bull; Posibilitate renovare dupa bunul plac TABOO Imobiliare propune un apartament de vanzare cu 2 camere, nedecomandat, situat in localitatea Sibiu, zona Orasul de Jos, aflat la etajul 1 intr -un imobil tip casa cu regim de inaltime pe Parter + 1 Etaj; anul constructiei 1950, structura caramida. Suprafata utila de 45 mp. Apartamentul este structurat astfel: &bull; Bucatarie; &bull; Baie; &bull; WC serviciu; &bull;&nbsp;Camera; &bull;&nbsp;Camera. Finisajele interioare necesita renovare: &bull; Usa intrare: lemn; &bull; Usi interioare: lemn;&nbsp; &nbsp; &nbsp;&nbsp; &bull; Tamplarie ferestre: lemn;&nbsp;&nbsp; &bull; Pereti: vopsea lavabila, faianta; &bull; Podele: dusumea. Utilitati si dotari: &bull; Bucatarie: nemobilata, neutilata;&nbsp; &bull; Mobilat: nemobilat;&nbsp; &bull; Utilitati: curent electric, apa, canalizare, gaz; &bull; Contorizare: apometre, contor gaz, contor curent electric, contorizare separata; &bull; Caracteristici casa: acoperis, curte comuna. Apartamentul se vinde nemobilat si neutilat. Incalzirea se realizeaza prin soba teracota. Se accepta ca si modalitate de plata surse proprii sau credit bancar. Pret: 63.500€ Cod ofertă / ID: P25488 Sună-ne acum și află detalii despre această proprietate de vanzare din Sibiu, dar și despre alte proprietăți potrivite pentru tine."
- },
- {
-  "tip": "apartament",
-  "id": 9000062364,
-  "titlu": "Apartament cu farmec istoric, langa Piata Mare – mobilat si utilat",
-  "pret": 97000,
-  "mpu": 30,
-  "camere": "ONE",
-  "etaj": "GROUND",
-  "privat": false,
-  "agentie": "Agentia New Concept Living",
-  "zona": "Centrul Istoric, Sibiu",
-  "url": "https://www.storia.ro/ro/oferta/apartament-cu-farmec-istoric-langa-piata-mare-mobilat-si-utilat-IDJhW0",
-  "creat": "2026-11-19",
-  "teren": null,
-  "an": "1845",
-  "material": "brick",
-  "ferestre": "wooden",
-  "nrImagini": 0,
-  "exclus": null,
-  "descriere": "Apartament cu farmec istoric, langa Piata Mare &ndash; mobilat si utilat Tavane boltite, accente de caramida aparenta si o locatie in inima Sibiului: un apartament primitor, potrivit atat pentru utilizare personala, cat si pentru continuarea activitatii de cazare turistica. Situata la cativa pasi de Piata Mare, proprietatea se afla la parterul unui imobil cu doua etaje, intr-un ansamblu istoric cu origini in secolul al XV-lea. Caracteristici principale 30 mp utili Mobilat si utilat Bucatarie separata, cu loc pentru luat masa Camera cu zona de dormit si zona de relaxare Hol de acces Baie cu cabina de dus Pivnita de 4 mp Terasa amenajata cu masa si scaune in fata imobilului Avantaje Apartamentul functioneaza in regim hotelier si beneficiaza, conform proprietarului, de rezervari pe tot parcursul anului. Exista posibilitatea preluarii contului de Booking aferent proprietatii, cu detaliile stabilite la vanzare. Restaurantele, cafenelele, muzeele si principalele atractii ale centrului istoric sunt accesibile pe jos. In acte, proprietatea figureaza ca apartament cu doua camere. Configuratia actuala a fost obtinuta prin eliminarea unui perete din rigips. Pentru detalii si programarea unei vizionari, va stau la dispozitie! ID intern: 32962"
  },
  {
   "tip": "apartament",
@@ -11819,6 +11893,27 @@
  },
  {
   "tip": "apartament",
+  "id": 9000062365,
+  "titlu": "Apartament de vanzare cu 2 camere in zona Orasului de Jos Sibiu",
+  "pret": 63500,
+  "mpu": 45,
+  "camere": "TWO",
+  "etaj": "FIRST",
+  "privat": false,
+  "agentie": "TABOO.ro",
+  "zona": "Resita, Sibiu",
+  "url": "https://www.storia.ro/ro/oferta/apartament-de-vanzare-cu-2-camere-in-zona-orasului-de-jos-sibiu-IDJeuX",
+  "creat": "2026-11-14",
+  "teren": null,
+  "an": "1950",
+  "nrImagini": 0,
+  "exclus": [
+   "curte comuna"
+  ],
+  "descriere": "Apartament&nbsp;2 camere de vanzare , nedecomandat, 45 mp, zona Orasul de Jos, Sibiu. Avantaje majore ale acestui apartament: &nbsp; &bull; 10 minute de mers pe jos pana in Piata Mare &bull; Posibilitate renovare dupa bunul plac TABOO Imobiliare propune un apartament de vanzare cu 2 camere, nedecomandat, situat in localitatea Sibiu, zona Orasul de Jos, aflat la etajul 1 intr -un imobil tip casa cu regim de inaltime pe Parter + 1 Etaj; anul constructiei 1950, structura caramida. Suprafata utila de 45 mp. Apartamentul este structurat astfel: &bull; Bucatarie; &bull; Baie; &bull; WC serviciu; &bull;&nbsp;Camera; &bull;&nbsp;Camera. Finisajele interioare necesita renovare: &bull; Usa intrare: lemn; &bull; Usi interioare: lemn;&nbsp; &nbsp; &nbsp;&nbsp; &bull; Tamplarie ferestre: lemn;&nbsp;&nbsp; &bull; Pereti: vopsea lavabila, faianta; &bull; Podele: dusumea. Utilitati si dotari: &bull; Bucatarie: nemobilata, neutilata;&nbsp; &bull; Mobilat: nemobilat;&nbsp; &bull; Utilitati: curent electric, apa, canalizare, gaz; &bull; Contorizare: apometre, contor gaz, contor curent electric, contorizare separata; &bull; Caracteristici casa: acoperis, curte comuna. Apartamentul se vinde nemobilat si neutilat. Incalzirea se realizeaza prin soba teracota. Se accepta ca si modalitate de plata surse proprii sau credit bancar. Pret: 63.500€ Cod ofertă / ID: P25488 Sună-ne acum și află detalii despre această proprietate de vanzare din Sibiu, dar și despre alte proprietăți potrivite pentru tine."
+ },
+ {
+  "tip": "apartament",
   "id": 10765383,
   "titlu": "Apartament de vanzare 2 camere decomandate pivnita zona Ocnei",
   "pret": 94900,
@@ -11835,27 +11930,6 @@
   "nrImagini": 6,
   "exclus": null,
   "descriere": "Apartament 2 camere de vanzare , decomandat, 36 mp, zona Orasul de Jos, Sibiu. Avantaje majore ale acestui apartament: &bull; Pretabil investitie &bull; Apartament decomandat &bull; Curte pentru relaxare &bull; 5 minute&nbsp;de mersi pe jos fata de Centru Istoric &bull; Pivnita &bull; Dressing TABOO Imobiliare propune un apartament de vanzare cu 2 camere, decomandat, situat in localitatea Sibiu, zona Orasul de Jos, aflat la&nbsp;parter intr -un imobil tip&nbsp;casa/vila cu regim de inaltime pe Subsol + Parter + 1 Etaje; anul constructiei 1900, structura caramida. Suprafata utila de 36 mp + pivnita&nbsp;21 mpu. Apartamentul este structurat astfel: &bull; Hol; &bull; Bucatarie; &bull; Baie; &bull; Living; &bull; Dormitor; &bull; Debara; &bull; Dressing; Finisajele interioare sunt moderne: &bull; Usa intrare: metal; &bull; Usi interioare: celulare; &bull; Tamplarie ferestre: pvc, termopan; &bull; Pereti: vopsea lavabila, faianta; &bull; Podele: parchet, gresie. Utilitati si dotari: &bull; Bucatarie: utilata, mobilata; &bull; Mobilat: complet; &bull; Utilitati: curent electric, apa, canalizare, gaz, acces internet, fibra optica; &bull; Izolatii: exterior, bloc izolat termic; &bull; Contorizare: apometre, contor gaz, contor curent electric; &bull; Caracteristici bloc: interfon, acoperis, curte. Apartamentul se vinde mobilat&nbsp;si utilat cu: plita electrica, cuptor, masina de spalat rufe, frigider cu congelator, cuptor cu microunde. Incalzirea se realizeaza prin centrala proprie, incalzire pardoseala. Se accepta ca si modalitate de plata surse proprii sau credit bancar. Pret: 94.900€ Cod ofertă / ID: P26789 Sună-ne acum și află detalii despre această proprietate de vanzare din Sibiu, dar și despre alte proprietăți potrivite pentru tine."
- },
- {
-  "tip": "apartament",
-  "id": 9000062364,
-  "titlu": "Garsoniera de vanzare renovata 2026, loc parcare, investitie",
-  "pret": 48000,
-  "mpu": 21,
-  "camere": "ONE",
-  "etaj": "GROUND",
-  "privat": false,
-  "agentie": "PALTINUL IMOBILIARE SRL",
-  "zona": "Vasile Aaron, Sibiu",
-  "url": "https://www.storia.ro/ro/oferta/garsoniera-de-vanzare-renovata-2026-loc-parcare-investitie-IDIUDm",
-  "creat": "2026-10-16",
-  "teren": null,
-  "an": "1980",
-  "material": "brick",
-  "ferestre": "plastic",
-  "nrImagini": 0,
-  "exclus": null,
-  "descriere": "Garsoniera de vanzare in Sibiu, Vasile Aaron – Bucatarie mobilata | Oportunitate de investitie Paltinul Imobiliare va propune spre vanzare o garsoniera complet finisata si bucataria mobilata, loc de parcare, situata in zona Vasile Aaron din Sibiu, o proprietate potrivita atat pentru locuit, cat si pentru investitie in vederea inchirierii. AMPLASAMENT Garsoniera este situata la parterul unei cladiri din cartierul Vasile Aaron, cu acces la facilitati urbane si mijloace de transport. DESCRIERE SI COMPARTIMENTARE Proprietatea a fost complet finisata in anul 2026 si se vinde cu bucataria mobilata, fiind pregatita pentru utilizare imediata, fara a necesita investitii suplimentare in amenajare. Garsoniera este compartimentata astfel: Camera amenajata pentru confortul de zi cu zi; Bucatarie mobilata; Baie separata; Spatiu de dus separat. Finisajele recente si dotarile existente reprezinta un avantaj important, atat pentru viitorul proprietar, cat si pentru potentialii chiriasi. Proprietatea poate fi introdusa rapid in circuitul de inchiriere, fara costuri initiale semnificative de amenajare. INVESTITIE IMOBILIARA – Randament atractiv, sustinut de 25 de ani de experienta in Property Management Experienta noastra de 25 de ani in administrarea si inchirierea proprietatilor imobiliare ne-a demonstrat ca imobilele tip garsoniera se numara printre cele mai performante active imobiliare din perspectiva randamentului investitional. Analizand evolutia pietei inchirierilor si rezultatele obtinute de-a lungul anilor in portofoliul administrat de Paltinul Imobiliare, am constatat: garsonierele se remarca prin trei avantaje esentiale: Cerere constanta pe piata inchirierilor, datorita accesibilitatii si costurilor lunare de locuire; Grad de ocupare foarte ridicat, apropiat de 100% in experienta noastra de administrare; Raport atractiv intre capitalul investit si veniturile obtinute din chirii, ceea ce le transforma intr-o optiune eficienta pentru investitorii orientati catre venituri recurente. DE CE SA INVESTESTI IN GARSONIERE? Un exemplu relevant il reprezinta comparatia dintre achizitia unui apartament cu doua camere si investitia in doua garsoniere. Varianta 1 – Apartament cu 2 camere Un apartament cu doua camere, cu o valoare de achizitie cuprinsa intre 100.000 si 120.000 euro, poate genera un venit lunar estimat din chirie de aproximativ 350–400 euro. Venit anual brut estimat: 4.200–4.800 euro. Varianta 2 – Doua garsoniere Doua garsoniere similare, inchiriate fiecare cu aproximativ 250 euro lunar, pot genera impreuna: Venit lunar brut: 500 euro; Venit anual brut: 6.000 euro; Doua surse independente de venit din chirii; Flexibilitate sporita in administrarea si valorificarea investitiei. In conditiile unui buget de achizitie comparabil, investitia in doua garsoniere poate genera venituri lunare superioare celor obtinute din inchirierea unui singur apartament cu doua camere. Din perspectiva experientei noastre in Property Management, garsonierele reprezinta una dintre cele mai eficiente optiuni pentru construirea unui portofoliu imobiliar orientat catre randament ridicat si venituri recurente. POTENTIALUL INVESTITIONAL AL ACESTEI PROPRIETATI Pentru garsoniera propusa spre vanzare estimam un venit lunar din inchiriere de aproximativ 250 euro, echivalentul a 3.000 euro anual brut, in ipoteza ocuparii pe parcursul intregului an. Faptul ca proprietatea este complet finisata in 2026 si bucataria mobilata, reprezinta un avantaj suplimentar pentru investitor, reducand timpul si costurile necesare pregatirii pentru inchiriere. Valorile prezentate sunt estimative, iar randamentul efectiv depinde de pretul de achizitie, costurile aferente, fiscalitate si perioadele de neocupare. Istoricul favorabil de ocupare din portofoliul nostru reprezinta o garantie pentru viitor. O INVESTITIE SUSTINUTA DE EXPERIENTA La Paltinul Imobiliare, nu privim o proprietate doar prin prisma valorii sale de achizitie, ci si prin potentialul de a genera venituri pe termen lung. Experienta acumulata in 20 de ani de Property Management ne permite sa oferim investitorilor o perspectiva practica asupra pietei inchirierilor, bazata pe administrarea efectiva a proprietatilor si pe comportamentul real al chiriasilor. Va invitam sa descoperiti aceasta oportunitate de investitie si sa beneficiati de experienta echipei Paltinul Imobiliare, atat in procesul de achizitie, cat si in inchirierea si administrarea ulterioara a proprietatii. Paltinul Imobiliare – 25 de ani de experienta in Property Management. Investitii imobiliare fundamentate pe experienta si rezultate."
  },
  {
   "tip": "apartament",
@@ -12461,7 +12535,7 @@
  {
   "tip": "apartament",
   "id": 10761029,
-  "titlu": "Apartament 2 Camere 56mpu, - Vasile Aaron",
+  "titlu": "Apartament 2 Camere 56mpu - Vasile Aaron",
   "pret": 84900,
   "mpu": 48,
   "camere": "TWO",
@@ -12484,7 +12558,7 @@
  {
   "tip": "apartament",
   "id": 10760808,
-  "titlu": "Apartament 3 Camerepe 2 Niveluri 52mp - Zona 3 Stejari",
+  "titlu": "Apartament 3 Camere pe 2 Niveluri 52mp - Zona 3 Stejari",
   "pret": 79990,
   "mpu": 52,
   "camere": "THREE",
@@ -12492,7 +12566,7 @@
   "privat": false,
   "agentie": "VIANTO Properties",
   "zona": "Trei Stejari, Sibiu",
-  "url": "https://www.storia.ro/ro/oferta/apartament-3-camerepe-2-niveluri-52mp-zona-3-stejari-IDJ9nq",
+  "url": "https://www.storia.ro/ro/oferta/apartament-3-camere-pe-2-niveluri-52mp-zona-3-stejari-IDJ9nq",
   "creat": "2026-11-07",
   "stare": "ready_to_use",
   "teren": null,
@@ -13178,7 +13252,7 @@
  {
   "tip": "apartament",
   "id": 10752823,
-  "titlu": "Apartament 2 camere de vanzare 36mp2 / Cedonia",
+  "titlu": "Apartament 2 camere de vanzare 36 mp / Cedonia",
   "pret": 72000,
   "mpu": 36,
   "camere": "TWO",
@@ -13186,7 +13260,7 @@
   "privat": false,
   "agentie": "VIANTO Properties",
   "zona": "Hipodrom II, Sibiu",
-  "url": "https://www.storia.ro/ro/oferta/apartament-2-camere-de-vanzare-36mp2-cedonia-IDJ7iD",
+  "url": "https://www.storia.ro/ro/oferta/apartament-2-camere-de-vanzare-36-mp-cedonia-IDJ7iD",
   "creat": "2026-11-04",
   "stare": "ready_to_use",
   "teren": null,
@@ -13352,6 +13426,25 @@
  },
  {
   "tip": "apartament",
+  "id": 9000062365,
+  "titlu": "Apartament de vanzare 2 camere decomandate pivnita zona Ocnei",
+  "pret": 94900,
+  "mpu": 36,
+  "camere": "TWO",
+  "etaj": "GROUND",
+  "privat": false,
+  "agentie": "TABOO.ro",
+  "zona": "Centrul Istoric, Sibiu",
+  "url": "https://www.storia.ro/ro/oferta/apartament-de-vanzare-2-camere-decomandate-pivnita-zona-ocnei-IDJazd",
+  "creat": "2026-11-09",
+  "teren": null,
+  "an": "1900",
+  "nrImagini": 0,
+  "exclus": null,
+  "descriere": "Apartament 2 camere de vanzare , decomandat, 36 mp, zona Orasul de Jos, Sibiu. Avantaje majore ale acestui apartament: &bull; Pretabil investitie &bull; Apartament decomandat &bull; Curte pentru relaxare &bull; 5 minute&nbsp;de mersi pe jos fata de Centru Istoric &bull; Pivnita &bull; Dressing TABOO Imobiliare propune un apartament de vanzare cu 2 camere, decomandat, situat in localitatea Sibiu, zona Orasul de Jos, aflat la&nbsp;parter intr -un imobil tip&nbsp;casa/vila cu regim de inaltime pe Subsol + Parter + 1 Etaje; anul constructiei 1900, structura caramida. Suprafata utila de 36 mp + pivnita&nbsp;21 mpu. Apartamentul este structurat astfel: &bull; Hol; &bull; Bucatarie; &bull; Baie; &bull; Living; &bull; Dormitor; &bull; Debara; &bull; Dressing; Finisajele interioare sunt moderne: &bull; Usa intrare: metal; &bull; Usi interioare: celulare; &bull; Tamplarie ferestre: pvc, termopan; &bull; Pereti: vopsea lavabila, faianta; &bull; Podele: parchet, gresie. Utilitati si dotari: &bull; Bucatarie: utilata, mobilata; &bull; Mobilat: complet; &bull; Utilitati: curent electric, apa, canalizare, gaz, acces internet, fibra optica; &bull; Izolatii: exterior, bloc izolat termic; &bull; Contorizare: apometre, contor gaz, contor curent electric; &bull; Caracteristici bloc: interfon, acoperis, curte. Apartamentul se vinde mobilat&nbsp;si utilat cu: plita electrica, cuptor, masina de spalat rufe, frigider cu congelator, cuptor cu microunde. Incalzirea se realizeaza prin centrala proprie, incalzire pardoseala. Se accepta ca si modalitate de plata surse proprii sau credit bancar. Pret: 94.900€ Cod ofertă / ID: P26789 Sună-ne acum și află detalii despre această proprietate de vanzare din Sibiu, dar și despre alte proprietăți potrivite pentru tine."
+ },
+ {
+  "tip": "apartament",
   "id": 10748625,
   "titlu": "Apartament 2 camere | Renovat | Etaj 3 | Mihai Viteazu",
   "pret": 73500,
@@ -13371,28 +13464,6 @@
   "nrImagini": 15,
   "exclus": null,
   "descriere": "MAAC Imobiliare vă propune spre vânzare un apartament cu 2 camere, situat în zona Mihai Viteazu din Sibiu, pe strada Nicolae Iorga, în apropierea Secției de Poliție și vis-à-vis de o grădiniță. Apartamentul este situat la etajul 3 din 5, are o suprafață utilă de 37 mp și beneficiază de orientare estică, oferind lumină naturală plăcută în prima parte a zilei. Locuința a fost renovată integral până la cărămidă, lucrările vizând atât partea estetică, cât și instalațiile și finisajele interioare, fiind o alegere potrivită pentru cei care își doresc un apartament pregătit pentru mutare sau pentru investiție. Caracteristici: Apartament cu 2 camere; 37 mp suprafață utilă; Etaj 3/5; Orientare est; Renovare integrală până la cărămidă; Instalații electrice schimbate; Instalații sanitare schimbate; Parchet nou; Uși interioare schimbate; Pereți finisați și zugrăviți; Încălzire prin calorifere; Geam la baie; Imobil reabilitat/îmbunătățit, cu izolație exterioară din polistiren de 20 cm; Acoperișul imobilului a fost schimbat în urmă cu aproximativ 10 ani; Imobil mansardat. Localizare și avantaje Poziționarea pe strada Nicolae Iorga, în zona Mihai Viteazu, reprezintă unul dintre principalele avantaje ale proprietății. Apartamentul se află în apropierea Secției de Poliție și vis-à-vis de o grădiniță, într-o zonă bine conectată la punctele de interes ale cartierului. În proximitate se regăsesc magazine, farmacii, școli, grădinițe, stații de transport public și alte servicii necesare pentru viața de zi cu zi. Apartamentul poate fi o alegere potrivită atât pentru locuire personală, cât și pentru investiție și închiriere, datorită zonei și cererii constante pentru locuințe în cartierul Mihai Viteazu din Sibiu. Pentru mai multe informații, detalii despre proprietate sau pentru programarea unei vizionări, vă rugăm să ne contactați și să precizați codul proprietății din anunț: CP3517116"
- },
- {
-  "tip": "apartament",
-  "id": 9000062364,
-  "titlu": "Apartament la casa de vanzare 2 camere cu cu pivnita Selimbar Sibiu",
-  "pret": 89850,
-  "mpu": 48,
-  "camere": "TWO",
-  "etaj": "GROUND",
-  "privat": false,
-  "agentie": "TABOO.ro",
-  "zona": "Zona Industriala Est, Sibiu",
-  "url": "https://www.storia.ro/ro/oferta/apartament-la-casa-de-vanzare-2-camere-cu-cu-pivnita-selimbar-sibiu-IDJazb",
-  "creat": "2026-11-09",
-  "teren": null,
-  "an": "1995",
-  "nrImagini": 0,
-  "exclus": [
-   "in afara orasului",
-   "curte comuna"
-  ],
-  "descriere": "Apartament 2 camere de vanzare , decomandat, 48 mp, zona Selimbar, Sibiu. &nbsp; Avantaje majore ale acestui apartament: &nbsp; &bull; Pivnita ;&nbsp; &bull;&nbsp;Locatie ferita de aglomeratie ;&nbsp; TABOO Imobiliare propune un apartament de vanzare cu 2 camere, decomandat, situat in localitatea Sibiu, zona Selimbar, aflat la etajul P intr -un imobil tip casa/vila cu regim de inaltime&nbsp;demisol + Parter + mansarda; anul constructiei 1995, structura caramida. Suprafata utila de 48 mp&nbsp; Apartamentul este structurat astfel: &bull; Hol; &bull; Bucatarie; &bull; Baie; &bull; Living ; &bull; Dormitor ; Finisajele interioare sunt clasice &bull; Usa intrare: pvc; &bull; Usi interioare: celulare;&nbsp; &bull; Tamplarie ferestre: pvc, termopan;&nbsp; &bull; Pereti: vopsea lavabila, faianta; &bull; Podele: parchet, gresie. Utilitati si dotari: &bull; Bucatarie: mobilata, utilata;&nbsp;&nbsp; &bull; Mobilat: partial;&nbsp; &nbsp; &bull; Utilitati: curent electric, apa, canalizare, gaz, acces internet, fibra optica; &bull; Izolatii: exterior, bloc izolat termic; &bull; Contorizare: apometre, contor gaz, contor curent electric; &bull; Caracteristici casa/vila: curte comuna. Apartamentul se vinde&nbsp;semimobilat&nbsp;si utilat cu:&nbsp;aragaz, masina de spalat rufe, frigider cu congelator, Incalzirea se realizeaza prin centrala proprie, calorifere Se accepta ca si modalitate de plata surse proprii sau credit bancar. Pret: 89.850€ Cod ofertă / ID: P26773 Sună-ne acum și află detalii despre această proprietate de vanzare din Sibiu, dar și despre alte proprietăți potrivite pentru tine."
  },
  {
   "tip": "apartament",
@@ -14954,6 +15025,28 @@
  },
  {
   "tip": "apartament",
+  "id": 9000062365,
+  "titlu": "Apartament 2 camere | Renovat | Etaj 3 | Mihai Viteazu",
+  "pret": 73500,
+  "mpu": 35,
+  "camere": "TWO",
+  "etaj": "THIRD",
+  "privat": false,
+  "agentie": "MAAC Imobiliare",
+  "zona": "Hipodrom III, Sibiu",
+  "url": "https://www.storia.ro/ro/oferta/apartament-2-camere-renovat-etaj-3-mihai-viteazu-IDJ6cW",
+  "creat": "2026-11-03",
+  "stare": "ready_to_use",
+  "teren": null,
+  "an": "1990",
+  "material": "brick",
+  "formaCladire": "apartment",
+  "nrImagini": 0,
+  "exclus": null,
+  "descriere": "MAAC Imobiliare vă propune spre vânzare un apartament cu 2 camere, situat în zona Mihai Viteazu din Sibiu, pe strada Nicolae Iorga, în apropierea Secției de Poliție și vis-à-vis de o grădiniță. Apartamentul este situat la etajul 3 din 5, are o suprafață utilă de 35 mp și beneficiază de orientare estică, oferind lumină naturală plăcută în prima parte a zilei. Locuința a fost renovată integral până la cărămidă, lucrările vizând atât partea estetică, cât și instalațiile și finisajele interioare, fiind o alegere potrivită pentru cei care își doresc un apartament pregătit pentru mutare sau pentru investiție. Caracteristici: Apartament cu 2 camere; 37 mp suprafață utilă; Etaj 3/5; Orientare est; Renovare integrală până la cărămidă; Instalații electrice schimbate; Instalații sanitare schimbate; Parchet nou; Uși interioare schimbate; Pereți finisați și zugrăviți; Încălzire prin calorifere; Geam la baie; Imobil reabilitat/îmbunătățit, cu izolație exterioară din polistiren de 20 cm; Acoperișul imobilului a fost schimbat în urmă cu aproximativ 10 ani; Imobil mansardat. Localizare și avantaje Poziționarea pe strada Nicolae Iorga, în zona Mihai Viteazu, reprezintă unul dintre principalele avantaje ale proprietății. Apartamentul se află în apropierea Secției de Poliție și vis-à-vis de o grădiniță, într-o zonă bine conectată la punctele de interes ale cartierului. În proximitate se regăsesc magazine, farmacii, școli, grădinițe, stații de transport public și alte servicii necesare pentru viața de zi cu zi. Apartamentul poate fi o alegere potrivită atât pentru locuire personală, cât și pentru investiție și închiriere, datorită zonei și cererii constante pentru locuințe în cartierul Mihai Viteazu din Sibiu. Pentru mai multe informații, detalii despre proprietate sau pentru programarea unei vizionări, vă rugăm să ne contactați și să precizați codul proprietății din anunț: CP3517116"
+ },
+ {
+  "tip": "apartament",
   "id": 10715927,
   "titlu": "Garsoniera de vanzare 41 mpu in zona Terezian balcon 3 mp",
   "pret": 94999,
@@ -14974,27 +15067,6 @@
   "nrImagini": 4,
   "exclus": null,
   "descriere": "Garsoniera de vanzare 41 mp, zona Terezian, Sibiu. &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; TABOO Imobiliare propune o garsoniera de vanzare, situata in localitatea Sibiu, zona Terezian, aflata la etajul 4 intr -un imobil tip bloc cu regim de inaltime pe Parter + 8 Etaje; anul constructiei 2000, structura caramida. Suprafata utila de 41 mp + balcon de 3 mp. Garsoniera este structurata astfel: &bull; Bucatarie; &bull; Baie; &bull; Living cu balcon; &bull; Dormitor cu balcon; &bull; Hol intermediar; Finisajele interioare sunt clasice: &nbsp; &bull; Usa intrare: metal; &bull; Usi interioare: celulare; &bull; Tamplarie ferestre: PVC, termopan;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &bull; Pereti: vopsea lavabila, faianta; &bull; Podele: parchet, gresie. Utilitati si dotari: &bull; Bucatarie: mobilata, utilata; &bull; Mobilat: complet;&nbsp; &bull; Utilitati: curent electric, apa, gaz, catv, telefon, acces internet, fibra optica; &bull; Izolatii: exterior, interior, bloc izolat termic; &bull; Contorizare: separata; &bull; Caracteristici bloc: interfon. Garsoniera se vinde mobilata&nbsp;si utilata cu: aragaz, hota, masina de spalat rufe, frigider cu congelator. Incalzirea se realizeaza prin centrala proprie si calorifere. Se accepta ca si modalitate de plata surse proprii sau credit bancar. Pret: 94.999€ Cod ofertă / ID: P28453 Sună-ne acum și află detalii despre această proprietate de vanzare din Sibiu, dar și despre alte proprietăți potrivite pentru tine."
- },
- {
-  "tip": "apartament",
-  "id": 9000062364,
-  "titlu": "Apartament cu balcon, gradina si parcare – Lacul lui Binder",
-  "pret": 91000,
-  "mpu": 40.3,
-  "camere": "TWO",
-  "etaj": "GROUND",
-  "privat": false,
-  "agentie": "HBS EXPERT SRL",
-  "zona": "Tiglari, Sibiu",
-  "url": "https://www.storia.ro/ro/oferta/apartament-cu-balcon-gradina-si-parcare-lacul-lui-binder-IDJ6bO",
-  "creat": "2026-11-03",
-  "stare": "ready_to_use",
-  "teren": null,
-  "an": "2026",
-  "formaCladire": "apartment",
-  "nrImagini": 0,
-  "exclus": null,
-  "descriere": "Vand apartament cu 2 camere, situat la parterul unui imobil nou, construit in 2026. 40,3 mp utili balcon de 8,8 mp, cu acces din living si dormitor gradina proprie de 21 mp living cu bucatarie open-space dormitor baie cu geam de aerisire incalzire in pardoseala predare la cheie bloc cu lift loc de parcare privat inclus in pret"
  },
  {
   "tip": "apartament",
@@ -16173,27 +16245,6 @@
  },
  {
   "tip": "apartament",
-  "id": 10693715,
-  "titlu": "Apartament 2 camere de vânzare | Sibiu, Broscărie | 42 mp",
-  "pret": 55000,
-  "mpu": 42,
-  "camere": "TWO",
-  "etaj": null,
-  "privat": false,
-  "agentie": "MAAC Imobiliare",
-  "zona": "Trei Stejari, Sibiu",
-  "url": "https://www.storia.ro/ro/oferta/apartament-2-camere-de-vnzare-sibiu-broscrie-42-mp-IDIRWh",
-  "creat": "2026-10-13",
-  "teren": null,
-  "an": "1980",
-  "ferestre": "plastic",
-  "formaCladire": "apartment",
-  "nrImagini": 10,
-  "exclus": null,
-  "descriere": "Apartament de vânzare în Broscărie, Sibiu, amenajat ca mansardă pe ultimele două etaje ale blocului. Cei 42 mp utili sunt împărțiți pe două niveluri, legați prin scară interioară. • Suprafață utilă: 42 mp; suprafață construită: 50 mp • Cameră de zi open space cu bucătărie, baie și dormitor la etaj • Mansardă construită după anul 2009 • Situată la ultimele 2 etaje • Complet mobilată și utilată • Finisată în 2025 • Centrală proprie, calorifere și geamuri termopan • Instalație electrică nouă și izolație termică exterioară • Vedere spre oraș • Disponibilă imediat Simpa și stația de autobuz sunt la aproximativ un minut de mers pe jos. Zona este în dezvoltare, cu legături către oraș. Istoric curat, fără sarcini sau litigii. Contactează echipa MAAC pentru detalii despre acte și programarea unei vizionări. Cod anunț: CP3479222 Conținut optimizat cu AI, aprobat de agent uman."
- },
- {
-  "tip": "apartament",
   "id": 10692481,
   "titlu": "Apartament 2 camere la cheie, Magnolia  0% Comision",
   "pret": 75000,
@@ -16411,25 +16462,26 @@
  },
  {
   "tip": "apartament",
-  "id": 9000062364,
-  "titlu": "Garsoniera la casa curte comuna in zona ultracentrala Sibiu",
-  "pret": 68000,
-  "mpu": 31,
+  "id": 9000062365,
+  "titlu": "Garsoniera de vanzare 41 mpu in zona Terezian balcon 3 mp",
+  "pret": 94999,
+  "mpu": 41,
   "camere": "ONE",
-  "etaj": "GROUND",
+  "etaj": "FOURTH",
   "privat": false,
-  "agentie": "Atum Imobiliare",
-  "zona": "Centrul Civic, Sibiu",
-  "url": "https://www.storia.ro/ro/oferta/garsoniera-la-casa-curte-comuna-in-zona-ultracentrala-sibiu-IDIXnk",
+  "agentie": "TABOO Imobiliare",
+  "zona": "Tiglari, Sibiu",
+  "url": "https://www.storia.ro/ro/oferta/garsoniera-de-vanzare-41-mpu-in-zona-terezian-balcon-3-mp-IDIXHx",
   "creat": "2026-10-21",
   "stare": "ready_to_use",
   "teren": null,
-  "an": "1950",
+  "an": "2000",
+  "material": "brick",
+  "ferestre": "plastic",
+  "formaCladire": "apartment",
   "nrImagini": 0,
-  "exclus": [
-   "curte comuna"
-  ],
-  "descriere": "Va prezentam spre vanzare o garsoniera si curte comuna (3 proprietari) situata la parterul unui imobil din zona ultracentrala a orasului Sibiu, la mica distanta de Piata Mica, pretabila pentru investitie. Imobilul a fost edificat in 1950 pe un singur nivel, are o curte comuna de aproximativ 70 de mp si are acoperis tip sarpanta cu invelitoare din tigla. Locuinta a fost modernizata si functioneaza actualmente in regim hotelier. Compartimentarea este una eficienta pentru astfel de activitati, avand o camera principala de aproximativ 25 de mp, o nisa pentru gatit de 3,5 mp si o baie dotata cu cabina de dus de 1,5 mp. Dotarile si finisajele includ usa de acces din metal, pardoseli placate cu parchet laminat si gresie, tamplarie PVC cu geam termopan, incalzirea se realizeaza cu ajutorul centralei termice propri si a caloriferelor din otel, usa interioara din PVC si termostat. Proprietatea se achizitioneaza mobilata si utilata cu plita electrica, cuptor cu microunde, frigider si televizor. Curtea comuna este pavata si amenajata cu loc pentru gratar. Atuul principal al proprietatii este amplasarea in orasul istoric, in zona Piata Aurarilor, la 1 minut de Piata Mica si la 3 minute de Piata Mare. Valoarea de achizitie este de 68.000 euro negociabil. ID intern: 3813."
+  "exclus": null,
+  "descriere": "Garsoniera de vanzare 41 mp, zona Terezian, Sibiu. &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; TABOO Imobiliare propune o garsoniera de vanzare, situata in localitatea Sibiu, zona Terezian, aflata la etajul 4 intr -un imobil tip bloc cu regim de inaltime pe Parter + 8 Etaje; anul constructiei 2000, structura caramida. Suprafata utila de 41 mp + balcon de 3 mp. Garsoniera este structurata astfel: &bull; Bucatarie; &bull; Baie; &bull; Living cu balcon; &bull; Dormitor cu balcon; &bull; Hol intermediar; Finisajele interioare sunt clasice: &nbsp; &bull; Usa intrare: metal; &bull; Usi interioare: celulare; &bull; Tamplarie ferestre: PVC, termopan;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &bull; Pereti: vopsea lavabila, faianta; &bull; Podele: parchet, gresie. Utilitati si dotari: &bull; Bucatarie: mobilata, utilata; &bull; Mobilat: complet;&nbsp; &bull; Utilitati: curent electric, apa, gaz, catv, telefon, acces internet, fibra optica; &bull; Izolatii: exterior, interior, bloc izolat termic; &bull; Contorizare: separata; &bull; Caracteristici bloc: interfon. Garsoniera se vinde mobilata&nbsp;si utilata cu: aragaz, hota, masina de spalat rufe, frigider cu congelator. Incalzirea se realizeaza prin centrala proprie si calorifere. Se accepta ca si modalitate de plata surse proprii sau credit bancar. Pret: 94.999€ Cod ofertă / ID: P28453 Sună-ne acum și află detalii despre această proprietate de vanzare din Sibiu, dar și despre alte proprietăți potrivite pentru tine."
  },
  {
   "tip": "apartament",
@@ -17889,7 +17941,7 @@
  },
  {
   "tip": "apartament",
-  "id": 9000062364,
+  "id": 9000062365,
   "titlu": "INCHIRIEZ 1 camera,recent renovta,parcare privata, zona Lazaret",
   "pret": 249,
   "mpu": 22,
@@ -19340,7 +19392,7 @@
  },
  {
   "tip": "apartament",
-  "id": 9000062364,
+  "id": 9000062365,
   "titlu": "Apartament 2 camere de vânzare | Sibiu, Terezian | 56 mp",
   "pret": 98000,
   "mpu": 56,
@@ -20857,7 +20909,7 @@
  },
  {
   "tip": "apartament",
-  "id": 9000062364,
+  "id": 9000062365,
   "titlu": "Garsoniera zona Hipodrom I",
   "pret": 21500,
   "mpu": 12,
@@ -22259,7 +22311,7 @@
  },
  {
   "tip": "apartament",
-  "id": 9000062364,
+  "id": 9000062365,
   "titlu": "Apartament cu 3 camere + balcon, mobilat - Broscarie",
   "pret": 77000,
   "mpu": 80,
@@ -22759,27 +22811,6 @@
    "nefinisata"
   ],
   "descriere": "Apartament cu 2 camere decomandat în Cristian, aproape de zona industrială vest și aeroport. Are 52,06 mp utili, este la parter într-un imobil nou, finalizat în 2025, și se predă la alb, pentru amenajare după propriul stil. Detalii proprietate: • Suprafață utilă: 52,06 mp • Compartimentare: 1 dormitor, living cu bucătărie, hol, baie • Parter din 2 etaje • Predare la alb, nemobilat și neutilat • Încălzire în pardoseală • 1 balcon • 1 loc de parcare • Orientare sud • Disponibil imediat Bloc 24k,parter,ap 2 Contactează echipa MAAC pentru detalii despre acte și programarea unei vizionări. Cod anunț: CP3237189"
- },
- {
-  "tip": "apartament",
-  "id": 10475298,
-  "titlu": "Apartament 1 Camera I Parter I Pretabil Spatiu comercial I Terezian",
-  "pret": 39900,
-  "mpu": 18,
-  "camere": "ONE",
-  "etaj": "GROUND",
-  "privat": false,
-  "agentie": "MAAC Imobiliare",
-  "zona": "Terezian, Sibiu",
-  "url": "https://www.storia.ro/ro/oferta/apartament-1-camera-i-parter-i-pretabil-spatiu-comercial-i-terezian-IDHX6q",
-  "creat": "2026-07-21",
-  "stare": "ready_to_use",
-  "teren": null,
-  "an": "1989",
-  "formaCladire": "apartment",
-  "nrImagini": 0,
-  "exclus": null,
-  "descriere": "Vă propunem spre vânzare o garsonieră situată la parterul unui imobil de apartamente din cartierul Terezian, una dintre zonele bine conectate ale orașului, cu acces rapid către școli, magazine și mijloace de transport în comun. Locuința are o suprafață utilă de 18 mp și reprezintă o alegere ideală atât pentru investiție, cât și pentru desfășurarea unei activități comerciale, datorită poziționării la parter și accesibilității excelente. Avantaje: Suprafață utilă: 18 mp Situată la parter Pretabilă pentru spațiu comercial, birou, cabinet, salon de înfrumusețare, sediu firmă sau activități de servicii Necesită renovare completă, oferind posibilitatea amenajării după propriile nevoi și preferințe Singura garsonieră din bloc, beneficiind de o poziționare aparte Aproape de Școala Generală Nr. 13 Acces facil către magazine, farmacii și mijloace de transport Costuri reduse de întreținere Potențial bun pentru închiriere sau activitate comercială Datorită prețului atractiv și poziționării într-o zonă cu trafic pietonal și rezidențial constant, proprietatea reprezintă o oportunitate excelentă pentru investitorii care caută un randament bun pe termen lung. Disponibilă imediat. Contactați-ne pentru informații suplimentare și programarea unei vizionări. Pentru informati si vizionari: CP3241105"
  },
  {
   "tip": "apartament",
@@ -23838,26 +23869,6 @@
  },
  {
   "tip": "apartament",
-  "id": 9000062364,
-  "titlu": "Garsonieră la casă, Central, Comision 0%",
-  "pret": 73900,
-  "mpu": 41,
-  "camere": "ONE",
-  "etaj": "GROUND",
-  "privat": false,
-  "agentie": "Oglan Imobiliare",
-  "zona": "Centrul Istoric, Sibiu",
-  "url": "https://www.storia.ro/ro/oferta/garsonier-la-cas-central-comision-0-IDI0qZ",
-  "creat": "2026-07-27",
-  "stare": "ready_to_use",
-  "teren": null,
-  "ferestre": "plastic",
-  "nrImagini": 0,
-  "exclus": null,
-  "descriere": "Se oferă spre vânzare garsonieră situată la casă, într-o zonă centrală, pe strada Târgul Fânului. Locuința are o suprafață utilă de 41 mp și este compartimentată practic, cu cameră spațioasă, bucătărie separată, baie și hol. Spațiul este potrivit pentru o persoană sau un cuplu care caută o variantă accesibilă în apropiere de punctele de interes din oraș. Garsoniera nu este modernă, însă este funcțională și bine întreținută, oferind strictul necesar pentru locuire. Avantajul principal îl reprezintă poziționarea centrală și faptul că este situată la casă, ceea ce oferă mai multă liniște și intimitate față de un apartament la bloc, mai ales pentru că beneficiază de curte interioară. Acces facil către mijloace de transport, magazine, instituții și zone de interes. Pret 74.900 euro. Comision 0%."
- },
- {
-  "tip": "apartament",
   "id": 10417457,
   "titlu": "Apartament 2 camere la casa GARAJ Pivnita Zona Garii",
   "pret": 69000,
@@ -23879,6 +23890,26 @@
    "curte comuna"
   ],
   "descriere": "Se oferă spre vânzare apartament la casă cu 2 camere, având o suprafață utilă de 44 mp, situat în zona Gării, pe Strada Lupeni, lângă Profi. Locuința este amplasată într-o curte comună cu încă 2 vecini și dispune de: 2 camere bucătărie baie pivniță uscată garaj intabulat Apartamentul se vinde exact ca în fotografii, fiind o opțiune potrivită atât pentru locuit, cât și pentru investiție. Avantaje: Zonă accesibilă, aproape de magazine, gară și mijloace de transport Garaj propriu intabulat Pivniță uscată pentru depozitare Curte comună liniștită cu doar 2 vecini Pentru mai multe detalii specificati CP3187661 la telefon."
+ },
+ {
+  "tip": "apartament",
+  "id": 9000062365,
+  "titlu": "Garsonieră la casă, Central, Comision 0%",
+  "pret": 73900,
+  "mpu": 41,
+  "camere": "ONE",
+  "etaj": "GROUND",
+  "privat": false,
+  "agentie": "Oglan Imobiliare",
+  "zona": "Centrul Istoric, Sibiu",
+  "url": "https://www.storia.ro/ro/oferta/garsonier-la-cas-central-comision-0-IDI0qZ",
+  "creat": "2026-07-27",
+  "stare": "ready_to_use",
+  "teren": null,
+  "ferestre": "plastic",
+  "nrImagini": 0,
+  "exclus": null,
+  "descriere": "Se oferă spre vânzare garsonieră situată la casă, într-o zonă centrală, pe strada Târgul Fânului. Locuința are o suprafață utilă de 41 mp și este compartimentată practic, cu cameră spațioasă, bucătărie separată, baie și hol. Spațiul este potrivit pentru o persoană sau un cuplu care caută o variantă accesibilă în apropiere de punctele de interes din oraș. Garsoniera nu este modernă, însă este funcțională și bine întreținută, oferind strictul necesar pentru locuire. Avantajul principal îl reprezintă poziționarea centrală și faptul că este situată la casă, ceea ce oferă mai multă liniște și intimitate față de un apartament la bloc, mai ales pentru că beneficiază de curte interioară. Acces facil către mijloace de transport, magazine, instituții și zone de interes. Pret 74.900 euro. Comision 0%."
  },
  {
   "tip": "apartament",
@@ -25306,30 +25337,6 @@
  },
  {
   "tip": "apartament",
-  "id": 9000062364,
-  "titlu": "Apartament 2 camere la casa GARAJ Pivnita Zona Garii",
-  "pret": 69000,
-  "mpu": 44,
-  "camere": "TWO",
-  "etaj": "GROUND",
-  "privat": false,
-  "agentie": "MAAC Imobiliare",
-  "zona": "Centrul Istoric, Sibiu",
-  "url": "https://www.storia.ro/ro/oferta/apartament-2-camere-la-casa-garaj-pivnita-zona-garii-IDHI3w",
-  "creat": "2026-06-25",
-  "stare": "ready_to_use",
-  "teren": null,
-  "an": "1990",
-  "material": "brick",
-  "formaCladire": "apartment",
-  "nrImagini": 0,
-  "exclus": [
-   "curte comuna"
-  ],
-  "descriere": "Se oferă spre vânzare apartament la casă cu 2 camere, având o suprafață utilă de 44 mp, situat în zona Gării, pe Strada Lupeni, lângă Profi. Locuința este amplasată într-o curte comună cu încă 2 vecini și dispune de: 2 camere bucătărie baie pivniță uscată garaj intabulat Apartamentul se vinde exact ca în fotografii, fiind o opțiune potrivită atât pentru locuit, cât și pentru investiție. Avantaje: Zonă accesibilă, aproape de magazine, gară și mijloace de transport Garaj propriu intabulat Pivniță uscată pentru depozitare Curte comună liniștită cu doar 2 vecini Pentru mai multe detalii specificati CP3187661 la telefon."
- },
- {
-  "tip": "apartament",
   "id": 10309854,
   "titlu": "Apart. cu 2 camere, încălzire pardoseala, lift, Magnolia Sibiu",
   "pret": 95950,
@@ -25352,6 +25359,27 @@
    "nefinisata"
   ],
   "descriere": "Apartamentul se afla la etajul II in imobil de P+3E+R. Apartamentul de 2 camere Tip B1 este compus din: Living + Bucătărie = 28,90 mp (posibilitate decomandare completă) Dormitor = 12,00 mp Hol = 4,00 mp Baie = 4.80 mp Balcon = 5.8 mp Parcare exterioară inclusă în preț Acces spații comune: casa scării + hol + lift Apartamentele se predau la stadiul de finisat la alb (cu posibilitatea de finisat la cheie) : -Instalație termică cu centrală individuală și încălzire în pardoseală (fără automatizare și termostate de cameră), -Pereți finisați cu glet și vopsiți în lavabilă albă - 1 strat, -Instalații electrice cu tablou electric complet instalat și rețea electrică interioară conform proiect standard (fără prize, fără întrerupătoare, fără corpuri de iluminat), -Interfon, rețea Internet și TV preinstalată, -Tâmplărie PVC și glafuri interioare/exterioare, -Instalație sanitară, coloane canalizare, rețea de distribuție apă caldă și apă rece conform proiect standard (nu include: obiectele sanitare, robinetele tip colțar, bateriile, mobilierul sanitar și accesoriile aferente), -Terasă finisată conform proiect standard. Termoizolatia este de 15cm. Oferim consultanta bancara gratuita, fara comision. Se accepta programul Noua Casa si credit ipotecar. Adresa: Calea Surii Mici, ansamblul Magnolia Residence Sibiu. Pozele sunt de prezentare. Termen predare: Septembrie 2026."
+ },
+ {
+  "tip": "apartament",
+  "id": 9000062365,
+  "titlu": "Garsonieră decomandată I 32 mp utili I lift I Mihai Viteazu",
+  "pret": 99500,
+  "mpu": 34.63,
+  "camere": "ONE",
+  "etaj": "ABOVE_TENTH",
+  "privat": false,
+  "agentie": "MAAC Imobiliare",
+  "zona": "Hipodrom III, Sibiu",
+  "url": "https://www.storia.ro/ro/oferta/garsonier-decomandat-i-32-mp-utili-i-lift-i-mihai-viteazu-IDHHoB",
+  "creat": "2026-06-25",
+  "teren": null,
+  "an": "2014",
+  "ferestre": "plastic",
+  "formaCladire": "apartment",
+  "nrImagini": 0,
+  "exclus": null,
+  "descriere": "MAAC Imobiliare propune spre achiziție o garsonieră decomandată, cu suprafața utilă de 32 mp, situată într-un bloc cu 17 etaje, în imediata apropiere a magazinului LIDL de pe Bulevardul Mihai Viteazu, Sibiu. Caracteristici ale garsonierei Suprafață utilă: 32 mp Compartimentare decomandată: dormitor living + bucătărie baie hol de acces Stare și dotări recent finisată, nelocuită se vinde nemobilată, ideală pentru personalizare baie finalizată, mobilată și utilată instalații noi, inclusiv pregătire pentru aer condiționat finisaje moderne, gata pentru amenajare Avantaje suplimentare priveliste panoramică datorită poziționării în blocul înalt Loc de parcare disponibil pentru achiziționare Zonă foarte accesibilă, aproape de: magazine transport public centre comerciale zone de interes urban Potrivită atât pentru locuire, cât și pentru investiție (închiriere ușoară datorită zonei). Pentru mai multe detalii, contactați MAAC Imobiliare și menționați ID CP3181470."
  },
  {
   "tip": "apartament",
@@ -26763,31 +26791,6 @@
  },
  {
   "tip": "apartament",
-  "id": 9000062364,
-  "titlu": "Apart. cu 2 camere, încălzire pardoseala, lift, Magnolia Sibiu",
-  "pret": 95950,
-  "mpu": 50,
-  "camere": "TWO",
-  "etaj": "SECOND",
-  "privat": false,
-  "agentie": "Direct Dezvoltator",
-  "zona": "Sibiu",
-  "url": "https://www.storia.ro/ro/oferta/apart-cu-2-camere-nclzire-pardoseala-lift-magnolia-sibiu-IDHg3Y",
-  "creat": "2026-05-13",
-  "stare": "ready_to_use",
-  "teren": null,
-  "an": "2026",
-  "material": "brick",
-  "ferestre": "plastic",
-  "formaCladire": "block",
-  "nrImagini": 0,
-  "exclus": [
-   "nefinisata"
-  ],
-  "descriere": "Apartamentul se afla la etajul II in imobil de P+3E+R. Apartamentul de 2 camere Tip B1 este compus din: Living + Bucătărie = 28,90 mp (posibilitate decomandare completă) Dormitor = 12,00 mp Hol = 4,00 mp Baie = 4.80 mp Balcon = 5.8 mp Parcare exterioară inclusă în preț Acces spații comune: casa scării + hol + lift Apartamentele se predau la stadiul de finisat la alb (cu posibilitatea de finisat la cheie) : -Instalație termică cu centrală individuală și încălzire în pardoseală (fără automatizare și termostate de cameră), -Pereți finisați cu glet și vopsiți în lavabilă albă - 1 strat, -Instalații electrice cu tablou electric complet instalat și rețea electrică interioară conform proiect standard (fără prize, fără întrerupătoare, fără corpuri de iluminat), -Interfon, rețea Internet și TV preinstalată, -Tâmplărie PVC și glafuri interioare/exterioare, -Instalație sanitară, coloane canalizare, rețea de distribuție apă caldă și apă rece conform proiect standard (nu include: obiectele sanitare, robinetele tip colțar, bateriile, mobilierul sanitar și accesoriile aferente), -Terasă finisată conform proiect standard. Termoizolatia este de 15cm. Oferim consultanta bancara gratuita, fara comision. Se accepta programul Noua Casa si credit ipotecar. Adresa: Calea Surii Mici, ansamblul Magnolia Residence Sibiu. Pozele sunt de prezentare. Termen predare: Septembrie 2026."
- },
- {
-  "tip": "apartament",
   "id": 10166858,
   "titlu": "Apartament cu 3 camere decomandate in zona Vasile Aaron Sibiu",
   "pret": 110000,
@@ -26805,6 +26808,31 @@
   "nrImagini": 9,
   "exclus": null,
   "descriere": "Atum Imobiliare va propune spre achizitie un apartament cu 3 camere decomandate, balcon si pivnita, situat la etajul intermediar al unui imobil din zona Vasile Aaron, Sibiu. Imobilul are regimul de inaltime P+10E, a fost edificat in 1977, este anvelopat la exterior cu polistiren expandat de 10 cm peste care s-a aplicat vopsea decorativa siliconata si are acoperis tip terasa termo si hidroizolat. Locuinta este la etajul intermediar 8, are suprafata utila de 63 mp si este compusa din 2 dormitoare, living, bucatarie cu zona de gatit extinsa pe balconul tip loggie, debara, baie dotata cu cada si geam de aerisire. Apartamentul are si 2 anexe, o pivnita de 5 mp si un spatiu de depozitare situat langa apartament, pe casa scarii. Apartamentul a beneficiat de renovare in urma careia s-a schimbat instalatia sanitara, este dotat cu usa de acces din metal, usi interioare din lemn, parchet laminat, tamplarie PVC cu geam termopan, pardoseli placate cu gresie, pereti placati cu faianta iar spatiul de debara a fost transformat in dressing. Proprietatea se achizitioneaza complet mobilata si utilata cu frigider, plita pe gaz, masina de spalat rufe si cuptor electric. Amplasarea este intr-o zona activa a orasului, in cartierul Vasile Aaron ce ofera acces rapid atat spre centrul orasului, cat si spre iesirile la autostrada, este pretabil pentru investitie, fiind o zona cautata pentru chirii dar si pentru locuinta, fiind o zona bine deservita de scoli, gradinite, centre comerciale si magazine alimentare. Valoarea de achizitie este de 110.000 euro negociabil si se poate achizitiona cu ajutorul unui credit bancar. ID intern: 3375."
+ },
+ {
+  "tip": "apartament",
+  "id": 9000062365,
+  "titlu": "Inatbulat - Apartament 2 camere 50mp + balcon, Magnolia Sibiu",
+  "pret": 92950,
+  "mpu": 50,
+  "camere": "TWO",
+  "etaj": "GROUND",
+  "privat": false,
+  "agentie": "Direct Dezvoltator",
+  "zona": "Sibiu",
+  "url": "https://www.storia.ro/ro/oferta/inatbulat-apartament-2-camere-50mp-balcon-magnolia-sibiu-IDHg3g",
+  "creat": "2026-05-13",
+  "stare": "ready_to_use",
+  "teren": null,
+  "an": "2026",
+  "material": "brick",
+  "ferestre": "plastic",
+  "formaCladire": "block",
+  "nrImagini": 0,
+  "exclus": [
+   "nefinisata"
+  ],
+  "descriere": "Apartamentul de 2 camere Tip B1 cu suprafata utila de 50 mp este compus din: Living + Bucătărie = 28,90 mp (posibilitate decomandare completă) Dormitor = 12,00 mp Hol = 4,00 mp Baie = 4.80 mp Balcon = 5.8 mp Parcare exterioară inclusă în preț Acces spații comune: casa scării + hol + lift Apartamentele se predau la stadiul de finisat la alb (cu posibilitatea de finisat la cheie) : -Instalație termică cu centrală individuală și încălzire în pardoseală (fără automatizare și termostate de cameră), -Pereți finisați cu glet și vopsiți în lavabilă albă - 1 strat, -Instalații electrice cu tablou electric complet instalat și rețea electrică interioară conform proiect standard (fără prize, fără întrerupătoare, fără corpuri de iluminat), -Interfon, rețea Internet și TV preinstalată, -Tâmplărie PVC și glafuri interioare/exterioare, -Instalație sanitară, coloane canalizare, rețea de distribuție apă caldă și apă rece conform proiect standard (nu include: obiectele sanitare, robinetele tip colțar, bateriile, mobilierul sanitar și accesoriile aferente), -Terasă finisată conform proiect standard. Adresa: Calea Surii Mici, ansamblul Magnolia Residence Sibiu Se accepta creditul ipotecar pentru achizitia apartamentului. Pozele au titlu de prezentare. Se ofera garantii de pana la 10 ani din partea constructotului! Comision 0!"
  },
  {
   "tip": "apartament",
@@ -28254,26 +28282,6 @@
  },
  {
   "tip": "apartament",
-  "id": 9000062364,
-  "titlu": "Apartament cu 3 camere decomandate in zona Vasile Aaron Sibiu",
-  "pret": 110000,
-  "mpu": 63,
-  "camere": "THREE",
-  "etaj": "EIGHTH",
-  "privat": false,
-  "agentie": "Atum Imobiliare",
-  "zona": "Vasile Aaron, Sibiu",
-  "url": "https://www.storia.ro/ro/oferta/apartament-cu-3-camere-decomandate-in-zona-vasile-aaron-sibiu-IDGERA",
-  "creat": "2026-03-13",
-  "stare": "ready_to_use",
-  "teren": null,
-  "an": "1977",
-  "nrImagini": 0,
-  "exclus": null,
-  "descriere": "Atum Imobiliare va propune spre achizitie un apartament cu 3 camere decomandate, balcon si pivnita, situat la etajul intermediar al unui imobil din zona Vasile Aaron, Sibiu. Imobilul are regimul de inaltime P+10E, a fost edificat in 1977, este anvelopat la exterior cu polistiren expandat de 10 cm peste care s-a aplicat vopsea decorativa siliconata si are acoperis tip terasa termo si hidroizolat. Locuinta este la etajul intermediar 8, are suprafata utila de 63 mp si este compusa din 2 dormitoare, living, bucatarie cu zona de gatit extinsa pe balconul tip loggie, debara, baie dotata cu cada si geam de aerisire. Apartamentul are si 2 anexe, o pivnita de 5 mp si un spatiu de depozitare situat langa apartament, pe casa scarii. Apartamentul a beneficiat de renovare in urma careia s-a schimbat instalatia sanitara, este dotat cu usa de acces din metal, usi interioare din lemn, parchet laminat, tamplarie PVC cu geam termopan, pardoseli placate cu gresie, pereti placati cu faianta iar spatiul de debara a fost transformat in dressing. Proprietatea se achizitioneaza complet mobilata si utilata cu frigider, plita pe gaz, masina de spalat rufe si cuptor electric. Amplasarea este intr-o zona activa a orasului, in cartierul Vasile Aaron ce ofera acces rapid atat spre centrul orasului, cat si spre iesirile la autostrada, este pretabil pentru investitie, fiind o zona cautata pentru chirii dar si pentru locuinta, fiind o zona bine deservita de scoli, gradinite, centre comerciale si magazine alimentare. Valoarea de achizitie este de 110.000 euro negociabil si se poate achizitiona cu ajutorul unui credit bancar. ID intern: 3375."
- },
- {
-  "tip": "apartament",
   "id": 9962515,
   "titlu": "Apartament rezidențial I 2 camere I 44mpu I Stefan Cel Mare",
   "pret": 45000,
@@ -28292,6 +28300,29 @@
   "nrImagini": 6,
   "exclus": null,
   "descriere": "MAAC Imobiliare vă propune spre vânzare un apartament modern cu 2 camere, situat în zona Broscărie din Sibiu, o proprietate potrivită pentru cei care își doresc un cămin confortabil sau o investiție într-o zonă bine conectată a orașului. Apartamentul este decomandat și are o suprafață utilă de 44 mp, fiind compartimentat eficient pentru a oferi funcționalitate și confort: -1 dormitor -1 living open-space cu bucătărie -1 baie -1 hol Locuința este situată la mansardă, într-un imobil tip bloc din cărămidă, construit în anul 1980. Apartamentul a fost finalizat în 2013 și complet renovat în 2024, beneficiind de îmbunătățiri moderne. Dotări și finisaje: -încălzire proprie cu centrală termică -calorifere -predare la stadiul de cheie: uși celulare, parchet, gresie, faianță -posibilitate de predare la stadiul de alb, în funcție de preferințe Amplasarea în zona Broscărie oferă acces rapid către puncte de interes, mijloace de transport în comun și alte facilități urbane, asigurând un stil de viață practic și echilibrat. Pentru mai multe detalii sau pentru programarea unei vizionări, vă rugăm să menționați numărul CP2824087 la telefon."
+ },
+ {
+  "tip": "apartament",
+  "id": 9000062365,
+  "titlu": "Garsoniera de vanzare decomandata 24 mpu zona Turnisor Sibiu",
+  "pret": 62900,
+  "mpu": 24,
+  "camere": "ONE",
+  "etaj": "FIRST",
+  "privat": false,
+  "agentie": "TABOO Imobiliare",
+  "zona": "Turnisor, Sibiu",
+  "url": "https://www.storia.ro/ro/oferta/garsoniera-de-vanzare-decomandata-24-mpu-zona-turnisor-sibiu-IDGD9Y",
+  "creat": "2026-03-11",
+  "stare": "ready_to_use",
+  "teren": null,
+  "an": "2008",
+  "material": "brick",
+  "ferestre": "plastic",
+  "formaCladire": "apartment",
+  "nrImagini": 0,
+  "exclus": null,
+  "descriere": "Garsoniera&nbsp;de vanzare , decomandata, 24 mp, zona Turnisor, Sibiu. Avantaje majore ale acestei garsoniere: &bull;&nbsp;Etaj intermediar; &bull;&nbsp;Locatie ferita de aglomeratie; &bull;&nbsp;Parcare extra pentru vizitatori. TABOO Imobiliare propune&nbsp;o garsoniera de vanzare, decomandata, situata in localitatea Sibiu, zona Turnisor, aflata la etajul 1 intr-un imobil tip bloc cu regim de inaltime pe Parter + 4 Etaje; anul constructiei 2008, structura caramida. Suprafata utila de 24 mp. Garsoniera&nbsp;este structurata astfel: &bull; Hol; &bull; Bucatarie; &bull; Camera; &bull; Baie. Finisajele interioare sunt clasice: &bull; Usa intrare: metal; &bull; Usi interioare: celulare; &bull; Pereti: vopsea lavabila, faianta; &bull; Tamplarie ferestre: pvc, termopan; &bull; Podele: parchet, gresie. Utilitati si dotari: &bull; Bucatarie: mobilata, utilata; &bull; Mobilat: complet; &bull; Utilitati: curent electric, apa, canalizare, gaz, catv, telefon, acces internet, fibra optica; &bull; Izolatii: exterior, bloc izolat termic; &bull; Contorizare: apometre, contor gaz, contor curent electric, contorizare separata; &bull; Caracteristici bloc: interfon, acoperis. Apartamentul se vinde mobilat&nbsp;si utilat cu: aragaz, cuptor, masina de spalat rufe,&nbsp;frigider cu congelator si TV. Incalzirea se realizeaza prin centrala proprie&nbsp;si calorifere. Se accepta ca si modalitate de plata surse proprii sau credit bancar. Pret: 62.900€ Cod ofertă / ID: P26265 Sună-ne acum și află detalii despre această proprietate de vanzare din Sibiu, dar și despre alte proprietăți potrivite pentru tine."
  },
  {
   "tip": "apartament",
@@ -29825,27 +29856,6 @@
  },
  {
   "tip": "apartament",
-  "id": 9000062364,
-  "titlu": "Apartament rezidențial I 2 camere I 44mpu I Stefan Cel Mare",
-  "pret": 45000,
-  "mpu": 44,
-  "camere": "TWO",
-  "etaj": "GARRET",
-  "privat": false,
-  "agentie": "MAAC Imobiliare",
-  "zona": "Broscarie, Sibiu",
-  "url": "https://www.storia.ro/ro/oferta/apartament-rezidenial-i-2-camere-i-44mpu-i-stefan-cel-mare-IDFNHJ",
-  "creat": "2025-12-08",
-  "teren": null,
-  "an": "1980",
-  "ferestre": "plastic",
-  "formaCladire": "apartment",
-  "nrImagini": 0,
-  "exclus": null,
-  "descriere": "MAAC Imobiliare vă propune spre vânzare un apartament modern cu 2 camere, situat în zona Broscărie din Sibiu, o proprietate potrivită pentru cei care își doresc un cămin confortabil sau o investiție într-o zonă bine conectată a orașului. Apartamentul este decomandat și are o suprafață utilă de 44 mp, fiind compartimentat eficient pentru a oferi funcționalitate și confort: -1 dormitor -1 living open-space cu bucătărie -1 baie -1 hol Locuința este situată la mansardă, într-un imobil tip bloc din cărămidă, construit în anul 1980. Apartamentul a fost finalizat în 2013 și complet renovat în 2024, beneficiind de îmbunătățiri moderne. Dotări și finisaje: -încălzire proprie cu centrală termică -calorifere -predare la stadiul de cheie: uși celulare, parchet, gresie, faianță -posibilitate de predare la stadiul de alb, în funcție de preferințe Amplasarea în zona Broscărie oferă acces rapid către puncte de interes, mijloace de transport în comun și alte facilități urbane, asigurând un stil de viață practic și echilibrat. Pentru mai multe detalii sau pentru programarea unei vizionări, vă rugăm să menționați numărul CP2824087 la telefon."
- },
- {
-  "tip": "apartament",
   "id": 9624109,
   "titlu": "Apartament 2 camere | Parcare | Parter | Turnisor",
   "pret": 93000,
@@ -29865,6 +29875,26 @@
   "nrImagini": 0,
   "exclus": null,
   "descriere": "MAAC Imobiliare vă propune spre vânzare un apartament cu 2 camere situat în zona Turnișor, o zonă rezidențială apreciată pentru liniște, accesibilitate și proximitatea față de facilități esențiale. Locuința are o suprafață utilă de 38 mp și se vinde semimobilată, oferind posibilitatea unei mutări rapide. În preț sunt incluse un loc de parcare intabulat și o boxă generoasă de 5 mp, asigurând spațiu suplimentar pentru depozitare și confort zilnic. Caracteristici și avantaje: -apartament cu 2 camere -suprafață utilă de 38 mp -boxă de 5 mp -loc de parcare intabulat inclus în preț -se vinde semimobilat -bloc îngrijit -zonă liniștită și civilizată Apartamentul este potrivit atât pentru locuință proprie, cât și pentru investiție în vederea închirierii, zona Turnișor fiind una cu cerere constantă pe piața imobiliară. Pentru mai multe informații și programarea unei vizionări, vă rugăm să menționați numărul CP2646795 la telefon."
+ },
+ {
+  "tip": "apartament",
+  "id": 9000062365,
+  "titlu": "Apartament 4 camere de vânzare | Sibiu | Hipodrom 3 Rahova",
+  "pret": 57900,
+  "mpu": 63,
+  "camere": "FOUR",
+  "etaj": "FIFTH",
+  "privat": false,
+  "agentie": "MAAC Imobiliare",
+  "zona": "Hipodrom III, Sibiu",
+  "url": "https://www.storia.ro/ro/oferta/apartament-4-camere-de-vnzare-sibiu-hipodrom-3-rahova-IDFMBB",
+  "creat": "2025-12-04",
+  "teren": null,
+  "an": "1980",
+  "formaCladire": "apartment",
+  "nrImagini": 0,
+  "exclus": null,
+  "descriere": "Apartament de vânzare în Sibiu, cu 4 camere decomandate și 63 mp utili, amenajat la mansardă, la etajul 5. Locuința este disponibilă imediat și poate fi personalizată după preferințele viitorului proprietar. Detalii proprietate: • Suprafață utilă: 63 mp • 4 camere, dintre care 3 dormitoare • Compartimentare decomandată • Living, bucătărie și baie cu geam pentru aerisire naturală • Etaj 5 • Centrală proprie și geamuri termopan • Se vinde complet mobilată • Imobil construit în 1980 În zona Hipodrom Rahova sunt mijloace de transport și magazine. Proprietatea poate fi folosită ca locuință proprie sau investiție. Contactează consultantul MAAC pentru detalii despre acte și programarea unei vizionări. Cod anunț: CP2832819 Conținut optimizat cu AI, aprobat de agent uman."
  },
  {
   "tip": "apartament",
@@ -31341,28 +31371,6 @@
  },
  {
   "tip": "apartament",
-  "id": 9000062364,
-  "titlu": "Apartament 2 camere | Parcare | Parter | Turnisor",
-  "pret": 93000,
-  "mpu": 38,
-  "camere": "TWO",
-  "etaj": "GROUND",
-  "privat": false,
-  "agentie": "MAAC Imobiliare",
-  "zona": "Turnisor, Sibiu",
-  "url": "https://www.storia.ro/ro/oferta/apartament-2-camere-parcare-parter-turnisor-IDEnFz",
-  "creat": "2025-07-24",
-  "stare": "ready_to_use",
-  "teren": null,
-  "an": "2000",
-  "material": "brick",
-  "formaCladire": "apartment",
-  "nrImagini": 0,
-  "exclus": null,
-  "descriere": "MAAC Imobiliare vă propune spre vânzare un apartament cu 2 camere situat în zona Turnișor, o zonă rezidențială apreciată pentru liniște, accesibilitate și proximitatea față de facilități esențiale. Locuința are o suprafață utilă de 38 mp și se vinde semimobilată, oferind posibilitatea unei mutări rapide. În preț sunt incluse un loc de parcare intabulat și o boxă generoasă de 5 mp, asigurând spațiu suplimentar pentru depozitare și confort zilnic. Caracteristici și avantaje: -apartament cu 2 camere -suprafață utilă de 38 mp -boxă de 5 mp -loc de parcare intabulat inclus în preț -se vinde semimobilat -bloc îngrijit -zonă liniștită și civilizată Apartamentul este potrivit atât pentru locuință proprie, cât și pentru investiție în vederea închirierii, zona Turnișor fiind una cu cerere constantă pe piața imobiliară. Pentru mai multe informații și programarea unei vizionări, vă rugăm să menționați numărul CP2646795 la telefon."
- },
- {
-  "tip": "apartament",
   "id": 9093411,
   "titlu": "Ap. 2 camere Cartierul Arhitectilor",
   "pret": 100000,
@@ -31378,6 +31386,26 @@
   "nrImagini": 6,
   "exclus": null,
   "descriere": "Apartament 2 camere, et. 1 din 2, 2 balcoane, 52 mp, loc parcare, mobilata si utilata."
+ },
+ {
+  "tip": "apartament",
+  "id": 9000062365,
+  "titlu": "Ap semidecomandat, 2 camere, balcon inchis, 53 mp + 7 mp - M.Viteazu",
+  "pret": 83000,
+  "mpu": 53,
+  "camere": "TWO",
+  "etaj": "NINTH",
+  "privat": false,
+  "agentie": "Agentia New Concept Living",
+  "zona": "Hipodrom III, Sibiu",
+  "url": "https://www.storia.ro/ro/oferta/ap-semidecomandat-2-camere-balcon-inchis-53-mp-7-mp-m-viteazu-IDEmlH",
+  "creat": "2025-07-22",
+  "teren": null,
+  "an": "1980",
+  "ferestre": "plastic",
+  "nrImagini": 0,
+  "exclus": null,
+  "descriere": "Vand apartament cu 2 camere, semidecomandat, situat la etajul 9 10, cu lift. Suprafata utila 53 mp + balcon inchis de 7 mp. Compartimentare: 2 holuri, bucatarie separata, living, dormitor si baie. Se vinde mobilat si utilat. Bloc cu lift, zona excelenta, aproape de scoli, magazine si statii de autobuz. Posibilitate parcare in fata blocului. Intabulat, disponibil imediat. ?? Zona Mihai Viteazu, Sibiu ?? 53 mp + balcon inchis ?? Etaj 9 10 | Lift ??? Mobilat si utilat Pentru mai multe detalii, nu ezita sa ma contactezi! ID:22374"
  },
  {
   "tip": "apartament",
@@ -31951,20 +31979,20 @@
  },
  {
   "tip": "apartament",
-  "id": 9000062364,
-  "titlu": "Ap. 2 camere Cartierul Arhitectilor",
-  "pret": 100000,
-  "mpu": 52,
-  "camere": "TWO",
-  "etaj": "FIRST",
+  "id": 9000062365,
+  "titlu": "Vand garsoniera zona Mihai Viteazu",
+  "pret": 4250,
+  "mpu": 31,
+  "camere": "ONE",
+  "etaj": null,
   "privat": false,
   "agentie": "Anunt adaugat de pe OLX.ro",
   "zona": "Strand I, Sibiu",
-  "url": "https://www.storia.ro/ro/oferta/ap-2-camere-cartierul-arhitectilor-IDC9BW",
-  "creat": "2024-11-28",
+  "url": "https://www.storia.ro/ro/oferta/vand-garsoniera-zona-mihai-viteazu-IDC4rp",
+  "creat": "2024-11-20",
   "teren": null,
   "nrImagini": 0,
   "exclus": null,
-  "descriere": "Apartament 2 camere, et. 1 din 2, 2 balcoane, 52 mp, loc parcare, mobilata si utilata."
+  "descriere": "Vand garsoniera zona Mihai Viteazu,exact cum se vede in poze,centrala proprie,bucatarie echipata cu frigider masina de spalat aragaz,garsoniera se afla la etaj 5"
  }
 ]
