@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-11-30",
+ "actualizat": "2026-12-01",
  "note": "Istoric de preturi. Cheia e ID-ul de la capatul linkului. Fiecare intrare are linkul, titlul si lista de preturi observate, cu data. Se scrie o valoare noua doar cand pretul se schimba.",
  "anunturi": {
   "IDIFiL": {
@@ -17493,6 +17493,10 @@
     {
      "d": "2026-10-04",
      "p": 42000
+    },
+    {
+     "d": "2026-12-01",
+     "p": 40990
     }
    ]
   },
@@ -21171,6 +21175,10 @@
     {
      "d": "2026-10-07",
      "p": 80800
+    },
+    {
+     "d": "2026-12-01",
+     "p": 83500
     }
    ]
   },
@@ -21701,6 +21709,10 @@
     {
      "d": "2026-11-10",
      "p": 85000
+    },
+    {
+     "d": "2026-12-01",
+     "p": 80000
     }
    ]
   },
@@ -21727,6 +21739,10 @@
     {
      "d": "2026-11-10",
      "p": 85000
+    },
+    {
+     "d": "2026-12-01",
+     "p": 80000
     }
    ]
   },
@@ -24101,6 +24117,10 @@
     {
      "d": "2026-11-10",
      "p": 85000
+    },
+    {
+     "d": "2026-12-01",
+     "p": 80000
     }
    ]
   },
@@ -24767,6 +24787,10 @@
     {
      "d": "2026-10-15",
      "p": 100500
+    },
+    {
+     "d": "2026-12-01",
+     "p": 105500
     }
    ]
   },
@@ -30395,6 +30419,10 @@
     {
      "d": "2026-11-13",
      "p": 85000
+    },
+    {
+     "d": "2026-12-01",
+     "p": 80000
     }
    ]
   },
@@ -33989,6 +34017,10 @@
     {
      "d": "2026-10-29",
      "p": 63000
+    },
+    {
+     "d": "2026-12-01",
+     "p": 60000
     }
    ]
   },
@@ -36099,6 +36131,10 @@
     {
      "d": "2026-11-17",
      "p": 84900
+    },
+    {
+     "d": "2026-12-01",
+     "p": 79990
     }
    ]
   },
@@ -44677,6 +44713,36 @@
     {
      "d": "2026-11-29",
      "p": 1173
+    }
+   ]
+  },
+  "IDJoJ2": {
+   "u": "https://www.storia.ro/ro/oferta/vand-apartament-cu-2-camere-confort-1-semidecomandat-zona-tilica-et1-IDJoJ2",
+   "t": "Vand apartament cu 2 camere,confort 1,semidecomandat, zona Tilișca,et1",
+   "preturi": [
+    {
+     "d": "2026-12-01",
+     "p": 109000
+    }
+   ]
+  },
+  "IDJoFS": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-3-camere-de-vnzare-sibiu-vasile-aaron-mansard-IDJoFS",
+   "t": "Apartament 3 camere de vânzare | Sibiu, Vasile Aaron | Mansardă",
+   "preturi": [
+    {
+     "d": "2026-12-01",
+     "p": 78500
+    }
+   ]
+  },
+  "https://elicitatii.anaf.ro/publicitate/produs/12600035624000000048882-autoturism-ford-focus-1999": {
+   "u": "https://elicitatii.anaf.ro/publicitate/produs/12600035624000000048882-autoturism-ford-focus-1999",
+   "t": "Ford Focus",
+   "preturi": [
+    {
+     "d": "2026-11-30",
+     "p": 688
     }
    ]
   }

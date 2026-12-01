@@ -1,12 +1,12 @@
 {
- "actualizat": "2026-11-30",
+ "actualizat": "2026-12-01",
  "grupuri": [
   {
    "id": "ford-verde",
    "nume": "Ford SUV verde",
    "nota": "Urmarit din 4 noiembrie (\"Ford verde, daca vezi ceva sa imi zici\"). Puma si Kuga: motoarele 1.0 si 1.5 EcoBoost au cureaua in baie de ulei.",
    "reper": null,
-   "total": 23,
+   "total": 22,
    "anunturi": [
     {
      "m": "Ford Kuga 1.5 Ecoboost A8 FWD Titanium",
@@ -77,8 +77,19 @@
     "p": 14500,
     "nota": "50-60 km pe electric, motor 1.5 benzina"
    },
-   "total": 21,
+   "total": 15,
    "anunturi": [
+    {
+     "m": "MG EHS 1.5T-GDI Luxury",
+     "an": 2022,
+     "km": 153403,
+     "cp": 258,
+     "f": "Hibrid Plug-In",
+     "p": 14980,
+     "z": "Satu Mare",
+     "u": "https://www.autovit.ro/autoturisme/anunt/mg-ehs-ver-1-5t-gdi-luxury-ID7HR7V9.html",
+     "d": "2026-11-30"
+    },
     {
      "m": "MG EHS",
      "an": 2021,
@@ -100,17 +111,6 @@
      "z": "Bragadiru",
      "u": "https://www.autovit.ro/autoturisme/anunt/mg-ehs-ver-luxury-ID7HR3hF.html",
      "d": "2026-11-14"
-    },
-    {
-     "m": "MG EHS 1.5T-GDI Luxury",
-     "an": 2021,
-     "km": 92701,
-     "cp": 258,
-     "f": "Hibrid Plug-In",
-     "p": 16990,
-     "z": "Satu Mare",
-     "u": "https://www.autovit.ro/autoturisme/anunt/mg-ehs-ver-1-5t-gdi-luxury-ID7HQZs5.html",
-     "d": "2026-11-01"
     },
     {
      "m": "MG EHS 1.5T-GDI Luxury",
