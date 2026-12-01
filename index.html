@@ -214,6 +214,10 @@
     <input type="range" id="maxkm" min="40000" max="200000" step="10000" value="200000">
     <span class="val" id="maxkmVal">200.000 km</span>
   </div>
+  <div class="row" id="modelRow" hidden>
+    <label>Model</label>
+    <span id="modelChips" style="display:flex;flex-wrap:wrap;gap:6px"></span>
+  </div>
   <div class="row">
     <label for="zone" id="zoneLabel">Zonă</label>
     <select id="zone"></select>
@@ -294,7 +298,7 @@
   var SHARE={persoane:{},anunturi:{}};
   function sharedOf(u){ return SHARE.anunturi[u]||null; }
   var state={k:"casa",maxp:250000,minmp:50,mingm:100,maxkm:200000,minan:2020,zone:"_oras",
-             own:true,nod2:true,nogj:true,nowarn:true,mysize:true,onlyfav:false,hideseen:true,pick:{casa:null,ap:null,masina:null,bike:null}};
+             own:true,nod2:true,nogj:true,nowarn:true,mysize:true,onlyfav:false,hideseen:true,pick:{casa:null,ap:null,masina:null,bike:null},models:{}};
   function el(id){return document.getElementById(id)}
 
   // Favoritele stau in browserul de pe care marchezi - nu se sincronizeaza intre telefon si laptop
@@ -380,6 +384,38 @@
     sel.value=state.zone;
   }
 
+  // Model de baza = marca + primul cuvant de model ("Dacia Duster Blue dCi 4WD" -> "Dacia Duster")
+  function baseModel(m){
+    var t=(m||"").trim().split(/\s+/);
+    if(/^(land|alfa|mercedes-benz|mini)$/i.test(t[0]) && /^(rover|romeo)$/i.test(t[1]||"")) return t.slice(0,3).join(" ");
+    return t.slice(0,2).join(" ");
+  }
+  function hasModels(){ for(var k in state.models) if(state.models[k]) return true; return false; }
+  function modelChips(){
+    var cnt={};
+    CAR.masini.forEach(function(o){
+      if(o.mort||o.av||o.dup||DE_MARFA.test(o.m||"")||o.p>state.maxp) return;
+      if(state.minan && o.an<state.minan) return;
+      if(o.km>state.maxkm) return;
+      var b=baseModel(o.m); cnt[b]=(cnt[b]||0)+1;
+    });
+    Object.keys(state.models).forEach(function(k){ if(state.models[k]&&!cnt[k]) cnt[k]=0; });
+    var names=Object.keys(cnt).sort(function(a,b){
+      return (a==="Dacia Duster"?-1:0)-(b==="Dacia Duster"?-1:0) || cnt[b]-cnt[a] || a.localeCompare(b);});
+    var h='<button type="button" class="chip" data-m="" style="cursor:pointer;border:1px solid #999">'+(hasModels()?'toate':'<b>toate</b>')+'</button>';
+    h+=names.map(function(n){
+      var on=state.models[n];
+      return '<button type="button" class="chip" data-m="'+n+'" style="cursor:pointer;border:1px solid #999;'+(on?'background:#1a7f37;color:#fff':'')+'">'+n+' ('+cnt[n]+')</button>';
+    }).join("");
+    el("modelChips").innerHTML=h;
+  }
+  el("modelChips").addEventListener("click",function(e){
+    var b=e.target.closest("button"); if(!b) return;
+    var m=b.getAttribute("data-m");
+    if(!m) state.models={}; else state.models[m]=!state.models[m];
+    modelChips(); render();
+  });
+
   function years(){
     var sel=el("minan"),seen={},out=[];
     CAR.masini.forEach(function(o){ if(!seen[o.an]){seen[o.an]=1;out.push(o.an);} });
@@ -408,6 +444,7 @@
       if(o.dup) return false;
       if(state.hideseen && seen[o.u]) return false;
       if(o.p>state.maxp) return false;
+      if(isCar() && o.p<3000) return false; // preturi de 1 EUR = "la cerere", nu pret
       // "_oras" = orice cartier din Sibiu; af = anunt din afara orasului
       if(state.zone==="_oras"){ if(o.af) return false; }
       else if(state.zone && o.z!==state.zone) return false;
@@ -422,6 +459,7 @@
         // gj = garda joasa; masinile joase raman in lista, doar ascunse
         if(state.nogj && o.gj) return false;
         if(DE_MARFA.test(o.m||"")) return false;
+        if(hasModels() && !state.models[baseModel(o.m)]) return false;
         if(state.nowarn && o.warn) return false;
         return true;
       }
@@ -563,6 +601,7 @@
   function applyTab(){
     var car=isCar(), bike=isBike(), imo=!car&&!bike;
     el("carRow").hidden=!car;
+    el("modelRow").hidden=!car;
     el("mpRow").hidden=!imo;
     el("curteRow").hidden=state.k!=="casa";
     el("ownWrap").hidden=state.k!=="casa";
@@ -572,8 +611,8 @@
     el("sizeWrap").hidden=!bike;
     var s=el("maxp");
     if(bike){ s.min=1000; s.max=BIKE.buget; s.step=100; state.maxp=BIKE.buget; }
-    // bugetul e 10.000; cursorul merge pana la 15.000 pentru ofertele rare
-    else if(car){ s.min=3000; s.max=15000; s.step=250; state.maxp=10000; }
+    // Mihai (2026-12-01): pana la 17.500; cursorul merge pana la 20.000
+    else if(car){ s.min=3000; s.max=20000; s.step=250; state.maxp=17500; }
     // Cei 250.000 acopera casa SI apartamentul de inchiriat; cel mai ieftin
     // apartament de 2 camere locuibil e ~50.000, deci casa porneste de la 200.000.
     else if(state.k==="casa"){ s.min=50000; s.max=IMO.buget_total; s.step=5000; state.maxp=200000; }
@@ -584,7 +623,7 @@
     el("maxpVal").textContent=money(state.maxp);
     // 50 mp e minimul la casa; la apartament criteriul e 30 mp (sub, e garsoniera)
     if(imo){ state.minmp=state.k==="ap"?30:50; el("minmp").value=state.minmp; el("minmpVal").textContent=state.minmp+" mp"; }
-    notes(); zones(); setPortals(); render(); sums(); dimineata();
+    notes(); zones(); modelChips(); setPortals(); render(); sums(); dimineata();
   }
 
   // Observatiile stau in masini.json, ca sa le poti edita de pe telefon ca pe orice alt camp
@@ -600,7 +639,7 @@
   }
 
   el("maxp").addEventListener("input",function(){
-    state.maxp=+this.value; el("maxpVal").textContent=money(state.maxp); setPortals(); render();
+    state.maxp=+this.value; el("maxpVal").textContent=money(state.maxp); if(isCar()) modelChips(); setPortals(); render();
   });
   el("minmp").addEventListener("input",function(){
     state.minmp=+this.value;
@@ -613,9 +652,9 @@
     render();
   });
   el("maxkm").addEventListener("input",function(){
-    state.maxkm=+this.value; el("maxkmVal").textContent=nr(state.maxkm)+" km"; setPortals(); render();
+    state.maxkm=+this.value; el("maxkmVal").textContent=nr(state.maxkm)+" km"; modelChips(); setPortals(); render();
   });
-  el("minan").addEventListener("change",function(){state.minan=+this.value;setPortals();render();});
+  el("minan").addEventListener("change",function(){state.minan=+this.value;modelChips();setPortals();render();});
   el("zone").addEventListener("change",function(){state.zone=this.value;render();});
   el("own").addEventListener("change",function(){state.own=this.checked;render();});
   el("nod2").addEventListener("change",function(){state.nod2=this.checked;render();});

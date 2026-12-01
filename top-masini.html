@@ -60,6 +60,16 @@
   <div class="stamp"><a href="index.html">înapoi la listă</a> · <a href="comparatie.html">top case</a></div>
 </header>
 
+<h2 class="sect">Top live, după prețul tău</h2>
+<p class="lede">Se recalculează singur când muți prețul sau alegi modele. Din 2020, fără avariate, utilitare, gardă joasă sau capcane marcate.
+  Scor: mai nou, mai puțini km și mai ieftin urcă (an 1,5 pct/an, 10.000 km = 1 pct, 2.500 € = 1 pct).</p>
+<div class="card">
+  <label for="lp"><b>Preț max: <span id="lpv"></span></b></label>
+  <input type="range" id="lp" min="3000" max="30000" step="250" value="17500" style="width:100%">
+  <div id="lm" style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px"></div>
+</div>
+<div id="live"></div>
+
 <h2 class="sect">Practice, în bugetul tău</h2>
 <p class="lede">Primele 3 din căutarea zilnică: din 2020, sub 100.000 km, SUV sau crossover, fără garda joasă,
   fără utilitare, avariate sau preluări de leasing. Buget 10.000 €; până la 15.000 € doar o ofertă rară.</p>
@@ -111,6 +121,35 @@ fetch("dorinte.json?v="+Date.now()).then(function(r){return r.json();}).then(fun
     return h;
   }).join("");
 }).catch(function(){ document.getElementById("stamp-dorinte").textContent = "Nu am putut citi dorinte.json."; });
+
+(function(){
+  var L=[], price=17500, models={}, DE_MARFA=/\bL\dH\d\b|cargo|\bvan\b|furgon|marf[aă]|\bN1\b|renault express|peugeot partner|combo(?!\s+life)|dokker|kangoo|doblo|caddy|berlingo|citan|townstar/i;
+  function base(m){var t=(m||"").trim().split(/\s+/);
+    if(/^(land|alfa|mini)$/i.test(t[0])&&/^(rover|romeo)$/i.test(t[1]||"")) return t.slice(0,3).join(" ");
+    return t.slice(0,2).join(" ");}
+  function any(){for(var k in models) if(models[k]) return true; return false;}
+  function ok(o){return !(o.mort||o.av||o.dup||o.gj||o.warn||o.an<2020||!(o.p>=3000)||o.p>price||DE_MARFA.test(o.m||""));}
+  function draw(){
+    var pool=L.filter(ok), cnt={};
+    pool.forEach(function(o){var b=base(o.m);cnt[b]=(cnt[b]||0)+1;});
+    Object.keys(models).forEach(function(k){if(models[k]&&!cnt[k])cnt[k]=0;});
+    var names=Object.keys(cnt).sort(function(a,b){return cnt[b]-cnt[a]||a.localeCompare(b);});
+    document.getElementById("lm").innerHTML='<button type="button" data-m="">'+(any()?'toate':'<b>toate</b>')+'</button>'+
+      names.map(function(n){return '<button type="button" data-m="'+esc(n)+'"'+(models[n]?' style="background:var(--accent);color:var(--surface)"':'')+'>'+esc(n)+' ('+cnt[n]+')</button>';}).join("");
+    var top=pool.filter(function(o){return !any()||models[base(o.m)];}).map(function(o){
+      return {o:o,sc:(2026-o.an)*1.5+o.km/10000+o.p/2500};}).sort(function(a,b){return a.sc-b.sc;}).slice(0,5);
+    document.getElementById("live").innerHTML=top.length?top.map(function(t,i){var m=t.o;
+      return '<div class="card"><h4><span class="rank">'+(i+1)+'</span><a href="'+esc(m.u)+'" target="_blank" rel="noopener">'+esc(m.m)+' ↗</a><span class="price">'+euro(m.p)+'</span></h4>'+
+        '<div class="meta">'+esc(m.an)+' · '+km(m.km)+' · '+esc(m.cp)+' CP · '+esc(m.f)+' · '+esc(m.z)+'</div></div>';}).join("")
+      :'<p class="gol">Nimic care să bifeze criteriile la prețul ăsta.</p>';
+  }
+  document.getElementById("lp").addEventListener("input",function(){price=+this.value;document.getElementById("lpv").textContent=euro(price);draw();});
+  document.getElementById("lm").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;
+    var m=b.getAttribute("data-m"); if(!m) models={}; else models[m]=!models[m]; draw();});
+  document.getElementById("lpv").textContent=euro(price);
+  fetch("masini.json?v="+Date.now()).then(function(r){return r.json();}).then(function(d){L=d.masini||[];draw();})
+    .catch(function(){document.getElementById("live").innerHTML='<p class="gol">Nu am putut citi masini.json.</p>';});
+})();
 </script>
 </body>
 </html>
