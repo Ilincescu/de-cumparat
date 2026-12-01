@@ -427,6 +427,23 @@ function surse() {
   });
 }
 
+// Surse care n-au rulat azi: scanurile cu internet (Storia, Autovit) si
+// cele din browser (OLX, imobiliare.ro, Facebook; fisierele din tools/externe,
+// aceeasi regula ca DIN_BROWSER din update.js). Daca lipseste ceva, pagina
+// scrie cu rosu ca lista nu e completa.
+function nuAmCautat() {
+  const AZI = new Date().toISOString().slice(0, 10);
+  const out = [];
+  surse().forEach(s => { if (!s.cand || s.cand.slice(0, 10) !== AZI) out.push({ nume: s.nume, motiv: s.cand ? `ultima căutare: ${s.stare}` : 'n-a rulat niciodată' }); });
+  const dir = path.join(__dirname, 'externe');
+  const azi = f => { try { return fs.statSync(path.join(dir, f)).mtime.toISOString().slice(0, 10) === AZI; } catch (e) { return false; } };
+  [['OLX', ['olx-raw.json', 'olx-chirii.json']],
+   ['imobiliare.ro', ['imobiliare-raw.json', 'imobiliare-chirii.json']],
+   ['Facebook', ['facebook-raw.json', 'facebook-chirii.json']]]
+    .forEach(([nume, fis]) => { if (!fis.every(azi)) out.push({ nume, motiv: 'n-am putut deschide browserul' }); });
+  return out;
+}
+
 // ---------- rulare ----------
 
 const arg = process.argv.slice(2);
@@ -683,6 +700,8 @@ if (scrie) {
       titlu: x.titlu, url: x.url, scor: p,
     })),
     surse: surse(),
+    // Mihai, 2026-12-01: ce n-am reusit sa caut. Pagina il arata cu rosu.
+    nu_am_cautat: nuAmCautat(),
     case: topCase.map(({ x, p, alte, demisol }) => {
       const c = curteLibera(x);
       return {

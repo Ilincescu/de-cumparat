@@ -211,5 +211,19 @@
    "scor": 42,
    "nou": false
   }
+ ],
+ "nu_am_cautat": [
+  {
+   "nume": "OLX",
+   "motiv": "n-am putut deschide browserul"
+  },
+  {
+   "nume": "imobiliare.ro",
+   "motiv": "n-am putut deschide browserul"
+  },
+  {
+   "nume": "Facebook",
+   "motiv": "n-am putut deschide browserul"
+  }
  ]
 }

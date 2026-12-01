@@ -142,6 +142,8 @@
     font-size:11px;color:var(--faint);text-align:right}
   .azi .surse b{color:var(--accent);font-weight:600}
   .azi .surse .veche b{color:var(--warn)}
+  .azi .rosu{background:#fde8e6;border:1px solid #d93025;color:#a50e0e;border-radius:9px;padding:9px 12px;margin:0 0 10px;font-size:13.5px;line-height:1.45}
+  :root[data-theme="dark"] .azi .rosu, :root:not([data-theme="light"]) .azi .rosu{background:#3a1613;color:#ff9b93;border-color:#d93025}
   .azi .gol{font-size:14px;color:var(--muted);margin:0}
   .azi h3{font-size:12px;margin:12px 0 6px;letter-spacing:.04em;text-transform:uppercase;color:var(--faint)}
   .azi ol{margin:0;padding-left:20px}
@@ -989,6 +991,8 @@
                   +esc(s.nume)+' <b>'+esc(cand||s.stare)+'</b>'
                   +(s.gasite!=null?' · '+nr(s.gasite)+' găsite':'')+'</span>';
               }).join("")+'</div></div>'];
+    var nc=AZI.nu_am_cautat||[];
+    if(nc.length) h.push('<p class="rosu"><b>Nu am reușit să caut peste tot.</b> Lipsesc: '+(function(){var g={};nc.forEach(function(x){(g[x.motiv]=g[x.motiv]||[]).push(x.nume);});return Object.keys(g).map(function(m){return esc(g[m].join(', '))+' ('+esc(m)+')';}).join('; ');})()+'. Lista de mai jos nu e completă.</p>');
     if(!lista.length){
       h.push('<p class="gol">'+((masini||state.k==="casa")?'Nimic care să bifeze filtrele de mai jos.':'Nimic nou care să bifeze criteriile.')+'</p>');
     }else{
