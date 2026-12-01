@@ -1483,7 +1483,7 @@
      "p": 190000
     },
     {
-     "d": "2026-11-10",
+     "d": "2026-11-09",
      "p": 180000
     }
    ]
@@ -24967,7 +24967,7 @@
      "p": 69900
     },
     {
-     "d": "2026-11-10",
+     "d": "2026-11-09",
      "p": 69500
     }
    ]
@@ -32795,7 +32795,7 @@
      "p": 94900
     },
     {
-     "d": "2026-11-10",
+     "d": "2026-11-09",
      "p": 94000
     }
    ]
@@ -44743,6 +44743,66 @@
     {
      "d": "2026-11-30",
      "p": 688
+    }
+   ]
+  },
+  "https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/case-vile/anunt/schimb-apt-4-cam-la-vila-insiruita-cu-3-cam/e5471d64i81d7893dg4e412fd1f93915.html": {
+   "u": "https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/case-vile/anunt/schimb-apt-4-cam-la-vila-insiruita-cu-3-cam/e5471d64i81d7893dg4e412fd1f93915.html",
+   "t": "Schimb Apt 4 cam. la vilă înșiruită,cu 3 cam",
+   "preturi": [
+    {
+     "d": "2026-12-01",
+     "p": 208800
+    }
+   ]
+  },
+  "https://www.maac.ro/casa-vila-2-camere-de-vanzare-central-sibiu-cp3512292/": {
+   "u": "https://www.maac.ro/casa-vila-2-camere-de-vanzare-central-sibiu-cp3512292/",
+   "t": "Casă 2 camere de vânzare | Sibiu, Central | mansardă și terasă",
+   "preturi": [
+    {
+     "d": "2026-12-01",
+     "p": 85000
+    }
+   ]
+  },
+  "ID7HR7YJ": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-ver-tce-150-edc-extreme-ID7HR7YJ.html",
+   "t": "Dacia Duster TCe 150 EDC Extreme",
+   "preturi": [
+    {
+     "d": "2026-12-01",
+     "p": 4999
+    }
+   ]
+  },
+  "ID7HR7Vj": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-ver-tce-110-extreme-ID7HR7Vj.html",
+   "t": "Dacia Sandero Stepway TCe 110 Extreme",
+   "preturi": [
+    {
+     "d": "2026-12-01",
+     "p": 10495
+    }
+   ]
+  },
+  "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-OLX_ID7HR7YU.html": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-OLX_ID7HR7YU.html",
+   "t": "Dacia Sandero Stepway",
+   "preturi": [
+    {
+     "d": "2026-12-01",
+     "p": 10900
+    }
+   ]
+  },
+  "https://elicitatii.anaf.ro/publicitate/produs/12600020845000000048919-autoturism-audi-a4-an-fabricatie-2007": {
+   "u": "https://elicitatii.anaf.ro/publicitate/produs/12600020845000000048919-autoturism-audi-a4-an-fabricatie-2007",
+   "t": "AUDI a4",
+   "preturi": [
+    {
+     "d": "2026-12-01",
+     "p": 2876
     }
    ]
   }
