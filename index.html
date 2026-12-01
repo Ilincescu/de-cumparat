@@ -614,8 +614,8 @@
     el("sizeWrap").hidden=!bike;
     var s=el("maxp");
     if(bike){ s.min=1000; s.max=BIKE.buget; s.step=100; state.maxp=BIKE.buget; }
-    // Mihai (2026-12-01): pana la 17.500; cursorul merge pana la 20.000
-    else if(car){ s.min=3000; s.max=20000; s.step=250; state.maxp=17500; }
+    // Mihai (2026-12-01): pana la 17.500; cursorul merge pana la 17.500
+    else if(car){ s.min=3000; s.max=17500; s.step=250; state.maxp=17500; }
     // Cei 250.000 acopera casa SI apartamentul de inchiriat; cel mai ieftin
     // apartament de 2 camere locuibil e ~50.000, deci casa porneste de la 200.000.
     else if(state.k==="casa"){ s.min=50000; s.max=IMO.buget_total; s.step=5000; state.maxp=200000; }
