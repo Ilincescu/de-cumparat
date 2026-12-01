@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-01 08:25",
+ "actualizat": "2026-12-01 08:56",
  "buget_total": 250000,
  "note": "Editeaza fisierul asta ca sa adaugi/stergi anunturi. Campuri: k = casa|ap, p = pret EUR, t = titlu, z = zona, r = camere, a = mp utili (null daca nu se stie), g = curte/teren (null daca nu se stie), c = proprie|comuna|null, af = true daca e in afara orasului Sibiu, src = storia|olx|facebook|publi24, u = link, d = data la care anuntul a fost vazut ultima oara. Criterii fixe: casa cu curte proprie si minim 50 mp utili; apartament de 2 camere, fara mansarda, fara apartamente de la dezvoltator (ansambluri noi, la alb, Magnolia/Residence si similare).",
  "observatii_casa": [
@@ -15407,6 +15407,38 @@
    "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-50mpu-decomandat-semaforului-IDEftF",
    "warn": null,
    "d": "2026-12-01"
+  },
+  {
+   "k": "casa",
+   "p": 229000,
+   "t": "Casa de Vanzare Sibiu cartier Tiglari, zona Atlasib",
+   "z": "Tiglari",
+   "r": 3,
+   "a": 190,
+   "g": "teren 580 mp",
+   "gm": null,
+   "c": null,
+   "src": "facebook",
+   "u": "https://www.facebook.com/marketplace/item/1575919497655581/",
+   "warn": "Din facebook; detalii neverificate in descriere.",
+   "d": "2026-12-01",
+   "alte": 1
+  },
+  {
+   "k": "casa",
+   "p": 229000,
+   "t": "Casa de Vanzare Sibiu Zona Pamira cu suprafața utila de 190 mp si teren de 720mp",
+   "z": "Tiglari",
+   "r": 3,
+   "a": 190,
+   "g": "teren 720 mp",
+   "gm": null,
+   "c": null,
+   "src": "facebook",
+   "u": "https://www.facebook.com/marketplace/item/1704868217276596/",
+   "warn": "Din facebook; detalii neverificate in descriere.",
+   "d": "2026-12-01",
+   "dup": "https://www.facebook.com/marketplace/item/1575919497655581/"
   }
  ]
 }
