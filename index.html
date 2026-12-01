@@ -1122,10 +1122,10 @@
     }
     if(o.gm) out.push('<span class="det">Curte liberă: <b>'+nr(o.gm)+' mp</b>'+(o.c==="proprie"?' · proprie, după anunț':'')+(o.g&&!/curte/i.test(o.g)?' · '+esc(o.g):'')+'</span>');
     else out.push('<span class="det">Curte liberă: <b>nescrisă în anunț</b>'+(o.g?' · '+esc(o.g):'')+'</span>');
-    if(o.gm>=150&&o.gm<=450) pro.push('curte '+nr(o.gm)+' mp, în banda bună (150–450)');
+    if(o.gm>=150&&o.gm<=450) pro.push('curte '+nr(o.gm)+' mp (cauți 150–450 mp)');
     else if(o.gm>450) pro.push('curte mare, '+nr(o.gm)+' mp');
     else if(o.gm>=100) pro.push('curte '+nr(o.gm)+' mp, peste minimul de 100');
-    if(o.a>=70&&o.a<=100) pro.push(o.a+' mp utili, în banda ta (70–100)');
+    if(o.a>=70&&o.a<=100) pro.push(o.a+' mp utili (cauți 70–100 mp)');
     if(o.c==="proprie") pro.push('curte proprie, după anunț');
     if(dif!==null&&dif<=-10) pro.push((-dif)+'% sub mediana €/mp');
     if(!o.gm) con.push('curtea liberă nu e scrisă');
