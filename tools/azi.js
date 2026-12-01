@@ -31,7 +31,7 @@ const idAnunt = u => ((String(u).match(/-(ID[A-Za-z0-9]+)(?:\.html)?$/) || [])[1
 
 // ---------- criteriile lui, ca filtre tari ----------
 
-const AFARA = /r[aă][sș]inari|al[tț][aâ]na|tili[sș]ca|p[aă]ltini[sș]|[sș]ura mic|[sș]ura mare|bavaria|cisn[aă]die|[sș]elimb[aă]r|nucet|dealul sibiului|dealul daii|tropini|sibiel|t[aă]lmaciu|poplaca|ocna sibiului|sadu|tocile|ro[sș]ia|cristian|vurp[aă]r|daia|corn[aă][tț]el|hosman|cop[sș]a|ru[sș]ciori|ru[sș]i|slimnic|de vacan[tț]/i;
+const AFARA = /r[aă][sș]inari|al[tț][aâ]na|tili[sș]ca|p[aă]ltini[sș]|[sș]ura mic|[sș]ura mare|bavaria|cisn[aă]die|[sș]elimb[aă]r|nucet|dealul sibiului|dealul daii|tropini|sibiel|t[aă]lmaciu|poplaca|ocna sibiului|sadu|tocile|ro[sș]ia|cristian|vurp[aă]r|daia|corn[aă][tț]el|hosman|cop[sș]a|ru[sș]ciori|ru[sș]i|slimnic|(?<!locuin[tț][aă] )de vacan[tț]/i;
 const COMUNA = /curt[eiă][^.!?]{0,40}comun|comun[ăa][^.!?]{0,40}curt|cot[aă][\s-]+parte|indiviz[aă]|\bcot[aă]\s+(de\s+)?\d+\s*\/\s*\d+|p[aă]r[tț]i\s+comune|[iî]n\s+indiviziune/i;
 // "Compartimentata in doua apartamente a cate 2 camere" e acelasi lucru cu
 // doua corpuri, scris altfel - asa a trecut casa din Moara de Scoarta.
@@ -284,11 +284,11 @@ const RISC = { luniGoale: 1, luniGoaleMic: 1, sub: 40, impozit: 0.08, intretiner
 //   notar     1,6% - onorariu + TVA + intabulare 0,15% + extras CF. Exemplu:
 //             350.000 lei -> ~5.072 lei onorariu cu TVA, 1,45% (notari.pro/calculator-taxe-notariale),
 //             plus 0,15% intabulare (capital.ro). Plateste cumparatorul (Codul civil)
-const ACHIZITIE = { comision: 0.02, notar: 0.016 };
 // Mihai, 2026-10-26: "sunt unele agentii care au comision 0". Pe 2026-10-26: 113 din
 // 1.228 de apartamente Storia scriu asa. Plus proprietarii care refuza agentiile.
-// "0% pentru vanzator" nu ajuta cumparatorul.
-const FARA_COMISION = /(comision(ul)?\s*(pentru\s+cump[aă]r[aă]tor\s+este\s+)?(de\s*)?(0|zero)\s*%?|0\s*%\s*comision|f[aă]r[aă]\s+comision|scutit\w*\s+de\s+comision|nu\s+(percepem|se\s+percepe|perceput)\s+comision|nu\s+(pl[aă]tesc|ofer)\s+comision|nu\s+colaborez\s+cu\s+agen)(?![^.]{0,25}v[aâ]nz[aă]tor)/i;
+// "0% pentru vanzator" nu ajuta cumparatorul. Regula e in achizitie.js (comuna cu
+// piata-case.js, care o aplica si la case).
+const { ACHIZITIE, FARA_COMISION } = require('./achizitie');
 const faraComision = x => !!x.privat || FARA_COMISION.test((x.titlu || '') + ' ' + (x.descriere || ''));
 const costTotal = x => Math.round(x.pret * (1 + ACHIZITIE.notar + (faraComision(x) ? 0 : ACHIZITIE.comision)));
 // Rs I / bulina rosie: legea 212/2022 modificata de 426/2023 interzice inchirierea

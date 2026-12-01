@@ -16,6 +16,7 @@ const fs = require('fs');
 const path = require('path');
 const { CLADIRE_COMUNA } = require('./cladire-comuna');
 const { SERVITUTE } = require('./servitute');
+const { FARA_COMISION } = require('./achizitie');
 
 const RADACINA = path.join(__dirname, '..');
 const SCRIE = process.argv.includes('--scrie');
@@ -25,7 +26,7 @@ const UA = { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKi
 const PRAG = 250000;
 
 // Aceleasi excluderi ca la Storia (scan.js), cautate in titlu si descriere.
-const IN_AFARA = /r[aă][sș]inari|al[tț][aâ]na|tili[sș]ca|p[aă]ltini[sș]|[sș]ura mic|[sș]ura mare|bavaria|cisn[aă]di|[sș]elimb[aă]r|nucet|tropini|sibiel|t[aă]lmaciu|poplaca|ocna sibiului|sadu|ro[sș]ia|cristian|vurp[aă]r|daia|corn[aă][tț]el|slimnic|avrig|medias|media[sș]|de vacan[tț]|\bkm de sibiu|viile sibiului/i;
+const IN_AFARA = /r[aă][sș]inari|al[tț][aâ]na|tili[sș]ca|p[aă]ltini[sș]|[sș]ura mic|[sș]ura mare|bavaria|cisn[aă]di|[sș]elimb[aă]r|nucet|tropini|sibiel|t[aă]lmaciu|poplaca|ocna sibiului|sadu|ro[sș]ia|cristian|vurp[aă]r|daia|corn[aă][tț]el|slimnic|avrig|medias|media[sș]|(?<!locuin[tț][aă] )de vacan[tț]|\bkm de sibiu|viile sibiului/i;
 const EXCLUS = [
   ['curte comuna', /curt[eiă][^.!?]{0,40}comun|comun[ăa][^.!?]{0,40}curt|cot[aă]\s+parte|\bcot[aă]\s+(de\s+)?\d+\s*\/\s*\d+|[iî]n\s+indiviziune/i],
   ['doua corpuri', /(dou[aă]|2)\s+(corpuri|case|locuin[tț]e|apartamente|garsoniere)|aceea?(s|ș)i\s+curte/i],
@@ -69,6 +70,7 @@ function inFormaListei(x, zone) {
     gm: curte || null,
     c: /singur[aă]?\s+[iî]n\s+curte|curte\s+proprie/i.test(text) ? 'proprie' : null,
     d2: /duplex|triplex|cvadruplex|[iî]n[sș]iruit/i.test(text) || undefined,
+    fc: FARA_COMISION.test(text) || undefined,
     src: x.src,
     u: x.url,
     warn: 'Din ' + x.src + '; detalii neverificate in descriere.',
