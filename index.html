@@ -218,6 +218,10 @@
     <label>Model</label>
     <span id="modelChips" style="display:flex;flex-wrap:wrap;gap:6px"></span>
   </div>
+  <div class="row" id="fuelRow" hidden>
+    <label>Combustibil</label>
+    <span id="fuelChips" style="display:flex;flex-wrap:wrap;gap:6px"></span>
+  </div>
   <div class="row" id="hideRow" hidden>
     <label>Ascunde</label>
     <span id="hideChips" style="display:flex;flex-wrap:wrap;gap:6px"></span>
@@ -302,7 +306,7 @@
   var SHARE={persoane:{},anunturi:{}};
   function sharedOf(u){ return SHARE.anunturi[u]||null; }
   var state={k:"casa",maxp:250000,minmp:50,mingm:100,maxkm:200000,minan:2020,zone:"_oras",
-             own:true,nod2:true,nogj:true,nowarn:true,mysize:true,onlyfav:false,hideseen:true,pick:{casa:null,ap:null,masina:null,bike:null},models:{},hide:{}};
+             own:true,nod2:true,nogj:true,nowarn:true,mysize:true,onlyfav:false,hideseen:true,pick:{casa:null,ap:null,masina:null,bike:null},models:{},hide:{},fuel:{}};
   function el(id){return document.getElementById(id)}
 
   // Favoritele stau in browserul de pe care marchezi - nu se sincronizeaza intre telefon si laptop
@@ -394,6 +398,39 @@
     if(/^(land|alfa|mercedes-benz|mini)$/i.test(t[0]) && /^(rover|romeo)$/i.test(t[1]||"")) return t.slice(0,3).join(" ");
     return t.slice(0,2).join(" ");
   }
+  // Combustibil grupat: hibrid include si plug-in
+  var FUELS=["Hibrid","Electrică","Benzină","Diesel","GPL"];
+  function fuelOf(o){
+    var f=(o.f||"").toLowerCase();
+    if(/hibrid|hybrid/.test(f)) return "Hibrid";
+    if(/electric/.test(f)) return "Electrică";
+    if(/gpl/.test(f)) return "GPL";
+    if(/diesel/.test(f)) return "Diesel";
+    if(/benzin/.test(f)) return "Benzină";
+    return "Altele";
+  }
+  function hasFuel(){ for(var k in state.fuel) if(state.fuel[k]) return true; return false; }
+  function fuelChips(){
+    var cnt={};
+    CAR.masini.forEach(function(o){
+      if(o.mort||o.av||o.dup||DE_MARFA.test(o.m||"")||o.p>state.maxp||o.p<3000) return;
+      if(state.minan && o.an<state.minan) return;
+      if(o.km>state.maxkm) return;
+      var f=fuelOf(o); cnt[f]=(cnt[f]||0)+1;
+    });
+    var h='<button type="button" class="chip" data-f="" style="cursor:pointer;border:1px solid #999">'+(hasFuel()?'toate':'<b>toate</b>')+'</button>';
+    h+=FUELS.map(function(n){
+      var on=state.fuel[n];
+      return '<button type="button" class="chip" data-f="'+n+'" style="cursor:pointer;border:1px solid #999;'+(on?'background:#1a7f37;color:#fff':'')+'">'+n+' ('+(cnt[n]||0)+')</button>';
+    }).join("");
+    el("fuelChips").innerHTML=h;
+  }
+  el("fuelChips").addEventListener("click",function(e){
+    var b=e.target.closest("button"); if(!b) return;
+    var f=b.getAttribute("data-f");
+    if(!f) state.fuel={}; else state.fuel[f]=!state.fuel[f];
+    fuelChips(); modelChips(); render(); dimineata();
+  });
   function hasModels(){ for(var k in state.models) if(state.models[k]) return true; return false; }
   function modelChips(){
     var cnt={};
@@ -401,6 +438,7 @@
       if(o.mort||o.av||o.dup||DE_MARFA.test(o.m||"")||o.p>state.maxp) return;
       if(state.minan && o.an<state.minan) return;
       if(o.km>state.maxkm) return;
+      if(hasFuel() && !state.fuel[fuelOf(o)]) return;
       var b=baseModel(o.m); cnt[b]=(cnt[b]||0)+1;
     });
     Object.keys(state.models).forEach(function(k){ if(state.models[k]&&!cnt[k]) cnt[k]=0; });
@@ -478,6 +516,7 @@
         if(DE_MARFA.test(o.m||"")) return false;
         if(hasModels() && !state.models[baseModel(o.m)]) return false;
         if(state.hide[baseModel(o.m)]) return false;
+        if(hasFuel() && !state.fuel[fuelOf(o)]) return false;
         if(state.nowarn && o.warn) return false;
         return true;
       }
@@ -624,6 +663,7 @@
     el("carRow").hidden=!car;
     el("modelRow").hidden=!car;
     el("hideRow").hidden=!car;
+    el("fuelRow").hidden=!car;
     el("mpRow").hidden=!imo;
     el("curteRow").hidden=state.k!=="casa";
     el("ownWrap").hidden=state.k!=="casa";
@@ -647,7 +687,7 @@
     el("maxpVal").textContent=money(state.maxp);
     // 50 mp e minimul la casa; la apartament criteriul e 30 mp (sub, e garsoniera)
     if(imo){ state.minmp=state.k==="ap"?30:50; el("minmp").value=state.minmp; el("minmpVal").textContent=state.minmp+" mp"; }
-    notes(); zones(); modelChips(); setPortals(); render(); sums(); dimineata();
+    notes(); zones(); fuelChips(); modelChips(); setPortals(); render(); sums(); dimineata();
   }
 
   // Observatiile stau in masini.json, ca sa le poti edita de pe telefon ca pe orice alt camp
@@ -663,7 +703,7 @@
   }
 
   el("maxp").addEventListener("input",function(){
-    state.maxp=+this.value; el("maxpVal").textContent=money(state.maxp); if(isCar()) modelChips(); setPortals(); render(); dimineata();
+    state.maxp=+this.value; el("maxpVal").textContent=money(state.maxp); if(isCar()) fuelChips(); modelChips(); setPortals(); render(); dimineata();
   });
   el("minmp").addEventListener("input",function(){
     state.minmp=+this.value;
@@ -676,7 +716,7 @@
     render();
   });
   el("maxkm").addEventListener("input",function(){
-    state.maxkm=+this.value; el("maxkmVal").textContent=nr(state.maxkm)+" km"; modelChips(); setPortals(); render(); dimineata();
+    state.maxkm=+this.value; el("maxkmVal").textContent=nr(state.maxkm)+" km"; fuelChips(); modelChips(); setPortals(); render(); dimineata();
   });
   el("minan").addEventListener("change",function(){state.minan=+this.value;modelChips();setPortals();render();dimineata();});
   el("zone").addEventListener("change",function(){state.zone=this.value;render();});

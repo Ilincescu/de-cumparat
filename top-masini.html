@@ -67,6 +67,8 @@
   <label for="lp"><b>Preț max: <span id="lpv"></span></b></label>
   <input type="range" id="lp" min="3000" max="17500" step="250" value="17500" style="width:100%">
   <div id="lm" style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px"></div>
+  <p class="meta" style="margin:10px 0 4px"><b>Combustibil:</b></p>
+  <div id="lf" style="display:flex;flex-wrap:wrap;gap:6px"></div>
   <p class="meta" style="margin:10px 0 4px"><b>Ascunde:</b> apasă pe un model ca să dispară din top</p>
   <div id="lh" style="display:flex;flex-wrap:wrap;gap:6px"></div>
 </div>
@@ -125,14 +127,21 @@ fetch("dorinte.json?v="+Date.now()).then(function(r){return r.json();}).then(fun
 }).catch(function(){ document.getElementById("stamp-dorinte").textContent = "Nu am putut citi dorinte.json."; });
 
 (function(){
-  var L=[], price=17500, models={}, hide={}, DE_MARFA=/\bL\dH\d\b|cargo|\bvan\b|furgon|marf[aă]|\bN1\b|renault express|peugeot partner|combo(?!\s+life)|dokker|kangoo|doblo|caddy|berlingo|citan|townstar/i;
+  var L=[], price=17500, models={}, hide={}, fuel={}, DE_MARFA=/\bL\dH\d\b|cargo|\bvan\b|furgon|marf[aă]|\bN1\b|renault express|peugeot partner|combo(?!\s+life)|dokker|kangoo|doblo|caddy|berlingo|citan|townstar/i;
   function base(m){var t=(m||"").trim().split(/\s+/);
     if(/^(land|alfa|mini)$/i.test(t[0])&&/^(rover|romeo)$/i.test(t[1]||"")) return t.slice(0,3).join(" ");
     return t.slice(0,2).join(" ");}
   function any(){for(var k in models) if(models[k]) return true; return false;}
+  function fo(o){var f=(o.f||"").toLowerCase();
+    return /hibrid|hybrid/.test(f)?"Hibrid":/electric/.test(f)?"Electrică":/gpl/.test(f)?"GPL":/diesel/.test(f)?"Diesel":/benzin/.test(f)?"Benzină":"Altele";}
+  function anyF(){for(var k in fuel) if(fuel[k]) return true; return false;}
   function ok(o){return !(o.mort||o.av||o.dup||o.gj||o.warn||o.an<2020||!(o.p>=3000)||!(o.km<100000)||o.p>price||DE_MARFA.test(o.m||""));}
   function draw(){
-    var pool=L.filter(ok), cnt={};
+    var base0=L.filter(ok), fc={};
+    base0.forEach(function(o){var f=fo(o);fc[f]=(fc[f]||0)+1;});
+    document.getElementById("lf").innerHTML='<button type="button" data-f="">'+(anyF()?'toate':'<b>toate</b>')+'</button>'+
+      ["Hibrid","Electrică","Benzină","Diesel","GPL"].map(function(n){return '<button type="button" data-f="'+n+'"'+(fuel[n]?' style="background:var(--accent);color:var(--surface)"':'')+'>'+n+' ('+(fc[n]||0)+')</button>';}).join("");
+    var pool=base0.filter(function(o){return !anyF()||fuel[fo(o)];}), cnt={};
     pool.forEach(function(o){var b=base(o.m);cnt[b]=(cnt[b]||0)+1;});
     Object.keys(models).forEach(function(k){if(models[k]&&!cnt[k])cnt[k]=0;});
     var names=Object.keys(cnt).sort(function(a,b){return cnt[b]-cnt[a]||a.localeCompare(b);});
@@ -151,6 +160,8 @@ fetch("dorinte.json?v="+Date.now()).then(function(r){return r.json();}).then(fun
   document.getElementById("lp").addEventListener("input",function(){price=+this.value;document.getElementById("lpv").textContent=euro(price);draw();});
   document.getElementById("lm").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;
     var m=b.getAttribute("data-m"); if(!m) models={}; else models[m]=!models[m]; draw();});
+  document.getElementById("lf").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;
+    var f=b.getAttribute("data-f"); if(!f) fuel={}; else fuel[f]=!fuel[f]; draw();});
   document.getElementById("lh").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;
     var m=b.getAttribute("data-h"); hide[m]=!hide[m]; if(hide[m]) delete models[m]; draw();});
   document.getElementById("lpv").textContent=euro(price);
