@@ -156,7 +156,8 @@ fetch("dorinte.json?v="+Date.now()).then(function(r){return r.json();}).then(fun
   }
   function valoriPiata(cars, bazaFn){
     var pool=cars.filter(function(o){return !(o.mort||o.av||o.dup)&&o.p>=3000&&o.an&&o.km!=null;});
-    var rowOf=function(o){return {x:[1,2026-o.an,o.km/10000],y:o.p};};
+    var pe=function(o){return o.p+(o.inm?(window.COST_INM||0):0);};   // neinmatriculata: pretul plus inmatricularea
+    var rowOf=function(o){return {x:[1,2026-o.an,o.km/10000],y:pe(o)};};
     var glob=fitVal(pool.map(rowOf)), grup={};
     pool.forEach(function(o){ (grup[bazaFn(o.m)]=grup[bazaFn(o.m)]||[]).push(o); });
     var fits={}; Object.keys(grup).forEach(function(k){ if(grup[k].length>=8) fits[k]=fitVal(grup[k].map(rowOf)); });
@@ -167,7 +168,7 @@ fetch("dorinte.json?v="+Date.now()).then(function(r){return r.json();}).then(fun
       var pm=fits[g]?fits[g][0]*x[0]+fits[g][1]*x[1]+fits[g][2]*x[2]:pg, w=fits[g]?n/(n+10):0;
       var q=window.CALITATE?window.CALITATE(o):{dur:0,trimAdj:0,nivel:"medie"};
       var pred=Math.max(2500,(w*pm+(1-w)*pg)*(1+q.trimAdj));   // trim premium = pret corect mai mare
-      var res=(o.p-pred)/pred;
+      var res=(pe(o)-pred)/pred;
       out[o.u]={pred:pred,res:res,scor:res-q.dur,nivel:q.nivel};  // durabilitate buna = scor mai bun
     });
     return out;
@@ -194,7 +195,7 @@ fetch("dorinte.json?v="+Date.now()).then(function(r){return r.json();}).then(fun
     var pm={}; top=top.filter(function(t){var b=base(t.o.m); pm[b]=(pm[b]||0)+1; return pm[b]<=2;}).slice(0,5); // max 2 din acelasi model
     document.getElementById("live").innerHTML=top.length?top.map(function(t,i){var m=t.o;
       return '<div class="card"><h4><span class="rank">'+(i+1)+'</span><a href="'+esc(m.u)+'" target="_blank" rel="noopener">'+esc(m.m)+' ↗</a><span class="price">'+euro(m.p)+'</span></h4>'+
-        '<div class="meta">'+esc(m.an)+' · '+km(m.km)+' · '+esc(m.cp)+' CP · '+esc(m.f)+' · '+esc(m.z)+' · <b>'+(t.v.res<0?Math.round(-t.v.res*100)+'% sub':Math.round(t.v.res*100)+'% peste')+' piață</b> (~'+Math.round(t.v.pred/100)*100+' €) · durabilitate '+t.v.nivel+'</div>'+(t.v.res<-0.12?'<div class="warn"><b>Mult sub piață:</b> verifică dacă e înmatriculată în România (altfel plătești tu taxe și înmatriculare), dacă e avariată sau preluare de leasing.</div>':'')+'</div>';}).join("")
+        '<div class="meta">'+esc(m.an)+' · '+km(m.km)+' · '+esc(m.cp)+' CP · '+esc(m.f)+' · '+esc(m.z)+' · <b>'+(t.v.res<0?Math.round(-t.v.res*100)+'% sub':Math.round(t.v.res*100)+'% peste')+' piață</b> (~'+Math.round(t.v.pred/100)*100+' €) · durabilitate '+t.v.nivel+'</div>'+(m.inm?'<div class="warn"><b>Neînmatriculată în România</b> ("'+esc(m.inm)+'"): la preț am adăugat ~'+(window.COST_INM||0)+' € pentru RAR, certificat, plăcuțe și inspecție tehnică.</div>':'')+(!m.inm&&t.v.res<-0.12?'<div class="warn"><b>Mult sub piață:</b> verifică dacă e înmatriculată în România (altfel plătești tu taxe și înmatriculare), dacă e avariată sau preluare de leasing.</div>':'')+'</div>';}).join("")
       :'<p class="gol">Nimic care să bifeze criteriile la prețul ăsta.</p>';
   }
   document.getElementById("lp").addEventListener("input",function(){price=+this.value;document.getElementById("lpv").textContent=euro(price);draw();});

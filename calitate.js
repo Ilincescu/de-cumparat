@@ -5,6 +5,13 @@
 //  - TRIM: nivelul de dotare muta pretul "corect" (premium +6%, de baza -6%), deci o versiune
 //    saraca la pret mic nu mai pare chilipir.
 //  - DURABILITATE: bonus/penalizare direct pe scor (in procente din pret).
+// Masina adusa din strainatate si neinmatriculata inca in Romania (o.inm, scris de
+// tools/masini-avariate.js din descrierea anuntului): cumparatorul plateste in plus
+// RAR identificare + omologare (450-1.200 lei), certificat si placute (~250 lei),
+// inspectie tehnica (~150 lei), traducerea actelor (100-300 lei). Mijloc ~1.400-1.600 lei,
+// la 5,34 lei/euro (BNR/ECB, 2026-11-30) ~300 euro. Estimare din playtech.ro, 2026-12-01;
+// tariful RAR nu e publicat, deci verifica la RAR. Pagina adauga suma la pret (valoriPiata).
+window.COST_INM = 300;
 (function(){
   // marca (primul cuvant) -> durabilitate: +0.10 foarte buna, +0.04 buna, 0 normala, -0.04 slaba, -0.10 probleme cunoscute
   var MARCA = {

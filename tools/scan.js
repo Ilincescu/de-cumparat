@@ -104,6 +104,14 @@ async function stare(url) {
       const g = await fetch(url, { redirect: 'manual', headers: UA, signal: AbortSignal.timeout(15000) });
       return g.status;
     }
+    // Autovit refoloseste id-ul unui anunt sters: linkul vechi redirecteaza la alt anunt
+    // (Suzuki Vitara ID7HR6YK -> Ford Ranger). Alt text in link inseamna anunt mort.
+    if (r.status >= 301 && r.status <= 308) {
+      // Doar marca si modelul: la un titlu editat se schimba tot slugul, dar anuntul e viu.
+      const slug = x => ((x.match(/\/anunt\/(.+)-ID\w+\.html/) || [])[1] || '').split('-').slice(0, 2).join('-');
+      const l = r.headers.get('location') || '';
+      if (slug(l) && slug(url) && slug(l) !== slug(url)) return 410;
+    }
     return r.status;
   } catch (e) { return 0; }
 }

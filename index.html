@@ -625,7 +625,8 @@
   }
   function valoriPiata(cars, bazaFn){
     var pool=cars.filter(function(o){return !(o.mort||o.av||o.dup)&&o.p>=3000&&o.an&&o.km!=null;});
-    var rowOf=function(o){return {x:[1,2026-o.an,o.km/10000],y:o.p};};
+    var pe=function(o){return o.p+(o.inm?(window.COST_INM||0):0);};   // neinmatriculata: pretul plus inmatricularea
+    var rowOf=function(o){return {x:[1,2026-o.an,o.km/10000],y:pe(o)};};
     var glob=fitVal(pool.map(rowOf)), grup={};
     pool.forEach(function(o){ (grup[bazaFn(o.m)]=grup[bazaFn(o.m)]||[]).push(o); });
     var fits={}; Object.keys(grup).forEach(function(k){ if(grup[k].length>=8) fits[k]=fitVal(grup[k].map(rowOf)); });
@@ -636,7 +637,7 @@
       var pm=fits[g]?fits[g][0]*x[0]+fits[g][1]*x[1]+fits[g][2]*x[2]:pg, w=fits[g]?n/(n+10):0;
       var q=window.CALITATE?window.CALITATE(o):{dur:0,trimAdj:0,nivel:"medie"};
       var pred=Math.max(2500,(w*pm+(1-w)*pg)*(1+q.trimAdj));   // trim premium = pret corect mai mare
-      var res=(o.p-pred)/pred;
+      var res=(pe(o)-pred)/pred;
       out[o.u]={pred:pred,res:res,scor:res-q.dur,nivel:q.nivel};  // durabilitate buna = scor mai bun
     });
     return out;
@@ -1115,7 +1116,7 @@
       var VAL=valoriPiata(CAR.masini,baseModel);
       lista=visible().filter(function(o){return o.p>=3000&&VAL[o.u]&&VAL[o.u].res>-0.20;}).map(function(o){
         var v=VAL[o.u];
-        return {sc:v.scor,res:v.res,pred:v.pred,nivel:v.nivel,pret:o.p,url:o.u,model:o.m,an:o.an,km:o.km,zona:o.z,warn:o.warn||(v.res<-0.12?'Mult sub piață: verifică dacă e înmatriculată în România (altfel plătești tu taxe și înmatriculare), dacă e avariată sau preluare de leasing.':null)};
+        return {sc:v.scor,res:v.res,pred:v.pred,nivel:v.nivel,pret:o.p,url:o.u,model:o.m,an:o.an,km:o.km,zona:o.z,warn:o.warn||(o.inm?'Neînmatriculată în România ("'+o.inm+'"): la preț am adăugat ~'+(window.COST_INM||0)+' € pentru RAR, certificat, plăcuțe și inspecție tehnică.':null)||(v.res<-0.12?'Mult sub piață: verifică dacă e înmatriculată în România (altfel plătești tu taxe și înmatriculare), dacă e avariată sau preluare de leasing.':null)};
       }).sort(function(a,b){return a.sc-b.sc;});
       // maxim 2 din acelasi model, ca topul sa nu fie o singura masina in 3 variante
       var pm={}; lista=lista.filter(function(c){var b=baseModel(c.model); pm[b]=(pm[b]||0)+1; return pm[b]<=2;}).slice(0,3);
