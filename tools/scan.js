@@ -462,7 +462,7 @@ async function scaneazaMasini({ anMinim = 2020, pretMax = 17500, kmMax = 100000,
       km: numar(p.mileage),
       cp: numar(p.engine_power),
       f: (p.fuel_type || '').toLowerCase(),
-      cl: p.color || null, // culoarea bifata de vanzator (filtrul de culoare din index.html)
+      cl: p.color || null, // lista Autovit nu da culoarea; se completeaza mai jos prin filtrul de culoare
       p: (n.price && n.price.amount && n.price.amount.units) || null,
       z: (n.location && n.location.city && n.location.city.name) || '',
       src: 'autovit',
@@ -474,6 +474,39 @@ async function scaneazaMasini({ anMinim = 2020, pretMax = 17500, kmMax = 100000,
       d: (n.createdAt || new Date().toISOString()).slice(0, 10),
     };
   });
+
+  // Culoarea nu e in parameters din lista de rezultate (verificat 2026-12-01: dupa scanul de
+  // dimineata 0 din 1177 masini aveau culoare). Autovit o da doar ca filtru, asa ca se
+  // citeste cate o cautare pe culoare, cu aceleasi filtre, si se eticheteaza dupa url.
+  // Cautarea cu o culoare necunoscuta poate ignora filtrul si returna tot: se sare daca
+  // numarul de rezultate e aproape cel total.
+  const CULORI = { white: 'Alb', black: 'Negru', grey: 'Gri', silver: 'Argintiu', blue: 'Albastru', red: 'Rosu', green: 'Verde',
+    brown: 'Maro', beige: 'Bej', yellow: 'Galben', orange: 'Portocaliu', gold: 'Auriu', burgundy: 'Visiniu', violet: 'Violet' };
+  const culoarePeUrl = new Map();
+  for (const [cod, nume] of Object.entries(CULORI)) {
+    try {
+      let n = 0, total = 0;
+      const gasite = [];
+      for (let pagina = 1; pagina <= paginiMax; pagina++) {
+        const u = `https://www.autovit.ro/autoturisme/de-la-${anMinim}`
+          + `?search%5Bfilter_float_price%3Ato%5D=${pretMax}`
+          + `&search%5Bfilter_float_mileage%3Ato%5D=${kmMax}`
+          + `&search%5Bfilter_enum_color%5D=${cod}`
+          + `&search%5Border%5D=created_at_first%3Adesc&page=${pagina}`;
+        const r = await fetch(u, { headers: UA });
+        if (!r.ok) throw new Error('autovit status ' + r.status);
+        const c = dinNextData(await r.text());
+        total = c.totalCount;
+        c.edges.forEach(e => gasite.push(e.node && e.node.url));
+        n += c.edges.length;
+        if (c.edges.length < 32 || n >= total) break;
+      }
+      if (total >= totalCount * 0.9) { console.log(`  culoare ${cod}: filtru ignorat (${total}), sar`); continue; }
+      gasite.forEach(u => { if (u && !culoarePeUrl.has(u)) culoarePeUrl.set(u, nume); });
+      console.log(`  culoare ${nume}: ${total}`);
+    } catch (e) { console.log(`  culoare ${cod}: nu am putut citi (${e.message})`); }
+  }
+  toate.forEach(x => { if (!x.cl) x.cl = culoarePeUrl.get(x.u) || null; });
 
   const masini = toate.filter(x => !CVADRICICLU.test(x.m));
   const potrivite = masini.filter(x => GARDA_INALTA.test(x.m));
