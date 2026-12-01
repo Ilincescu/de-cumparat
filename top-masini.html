@@ -62,7 +62,7 @@
 
 <h2 class="sect">Top live, după prețul tău</h2>
 <p class="lede">Se recalculează singur când muți prețul sau alegi modele. Din 2020, sub 100.000 km, fără avariate, utilitare, gardă joasă sau capcane marcate.
-  Ordinea e după raportul calitate-preț: cât sub prețul obișnuit e mașina față de același model, la aceeași vârstă, km și dotare, cu bonus pentru mărcile care țin mai mult (estimare, vezi calitate.js). Peste 30% sub piață e suspect (momeală sau avarie) și nu intră.</p>
+  Ordinea e după raportul calitate-preț: cât sub prețul obișnuit e mașina față de același model, la aceeași vârstă, km și dotare, cu bonus pentru mărcile care țin mai mult (estimare, vezi calitate.js). Peste 20% sub piață e suspect (momeală sau avarie) și nu intră.</p>
 <div class="card">
   <label for="lp"><b>Preț max: <span id="lpv"></span></b></label>
   <input type="range" id="lp" min="3000" max="17500" step="250" value="17500" style="width:100%">
@@ -139,7 +139,7 @@ fetch("dorinte.json?v="+Date.now()).then(function(r){return r.json();}).then(fun
 
   // Raport calitate-pret: pretul estimat pentru o masina de acelasi model, la varsta si km ei
   // (regresie pe anunturile din lista; modelele cu putine anunturi se amesteca cu media generala).
-  // res = (pret - estimat) / estimat; negativ = sub piata. Sub -30% e suspect (momeala, avarie), nu intra in top.
+  // res = (pret - estimat) / estimat; negativ = sub piata. Sub -20% e suspect (momeala, avarie), nu intra in top.
   function fitVal(rows){
     // rows: [{x:[1,varsta,km10k],y:pret}]; rezolva (X'X) b = X'y cu eliminare gauss, ridge mic
     var A=[[0,0,0],[0,0,0],[0,0,0]], B=[0,0,0], i,j,k;
@@ -190,11 +190,11 @@ fetch("dorinte.json?v="+Date.now()).then(function(r){return r.json();}).then(fun
       return '<button type="button" data-h="'+esc(n)+'"'+(hide[n]?' style="background:var(--warn);color:var(--surface);text-decoration:line-through"':'')+'>'+esc(n)+'</button>';}).join("");
     var VAL=valoriPiata(L,base);
     var top=pool.filter(function(o){return !hide[base(o.m)]&&(!any()||models[base(o.m)]);}).map(function(o){
-      var v=VAL[o.u]; return v?{o:o,sc:v.scor,v:v}:null;}).filter(function(t){return t&&t.v.res>-0.30;}).sort(function(a,b){return a.sc-b.sc;});
+      var v=VAL[o.u]; return v?{o:o,sc:v.scor,v:v}:null;}).filter(function(t){return t&&t.v.res>-0.20;}).sort(function(a,b){return a.sc-b.sc;});
     var pm={}; top=top.filter(function(t){var b=base(t.o.m); pm[b]=(pm[b]||0)+1; return pm[b]<=2;}).slice(0,5); // max 2 din acelasi model
     document.getElementById("live").innerHTML=top.length?top.map(function(t,i){var m=t.o;
       return '<div class="card"><h4><span class="rank">'+(i+1)+'</span><a href="'+esc(m.u)+'" target="_blank" rel="noopener">'+esc(m.m)+' ↗</a><span class="price">'+euro(m.p)+'</span></h4>'+
-        '<div class="meta">'+esc(m.an)+' · '+km(m.km)+' · '+esc(m.cp)+' CP · '+esc(m.f)+' · '+esc(m.z)+' · <b>'+(t.v.res<0?Math.round(-t.v.res*100)+'% sub':Math.round(t.v.res*100)+'% peste')+' piață</b> (~'+Math.round(t.v.pred/100)*100+' €) · durabilitate '+t.v.nivel+'</div></div>';}).join("")
+        '<div class="meta">'+esc(m.an)+' · '+km(m.km)+' · '+esc(m.cp)+' CP · '+esc(m.f)+' · '+esc(m.z)+' · <b>'+(t.v.res<0?Math.round(-t.v.res*100)+'% sub':Math.round(t.v.res*100)+'% peste')+' piață</b> (~'+Math.round(t.v.pred/100)*100+' €) · durabilitate '+t.v.nivel+'</div>'+(t.v.res<-0.12?'<div class="warn"><b>Mult sub piață:</b> verifică dacă e înmatriculată în România (altfel plătești tu taxe și înmatriculare), dacă e avariată sau preluare de leasing.</div>':'')+'</div>';}).join("")
       :'<p class="gol">Nimic care să bifeze criteriile la prețul ăsta.</p>';
   }
   document.getElementById("lp").addEventListener("input",function(){price=+this.value;document.getElementById("lpv").textContent=euro(price);draw();});
