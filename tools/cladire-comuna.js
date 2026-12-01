@@ -9,7 +9,10 @@
 // ("etajul 1 al unei vile, cu intrare separata fata de parter"). "Pasul de la
 // apartament la casa" (IDJ16E) e o casa intreaga, de aceea "de la" nu declanseaza.
 // "La etaj sunt 2 camere" nu declanseaza: casele cu etaj sunt in regula.
+// 2026-12-01: "In curte mai locuieste o familie" (OLX, Gusterita, strada Podului)
+// e tot nu-singur-in-curte; intrase al treilea in top dupa ce topul a inceput sa
+// citeasca si casele din OLX, Facebook si imobiliare.ro.
 
-const CLADIRE_COMUNA = /(?<!de\s+la\s+)apartament\w*(?:\s+[^\s.,;:!?|]+){0,4}?\s+(?:la|[iî]n|[iî]ntr-o)\s+cas[aăe]|etaj(?:ul)?\s+(?:\d+\s+)?(?:al\s+)?(?:unei|de|din)\s+(?:cas|vil|imobil)|parter(?:ul)?\s+(?:al\s+)?(?:unei|de|din)\s+(?:cas|vil|imobil)|jum[aă]tate\s+(?:de|din)\s+(?:cas|vil|imobil)|parte\s+(?:de|din)\s+(?:cas|vil|imobil)|intrare\s+separat\w*\s+(?:fa[tț][aă]\s+de|de)\s+(?:parter|etaj)|bifamilial/i;
+const CLADIRE_COMUNA = /(?<!de\s+la\s+)apartament\w*(?:\s+[^\s.,;:!?|]+){0,4}?\s+(?:la|[iî]n|[iî]ntr-o)\s+cas[aăe]|etaj(?:ul)?\s+(?:\d+\s+)?(?:al\s+)?(?:unei|de|din)\s+(?:cas|vil|imobil)|parter(?:ul)?\s+(?:al\s+)?(?:unei|de|din)\s+(?:cas|vil|imobil)|jum[aă]tate\s+(?:de|din)\s+(?:cas|vil|imobil)|parte\s+(?:de|din)\s+(?:cas|vil|imobil)|intrare\s+separat\w*\s+(?:fa[tț][aă]\s+de|de)\s+(?:parter|etaj)|bifamilial|[iî]n\s+curte\s+(?:mai\s+)?locuie[sș]te|(?:mai\s+)?locuie[sș]te\s+(?:[iî]nc[aă]\s+)?(?:o\s+)?(?:familie|persoan[aă]|chiria[sș])\s+[iî]n\s+curte/i;
 
 module.exports = { CLADIRE_COMUNA };
