@@ -464,6 +464,8 @@
         return true;
       }
       if(o.k!==state.k) return false;
+      // mans = apartament la mansarda (se vede in poze); nu il vrea deloc
+      if(o.mans) return false;
       if(state.k==="casa" && state.own && o.c!=="proprie") return false;
       if(state.k==="casa" && state.nod2 && o.d2) return false;
       if(state.minmp && o.a && o.a<state.minmp) return false;
