@@ -242,7 +242,8 @@
   </div>
   <div class="row" id="carRow" hidden>
     <label for="minan">An minim</label>
-    <select id="minan"></select>
+    <span class="val" id="minanVal">din 2020</span>
+    <input type="range" id="minan" min="2015" max="2026" step="1" value="2020">
     <label for="maxkm">km max</label>
     <input type="range" id="maxkm" min="40000" max="200000" step="10000" value="200000">
     <span class="val" id="maxkmVal">200.000 km</span>
@@ -553,13 +554,11 @@
     modelChips(); render(); dimineata();
   });
 
+  // Cursor ca la pret si km: de la cel mai vechi an din lista pana la cel mai nou
   function years(){
-    var sel=el("minan"),seen={},out=[];
-    CAR.masini.forEach(function(o){ if(!seen[o.an]){seen[o.an]=1;out.push(o.an);} });
-    out.sort();
-    sel.innerHTML='<option value="0">orice an</option>'+out.map(function(y){
-      return '<option value="'+y+'">din '+y+'</option>';}).join("");
-    sel.value=state.minan;
+    var ys=CAR.masini.map(function(o){return o.an;}).filter(Boolean), sl=el("minan");
+    sl.min=Math.min.apply(null,ys); sl.max=Math.max.apply(null,ys);
+    sl.value=state.minan; el("minanVal").textContent=state.minan<=+sl.min?"orice an":"din "+state.minan;
   }
 
   // 55-58 cm sau L: singurele care intra pe 180-181 cm
@@ -802,7 +801,10 @@
   el("maxkm").addEventListener("input",function(){
     state.maxkm=+this.value; el("maxkmVal").textContent=nr(state.maxkm)+" km"; fuelChips(); colorChips(); modelChips(); setPortals(); render(); dimineata();
   });
-  el("minan").addEventListener("change",function(){state.minan=+this.value;modelChips();setPortals();render();dimineata();});
+  el("minan").addEventListener("input",function(){
+    state.minan=+this.value; el("minanVal").textContent=state.minan<=+this.min?"orice an":"din "+state.minan;
+    fuelChips(); colorChips(); modelChips(); setPortals(); render(); dimineata();
+  });
   el("zone").addEventListener("change",function(){state.zone=this.value;render();});
   el("own").addEventListener("change",function(){state.own=this.checked;render();});
   el("nod2").addEventListener("change",function(){state.nod2=this.checked;render();});
