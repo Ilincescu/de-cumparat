@@ -8,6 +8,9 @@
 # oara nu reface treaba. Ce a picat ieri se recupereaza la rularea urmatoare:
 # prompt-ul primeste lista si face intai pasii aceia.
 
+# -Forta: ruleaza chiar daca azi a mers deja tot (folosit de tools\update-acum.bat).
+param([switch]$Forta)
+
 $repo = 'C:\Visma\case-sibiu'
 $log  = Join-Path $repo 'tools\jurnal-update.txt'
 $stare = Join-Path $repo 'tools\ultima-rulare.json'
@@ -17,7 +20,7 @@ Set-Location $repo
 
 if (Test-Path $stare) {
   $s = Get-Content $stare -Raw | ConvertFrom-Json
-  if ($s.data -eq $azi -and $s.esuate.Count -eq 0 -and $s.lipsa_browser.Count -eq 0) {
+  if (-not $Forta -and $s.data -eq $azi -and $s.esuate.Count -eq 0 -and $s.lipsa_browser.Count -eq 0) {
     "=== $(Get-Date -Format 'yyyy-MM-dd HH:mm') : azi a mers tot la $($s.ora), nu reiau ===" | Out-File -Append -Encoding utf8 $log
     exit 0
   }
