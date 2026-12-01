@@ -86,6 +86,8 @@ function numara() {
     ruleaza('node', ['tools/scan.js', 'storia'], true);
     ruleaza('node', ['tools/scan.js', 'masini'], true);
     ruleaza('node', ['tools/masini-avariate.js', '--scrie'], true);
+    // Cutia, tipul de hibrid, bateria si autonomia pe electric (doar masinile noi)
+    ruleaza('node', ['tools/hibride.js', '--scrie'], true);
     // Masinile din dorinta, peste buget, pentru top-masini.html (Mihai, 2026-11-22)
     ruleaza('node', ['tools/dorinte.js', '--scrie'], true);
     // Case din alte surse: publi24, lajumate/homezz, agentiile si licitatiile, fara

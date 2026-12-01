@@ -12,6 +12,22 @@
 // la 5,34 lei/euro (BNR/ECB, 2026-11-30) ~300 euro. Estimare din playtech.ro, 2026-12-01;
 // tariful RAR nu e publicat, deci verifica la RAR. Pagina adauga suma la pret (valoriPiata).
 window.COST_INM = 300;
+// Cutie, tip de hibrid, baterie si autonomie pe electric, ca texte scurte pentru carduri
+// (campurile vin din tools/hibride.js). "abs" spune ce cifre sunt ale modelului, nu din anunt.
+window.hibridInfo = function(o){
+  var r=[], z=function(n){return String(n).replace(".",",");}, ab=function(k){return (o.abs||"").indexOf(k)>=0?" (după model)":"";};
+  if(o.cv) r.push("cutie "+(o.cv==="automata"?"automată":"manuală"));
+  if(o.tip==="EV") r.push("100% electrică");
+  else if(o.tip==="PHEV") r.push("hibrid cu priză");
+  else if(o.tip==="HEV") r.push("hibrid fără priză");
+  else if(o.tip==="MHEV") r.push("hibrid ușor: fără priză, nu merge doar pe electric");
+  if(o.tip==="EV"||o.tip==="PHEV"){
+    if(o.bat!=null) r.push("baterie "+z(o.bat)+" kWh"+ab("bat"));
+    if(o.aut!=null) r.push((o.tip==="EV"?"autonomie ~":"~")+o.aut+" km"+(o.tip==="EV"?"":" doar pe electric")+ab("aut"));
+    else r.push("autonomia pe electric nu e în anunț");
+  }
+  return r;
+};
 (function(){
   // marca (primul cuvant) -> durabilitate: +0.10 foarte buna, +0.04 buna, 0 normala, -0.04 slaba, -0.10 probleme cunoscute
   var MARCA = {

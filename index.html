@@ -82,11 +82,11 @@
   .chip.tare{background:var(--warn);border-color:transparent;color:var(--surface-2);font-weight:700}
   .flag{font-size:12px;background:var(--warn-soft);color:var(--warn);border-radius:9px;
     padding:7px 9px;line-height:1.35}
-  .acts{display:flex;gap:8px;margin-top:2px}
-  .acts a,.acts button{flex:1;text-align:center;font:inherit;font-size:13px;font-weight:600;
-    padding:9px 8px;border-radius:9px;cursor:pointer;text-decoration:none;border:1px solid var(--line)}
+  .acts{display:flex;gap:6px;margin-top:2px;flex-wrap:wrap}
+  .acts a,.acts button{flex:0 0 auto;text-align:center;font:inherit;font-size:12px;font-weight:600;
+    padding:5px 10px;border-radius:8px;cursor:pointer;text-decoration:none;border:1px solid var(--line)}
   .acts a{background:var(--surface-2);color:var(--ink)}
-  .acts .star{flex:0 0 46px;background:var(--surface-2);color:var(--faint);font-size:17px;padding:8px 0}
+  .acts .star{flex:0 0 34px;background:var(--surface-2);color:var(--faint);font-size:14px;padding:4px 0}
   .acts .star.on{color:#d9a400;border-color:#d9a400;background:var(--surface-2)}
   .acts button{background:var(--accent);color:#fff;border-color:transparent}
   .card.picked .acts button{background:var(--surface-2);color:var(--accent);border-color:var(--line)}
@@ -123,9 +123,9 @@
   .notes li:last-child{margin-bottom:0}
 
   .card.seen{opacity:.55}
-  .acts .seenb{flex:0 0 46px;background:var(--surface-2);color:var(--faint);font-size:15px;padding:8px 0}
+  .acts .seenb{flex:0 0 34px;background:var(--surface-2);color:var(--faint);font-size:13px;padding:4px 0}
   .acts .seenb.on{color:var(--accent);border-color:var(--accent)}
-  .acts .noteb{flex:0 0 46px;background:var(--surface-2);color:var(--faint);font-size:15px;padding:8px 0}
+  .acts .noteb{flex:0 0 34px;background:var(--surface-2);color:var(--faint);font-size:13px;padding:4px 0}
   .acts .noteb.on{color:var(--accent);border-color:var(--accent)}
   .note{width:100%;border:1px solid var(--line);border-radius:9px;padding:8px 10px;
     font:inherit;font-size:13px;background:var(--surface-2);color:var(--ink);resize:vertical;min-height:52px}
@@ -243,7 +243,8 @@
   .card{box-shadow:var(--shadow);transition:transform .15s,box-shadow .15s;padding:16px}
   .card:hover{transform:translateY(-2px)}
   .price{font-size:24px;font-weight:800}
-  .acts a,.acts button{border-radius:10px;padding:10px 8px}
+  .acts a,.acts button{border-radius:8px;padding:5px 10px}
+  .acts .star,.acts .seenb,.acts .noteb{padding:4px 0}
   .acts button{background:var(--accent);color:var(--accent-ink)}
   .count{font-size:14px;color:var(--muted);font-weight:600;margin:4px 0 12px}
   /* Topul: 3 carduri una langa alta, cu locul mare */
@@ -786,6 +787,7 @@
       }else if(isCar()){
         head=o.m;
         chips.push(o.an); chips.push(nr(o.km)+" km"); chips.push(o.cp+" CP"); chips.push(o.f);
+        if(window.hibridInfo) window.hibridInfo(o).forEach(function(c){ chips.push(c); });
         chips.push(o.src==="olx"?"OLX":"Autovit");
       }else{
         head=o.t;
@@ -801,6 +803,7 @@
              :'<span class="chip shared">curte de verificat</span>');
       }
       if(o.warn) flag='<div class="flag">'+o.warn+'</div>';
+      if(o.hn) flag+='<div class="flag">'+o.hn+'</div>';
       var sh=sharedOf(o.u);
       var shChips=sh&&sh.fav?sh.fav.map(function(cine){
         return '<span class="chip fav">★ '+(SHARE.persoane[cine]||cine)+'</span>';}).join(""):"";
@@ -1116,7 +1119,7 @@
       var VAL=valoriPiata(CAR.masini,baseModel);
       lista=visible().filter(function(o){return o.p>=3000&&VAL[o.u]&&VAL[o.u].res>-0.20;}).map(function(o){
         var v=VAL[o.u];
-        return {sc:v.scor,res:v.res,pred:v.pred,nivel:v.nivel,pret:o.p,url:o.u,model:o.m,an:o.an,km:o.km,zona:o.z,warn:o.warn||(o.inm?'Neînmatriculată în România ("'+o.inm+'"): la preț am adăugat ~'+(window.COST_INM||0)+' € pentru RAR, certificat, plăcuțe și inspecție tehnică.':null)||(v.res<-0.12?'Mult sub piață: verifică dacă e înmatriculată în România (altfel plătești tu taxe și înmatriculare), dacă e avariată sau preluare de leasing.':null)};
+        return {sc:v.scor,res:v.res,pred:v.pred,nivel:v.nivel,pret:o.p,url:o.u,model:o.m,an:o.an,km:o.km,zona:o.z,hib:(window.hibridInfo?window.hibridInfo(o):[]),hn:o.hn||"",warn:o.warn||(o.inm?'Neînmatriculată în România ("'+o.inm+'"): la preț am adăugat ~'+(window.COST_INM||0)+' € pentru RAR, certificat, plăcuțe și inspecție tehnică.':null)||(v.res<-0.12?'Mult sub piață: verifică dacă e înmatriculată în România (altfel plătești tu taxe și înmatriculare), dacă e avariată sau preluare de leasing.':null)};
       }).sort(function(a,b){return a.sc-b.sc;});
       // maxim 2 din acelasi model, ca topul sa nu fie o singura masina in 3 variante
       var pm={}; lista=lista.filter(function(c){var b=baseModel(c.model); pm[b]=(pm[b]||0)+1; return pm[b]<=2;}).slice(0,3);
@@ -1178,6 +1181,8 @@
         if(masini){
           h.push('<li><a href="'+esc(c.url)+'" target="_blank" rel="noopener">'+nr(c.pret)+' € · '
             +esc(c.model)+'</a><span class="det">'+c.an+' · '+nr(c.km)+' km · '+esc(c.zona)+(c.res!=null?' · <b>'+(c.res<0?Math.round(-c.res*100)+'% sub':Math.round(c.res*100)+'% peste')+' piață</b> (~'+nr(Math.round(c.pred/100)*100)+' €) · durabilitate '+c.nivel:'')+'</span>');
+          if(c.hib&&c.hib.length) h.push('<span class="alte">'+esc(c.hib.join(' · '))+'</span>');
+          if(c.hn) h.push('<span class="alte">'+esc(c.hn)+'</span>');
           if(c.warn) h.push('<span class="alte">'+esc(c.warn)+'</span>');
           h.push('</li>');
           return;
