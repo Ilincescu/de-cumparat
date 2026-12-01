@@ -222,6 +222,10 @@
     <label>Combustibil</label>
     <span id="fuelChips" style="display:flex;flex-wrap:wrap;gap:6px"></span>
   </div>
+  <div class="row" id="colorRow" hidden>
+    <label>Culoare</label>
+    <span id="colorChips" style="display:flex;flex-wrap:wrap;gap:6px"></span>
+  </div>
   <div class="row" id="hideRow" hidden>
     <label>Ascunde</label>
     <span id="hideChips" style="display:flex;flex-wrap:wrap;gap:6px"></span>
@@ -306,7 +310,7 @@
   var SHARE={persoane:{},anunturi:{}};
   function sharedOf(u){ return SHARE.anunturi[u]||null; }
   var state={k:"casa",maxp:250000,minmp:50,mingm:100,maxkm:200000,minan:2020,zone:"_oras",
-             own:true,nod2:true,nogj:true,nowarn:true,mysize:true,onlyfav:false,hideseen:true,pick:{casa:null,ap:null,masina:null,bike:null},models:{},hide:{},fuel:{}};
+             own:true,nod2:true,nogj:true,nowarn:true,mysize:true,onlyfav:false,hideseen:true,pick:{casa:null,ap:null,masina:null,bike:null},models:{},hide:{},fuel:{},color:{}};
   function el(id){return document.getElementById(id)}
 
   // Favoritele stau in browserul de pe care marchezi - nu se sincronizeaza intre telefon si laptop
@@ -409,6 +413,35 @@
     if(/benzin/.test(f)) return "Benzină";
     return "Altele";
   }
+  // Culoarea vine din scan (cl). Pana la urmatorul scan masinile vechi nu o au.
+  function hasColor(){ for(var k in state.color) if(state.color[k]) return true; return false; }
+  function colorChips(){
+    var cnt={}, any=false;
+    CAR.masini.forEach(function(o){
+      if(o.mort||o.av||o.dup||DE_MARFA.test(o.m||"")||o.p>state.maxp||o.p<3000) return;
+      if(state.minan && o.an<state.minan) return;
+      if(o.km>state.maxkm) return;
+      if(o.cl) any=true;
+      var c=o.cl||"necunoscută"; cnt[c]=(cnt[c]||0)+1;
+    });
+    if(!any){
+      el("colorChips").innerHTML='<span style="color:#888;font-size:13px">se completează după următorul scan (culoarea n-a fost salvată până acum)</span>';
+      return;
+    }
+    var names=Object.keys(cnt).sort(function(a,b){return cnt[b]-cnt[a];});
+    var h='<button type="button" class="chip" data-c="" style="cursor:pointer;border:1px solid #999">'+(hasColor()?'toate':'<b>toate</b>')+'</button>';
+    h+=names.map(function(n){
+      var on=state.color[n];
+      return '<button type="button" class="chip" data-c="'+n+'" style="cursor:pointer;border:1px solid #999;'+(on?'background:#1a7f37;color:#fff':'')+'">'+n+' ('+cnt[n]+')</button>';
+    }).join("");
+    el("colorChips").innerHTML=h;
+  }
+  el("colorChips").addEventListener("click",function(e){
+    var b=e.target.closest("button"); if(!b||!b.hasAttribute("data-c")) return;
+    var c=b.getAttribute("data-c");
+    if(!c) state.color={}; else state.color[c]=!state.color[c];
+    colorChips(); render(); dimineata();
+  });
   function hasFuel(){ for(var k in state.fuel) if(state.fuel[k]) return true; return false; }
   function fuelChips(){
     var cnt={};
@@ -517,6 +550,7 @@
         if(hasModels() && !state.models[baseModel(o.m)]) return false;
         if(state.hide[baseModel(o.m)]) return false;
         if(hasFuel() && !state.fuel[fuelOf(o)]) return false;
+        if(hasColor() && !state.color[o.cl||"necunoscută"]) return false;
         if(state.nowarn && o.warn) return false;
         return true;
       }
@@ -664,6 +698,7 @@
     el("modelRow").hidden=!car;
     el("hideRow").hidden=!car;
     el("fuelRow").hidden=!car;
+    el("colorRow").hidden=!car;
     el("mpRow").hidden=!imo;
     el("curteRow").hidden=state.k!=="casa";
     el("ownWrap").hidden=state.k!=="casa";
@@ -687,7 +722,7 @@
     el("maxpVal").textContent=money(state.maxp);
     // 50 mp e minimul la casa; la apartament criteriul e 30 mp (sub, e garsoniera)
     if(imo){ state.minmp=state.k==="ap"?30:50; el("minmp").value=state.minmp; el("minmpVal").textContent=state.minmp+" mp"; }
-    notes(); zones(); fuelChips(); modelChips(); setPortals(); render(); sums(); dimineata();
+    notes(); zones(); fuelChips(); colorChips(); modelChips(); setPortals(); render(); sums(); dimineata();
   }
 
   // Observatiile stau in masini.json, ca sa le poti edita de pe telefon ca pe orice alt camp
@@ -703,7 +738,7 @@
   }
 
   el("maxp").addEventListener("input",function(){
-    state.maxp=+this.value; el("maxpVal").textContent=money(state.maxp); if(isCar()) fuelChips(); modelChips(); setPortals(); render(); dimineata();
+    state.maxp=+this.value; el("maxpVal").textContent=money(state.maxp); if(isCar()){ fuelChips(); colorChips(); modelChips(); } setPortals(); render(); dimineata();
   });
   el("minmp").addEventListener("input",function(){
     state.minmp=+this.value;
@@ -716,7 +751,7 @@
     render();
   });
   el("maxkm").addEventListener("input",function(){
-    state.maxkm=+this.value; el("maxkmVal").textContent=nr(state.maxkm)+" km"; fuelChips(); modelChips(); setPortals(); render(); dimineata();
+    state.maxkm=+this.value; el("maxkmVal").textContent=nr(state.maxkm)+" km"; fuelChips(); colorChips(); modelChips(); setPortals(); render(); dimineata();
   });
   el("minan").addEventListener("change",function(){state.minan=+this.value;modelChips();setPortals();render();dimineata();});
   el("zone").addEventListener("change",function(){state.zone=this.value;render();});

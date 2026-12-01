@@ -462,6 +462,7 @@ async function scaneazaMasini({ anMinim = 2020, pretMax = 17500, kmMax = 100000,
       km: numar(p.mileage),
       cp: numar(p.engine_power),
       f: (p.fuel_type || '').toLowerCase(),
+      cl: p.color || null, // culoarea bifata de vanzator (filtrul de culoare din index.html)
       p: (n.price && n.price.amount && n.price.amount.units) || null,
       z: (n.location && n.location.city && n.location.city.name) || '',
       src: 'autovit',
@@ -489,6 +490,12 @@ async function scaneazaMasini({ anMinim = 2020, pretMax = 17500, kmMax = 100000,
   const cale = path.join(RADACINA, 'masini.json');
   const j = citesteJson(cale);
   const existente = new Set(j.masini.map(m => m.u));
+  // Culoarea n-a fost salvata pana acum: se completeaza la masinile deja in lista
+  const dupaUrl = new Map(potrivite.map(x => [x.u, x]));
+  let colorate = 0;
+  j.masini.forEach(m => { const x = dupaUrl.get(m.u); if (x && x.cl && !m.cl) { m.cl = x.cl; colorate++; } });
+  if (colorate) fs.writeFileSync(cale, JSON.stringify(j, null, 1));
+  console.log(`  ${colorate} masini existente au primit culoarea`);
   const adaugate = potrivite.filter(x => !existente.has(x.u));
   if (adaugate.length) {
     j.masini = j.masini.concat(adaugate).sort((a, b) => (a.p || 0) - (b.p || 0));
