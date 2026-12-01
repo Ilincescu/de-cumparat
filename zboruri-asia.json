@@ -446,6 +446,142 @@
     "HAN-BKK": null,
     "BKK-SGN": null
    }
+  },
+  {
+   "data": "2026-12-01",
+   "sursa": "Playwright (tools/zboruri-asia.js), Google Flights, hl=en, curr=EUR, gl=RO, 1 adult, economy; fara SERPAPI_KEY",
+   "sensuri": {
+    "KUL-OTP-2027-03-07": {
+     "pret": 377,
+     "companii": "Turkish Airlines",
+     "escala": "Istanbul",
+     "durata": "30 hr 25 min",
+     "escala_durata": "17 hr 40 min",
+     "rezultate_citite": 86,
+     "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20OTP%20from%20KUL%20on%202027-03-07&hl=en&curr=EUR&gl=RO",
+     "incercari": 1,
+     "escala_scurta": {
+      "pret": 404,
+      "companii": "Turkish Airlines",
+      "escala": "Istanbul",
+      "durata": "18 hr",
+      "escala_durata": "5 hr 15 min"
+     }
+    },
+    "KUL-OTP-2027-03-27": {
+     "pret": 394,
+     "companii": "Turkish Airlines",
+     "escala": "Istanbul",
+     "durata": "18 hr",
+     "escala_durata": "5 hr 15 min",
+     "rezultate_citite": 84,
+     "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20OTP%20from%20KUL%20on%202027-03-27&hl=en&curr=EUR&gl=RO",
+     "incercari": 1
+    },
+    "KUL-OTP-2027-03-28": {
+     "pret": 377,
+     "companii": "Turkish Airlines",
+     "escala": "Istanbul",
+     "durata": "27 hr 25 min",
+     "escala_durata": "15 hr 15 min",
+     "rezultate_citite": 95,
+     "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20OTP%20from%20KUL%20on%202027-03-28&hl=en&curr=EUR&gl=RO",
+     "incercari": 1,
+     "escala_scurta": {
+      "pret": 404,
+      "companii": "Turkish Airlines",
+      "escala": "Istanbul",
+      "durata": "15 hr 10 min",
+      "escala_durata": "2 hr 55 min"
+     }
+    },
+    "KUL-OTP-2027-03-30": {
+     "pret": 377,
+     "companii": "Turkish Airlines",
+     "escala": "Istanbul",
+     "durata": "16 hr 25 min",
+     "escala_durata": "4 hr 5 min",
+     "rezultate_citite": 90,
+     "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20OTP%20from%20KUL%20on%202027-03-30&hl=en&curr=EUR&gl=RO",
+     "incercari": 1
+    },
+    "KUL-OTP-2027-04-03": {
+     "pret": 738,
+     "companii": "Turkish Airlines",
+     "escala": "Istanbul",
+     "durata": "16 hr 25 min",
+     "escala_durata": "4 hr 5 min",
+     "rezultate_citite": 87,
+     "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20OTP%20from%20KUL%20on%202027-04-03&hl=en&curr=EUR&gl=RO",
+     "incercari": 1
+    },
+    "SIN-OTP-2027-03-07": {
+     "pret": 416,
+     "companii": "Turkish Airlines",
+     "escala": "Istanbul",
+     "durata": "28 hr 15 min",
+     "escala_durata": "15 hr 5 min",
+     "rezultate_citite": 104,
+     "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20OTP%20from%20SIN%20on%202027-03-07&hl=en&curr=EUR&gl=RO",
+     "incercari": 1,
+     "escala_scurta": {
+      "pret": 443,
+      "companii": "Turkish Airlines",
+      "escala": "Istanbul",
+      "durata": "15 hr 25 min",
+      "escala_durata": "2 hr 30 min"
+     }
+    },
+    "SIN-OTP-2027-03-13": {
+     "pret": 451,
+     "companii": "Turkish Airlines",
+     "escala": "Istanbul",
+     "durata": "15 hr 50 min",
+     "escala_durata": "2 hr 40 min",
+     "rezultate_citite": 106,
+     "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20OTP%20from%20SIN%20on%202027-03-13&hl=en&curr=EUR&gl=RO",
+     "incercari": 1
+    },
+    "SIN-OTP-2027-03-20": {
+     "pret": 451,
+     "companii": "Turkish Airlines",
+     "escala": "Istanbul",
+     "durata": "15 hr 50 min",
+     "escala_durata": "2 hr 40 min",
+     "rezultate_citite": 106,
+     "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20OTP%20from%20SIN%20on%202027-03-20&hl=en&curr=EUR&gl=RO",
+     "incercari": 1
+    },
+    "SIN-OTP-2027-03-27": {
+     "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20OTP%20from%20SIN%20on%202027-03-27&hl=en&curr=EUR&gl=RO",
+     "fail": "captcha Google (pagina „unusual traffic”)",
+     "incercari": 2
+    }
+   },
+   "nota": "8 cautari din prima, captcha la a 9-a (SIN->OTP 27 mar), 07:43-07:49 UTC. Combinatiile folosesc dusurile OTP->BKK citite pe 27 nov.",
+   "cea_mai_buna_combinatie": {
+    "BKK-KUL": {
+     "pret": 882,
+     "dus": "OTP-BKK-2027-02-27",
+     "dus_citit": "2026-11-27",
+     "intors": "KUL-OTP-2027-03-30",
+     "intors_citit": "2026-12-01",
+     "zile": 31
+    },
+    "BKK-SIN": {
+     "pret": 956,
+     "dus": "OTP-BKK-2027-02-22",
+     "dus_citit": "2026-11-27",
+     "intors": "SIN-OTP-2027-03-20",
+     "intors_citit": "2026-12-01",
+     "zile": 26
+    },
+    "DPS-SIN": null,
+    "SIN-BKK": null,
+    "KUL-BKK": null,
+    "HAN-BKK": null,
+    "BKK-SGN": null
+   }
   }
  ]
 }

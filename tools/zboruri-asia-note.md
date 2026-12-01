@@ -30,27 +30,19 @@ care nu mai e adevărată în loc să adaugi una care o contrazice.
   Austrian: escală 4 h 10 min (15 h 55 min în total), 9 h 25 min și 15 h 50 min. La preț egal, ia zborul
   cu durata totală cea mai scurtă și scrie-i escala și durata, nu primul din listă.
 
-## Rularea din 25 noiembrie 2026 (prima cu tools/zboruri-asia.js)
+## Rulările din 25, 27 și 29 noiembrie 2026 (tools/zboruri-asia.js, fără SERPAPI_KEY)
 
-- Fără SERPAPI_KEY, deci Playwright; scriptul reia de unde a rămas. Captcha după 8 căutări, din nou
-  după 10 minute: nu se reîncearcă în aceeași oră. Ordinea a devenit pe traseu, apoi (27 nov) după vechime.
+- Captcha după 8, 6 și 4 căutări: limita e ~7 pagini încărcate pe rulare, reîncercările incluse. Nu se
+  reîncearcă în aceeași oră. Cel mult 2 încercări pe căutare (29 nov; „Oops” cu 3 a ars jumătate).
+- Ordinea: întâi cheile necitite, apoi cele citite cel mai demult (din zboruri-asia.json); `DRY=1` o arată.
+- La combinare: ultima citire a fiecărui sens din ultimele 4 zile, cu data citirii scrisă pe rând.
 
-## Rularea din 27 noiembrie 2026
+## Rularea din 1 decembrie 2026
 
-- 4 min 22 s, captcha la a 6-a căutare (OTP→BKK, 1 mar); 4 din 5 au mers din prima, niciuna parțială.
-  Citit iar doar OTP→BKK: 505 € pe 22 și 27 feb, 542 € pe 7 și 13 feb, 586 € pe 20 feb (ca pe 25).
-- Limita reală e 6–8 căutări pe rulare, din 63: o rulare nu termină niciodată tot. Reparat în script:
-  întâi cheile necitite, apoi cele citite cel mai demult (din zboruri-asia.json). Verifici cu `DRY=1`.
-- La combinare, ia pentru fiecare sens ultima citire din zboruri-asia.json din ultimele 4 zile, și
-  scrie pe rând data citirii fiecărui sens. Altfel niciun traseu nu se completează.
-
-## Rularea din 29 noiembrie 2026
-
-- 4 min 13 s, captcha la a 4-a căutare (KUL→OTP, 27 mar). KUL→OTP 7 mar a picat cu „Oops” după 3
-  încercări; 13 mar (469 €) din prima, 20 mar (392 €) din a doua. Niciuna parțială.
-- Limita de ~7 e pe pagini încărcate, nu pe căutări: reîncercările o consumă. Reparat: cel mult 2
-  încercări pe căutare (erau 3). O căutare picată se reia la rularea următoare (e necitită, deci prima).
-- Prima combinare pe mai multe rulări: Bangkok → Kuala Lumpur 897 € (dus citit pe 27 nov). Restul: 22 nov.
+- 6 min 23 s: 8 căutări din prima (84–106 rezultate), captcha la a 9-a (SIN→OTP, 27 mar). Cu 2 încercări
+  pe căutare și fără „Oops” s-au citit dublu față de 29 nov. KUL→OTP: 377 € pe 7, 28, 30 mar; 738 € pe 3 apr.
+- Două trasee combinate: BKK→KUL 882 € (27 feb – 30 mar), BKK→SIN 956 €. Dusurile spre Bangkok din 27 nov
+  ies din fereastra de 4 zile pe 3 dec: atunci scriptul le ia primele (cele mai vechi), cum trebuie.
 
 ## Reper, 22 noiembrie 2026 (de persoană, din București)
 
