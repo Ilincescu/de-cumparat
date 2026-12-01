@@ -773,7 +773,9 @@
 
   function render(){
     var list=visible(), g=el("grid"), all=items();
+    TOP_URLS={};
     if((isCar()||state.k==="casa")&&AZI) dimineata(); // topul de sus urmeaza filtrele
+    list=list.filter(function(o){return !TOP_URLS[o.u];}); // ce e in top nu se mai repeta in lista
     var n=favCount();
     el("count").textContent=list.length+(list.length===1?" anunț":" anunțuri")+" sub "+money(state.maxp)+
       (n?"  ·  "+n+(n===1?" favorit":" favorite")+" salvate pe dispozitivul ăsta":"");
@@ -1144,6 +1146,7 @@
     return out.join("");
   }
 
+  var TOP_URLS={};
   function dimineata(){
     var box=el("azi");
     if(!AZI||(state.k!=="casa"&&state.k!=="masina"&&state.k!=="ap")){ box.hidden=true; return; }
@@ -1174,6 +1177,7 @@
       }).sort(function(a,b){return b.sc-a.sc;}).slice(0,3);
       rezerva=false;
     }
+    if(masini||state.k==="casa") lista.forEach(function(c){ TOP_URLS[c.url]=1; });
     var h=['<div class="cap"><div>'
             +'<h2>În dimineața asta</h2>'
             +'<p class="cand">căutat pe '+esc(AZI.pana_la)+'</p></div>'
