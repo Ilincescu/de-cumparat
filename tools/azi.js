@@ -437,10 +437,16 @@ function nuAmCautat() {
   surse().forEach(s => { if (!s.cand || s.cand.slice(0, 10) !== AZI) out.push({ nume: s.nume, pentru: s.pentru === 'mașini' ? 'masini' : 'case', motiv: s.cand ? `ultima căutare: ${s.stare}` : 'n-a rulat niciodată' }); });
   const dir = path.join(__dirname, 'externe');
   const azi = f => { try { return fs.statSync(path.join(dir, f)).mtime.toISOString().slice(0, 10) === AZI; } catch (e) { return false; } };
-  [['OLX', ['olx-raw.json', 'olx-chirii.json']],
-   ['imobiliare.ro', ['imobiliare-raw.json', 'imobiliare-chirii.json']],
-   ['Facebook', ['facebook-raw.json', 'facebook-chirii.json']]]
-    .forEach(([nume, fis]) => { if (!fis.every(azi)) out.push({ nume, pentru: 'case', motiv: 'nu le-am citit azi' }); });
+  // Fisierele din tools/externe nu sunt in git: ce a citit cloud-ul dimineata nu
+  // exista pe laptop. Jurnalul cautari.json e in git, deci o citire de azi e
+  // dovedita si de el (2026-12-01: OLX citit in cloud la 06:10 aparea "necitit").
+  let jurnal = {};
+  try { jurnal = JSON.parse(fs.readFileSync(path.join(__dirname, 'cautari.json'), 'utf8')); } catch (e) { /* inca nimic */ }
+  const jurnalAzi = k => !!(jurnal[k] && String(jurnal[k].cand).slice(0, 10) === AZI);
+  [['OLX', 'olx', ['olx-raw.json', 'olx-chirii.json']],
+   ['imobiliare.ro', 'imobiliare', ['imobiliare-raw.json', 'imobiliare-chirii.json']],
+   ['Facebook', 'facebook', ['facebook-raw.json', 'facebook-chirii.json']]]
+    .forEach(([nume, cheie, fis]) => { if (!fis.every(azi) && !jurnalAzi(cheie)) out.push({ nume, pentru: 'case', motiv: 'nu le-am citit azi' }); });
   return out;
 }
 
