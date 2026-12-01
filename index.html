@@ -145,7 +145,8 @@
   .azi .surse b{color:var(--accent);font-weight:600}
   .azi .surse .veche b{color:var(--warn)}
   .azi .rosu{background:#fde8e6;border:1px solid #d93025;color:#a50e0e;border-radius:9px;padding:9px 12px;margin:0 0 10px;font-size:13.5px;line-height:1.45}
-  :root[data-theme="dark"] .azi .rosu, :root:not([data-theme="light"]) .azi .rosu{background:#3a1613;color:#ff9b93;border-color:#d93025}
+  :root[data-theme="dark"] .azi .rosu{background:#3a1613;color:#ff9b93;border-color:#d93025}
+  @media (prefers-color-scheme:dark){ :root:not([data-theme="light"]) .azi .rosu{background:#3a1613;color:#ff9b93;border-color:#d93025} }
   .azi .gol{font-size:14px;color:var(--muted);margin:0}
   .azi h3{font-size:12px;margin:12px 0 6px;letter-spacing:.04em;text-transform:uppercase;color:var(--faint)}
   .azi ol{margin:0;padding-left:20px}
@@ -181,7 +182,7 @@
   .filters .row>input[type=range]{flex:1 1 100%;order:5;min-width:0}
   .filters .val{min-width:0}
   .filters .row>select{flex:1 1 100%}
-  .filters .row>span[id$="Chips"]{flex:1 1 100%;max-height:200px;overflow:auto;padding:2px}
+  .filters .row>span[id$="Chips"]{flex:1 1 100%;display:flex;flex-wrap:wrap;gap:6px;max-height:210px;overflow:auto;padding:2px}
   .filters .chip{font-size:12px;padding:4px 9px;color:var(--ink);background:var(--surface-2)}
   .filters .row>span[id$="Chips"] .chip{margin:0}
   .filters .check{flex:1 1 100%}
@@ -204,6 +205,79 @@
     .tabs{max-width:620px}
   }
   @media(min-width:1500px){ .grid{grid-template-columns:repeat(4,1fr)} }
+
+  /* ===== Tema noua (2026-12-01): contrast mai bun, accent clar, filtre pe sectiuni, top ca podium ===== */
+  :root{
+    --bg:#f3f5f2; --surface:#fff; --surface-2:#f1f4ef; --ink:#14201a; --muted:#4f5f55; --faint:#7d8a82;
+    --line:#d9e0d8; --accent:#18794e; --accent-soft:#dff2e8; --accent-ink:#fff; --radius:16px;
+    --shadow:0 1px 2px rgba(20,32,26,.06),0 6px 18px rgba(20,32,26,.05);
+  }
+  @media (prefers-color-scheme:dark){ :root:not([data-theme="light"]){ --bg:#0f1512; --surface:#18211c; --surface-2:#1f2a24; --ink:#eef4ef; --muted:#a9b9ae; --faint:#7e8f84; --line:#2b3830; --accent:#4cc38a; --accent-soft:#1d3329; --accent-ink:#06210f; --shadow:none; } }
+  :root[data-theme="dark"]{ --bg:#0f1512; --surface:#18211c; --surface-2:#1f2a24; --ink:#eef4ef; --muted:#a9b9ae; --faint:#7e8f84; --line:#2b3830; --accent:#4cc38a; --accent-soft:#1d3329; --accent-ink:#06210f; --shadow:none; }
+  a{color:var(--accent)}
+  body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:-.005em}
+  h1{font-size:28px;font-weight:800;letter-spacing:-.03em}
+  header{padding-block:26px 8px}
+  .lede a{font-weight:600;text-decoration:none;border-bottom:1px solid var(--line)}
+  .tabs{background:var(--surface);box-shadow:var(--shadow);padding:5px}
+  .tabs button{font-size:14px;padding:11px 4px;transition:background .15s,color .15s}
+  .tabs button:hover{color:var(--ink)}
+  .tabs button[aria-selected="true"]{background:var(--accent);color:var(--accent-ink);box-shadow:none}
+  .filters{box-shadow:var(--shadow);padding:6px 16px}
+  .filters .row+.row{border-top:0;padding-top:0;margin-top:12px}
+  details.fg{border-bottom:1px solid var(--line);padding:12px 0}
+  details.fg:last-child{border-bottom:0}
+  details.fg:not(:has(.row:not([hidden]),#carRow:not([hidden]))){display:none}
+  details.fg>summary{list-style:none;cursor:pointer;font-size:12px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;
+    color:var(--accent);display:flex;justify-content:space-between;align-items:center;margin-bottom:2px}
+  details.fg>summary::-webkit-details-marker{display:none}
+  details.fg>summary::after{content:"–";font-size:16px;color:var(--faint);font-weight:600}
+  details.fg:not([open])>summary::after{content:"+"}
+  details.fg>summary~*{margin-top:12px}
+  details.fg>summary~.row{margin-top:12px}
+  .filters .val{font-size:15px;color:var(--ink)}
+  .filters label{font-size:13px}
+  input[type=range]{height:22px}
+  .filters .chip{border-radius:999px;padding:5px 11px;font-size:12.5px;font-weight:500;transition:background .12s,border-color .12s}
+  .filters .chip:hover{border-color:var(--accent)!important}
+  .card{box-shadow:var(--shadow);transition:transform .15s,box-shadow .15s;padding:16px}
+  .card:hover{transform:translateY(-2px)}
+  .price{font-size:24px;font-weight:800}
+  .acts a,.acts button{border-radius:10px;padding:10px 8px}
+  .acts button{background:var(--accent);color:var(--accent-ink)}
+  .count{font-size:14px;color:var(--muted);font-weight:600;margin:4px 0 12px}
+  /* Topul: 3 carduri una langa alta, cu locul mare */
+  .azi{border:0;box-shadow:var(--shadow);padding:18px 20px}
+  .azi h2{font-size:13px;color:var(--accent)}
+  .azi ol{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:12px;grid-template-columns:repeat(3,1fr);counter-reset:loc}
+  @media(max-width:799px){ .azi ol{grid-template-columns:1fr} }
+  .azi li{counter-increment:loc;position:relative;margin:0;background:var(--surface-2);border:1px solid var(--line);
+    border-radius:14px;padding:14px 14px 14px 56px;min-height:84px}
+  .azi li::before{content:counter(loc);position:absolute;left:14px;top:12px;width:32px;height:32px;border-radius:50%;
+    background:var(--accent);color:var(--accent-ink);font-weight:800;font-size:16px;display:flex;align-items:center;justify-content:center}
+  .azi li:first-child{border-color:var(--accent);background:var(--accent-soft)}
+  .azi li a{font-size:16px;line-height:1.3}
+  .azi .nota,.azi .rosu{grid-column:1/-1}
+  footer{margin-top:30px}
+  header{padding-right:48px}
+
+  .msel{position:relative;flex:1 1 100%}
+  #modelQ{width:100%;background:var(--surface-2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:9px 12px;font:inherit;font-size:14px}
+  #modelQ:focus{outline:2px solid var(--accent);outline-offset:-1px}
+  #modelSug{position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:20;background:var(--surface);border:1px solid var(--line);
+    border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.14);max-height:300px;overflow:auto;padding:4px}
+  #modelSug .sg{display:flex;align-items:center;gap:6px;padding:6px 8px;border-radius:8px;font-size:14px}
+  #modelSug .sg:hover{background:var(--surface-2)}
+  #modelSug .sg span{flex:1;min-width:0}
+  #modelSug .brand{background:var(--accent-soft)}
+  #modelSug small{color:var(--faint)}
+  #modelSug button{font:inherit;font-size:12px;font-weight:600;padding:4px 9px;border-radius:999px;border:1px solid var(--line);background:var(--surface-2);color:var(--ink);cursor:pointer}
+  #modelSug button[data-a=in]:hover{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+  #modelSug button[data-a=out]:hover{background:#b3261e;color:#fff;border-color:#b3261e}
+  #modelSug .none{padding:8px;color:var(--faint);font-size:13px}
+  .tag{font:inherit;font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:999px;border:0;cursor:pointer}
+  .tag.in{background:var(--accent-soft);color:var(--accent)}
+  .tag.out{background:#fde8e6;color:#a50e0e;text-decoration:line-through}
 </style>
 </head>
 <body>
@@ -229,68 +303,80 @@
 <div class="layout">
 <aside class="side">
 <div class="filters coll" id="filtre">
-  <div class="row">
-    <label for="maxp">Preț max</label>
-    <input type="range" id="maxp" min="50000" max="250000" step="5000" value="250000">
-    <span class="val" id="maxpVal"></span>
-  </div>
-  <div class="row" id="mpRow">
-    <label for="minmp">Minim mp utili</label>
-    <input type="range" id="minmp" min="0" max="150" step="5" value="50">
-    <span class="val" id="minmpVal">50 mp</span>
-  </div>
-  <div class="row" id="curteRow">
-    <label for="mingm">Minim mp curte</label>
-    <input type="range" id="mingm" min="0" max="500" step="25" value="100">
-    <span class="val" id="mingmVal">100 mp</span>
-  </div>
-  <div class="row" id="carRow" hidden>
-    <label for="minan">An minim</label>
-    <span class="val" id="minanVal">din 2020</span>
-    <input type="range" id="minan" min="2015" max="2026" step="1" value="2020">
-    <label for="maxkm">km max</label>
-    <input type="range" id="maxkm" min="40000" max="200000" step="10000" value="200000">
-    <span class="val" id="maxkmVal">200.000 km</span>
-  </div>
-  <div class="row" id="modelRow" hidden>
-    <label>Model</label>
-    <span id="modelChips" style="display:flex;flex-wrap:wrap;gap:6px"></span>
-  </div>
-  <div class="row" id="fuelRow" hidden>
-    <label>Combustibil</label>
-    <span id="fuelChips" style="display:flex;flex-wrap:wrap;gap:6px"></span>
-  </div>
-  <div class="row" id="colorRow" hidden>
-    <label>Culoare</label>
-    <span id="colorChips" style="display:flex;flex-wrap:wrap;gap:6px"></span>
-  </div>
-  <div class="row" id="hideRow" hidden>
-    <label>Ascunde</label>
-    <span id="hideChips" style="display:flex;flex-wrap:wrap;gap:6px"></span>
-  </div>
-  <div class="row">
-    <label for="zone" id="zoneLabel">Zonă</label>
-    <select id="zone"></select>
-    <label class="check" id="ownWrap"><input type="checkbox" id="own" checked> doar curte proprie</label>
-    <label class="check" id="d2Wrap"><input type="checkbox" id="nod2" checked> fără case cu 2 corpuri / 2 locuințe</label>
-    <label class="check" id="gjWrap" hidden><input type="checkbox" id="nogj" checked> ascunde gardă joasă</label>
-    <label class="check" id="warnWrap" hidden><input type="checkbox" id="nowarn" checked> ascunde ce nu se potrivește</label>
-    <label class="check" id="sizeWrap" hidden><input type="checkbox" id="mysize" checked> doar mărimea mea</label>
-    <label class="check"><input type="checkbox" id="onlyfav"> doar favorite</label>
-    <label class="check"><input type="checkbox" id="hideseen" checked> ascunde văzute</label>
-  </div>
-  <details class="more"><summary>Favorite și salvare</summary>
-  <div class="row">
-    <button id="shareBtn" type="button">Trimite favoritele</button>
-    <label for="cine">Eu sunt</label>
-    <select id="cine"></select>
-    <button id="exportBtn" type="button">Salvează în lista comună</button>
-    <input type="password" id="token" placeholder="token GitHub (o singură dată)" autocomplete="off">
-    <button id="tokenBtn" type="button">Uită tokenul</button>
-  </div>
+  <details class="fg" open><summary>Preț și mărime</summary>
+    <div class="row">
+      <label for="maxp">Preț max</label>
+      <span class="val" id="maxpVal"></span>
+      <input type="range" id="maxp" min="50000" max="250000" step="5000" value="250000">
+    </div>
+    <div class="row" id="mpRow">
+      <label for="minmp">Minim mp utili</label>
+      <span class="val" id="minmpVal">50 mp</span>
+      <input type="range" id="minmp" min="0" max="150" step="5" value="50">
+    </div>
+    <div class="row" id="curteRow">
+      <label for="mingm">Minim mp curte</label>
+      <span class="val" id="mingmVal">100 mp</span>
+      <input type="range" id="mingm" min="0" max="500" step="25" value="100">
+    </div>
+    <div id="carRow" hidden>
+      <div class="row">
+        <label for="minan">An minim</label>
+        <span class="val" id="minanVal">din 2020</span>
+        <input type="range" id="minan" min="2015" max="2026" step="1" value="2020">
+      </div>
+      <div class="row">
+        <label for="maxkm">km max</label>
+        <span class="val" id="maxkmVal">200.000 km</span>
+        <input type="range" id="maxkm" min="40000" max="200000" step="10000" value="200000">
+      </div>
+    </div>
+  </details>
+  <details class="fg" open id="grpModel"><summary>Model</summary>
+    <div class="row" id="modelRow" hidden>
+      <span id="modelChips"></span>
+      <div class="msel">
+        <input id="modelQ" type="search" placeholder="Caută model: Duster, MG, Puma…" autocomplete="off">
+        <div id="modelSug" hidden></div>
+      </div>
+    </div>
+  </details>
+  <details class="fg" open id="grpFuel"><summary>Combustibil și culoare</summary>
+    <div class="row" id="fuelRow" hidden>
+      <label>Combustibil</label>
+      <span id="fuelChips"></span>
+    </div>
+    <div class="row" id="colorRow" hidden>
+      <label>Culoare</label>
+      <span id="colorChips"></span>
+    </div>
+  </details>
+  <details class="fg" open><summary>Locație și opțiuni</summary>
+    <div class="row">
+      <label for="zone" id="zoneLabel">Zonă</label>
+      <select id="zone"></select>
+    </div>
+    <div class="row opts">
+      <label class="check" id="ownWrap"><input type="checkbox" id="own" checked> doar curte proprie</label>
+      <label class="check" id="d2Wrap"><input type="checkbox" id="nod2" checked> fără case cu 2 corpuri / 2 locuințe</label>
+      <label class="check" id="gjWrap" hidden><input type="checkbox" id="nogj" checked> ascunde gardă joasă</label>
+      <label class="check" id="warnWrap" hidden><input type="checkbox" id="nowarn" checked> ascunde ce nu se potrivește</label>
+      <label class="check" id="sizeWrap" hidden><input type="checkbox" id="mysize" checked> doar mărimea mea</label>
+      <label class="check"><input type="checkbox" id="onlyfav"> doar favorite</label>
+      <label class="check"><input type="checkbox" id="hideseen" checked> ascunde văzute</label>
+    </div>
+  </details>
+  <details class="fg more"><summary>Favorite și salvare</summary>
+    <div class="row">
+      <button id="shareBtn" type="button">Trimite favoritele</button>
+      <label for="cine">Eu sunt</label>
+      <select id="cine"></select>
+      <button id="exportBtn" type="button">Salvează în lista comună</button>
+      <input type="password" id="token" placeholder="token GitHub (o singură dată)" autocomplete="off">
+      <button id="tokenBtn" type="button">Uită tokenul</button>
+    </div>
   </details>
 </div>
-
 </aside>
 <main class="main">
 <section class="azi" id="azi" hidden></section>
@@ -519,42 +605,65 @@
     fuelChips(); modelChips(); render(); dimineata();
   });
   function hasModels(){ for(var k in state.models) if(state.models[k]) return true; return false; }
+  // Model: un singur camp de cautare. Scrii "dus", alegi "arata" sau "ascunde";
+  // ce ai ales ramane ca etichete mici, nu ca lista lunga de butoane.
+  var MODEL_CNT={};
   function modelChips(){
     var cnt={};
     CAR.masini.forEach(function(o){
-      if(o.mort||o.av||o.dup||DE_MARFA.test(o.m||"")||o.p>state.maxp) return;
+      if(o.mort||o.av||o.dup||DE_MARFA.test(o.m||"")||o.p>state.maxp||o.p<3000) return;
       if(state.minan && o.an<state.minan) return;
       if(o.km>state.maxkm) return;
       if(hasFuel() && !state.fuel[fuelOf(o)]) return;
       var b=baseModel(o.m); cnt[b]=(cnt[b]||0)+1;
     });
-    Object.keys(state.models).forEach(function(k){ if(state.models[k]&&!cnt[k]) cnt[k]=0; });
-    var names=Object.keys(cnt).sort(function(a,b){
-      return (a==="Dacia Duster"?-1:0)-(b==="Dacia Duster"?-1:0) || cnt[b]-cnt[a] || a.localeCompare(b);});
-    var h='<button type="button" class="chip" data-m="" style="cursor:pointer;border:1px solid #999">'+(hasModels()?'toate':'<b>toate</b>')+'</button>';
-    h+=names.filter(function(n){return !state.hide[n];}).map(function(n){
-      var on=state.models[n];
-      return '<button type="button" class="chip" data-m="'+n+'" style="cursor:pointer;border:1px solid #999;'+(on?'background:#1a7f37;color:#fff':'')+'">'+n+' ('+cnt[n]+')</button>';
-    }).join("");
-    el("modelChips").innerHTML=h;
-    // rand separat: ce modele sa dispara (ex. Duster), ca sa vezi ce ramane in top
-    var hn=names.slice(), hk=Object.keys(state.hide).filter(function(k){return state.hide[k]&&hn.indexOf(k)<0;});
-    hn=hn.concat(hk);
-    el("hideChips").innerHTML=hn.map(function(n){
-      var on=state.hide[n];
-      return '<button type="button" class="chip" data-h="'+n+'" style="cursor:pointer;border:1px solid #999;'+(on?'background:#b3261e;color:#fff;text-decoration:line-through':'')+'">'+n+'</button>';
-    }).join("");
+    MODEL_CNT=cnt;
+    var tags=[];
+    Object.keys(state.models).forEach(function(k){ if(state.models[k]) tags.push('<button type="button" class="tag in" data-t="'+k+'" title="scoate">✓ '+k+' ✕</button>'); });
+    Object.keys(state.hide).forEach(function(k){ if(state.hide[k]) tags.push('<button type="button" class="tag out" data-t="'+k+'" title="scoate">⊘ '+k+' ✕</button>'); });
+    el("modelChips").innerHTML=tags.join("");
+    modelSug();
   }
-  el("hideChips").addEventListener("click",function(e){
+  function modelSug(){
+    var q=(el("modelQ").value||"").trim().toLowerCase(), box=el("modelSug");
+    if(document.activeElement!==el("modelQ")){ box.hidden=true; return; }
+    var names=Object.keys(MODEL_CNT).filter(function(n){
+      return !state.models[n]&&!state.hide[n]&&(!q||n.toLowerCase().indexOf(q)>=0);
+    }).sort(function(a,b){return MODEL_CNT[b]-MODEL_CNT[a]||a.localeCompare(b);}).slice(0,q?10:6);
+    if(!names.length){ box.innerHTML='<div class="none">niciun model</div>'; box.hidden=false; return; }
+    // Cautare pe marca ("mg"): primul rand cu toata marca, apoi modelele ei
+    var brand="";
+    if(q){
+      var br={};
+      names.forEach(function(n){ var b=n.split(" ")[0]; if(b.toLowerCase().indexOf(q)===0) br[b]=(br[b]||0)+MODEL_CNT[n]; });
+      var bk=Object.keys(br)[0];
+      if(bk) brand='<div class="sg brand"><span><b>Toate '+bk+'</b> <small>('+br[bk]+')</small></span>'
+        +'<button type="button" data-a="in" data-b="'+bk+'">arată</button>'
+        +'<button type="button" data-a="out" data-b="'+bk+'">ascunde</button></div>';
+    }
+    box.innerHTML=brand+names.map(function(n){
+      return '<div class="sg"><span>'+n+' <small>('+MODEL_CNT[n]+')</small></span>'
+        +'<button type="button" data-a="in" data-n="'+n+'">arată</button>'
+        +'<button type="button" data-a="out" data-n="'+n+'">ascunde</button></div>';
+    }).join("");
+    box.hidden=false;
+  }
+  el("modelQ").addEventListener("focus",modelSug);
+  el("modelQ").addEventListener("input",modelSug);
+  el("modelQ").addEventListener("blur",function(){ setTimeout(function(){ el("modelSug").hidden=true; },150); });
+  el("modelSug").addEventListener("mousedown",function(e){ e.preventDefault(); });
+  el("modelSug").addEventListener("click",function(e){
     var b=e.target.closest("button"); if(!b) return;
-    var m=b.getAttribute("data-h"); state.hide[m]=!state.hide[m];
-    if(state.hide[m]) delete state.models[m];
-    modelChips(); render(); dimineata();
+    var n=b.getAttribute("data-n"), br=b.getAttribute("data-b"), inn=b.getAttribute("data-a")==="in";
+    var lista=br?Object.keys(MODEL_CNT).filter(function(x){return x.split(" ")[0]===br;}):[n];
+    lista.forEach(function(x){
+      if(inn){ state.models[x]=true; delete state.hide[x]; } else { state.hide[x]=true; delete state.models[x]; }
+    });
+    el("modelQ").value=""; modelChips(); render(); dimineata();
   });
   el("modelChips").addEventListener("click",function(e){
     var b=e.target.closest("button"); if(!b) return;
-    var m=b.getAttribute("data-m");
-    if(!m) state.models={}; else state.models[m]=!state.models[m];
+    var n=b.getAttribute("data-t"); delete state.models[n]; delete state.hide[n];
     modelChips(); render(); dimineata();
   });
 
@@ -749,7 +858,6 @@
     var car=isCar(), bike=isBike(), imo=!car&&!bike;
     el("carRow").hidden=!car;
     el("modelRow").hidden=!car;
-    el("hideRow").hidden=!car;
     el("fuelRow").hidden=!car;
     el("colorRow").hidden=!car;
     el("mpRow").hidden=!imo;
