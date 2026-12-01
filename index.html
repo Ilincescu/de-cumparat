@@ -427,6 +427,7 @@
   </div>
 </div>
 
+<script src="calitate.js"></script>
 <script>
 (function(){
   var root=document.documentElement;
@@ -604,6 +605,43 @@
     if(!f) state.fuel={}; else state.fuel[f]=!state.fuel[f];
     fuelChips(); modelChips(); render(); dimineata();
   });
+
+  // Raport calitate-pret: pretul estimat pentru o masina de acelasi model, la varsta si km ei
+  // (regresie pe anunturile din lista; modelele cu putine anunturi se amesteca cu media generala).
+  // res = (pret - estimat) / estimat; negativ = sub piata. Sub -30% e suspect (momeala, avarie), nu intra in top.
+  function fitVal(rows){
+    // rows: [{x:[1,varsta,km10k],y:pret}]; rezolva (X'X) b = X'y cu eliminare gauss, ridge mic
+    var A=[[0,0,0],[0,0,0],[0,0,0]], B=[0,0,0], i,j,k;
+    rows.forEach(function(r){ for(i=0;i<3;i++){ B[i]+=r.x[i]*r.y; for(j=0;j<3;j++) A[i][j]+=r.x[i]*r.x[j]; } });
+    for(i=1;i<3;i++) A[i][i]+=0.5;
+    for(i=0;i<3;i++){
+      var p=i; for(k=i+1;k<3;k++) if(Math.abs(A[k][i])>Math.abs(A[p][i])) p=k;
+      var t=A[i];A[i]=A[p];A[p]=t; var tb=B[i];B[i]=B[p];B[p]=tb;
+      if(Math.abs(A[i][i])<1e-9) return null;
+      for(k=i+1;k<3;k++){ var f=A[k][i]/A[i][i]; for(j=i;j<3;j++) A[k][j]-=f*A[i][j]; B[k]-=f*B[i]; }
+    }
+    var b=[0,0,0]; for(i=2;i>=0;i--){ var s=B[i]; for(j=i+1;j<3;j++) s-=A[i][j]*b[j]; b[i]=s/A[i][i]; }
+    return b;
+  }
+  function valoriPiata(cars, bazaFn){
+    var pool=cars.filter(function(o){return !(o.mort||o.av||o.dup)&&o.p>=3000&&o.an&&o.km!=null;});
+    var rowOf=function(o){return {x:[1,2026-o.an,o.km/10000],y:o.p};};
+    var glob=fitVal(pool.map(rowOf)), grup={};
+    pool.forEach(function(o){ (grup[bazaFn(o.m)]=grup[bazaFn(o.m)]||[]).push(o); });
+    var fits={}; Object.keys(grup).forEach(function(k){ if(grup[k].length>=8) fits[k]=fitVal(grup[k].map(rowOf)); });
+    var out={};
+    pool.forEach(function(o){
+      var g=bazaFn(o.m), n=grup[g].length, x=[1,2026-o.an,o.km/10000];
+      var pg=glob?glob[0]*x[0]+glob[1]*x[1]+glob[2]*x[2]:o.p;
+      var pm=fits[g]?fits[g][0]*x[0]+fits[g][1]*x[1]+fits[g][2]*x[2]:pg, w=fits[g]?n/(n+10):0;
+      var q=window.CALITATE?window.CALITATE(o):{dur:0,trimAdj:0,nivel:"medie"};
+      var pred=Math.max(2500,(w*pm+(1-w)*pg)*(1+q.trimAdj));   // trim premium = pret corect mai mare
+      var res=(o.p-pred)/pred;
+      out[o.u]={pred:pred,res:res,scor:res-q.dur,nivel:q.nivel};  // durabilitate buna = scor mai bun
+    });
+    return out;
+  }
+
   function hasModels(){ for(var k in state.models) if(state.models[k]) return true; return false; }
   // Model: un singur camp de cautare. Scrii "dus", alegi "arata" sau "ascunde";
   // ce ai ales ramane ca etichete mici, nu ca lista lunga de butoane.
@@ -1074,9 +1112,13 @@
     // Mihai, 2026-12-01: topul de masini urmeaza filtrele (pret, model, an, km), nu
     // lista fixa din azi.json. Scor: mai nou, mai putini km, mai ieftin (ca in top-masini.html).
     if(masini){
-      lista=visible().filter(function(o){return o.p>=3000;}).map(function(o){
-        return {sc:(2026-o.an)*1.5+o.km/10000+o.p/2500,pret:o.p,url:o.u,model:o.m,an:o.an,km:o.km,zona:o.z,warn:o.warn};
-      }).sort(function(a,b){return a.sc-b.sc;}).slice(0,3);
+      var VAL=valoriPiata(CAR.masini,baseModel);
+      lista=visible().filter(function(o){return o.p>=3000&&VAL[o.u]&&VAL[o.u].res>-0.30;}).map(function(o){
+        var v=VAL[o.u];
+        return {sc:v.scor,res:v.res,pred:v.pred,nivel:v.nivel,pret:o.p,url:o.u,model:o.m,an:o.an,km:o.km,zona:o.z,warn:o.warn};
+      }).sort(function(a,b){return a.sc-b.sc;});
+      // maxim 2 din acelasi model, ca topul sa nu fie o singura masina in 3 variante
+      var pm={}; lista=lista.filter(function(c){var b=baseModel(c.model); pm[b]=(pm[b]||0)+1; return pm[b]<=2;}).slice(0,3);
       rezerva=false;
     }
     // La fel pentru case: primele 3 dupa filtrele de sus, cu scorul din tools/azi.js
@@ -1108,7 +1150,7 @@
       h.push('<p class="gol">'+((masini||state.k==="casa")?'Nimic care să bifeze filtrele de mai jos.':'Nimic nou care să bifeze criteriile.')+'</p>');
     }else{
       if(state.k==="casa") h.push('<p class="nota">Primele 3 după filtrele de mai jos (preț, mp, curte, zonă): curte 150–450 mp, 70–100 mp utili, mai ieftin.</p>');
-      if(masini) h.push('<p class="nota">Primele 3 după filtrele de mai jos (preț, model, an, km): mai nou, mai puțini km, mai ieftin.</p>');
+      if(masini) h.push('<p class="nota">Primele 3 după filtrele de mai jos, în ordinea raportului calitate-preț: cât sub prețul obișnuit pentru același model, vârstă, km și dotare, cu bonus pentru mărcile care țin mai mult.</p>');
       if(rezerva) h.push('<p class="nota">'+(masini
         ? (lista.some(function(c){return c.nou})
           ? 'Prea puține noi. Completat cu cele mai bune de pe toată lista.'
@@ -1133,7 +1175,7 @@
         }
         if(masini){
           h.push('<li><a href="'+esc(c.url)+'" target="_blank" rel="noopener">'+nr(c.pret)+' € · '
-            +esc(c.model)+'</a><span class="det">'+c.an+' · '+nr(c.km)+' km · '+esc(c.zona)+'</span>');
+            +esc(c.model)+'</a><span class="det">'+c.an+' · '+nr(c.km)+' km · '+esc(c.zona)+(c.res!=null?' · <b>'+(c.res<0?Math.round(-c.res*100)+'% sub':Math.round(c.res*100)+'% peste')+' piață</b> (~'+nr(Math.round(c.pred/100)*100)+' €) · durabilitate '+c.nivel:'')+'</span>');
           if(c.warn) h.push('<span class="alte">'+esc(c.warn)+'</span>');
           h.push('</li>');
           return;
