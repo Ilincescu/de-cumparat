@@ -22,7 +22,10 @@ const mediana = a => { const s = a.slice().sort((x, y) => x - y); return s[Math.
 const eur = n => n.toLocaleString('ro-RO') + ' €';
 
 // Ieftin din motive care nu sunt chilipir: o cota parte, un birou, o chirie.
-const NU_E_OFERTA = /cot[aă]|\d+\/\d+\s+din|birou|spa[tț]iu|[iî]nchiri|garsonier|subsol|demisol|apartament (la |de )?cas/i;
+// Si ce Mihai a scos deja din listele lui (REGULI.md, sectiunea 8): mansarda,
+// doua niveluri / scara interioara, etajul 4 sau mai sus. 2026-12-01: am pus ⚡ pe
+// un apartament de 40 mp "pe 2 niveluri, etaj 5/5" - exact ce nu vrea.
+const NU_E_OFERTA = /mansard|niveluri|duplex|scar[aă]\s+interioar|etaj(ul)?\s*([4-9]|\d{2})\b|cot[aă]|\d+\/\d+\s+din|birou|spa[tț]iu|[iî]nchiri|garsonier|subsol|demisol|apartament (la |de )?cas/i;
 
 function marcheaza(lista, asemanatoare, prag, minComparabile, bani = eur) {
   const marcate = [];

@@ -77,6 +77,8 @@
   .chip.own{background:var(--accent-soft);border-color:transparent;color:var(--accent)}
   .chip.shared{background:var(--warn-soft);border-color:transparent;color:var(--warn)}
   .chip.fit{background:var(--accent-soft);border-color:transparent;color:var(--accent);font-weight:700}
+  .card.tare{border:2px solid var(--warn);background:var(--warn-soft);box-shadow:0 0 0 3px var(--warn-soft)}
+  .tare-motiv{font-size:12.5px;font-weight:700;color:var(--warn)}
   .chip.tare{background:var(--warn);border-color:transparent;color:var(--surface-2);font-weight:700}
   .flag{font-size:12px;background:var(--warn-soft);color:var(--warn);border-radius:9px;
     padding:7px 9px;line-height:1.35}
@@ -662,9 +664,10 @@
         ? (nota?'<div class="note-ro">'+nota.replace(/</g,"&lt;")+'</div>':'')
         : '<textarea class="note" data-note="'+o.u+'" placeholder="Nota ta despre anuntul asta"'+
           (nota?'':' hidden')+'>'+nota.replace(/</g,"&lt;")+'</textarea>';
-      return '<article class="card'+(picked?' picked':'')+(seen[o.u]&&!shared?' seen':'')+'">'+
+      return '<article class="card'+(o.tare?' tare':'')+(picked?' picked':'')+(seen[o.u]&&!shared?' seen':'')+'">'+
         '<div><div class="price">'+money(o.p)+'</div><div class="zone">'+(o.z||"")+'</div></div>'+
         '<div class="t">'+head+'</div>'+
+        (o.tare?'<div class="tare-motiv">⚡ '+o.tare+'</div>':'')+
         '<div class="chips">'+shChips+(o.tare?'<span class="chip tare" title="'+o.tare+'">⚡ ofertă rară</span>':'')+badge+chips.map(function(c){return '<span class="chip">'+c+'</span>';}).join("")+'</div>'+
         flag+shNote+notaHtml+
         '<div class="acts"><a href="'+o.u+'" target="_blank" rel="noopener">Vezi anunțul</a>'+

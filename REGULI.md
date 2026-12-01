@@ -33,6 +33,7 @@ suficientă — trebuie construit ceva care s-o facă imposibilă.
 | Text de agenție repetat ca fapt | 4 | regula de citare a sursei; verificarea camerelor și a suprafeței în poze la top (prompt-zilnic.txt) |
 | I-am propus case pe care le respinsese | 3 | memoria `case-respinse-de-mihai`, verificată de `verifica.js`; `azi.js` respinge și pe proprietate (cartier + mp + preț), fiindcă aceeași casă revine cu alt ID |
 | Potrivire pe titlu, nu pe ID | 2 | regula de ID |
+| Am scos în evidență („⚡ ofertă rară”) un apartament pe care Mihai îl exclusese deja: mansardă, 2 niveluri, etaj 5 (2026-12-01) | 1 | `oferte-tari.js` aplică aceleași excluderi ca secțiunea 8; înainte de a scoate ceva în evidență, trec oferta prin regulile lui |
 
 ---
 
