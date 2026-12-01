@@ -67,12 +67,21 @@ console.log(`  ${scoase.mansarda.length} apartamente la mansarda`);
 // - care se calculeaza in browser din date.json, nu din azi.json - nu trebuie sa le
 // arate (2026-12-01: casa din Lupeni cu demisol, respinsa, era a treia in top).
 // Campul `resp` il citeste index.html. Potrivire pe ID-ul Storia sau pe URL intreg.
-const respinse = JSON.parse(fs.readFileSync(path.join(__dirname, 'respinse.json'), 'utf8')).case.map(x => x.id);
+const respinseCase = JSON.parse(fs.readFileSync(path.join(__dirname, 'respinse.json'), 'utf8')).case;
+const respinse = respinseCase.map(x => x.id);
 const idAnunt = u => ((String(u).match(/-(ID[A-Za-z0-9]+)(?:\.html)?$/) || [])[1]) || String(u);
+// Aceeasi casa pe alt portal are alt ID (MAAC, imobiliare.ro): pret identic si
+// aceiasi mp (utili sau teren) ca in descrierea din respinse.json (2026-12-01: casa din
+// Gusterita 170.000, igrasie, respinsa pe Storia, reaparea in top dupa MAAC).
+const aceeasiProprietate = o => respinseCase.some(r => {
+  if (!o.p || o.p !== r.pret) return false;
+  const teren = (String(o.g || '').match(/teren[^,;]*?(\d+)\s*mp/i) || [])[1];
+  return (o.a && new RegExp('\\b' + o.a + ' mp').test(r.ce)) || (teren && new RegExp('teren ' + teren + ' mp').test(r.ce));
+});
 let marcateResp = 0;
 j.anunturi.forEach(o => {
   if (o.k !== 'casa') return;
-  const respinsa = respinse.includes(idAnunt(o.u));
+  const respinsa = respinse.includes(idAnunt(o.u)) || aceeasiProprietate(o);
   if (respinsa && !o.resp) { o.resp = true; marcateResp++; }
   if (!respinsa && o.resp) delete o.resp;
 });

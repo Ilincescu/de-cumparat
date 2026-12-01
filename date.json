@@ -70,7 +70,8 @@
    "pn": 11,
    "pmin": 863,
    "pmax": 2690,
-   "ps": "cartier"
+   "ps": "cartier",
+   "resp": true
   },
   {
    "k": "casa",
@@ -1740,7 +1741,8 @@
    "pn": 14,
    "pmin": 786,
    "pmax": 3619,
-   "ps": "cartier"
+   "ps": "cartier",
+   "resp": true
   },
   {
    "k": "casa",
@@ -6025,7 +6027,8 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-3-camere-275652268",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "alte": 2
+   "alte": 2,
+   "resp": true
   },
   {
    "k": "casa",
@@ -6139,7 +6142,8 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-piata-cluj-2-camere-275994813",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "alte": 1
+   "alte": 1,
+   "resp": true
   },
   {
    "k": "casa",
@@ -6186,7 +6190,8 @@
    "u": "https://www.imobiliare.ro/oferta/duplex-de-vanzare-sibiu-vasile-aaron-2-camere-249123285",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "dup": "IDCj1H"
+   "dup": "IDCj1H",
+   "resp": true
   },
   {
    "k": "casa",
@@ -6224,7 +6229,8 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-2-camere-272377513",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "alte": 1
+   "alte": 1,
+   "resp": true
   },
   {
    "k": "casa",
@@ -6665,7 +6671,8 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-2-camere-275737404",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "alte": 2
+   "alte": 2,
+   "resp": true
   },
   {
    "k": "casa",
@@ -6926,7 +6933,8 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-piata-cluj-4-camere-275538306",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "dup": "IDHeWV"
+   "dup": "IDHeWV",
+   "resp": true
   },
   {
    "k": "casa",
@@ -8072,7 +8080,8 @@
    "pn": 11,
    "pmin": 863,
    "pmax": 2690,
-   "ps": "cartier"
+   "ps": "cartier",
+   "resp": true
   },
   {
    "k": "casa",
@@ -8214,7 +8223,8 @@
    "pn": 9,
    "pmin": 1215,
    "pmax": 3930,
-   "ps": "cartier"
+   "ps": "cartier",
+   "resp": true
   },
   {
    "k": "casa",
@@ -8332,7 +8342,8 @@
    "pn": 10,
    "pmin": 863,
    "pmax": 2690,
-   "ps": "cartier"
+   "ps": "cartier",
+   "resp": true
   },
   {
    "k": "casa",
@@ -8866,7 +8877,8 @@
    "pn": 20,
    "pmin": 1030,
    "pmax": 2901,
-   "ps": "cartier"
+   "ps": "cartier",
+   "resp": true
   },
   {
    "k": "casa",
@@ -9420,7 +9432,8 @@
    "pn": 11,
    "pmin": 863,
    "pmax": 2690,
-   "ps": "cartier"
+   "ps": "cartier",
+   "resp": true
   },
   {
    "k": "casa",
@@ -10765,7 +10778,8 @@
    "u": "https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/case-vile/anunt/casa-individuala-de-vanzare-3-camere-curte-400-mp-zona-turnisor/5548298e59827e9d1h174d9216347255.html",
    "warn": "Din publi24; detalii neverificate in descriere.",
    "d": "2026-11-09",
-   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-3-camere-275652268"
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-3-camere-275652268",
+   "resp": true
   },
   {
    "k": "casa",
@@ -10833,7 +10847,8 @@
    "pn": 15,
    "pmin": 1016,
    "pmax": 4662,
-   "ps": "cartier"
+   "ps": "cartier",
+   "resp": true
   },
   {
    "k": "casa",
@@ -11955,7 +11970,8 @@
    "pn": 179,
    "pmin": 616,
    "pmax": 4662,
-   "ps": "oras"
+   "ps": "oras",
+   "resp": true
   },
   {
    "k": "casa",
@@ -11999,7 +12015,8 @@
    "pn": 14,
    "pmin": 786,
    "pmax": 3619,
-   "ps": "cartier"
+   "ps": "cartier",
+   "resp": true
   },
   {
    "k": "casa",
@@ -14040,7 +14057,8 @@
    "pn": 20,
    "pmin": 1030,
    "pmax": 2901,
-   "ps": "cartier"
+   "ps": "cartier",
+   "resp": true
   },
   {
    "k": "casa",
@@ -14154,7 +14172,8 @@
    "pn": 21,
    "pmin": 1030,
    "pmax": 2901,
-   "ps": "cartier"
+   "ps": "cartier",
+   "resp": true
   },
   {
    "k": "casa",
@@ -14682,7 +14701,8 @@
    "pn": 8,
    "pmin": 1183,
    "pmax": 4662,
-   "ps": "cartier"
+   "ps": "cartier",
+   "resp": true
   },
   {
    "k": "casa",
@@ -14913,7 +14933,8 @@
    "pn": 20,
    "pmin": 1030,
    "pmax": 2901,
-   "ps": "cartier"
+   "ps": "cartier",
+   "resp": true
   },
   {
    "k": "casa",
@@ -14982,7 +15003,8 @@
    "pn": 10,
    "pmin": 863,
    "pmax": 2690,
-   "ps": "cartier"
+   "ps": "cartier",
+   "resp": true
   },
   {
    "k": "casa",
@@ -15027,7 +15049,8 @@
    "pn": 8,
    "pmin": 863,
    "pmax": 2913,
-   "ps": "cartier"
+   "ps": "cartier",
+   "resp": true
   },
   {
    "k": "ap",
@@ -15606,7 +15629,8 @@
    "pn": 8,
    "pmin": 1183,
    "pmax": 4662,
-   "ps": "cartier"
+   "ps": "cartier",
+   "resp": true
   },
   {
    "k": "casa",
@@ -15628,7 +15652,8 @@
    "pn": 16,
    "pmin": 1006,
    "pmax": 2158,
-   "ps": "cartier"
+   "ps": "cartier",
+   "resp": true
   },
   {
    "k": "casa",
@@ -15651,7 +15676,8 @@
    "pn": 12,
    "pmin": 1087,
    "pmax": 3423,
-   "ps": "cartier"
+   "ps": "cartier",
+   "resp": true
   },
   {
    "k": "casa",
