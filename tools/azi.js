@@ -411,7 +411,7 @@ function surse() {
   try { jurnal = JSON.parse(fs.readFileSync(path.join(__dirname, 'cautari.json'), 'utf8')); } catch (e) { /* inca nimic */ }
   const AZI = new Date().toISOString().slice(0, 10);
   return [
-    { nume: 'Storia', pentru: 'case' },
+    { nume: 'Storia', pentru: 'case' }, // case si apartamente
     { nume: 'Autovit', pentru: 'mașini' },
   ].map(s => {
     const j = jurnal[s.nume];
@@ -434,13 +434,13 @@ function surse() {
 function nuAmCautat() {
   const AZI = new Date().toISOString().slice(0, 10);
   const out = [];
-  surse().forEach(s => { if (!s.cand || s.cand.slice(0, 10) !== AZI) out.push({ nume: s.nume, motiv: s.cand ? `ultima căutare: ${s.stare}` : 'n-a rulat niciodată' }); });
+  surse().forEach(s => { if (!s.cand || s.cand.slice(0, 10) !== AZI) out.push({ nume: s.nume, pentru: s.pentru === 'mașini' ? 'masini' : 'case', motiv: s.cand ? `ultima căutare: ${s.stare}` : 'n-a rulat niciodată' }); });
   const dir = path.join(__dirname, 'externe');
   const azi = f => { try { return fs.statSync(path.join(dir, f)).mtime.toISOString().slice(0, 10) === AZI; } catch (e) { return false; } };
   [['OLX', ['olx-raw.json', 'olx-chirii.json']],
    ['imobiliare.ro', ['imobiliare-raw.json', 'imobiliare-chirii.json']],
    ['Facebook', ['facebook-raw.json', 'facebook-chirii.json']]]
-    .forEach(([nume, fis]) => { if (!fis.every(azi)) out.push({ nume, motiv: 'n-am putut deschide browserul' }); });
+    .forEach(([nume, fis]) => { if (!fis.every(azi)) out.push({ nume, pentru: 'case', motiv: 'nu le-am citit azi' }); });
   return out;
 }
 

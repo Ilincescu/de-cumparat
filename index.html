@@ -1144,7 +1144,8 @@
                   +esc(s.nume)+' <b>'+esc(cand||s.stare)+'</b>'
                   +(s.gasite!=null?' · '+nr(s.gasite)+' găsite':'')+'</span>';
               }).join("")+'</div></div>'];
-    var nc=AZI.nu_am_cautat||[];
+    // Avertismentul arata doar sursele care conteaza pentru categoria deschisa (OLX/imobiliare/Facebook sunt case si apartamente, nu masini)
+    var nc=(AZI.nu_am_cautat||[]).filter(function(x){return (x.pentru||'case')===(masini?'masini':'case');});
     if(nc.length) h.push('<p class="rosu"><b>Nu am reușit să caut peste tot.</b> Lipsesc: '+(function(){var g={};nc.forEach(function(x){(g[x.motiv]=g[x.motiv]||[]).push(x.nume);});return Object.keys(g).map(function(m){return esc(g[m].join(', '))+' ('+esc(m)+')';}).join('; ');})()+'. Lista de mai jos nu e completă.</p>');
     if(!lista.length){
       h.push('<p class="gol">'+((masini||state.k==="casa")?'Nimic care să bifeze filtrele de mai jos.':'Nimic nou care să bifeze criteriile.')+'</p>');
