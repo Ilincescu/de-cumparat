@@ -413,7 +413,7 @@
     var b=e.target.closest("button"); if(!b) return;
     var m=b.getAttribute("data-m");
     if(!m) state.models={}; else state.models[m]=!state.models[m];
-    modelChips(); render();
+    modelChips(); render(); dimineata();
   });
 
   function years(){
@@ -478,6 +478,7 @@
 
   function render(){
     var list=visible(), g=el("grid"), all=items();
+    if(isCar()&&AZI) dimineata(); // topul de sus urmeaza filtrele
     var n=favCount();
     el("count").textContent=list.length+(list.length===1?" anunț":" anunțuri")+" sub "+money(state.maxp)+
       (n?"  ·  "+n+(n===1?" favorit":" favorite")+" salvate pe dispozitivul ăsta":"");
@@ -641,7 +642,7 @@
   }
 
   el("maxp").addEventListener("input",function(){
-    state.maxp=+this.value; el("maxpVal").textContent=money(state.maxp); if(isCar()) modelChips(); setPortals(); render();
+    state.maxp=+this.value; el("maxpVal").textContent=money(state.maxp); if(isCar()) modelChips(); setPortals(); render(); dimineata();
   });
   el("minmp").addEventListener("input",function(){
     state.minmp=+this.value;
@@ -654,13 +655,13 @@
     render();
   });
   el("maxkm").addEventListener("input",function(){
-    state.maxkm=+this.value; el("maxkmVal").textContent=nr(state.maxkm)+" km"; modelChips(); setPortals(); render();
+    state.maxkm=+this.value; el("maxkmVal").textContent=nr(state.maxkm)+" km"; modelChips(); setPortals(); render(); dimineata();
   });
-  el("minan").addEventListener("change",function(){state.minan=+this.value;modelChips();setPortals();render();});
+  el("minan").addEventListener("change",function(){state.minan=+this.value;modelChips();setPortals();render();dimineata();});
   el("zone").addEventListener("change",function(){state.zone=this.value;render();});
   el("own").addEventListener("change",function(){state.own=this.checked;render();});
   el("nod2").addEventListener("change",function(){state.nod2=this.checked;render();});
-  el("nogj").addEventListener("change",function(){state.nogj=this.checked;render();});
+  el("nogj").addEventListener("change",function(){state.nogj=this.checked;render();dimineata();});
   el("nowarn").addEventListener("change",function(){state.nowarn=this.checked;render();});
   el("mysize").addEventListener("change",function(){state.mysize=this.checked;render();});
   el("onlyfav").addEventListener("change",function(){state.onlyfav=this.checked;render();});
@@ -810,6 +811,14 @@
     var masini=state.k==="masina", ap=state.k==="ap";
     var lista=masini?AZI.masini:ap?(AZI.apartamente||[]):AZI.case;
     var rezerva=masini?AZI.masini_din_rezerva:ap?false:AZI.din_rezerva;
+    // Mihai, 2026-12-01: topul de masini urmeaza filtrele (pret, model, an, km), nu
+    // lista fixa din azi.json. Scor: mai nou, mai putini km, mai ieftin (ca in top-masini.html).
+    if(masini){
+      lista=visible().filter(function(o){return o.p>=3000;}).map(function(o){
+        return {sc:(2026-o.an)*1.5+o.km/10000+o.p/2500,pret:o.p,url:o.u,model:o.m,an:o.an,km:o.km,zona:o.z,warn:o.warn};
+      }).sort(function(a,b){return a.sc-b.sc;}).slice(0,3);
+      rezerva=false;
+    }
     var h=['<div class="cap"><div>'
             +'<h2>În dimineața asta</h2>'
             +'<p class="cand">'+esc(AZI.de_la)+' → '+esc(AZI.pana_la)+'</p></div>'
@@ -824,6 +833,7 @@
     if(!lista.length){
       h.push('<p class="gol">Nimic nou care să bifeze criteriile.</p>');
     }else{
+      if(masini) h.push('<p class="nota">Primele 3 după filtrele de mai jos (preț, model, an, km): mai nou, mai puțini km, mai ieftin.</p>');
       if(rezerva) h.push('<p class="nota">'+(masini
         ? (lista.some(function(c){return c.nou})
           ? 'Prea puține noi. Completat cu cele mai bune de pe toată lista.'

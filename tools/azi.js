@@ -386,18 +386,17 @@ function filtreazaMasina(m) {
   // Bugetul e 10.000; pana la 15.000 doar pentru o oferta rara (tare, din
   // oferte-tari.js). Il urcasem pe nesimtite la 11.500 si toate recomandarile
   // ajunsesera peste buget.
-  if (!m.p || m.p > 15000) return 'peste buget';
+  if (!m.p || m.p > 17500) return 'peste buget'; // Mihai, 2026-12-01: buget 17.500
   // Un SUV din 2020+ nu se vinde sub 3.000: e pret de momeala ("1 €", rata,
   // avans). 2026-11-20: un BMW X5 din 2026 la 1 € a iesit pe locul 1.
   if (m.p < 3000) return 'pret nerealist (momeala sau avans)';
-  if (m.p > 10000 && !m.tare) return 'peste 10.000 si nu e oferta rara';
   return null;
 }
 
 function punctajMasina(m) {
   let p = (m.an - 2019) * 8;
   p += Math.round((100000 - m.km) / 100000 * 30);
-  p += Math.round((15000 - m.p) / 15000 * 25);
+  p += Math.round((17500 - m.p) / 17500 * 25);
   if (/sibiu|[sș]elimb[aă]r|cristian|cisn[aă]die/i.test(m.z || '')) p += 15;
   if (CUREA_IN_ULEI.test((m.m || '') + ' ' + (m.warn || ''))) p -= 25;
   else if (m.warn) p -= 8;
