@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-01 08:25",
+ "actualizat": "2026-12-01 09:00",
  "buget_total": 250000,
  "note": "Editeaza fisierul asta ca sa adaugi/stergi anunturi. Campuri: k = casa|ap, p = pret EUR, t = titlu, z = zona, r = camere, a = mp utili (null daca nu se stie), g = curte/teren (null daca nu se stie), c = proprie|comuna|null, af = true daca e in afara orasului Sibiu, src = storia|olx|facebook|publi24, u = link, d = data la care anuntul a fost vazut ultima oara. Criterii fixe: casa cu curte proprie si minim 50 mp utili; apartament de 2 camere, fara mansarda, fara apartamente de la dezvoltator (ansambluri noi, la alb, Magnolia/Residence si similare).",
  "observatii_casa": [
@@ -6402,7 +6402,7 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-3-camere-276039476",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "alte": 2
+   "alte": 3
   },
   {
    "k": "casa",
@@ -6464,7 +6464,7 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-275807197",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "alte": 2
+   "alte": 3
   },
   {
    "k": "casa",
@@ -7226,7 +7226,7 @@
    "u": "https://www.olx.ro/d/oferta/casa-4-camere-individuala-cu-etaj-tiglari-IDiU322.html",
    "warn": "Din olx; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "alte": 1
+   "alte": 2
   },
   {
    "k": "casa",
@@ -15299,7 +15299,7 @@
    "u": "https://www.storia.ro/ro/oferta/casa-de-vnzare-sibiu-2-camere-gusteria-50-mp-curte-IDI2ZO",
    "warn": null,
    "d": "2026-12-01",
-   "alte": 2
+   "alte": 3
   },
   {
    "k": "casa",
@@ -15407,6 +15407,117 @@
    "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-50mpu-decomandat-semaforului-IDEftF",
    "warn": null,
    "d": "2026-12-01"
+  },
+  {
+   "k": "casa",
+   "p": 229000,
+   "t": "Casa de Vanzare Sibiu cartier Tiglari, zona Atlasib",
+   "z": "Tiglari",
+   "r": 3,
+   "a": 190,
+   "g": "teren 580 mp",
+   "gm": null,
+   "c": null,
+   "src": "facebook",
+   "u": "https://www.facebook.com/marketplace/item/1575919497655581/",
+   "warn": "Din facebook; detalii neverificate in descriere.",
+   "d": "2026-12-01",
+   "alte": 1
+  },
+  {
+   "k": "casa",
+   "p": 229000,
+   "t": "Casa de Vanzare Sibiu Zona Pamira cu suprafața utila de 190 mp si teren de 720mp",
+   "z": "Tiglari",
+   "r": 3,
+   "a": 190,
+   "g": "teren 720 mp",
+   "gm": null,
+   "c": null,
+   "src": "facebook",
+   "u": "https://www.facebook.com/marketplace/item/1704868217276596/",
+   "warn": "Din facebook; detalii neverificate in descriere.",
+   "d": "2026-12-01",
+   "dup": "https://www.facebook.com/marketplace/item/1575919497655581/"
+  },
+  {
+   "k": "casa",
+   "p": 139990,
+   "t": "Casa de vânzare Sibiu | 2 camere | Gusterița, 50 mp, curte",
+   "z": "Gusterita",
+   "r": "2",
+   "a": "50",
+   "g": "curte 50 mp",
+   "gm": 50,
+   "c": "proprie",
+   "src": "imobiliare",
+   "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-2-camere-276263055",
+   "warn": "Din imobiliare; detalii neverificate in descriere.",
+   "d": "2026-12-01",
+   "dup": "IDI2ZO"
+  },
+  {
+   "k": "casa",
+   "p": 189900,
+   "t": "Casă de vânzare Sibiu | 3 camere | Tiglari | 159 mp | anexă",
+   "z": "Tiglari",
+   "r": "3",
+   "a": "159",
+   "g": "teren 369 mp",
+   "gm": null,
+   "c": null,
+   "src": "imobiliare",
+   "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-3-camere-276262965",
+   "warn": "Din imobiliare; detalii neverificate in descriere.",
+   "d": "2026-12-01",
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-3-camere-276039476"
+  },
+  {
+   "k": "casa",
+   "p": 195000,
+   "t": "Casa Individuala I 4 Camere I Acces 2 Starzi I Pivnita I Piata Cluj",
+   "z": "Piata Cluj",
+   "r": "4",
+   "a": "95",
+   "g": null,
+   "gm": null,
+   "c": null,
+   "src": "imobiliare",
+   "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-piata-cluj-4-camere-276263030",
+   "warn": "Din imobiliare; detalii neverificate in descriere.",
+   "d": "2026-12-01"
+  },
+  {
+   "k": "casa",
+   "p": 195000,
+   "t": "Casă individuală P+1 | 137 mp utili | 4 camere | Acces auto | Zona Lacul Binder",
+   "z": "Tiglari",
+   "r": "4",
+   "a": "137",
+   "g": null,
+   "gm": null,
+   "c": null,
+   "src": "imobiliare",
+   "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-4-camere-276263024",
+   "warn": "Din imobiliare; detalii neverificate in descriere.",
+   "d": "2026-12-01",
+   "dup": "IDiU322"
+  },
+  {
+   "k": "casa",
+   "p": 199000,
+   "t": "Casă 4 camere | Gușterița, Sibiu | 146 mp, teren 326 mp",
+   "z": "Gusterita",
+   "r": "4",
+   "a": "146",
+   "g": "teren 326 mp",
+   "gm": null,
+   "c": null,
+   "src": "imobiliare",
+   "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-276263060",
+   "warn": "Din imobiliare; detalii neverificate in descriere.",
+   "d": "2026-12-01",
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-275807197"
   }
  ]
 }
