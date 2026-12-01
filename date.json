@@ -17566,7 +17566,8 @@
    "pn": 21,
    "pmin": 1030,
    "pmax": 2901,
-   "ps": "cartier"
+   "ps": "cartier",
+   "resp": true
   },
   {
    "k": "casa",
