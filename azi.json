@@ -1,5 +1,5 @@
 {
- "generat": "2026-12-01 04:59",
+ "generat": "2026-12-01 05:36",
  "de_la": "2026-11-30",
  "pana_la": "2026-12-01",
  "case_noi": 0,
@@ -13,53 +13,20 @@
  "chirii_din": "2026-12-01",
  "apartamente": [
   {
-   "alte": [
-    {
-     "pret": 49990,
-     "url": "https://www.storia.ro/ro/oferta/apartament-de-vanzare-cu-2-camere-in-zona-tiglari-sibiu-IDED8z"
-    }
-   ],
-   "pret": 49990,
-   "mpu": 30,
-   "zona": "Tiglari, Sibiu",
-   "creat": "2026-11-13",
-   "chirie": 350,
-   "chirie_din": "oras",
-   "chirie_n": 6,
-   "chirie_mp": [
-    26,
-    35
-   ],
-   "ani": 19,
-   "net": 2720,
-   "luni_goale": 2,
-   "cost_total": 51790,
-   "fara_comision": false,
-   "riscuri": [
-    "zona din anunț Tiglari, pinul Storia Veteranilor De Razboi",
-    "parter"
-   ],
-   "la_casa": false,
-   "nou": false,
-   "titlu": "Apartament de vanzare cu 2 camere in zona Tiglari Sibiu",
-   "url": "https://www.storia.ro/ro/oferta/apartament-de-vanzare-cu-2-camere-in-zona-tiglari-sibiu-IDJejJ",
-   "scor": 19.03974118598581
-  },
-  {
    "alte": [],
    "pret": 54000,
    "mpu": 36,
    "zona": "Lazaret, Sibiu",
    "creat": "2024-08-22",
-   "chirie": 340,
+   "chirie": 350,
    "chirie_din": "oras",
-   "chirie_n": 59,
+   "chirie_n": 21,
    "chirie_mp": [
     31,
     41
    ],
-   "ani": 21.6,
-   "net": 2588,
+   "ani": 20.9,
+   "net": 2680,
    "luni_goale": 2,
    "cost_total": 55944,
    "fara_comision": false,
@@ -71,36 +38,69 @@
    "nou": false,
    "titlu": "Apartament 2 camere zona Lazaret",
    "url": "https://www.storia.ro/ro/oferta/apartament-2-camere-zona-lazaret-IDBcBD",
-   "scor": 21.616692426584233
+   "scor": 20.87462686567164
+  },
+  {
+   "alte": [
+    {
+     "pret": 78000,
+     "url": "https://www.storia.ro/ro/oferta/apartament-2-camere-parter-terezian-IDIzgQ"
+    }
+   ],
+   "pret": 78000,
+   "mpu": 46,
+   "zona": "Terezian, Sibiu",
+   "creat": "2026-06-24",
+   "stare": "ready_to_use",
+   "chirie": 450,
+   "chirie_din": "Terezian",
+   "chirie_n": 6,
+   "chirie_mp": [
+    37,
+    55
+   ],
+   "ani": 21.4,
+   "net": 3774,
+   "luni_goale": 1,
+   "cost_total": 80808,
+   "fara_comision": false,
+   "riscuri": [
+    "parter",
+    "nu scrie de centrală proprie"
+   ],
+   "la_casa": false,
+   "nou": false,
+   "titlu": "Apartament 2 camere de vanzare - 46 MPU - Parter - Terezian Sibiu",
+   "url": "https://www.storia.ro/ro/oferta/apartament-2-camere-de-vanzare-46-mpu-parter-terezian-sibiu-IDHGRd",
+   "scor": 21.41176470588235
   },
   {
    "alte": [],
-   "pret": 72900,
-   "mpu": 49,
-   "zona": "Centrul Istoric, Sibiu",
-   "creat": "2026-10-23",
+   "pret": 79900,
+   "mpu": 43,
+   "zona": "Terezian, Sibiu",
+   "creat": "2026-11-16",
    "stare": "ready_to_use",
-   "chirie": 400,
-   "chirie_din": "Centrul Istoric",
-   "chirie_n": 19,
+   "chirie": 450,
+   "chirie_din": "Terezian",
+   "chirie_n": 6,
    "chirie_mp": [
-    39,
-    59
+    34,
+    52
    ],
-   "ani": 22.8,
-   "net": 3319,
+   "ani": 22,
+   "net": 3755,
    "luni_goale": 1,
-   "cost_total": 75524,
+   "cost_total": 82776,
    "fara_comision": false,
    "riscuri": [
-    "bloc din 1900",
-    "nu scrie de centrală proprie"
+    "bloc din 1968"
    ],
-   "la_casa": true,
+   "la_casa": false,
    "nou": false,
-   "titlu": "Apartament etajul 1 la casa cu 2 camere in zona Centrala din Sibiu",
-   "url": "https://www.storia.ro/ro/oferta/apartament-etajul-1-la-casa-cu-2-camere-in-zona-centrala-din-sibiu-IDIZ4M",
-   "scor": 22.755046700813498
+   "titlu": "Apartament cu 2 camere și balcon în Terezian",
+   "url": "https://www.storia.ro/ro/oferta/apartament-cu-2-camere-i-balcon-n-terezian-IDJf5M",
+   "scor": 22.044207723035953
   }
  ],
  "surse": [
@@ -179,36 +179,36 @@
  ],
  "masini": [
   {
-   "pret": 9999,
-   "model": "Dacia Sandero Stepway TCe 90 MT6 Comfort",
-   "an": 2021,
-   "km": 29763,
-   "zona": "Bascov",
-   "warn": null,
-   "url": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-ver-tce-90-mt6-comfort-ID7HQtxR.html",
-   "scor": 45,
-   "nou": false
-  },
-  {
-   "pret": 6690,
-   "model": "Dacia Sandero Stepway",
-   "an": 2020,
-   "km": 79000,
+   "pret": 14900,
+   "model": "Dacia Sandero Stepway ECO-G 100 MT6 Extreme+",
+   "an": 2025,
+   "km": 13000,
    "zona": "Selimbar",
    "warn": null,
-   "url": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-ID7HQXqa.html",
-   "scor": 43,
+   "url": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-ver-eco-g-100-mt6-extremeplus-ID7HR6kf.html",
+   "scor": 93,
    "nou": false
   },
   {
-   "pret": 8500,
-   "model": "Dacia Logan Stepway",
-   "an": 2020,
-   "km": 24240,
-   "zona": "Bucuresti",
+   "pret": 12490,
+   "model": "Dacia Sandero Stepway",
+   "an": 2025,
+   "km": 7873,
+   "zona": "Craiova",
    "warn": null,
-   "url": "https://www.autovit.ro/autoturisme/anunt/dacia-dacia-logan-stepway-OLX_ID7HR6x0.html",
-   "scor": 42,
+   "url": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-OLX_ID7HR5rp.html",
+   "scor": 83,
+   "nou": false
+  },
+  {
+   "pret": 12999,
+   "model": "Dacia Sandero Stepway ECO-G 100 MT6 Extreme+",
+   "an": 2024,
+   "km": 3600,
+   "zona": "Pitesti",
+   "warn": null,
+   "url": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-ver-eco-g-100-mt6-extremeplus-ID7HQMqL.html",
+   "scor": 75,
    "nou": false
   }
  ]

@@ -63,7 +63,8 @@
      "u": "https://www.autovit.ro/autoturisme/anunt/ford-kuga-ver-2-5-duratec-fhev-4x4-active-x-ID7HR6Hh.html",
      "d": "2026-11-25"
     }
-   ]
+   ],
+   "eroare": "fetch failed"
   },
   {
    "id": "mg-ehs-phev",
@@ -134,7 +135,8 @@
      "u": "https://www.autovit.ro/autoturisme/anunt/mg-hs-ID7HR3AR.html",
      "d": "2026-11-16"
     }
-   ]
+   ],
+   "eroare": "fetch failed"
   }
  ]
 }
