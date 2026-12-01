@@ -61,6 +61,21 @@ console.log(`  ${scoase.cladire.length} case care sunt doar o parte dintr-o clad
 console.log(`  ${scoase.servitute.length} case cu servitute / acces prin curtea altuia`);
 console.log(`  ${scoase.mansarda.length} apartamente la mansarda`);
 
+// Casele respinse de Mihai (tools/respinse.json) ramana in lista, dar topul paginii
+// - care se calculeaza in browser din date.json, nu din azi.json - nu trebuie sa le
+// arate (2026-12-01: casa din Lupeni cu demisol, respinsa, era a treia in top).
+// Campul `resp` il citeste index.html. Potrivire pe ID-ul Storia sau pe URL intreg.
+const respinse = JSON.parse(fs.readFileSync(path.join(__dirname, 'respinse.json'), 'utf8')).case.map(x => x.id);
+const idAnunt = u => ((String(u).match(/-(ID[A-Za-z0-9]+)(?:\.html)?$/) || [])[1]) || String(u);
+let marcateResp = 0;
+j.anunturi.forEach(o => {
+  if (o.k !== 'casa') return;
+  const respinsa = respinse.includes(idAnunt(o.u));
+  if (respinsa && !o.resp) { o.resp = true; marcateResp++; }
+  if (!respinsa && o.resp) delete o.resp;
+});
+console.log(`  ${marcateResp} case marcate ca respinse (nu intra in topul paginii)`);
+
 if (!SCRIE) { console.log('\n(proba; ruleaza cu --scrie ca sa salvez)'); process.exit(0); }
 fs.writeFileSync(cale, JSON.stringify(j, null, 1));
 console.log('\nscris in date.json');

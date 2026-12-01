@@ -1125,7 +1125,7 @@
     // La fel pentru case: primele 3 dupa filtrele de sus, cu scorul din tools/azi.js
     // (curte 150-450 mp, 70-100 mp utili, pret mai mic).
     if(state.k==="casa"){
-      lista=visible().map(function(o){
+      lista=visible().filter(function(o){return !o.resp;}).map(function(o){
         var c=o.gm||0, sc=0;
         sc+= c>=150&&c<=450?30 : c>450?18 : 12;
         sc+= o.a>=70&&o.a<=100?25 : o.a&&o.a<=130?14 : 4;

@@ -123,7 +123,8 @@
    "warn": "Are doua intrari din curte si e compartimentata ca sa poata fi folosita ca doua apartamente de cate 2 camere. Necesita renovare: instalatiile de apa si canalizare trebuie inlocuite, tamplarie de lemn. Str. D. D. Rosca, cu anexe gospodaresti pe proprietate.",
    "d": "2026-11-10",
    "d2": true,
-   "alte": 1
+   "alte": 1,
+   "resp": true
   },
   {
    "k": "casa",
@@ -136,7 +137,8 @@
    "c": "proprie",
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/casa-de-vanzare-zona-calea-surii-mici-IDIx6O",
-   "d": "2026-09-18"
+   "d": "2026-09-18",
+   "resp": true
   },
   {
    "k": "casa",
@@ -372,20 +374,6 @@
   },
   {
    "k": "casa",
-   "p": 190000,
-   "t": "Casa pe un nivel, 141 mp utili, mobilata, pivnita",
-   "z": "Turnisor",
-   "r": null,
-   "a": 141,
-   "g": null,
-   "c": "comuna",
-   "src": "storia",
-   "u": "https://www.storia.ro/ro/oferta/casa-pe-un-nivel-141mp-utili-mobilata-pivnita-zona-turnisor-IDHwvO",
-   "warn": null,
-   "d": "2026-11-13"
-  },
-  {
-   "k": "casa",
    "p": 195000,
    "t": "Casa 4 camere in centrul istoric, str. Bastionului, 107 mp, 2 terase, pivnita, parcare in curte",
    "z": "Centrul Istoric",
@@ -412,7 +400,8 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-zona-piata-cluj-IDHeWV",
    "d": "2026-09-18",
-   "alte": 2
+   "alte": 2,
+   "resp": true
   },
   {
    "k": "casa",
@@ -456,7 +445,8 @@
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-cu-teren-237-mp-garaj-in-zona-lupeni-sibiu-IDIxDs",
    "warn": "Detalii neverificate in descriere.",
    "d": "2026-11-13",
-   "alte": 7
+   "alte": 7,
+   "resp": true
   },
   {
    "k": "casa",
@@ -576,20 +566,6 @@
    "warn": "Doua corpuri de cladire, scrie chiar in titlu - poti locui intr-unul si inchiria celalalt. Detalii neverificate in descriere.",
    "d": "2026-09-20",
    "d2": true
-  },
-  {
-   "k": "casa",
-   "p": 213000,
-   "t": "Casa de renovat, 4 camere, 130 mp",
-   "z": "Centrul Istoric",
-   "r": 4,
-   "a": 130,
-   "g": null,
-   "c": "comuna",
-   "src": "storia",
-   "u": "https://www.storia.ro/ro/oferta/casa-de-renovat-4-camere-130-mp-centrul-istoric-sibiu-IDIlSz",
-   "warn": "Necesita renovare. Acelasi imobil apare si ca IDIgpR. Detalii neverificate in descriere.",
-   "d": "2026-11-20"
   },
   {
    "k": "casa",
@@ -1666,7 +1642,8 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-cu-teren-de-238-mp-zona-turnisor-IDCPZh",
    "warn": null,
-   "d": "2026-09-25"
+   "d": "2026-09-25",
+   "resp": true
   },
   {
    "k": "casa",
@@ -7525,7 +7502,8 @@
    "u": "https://lajumate.ro/ad/casa-in-zona-centrala-16982999",
    "warn": "Din lajumate; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "alte": 2
+   "alte": 2,
+   "resp": true
   },
   {
    "k": "casa",
@@ -9359,7 +9337,8 @@
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-turnisor-teren-292-mp-IDwjcV",
    "warn": null,
    "d": "2026-11-03",
-   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-2-camere-272377513"
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-2-camere-272377513",
+   "resp": true
   },
   {
    "k": "ap",
@@ -9943,7 +9922,8 @@
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-in-sibiu-pivnita-pod-teren-238-mp-zona-turnisor-IDFsCl",
    "warn": null,
    "d": "2026-11-09",
-   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-2-camere-275737404"
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-2-camere-275737404",
+   "resp": true
   },
   {
    "k": "ap",
@@ -11593,7 +11573,8 @@
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-i-4-camere-i-acces-auto-i-curte-i-terezian-IDEqhl",
    "warn": null,
    "d": "2026-11-13",
-   "dup": "https://www.maac.ro/casa-vila-4-camere-de-vanzare-terezian-sibiu-cp2643500/"
+   "dup": "https://www.maac.ro/casa-vila-4-camere-de-vanzare-terezian-sibiu-cp2643500/",
+   "resp": true
   },
   {
    "k": "casa",
@@ -13838,7 +13819,8 @@
    "src": "olx",
    "u": "https://www.olx.ro/d/oferta/casa-3-camere-gradina-574-mp-IDl8djS.html",
    "warn": "Din olx; detalii neverificate in descriere.",
-   "d": "2026-11-24"
+   "d": "2026-11-24",
+   "resp": true
   },
   {
    "k": "casa",
@@ -14022,7 +14004,8 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/cas-modern-low-e-independent-energetic-construcie-la-comand-IDGXS9",
    "warn": null,
-   "d": "2026-11-25"
+   "d": "2026-11-25",
+   "resp": true
   },
   {
    "k": "casa",
@@ -14037,7 +14020,8 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-i-acces-auto-i-piata-cluj-kogalniceanu-IDGPlk",
    "warn": "Declarata de renovat in fisa tehnica.",
-   "d": "2026-11-25"
+   "d": "2026-11-25",
+   "resp": true
   },
   {
    "k": "casa",
@@ -14068,7 +14052,8 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-teren-359-mp-pivnita-lazaret-IDGptL",
    "warn": null,
-   "d": "2026-11-25"
+   "d": "2026-11-25",
+   "resp": true
   },
   {
    "k": "casa",
@@ -14083,7 +14068,8 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/casa-single-de-vanzare-sibiu-zona-milea-teren-329-mp-IDGlPb",
    "warn": null,
-   "d": "2026-11-25"
+   "d": "2026-11-25",
+   "resp": true
   },
   {
    "k": "casa",
