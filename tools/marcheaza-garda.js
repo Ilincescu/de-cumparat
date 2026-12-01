@@ -21,6 +21,9 @@ const GARDA_INALTA = new RegExp([
   'tiguan', 't-?cross', 't-?roc', 'taigo', 'kamiq', 'karoq', 'kodiaq', 'q[2358]\\b',
   'ecosport', 'kuga', 'puma', 'bronco',
   'xc[46]0', 'x[1356]\\b', 'gla', 'glb', 'glc',
+  // Mihai, 2026-12-01: aceeasi lista ca in scan.js (MG lipsea)
+  '\\bmg\\s?(zs|hs|ehs|marvel)', 'ateca', 'arona', 'formentor', 'mokka', 'cx-?30', 'c-hr', 'yaris cross', 'hr-v', 'cr-v',
+  'c[345] aircross', '500x', 'eclipse cross', '\\basx\\b',
   'dokker', 'caddy', 'berlingo', 'partner', 'rifter', 'combo', 'doblo', 'express',
 ].join('|'), 'i');
 

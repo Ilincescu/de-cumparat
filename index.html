@@ -218,6 +218,10 @@
     <label>Model</label>
     <span id="modelChips" style="display:flex;flex-wrap:wrap;gap:6px"></span>
   </div>
+  <div class="row" id="hideRow" hidden>
+    <label>Ascunde</label>
+    <span id="hideChips" style="display:flex;flex-wrap:wrap;gap:6px"></span>
+  </div>
   <div class="row">
     <label for="zone" id="zoneLabel">Zonă</label>
     <select id="zone"></select>
@@ -298,7 +302,7 @@
   var SHARE={persoane:{},anunturi:{}};
   function sharedOf(u){ return SHARE.anunturi[u]||null; }
   var state={k:"casa",maxp:250000,minmp:50,mingm:100,maxkm:200000,minan:2020,zone:"_oras",
-             own:true,nod2:true,nogj:true,nowarn:true,mysize:true,onlyfav:false,hideseen:true,pick:{casa:null,ap:null,masina:null,bike:null},models:{}};
+             own:true,nod2:true,nogj:true,nowarn:true,mysize:true,onlyfav:false,hideseen:true,pick:{casa:null,ap:null,masina:null,bike:null},models:{},hide:{}};
   function el(id){return document.getElementById(id)}
 
   // Favoritele stau in browserul de pe care marchezi - nu se sincronizeaza intre telefon si laptop
@@ -403,12 +407,25 @@
     var names=Object.keys(cnt).sort(function(a,b){
       return (a==="Dacia Duster"?-1:0)-(b==="Dacia Duster"?-1:0) || cnt[b]-cnt[a] || a.localeCompare(b);});
     var h='<button type="button" class="chip" data-m="" style="cursor:pointer;border:1px solid #999">'+(hasModels()?'toate':'<b>toate</b>')+'</button>';
-    h+=names.map(function(n){
+    h+=names.filter(function(n){return !state.hide[n];}).map(function(n){
       var on=state.models[n];
       return '<button type="button" class="chip" data-m="'+n+'" style="cursor:pointer;border:1px solid #999;'+(on?'background:#1a7f37;color:#fff':'')+'">'+n+' ('+cnt[n]+')</button>';
     }).join("");
     el("modelChips").innerHTML=h;
+    // rand separat: ce modele sa dispara (ex. Duster), ca sa vezi ce ramane in top
+    var hn=names.slice(), hk=Object.keys(state.hide).filter(function(k){return state.hide[k]&&hn.indexOf(k)<0;});
+    hn=hn.concat(hk);
+    el("hideChips").innerHTML=hn.map(function(n){
+      var on=state.hide[n];
+      return '<button type="button" class="chip" data-h="'+n+'" style="cursor:pointer;border:1px solid #999;'+(on?'background:#b3261e;color:#fff;text-decoration:line-through':'')+'">'+n+'</button>';
+    }).join("");
   }
+  el("hideChips").addEventListener("click",function(e){
+    var b=e.target.closest("button"); if(!b) return;
+    var m=b.getAttribute("data-h"); state.hide[m]=!state.hide[m];
+    if(state.hide[m]) delete state.models[m];
+    modelChips(); render(); dimineata();
+  });
   el("modelChips").addEventListener("click",function(e){
     var b=e.target.closest("button"); if(!b) return;
     var m=b.getAttribute("data-m");
@@ -460,6 +477,7 @@
         if(state.nogj && o.gj) return false;
         if(DE_MARFA.test(o.m||"")) return false;
         if(hasModels() && !state.models[baseModel(o.m)]) return false;
+        if(state.hide[baseModel(o.m)]) return false;
         if(state.nowarn && o.warn) return false;
         return true;
       }
@@ -605,6 +623,7 @@
     var car=isCar(), bike=isBike(), imo=!car&&!bike;
     el("carRow").hidden=!car;
     el("modelRow").hidden=!car;
+    el("hideRow").hidden=!car;
     el("mpRow").hidden=!imo;
     el("curteRow").hidden=state.k!=="casa";
     el("ownWrap").hidden=state.k!=="casa";
