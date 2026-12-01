@@ -615,7 +615,9 @@
     var s=el("maxp");
     if(bike){ s.min=1000; s.max=BIKE.buget; s.step=100; state.maxp=BIKE.buget; }
     // Mihai (2026-12-01): pana la 17.500; cursorul merge pana la 17.500
-    else if(car){ s.min=3000; s.max=17500; s.step=250; state.maxp=17500; }
+    else if(car){ s.min=3000; s.max=17500; s.step=250; state.maxp=17500;
+      // scanerul si topul zilnic iau doar sub 100.000 km, deci asta e si implicitul
+      state.maxkm=100000; el("maxkm").value=100000; el("maxkmVal").textContent=nr(100000)+" km"; }
     // Cei 250.000 acopera casa SI apartamentul de inchiriat; cel mai ieftin
     // apartament de 2 camere locuibil e ~50.000, deci casa porneste de la 200.000.
     else if(state.k==="casa"){ s.min=50000; s.max=IMO.buget_total; s.step=5000; state.maxp=200000; }

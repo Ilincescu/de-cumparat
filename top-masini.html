@@ -61,7 +61,7 @@
 </header>
 
 <h2 class="sect">Top live, după prețul tău</h2>
-<p class="lede">Se recalculează singur când muți prețul sau alegi modele. Din 2020, fără avariate, utilitare, gardă joasă sau capcane marcate.
+<p class="lede">Se recalculează singur când muți prețul sau alegi modele. Din 2020, sub 100.000 km, fără avariate, utilitare, gardă joasă sau capcane marcate.
   Scor: mai nou, mai puțini km și mai ieftin urcă (an 1,5 pct/an, 10.000 km = 1 pct, 2.500 € = 1 pct).</p>
 <div class="card">
   <label for="lp"><b>Preț max: <span id="lpv"></span></b></label>
@@ -72,7 +72,7 @@
 
 <h2 class="sect">Practice, în bugetul tău</h2>
 <p class="lede">Primele 3 din căutarea zilnică: din 2020, sub 100.000 km, SUV sau crossover, fără garda joasă,
-  fără utilitare, avariate sau preluări de leasing. Buget 10.000 €; până la 15.000 € doar o ofertă rară.</p>
+  fără utilitare, avariate sau preluări de leasing. Buget maxim 17.500 €.</p>
 <p class="stamp" id="stamp-practice">se citește topul…</p>
 <div id="practice"></div>
 
@@ -128,7 +128,7 @@ fetch("dorinte.json?v="+Date.now()).then(function(r){return r.json();}).then(fun
     if(/^(land|alfa|mini)$/i.test(t[0])&&/^(rover|romeo)$/i.test(t[1]||"")) return t.slice(0,3).join(" ");
     return t.slice(0,2).join(" ");}
   function any(){for(var k in models) if(models[k]) return true; return false;}
-  function ok(o){return !(o.mort||o.av||o.dup||o.gj||o.warn||o.an<2020||!(o.p>=3000)||o.p>price||DE_MARFA.test(o.m||""));}
+  function ok(o){return !(o.mort||o.av||o.dup||o.gj||o.warn||o.an<2020||!(o.p>=3000)||!(o.km<100000)||o.p>price||DE_MARFA.test(o.m||""));}
   function draw(){
     var pool=L.filter(ok), cnt={};
     pool.forEach(function(o){var b=base(o.m);cnt[b]=(cnt[b]||0)+1;});
