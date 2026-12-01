@@ -765,7 +765,7 @@
       if(state.k==="casa" && state.nod2 && o.d2) return false;
       if(state.minmp && o.a && o.a<state.minmp) return false;
       // ca la curte proprie: daca ceri un minim, anunturile fara mp de curte nu se califica
-      if(state.k==="casa" && state.mingm && !(o.gm>=state.mingm)) return false;
+      if(state.k==="casa" && state.mingm && !(curteL(o)>=state.mingm)) return false;
       return true;
     // tare = oferta rara (tools/oferte-tari.js): prima in lista, ca sa nu se piarda
     }).sort(function(a,b){return (b.tare?1:0)-(a.tare?1:0) || a.p-b.p;});
@@ -799,6 +799,7 @@
         if(o.r) chips.push(o.r+(o.r===1?" cameră":" camere"));
         if(o.a) chips.push(o.a+" mp"); else chips.push("mp netrecuți");
         if(o.g) chips.push(o.g); else if(state.k==="casa") chips.push("mp curte netrecuti");
+        if(state.k==="casa"&&!o.gm&&o.gmd) chips.push("curte liberă ≥ "+o.gmd+" mp (teren minus casă)");
         chips.push(({olx:"OLX",storia:"Storia",imobiliare:"imobiliare.ro",publi24:"publi24",lajumate:"lajumate",facebook:"Facebook",
           "azura-estate":"Azura Estate",maac:"MAAC",novaimob:"Nova Imob",sibiuestate:"Sibiu Estate",licitatie:"licitație"})[o.src]||o.src||"Storia");
         if(o.alte) chips.push("încă "+o.alte+(o.alte===1?" anunț":" anunțuri")+" pentru aceeași casă");
@@ -1127,15 +1128,17 @@
         ' €/mp, același calcul; prețuri cerute, fără teren și stare)</span>');
     }
     if(o.gm) out.push('<span class="det">Curte liberă: <b>'+nr(o.gm)+' mp</b>'+(o.c==="proprie"?' · proprie, după anunț':'')+(o.g&&!/curte/i.test(o.g)?' · '+esc(o.g):'')+'</span>');
+    else if(o.gmd) out.push('<span class="det">Curte liberă: <b>cel puțin '+nr(o.gmd)+' mp</b> · calculat: terenul din anunț minus suprafața casei</span>');
     else out.push('<span class="det">Curte liberă: <b>nescrisă în anunț</b>'+(o.g?' · '+esc(o.g):'')+'</span>');
-    if(o.gm>=150&&o.gm<=450) pro.push('curte '+nr(o.gm)+' mp (cauți 150–450 mp)');
-    else if(o.gm>450) pro.push('curte mare, '+nr(o.gm)+' mp');
-    else if(o.gm>=100) pro.push('curte '+nr(o.gm)+' mp, peste minimul de 100');
+    var cl=curteL(o), ge=(!o.gm&&o.gmd)?'cel puțin ':'';
+    if(cl>=150&&cl<=450) pro.push('curte '+ge+nr(cl)+' mp (cauți 150–450 mp)');
+    else if(cl>450) pro.push('curte mare, '+ge+nr(cl)+' mp');
+    else if(cl>=100) pro.push('curte '+ge+nr(cl)+' mp, peste minimul de 100');
     if(o.a>=70&&o.a<=100) pro.push(o.a+' mp utili (cauți 70–100 mp)');
     if(o.c==="proprie") pro.push('curte proprie, după anunț');
     if(dif!==null&&dif<=-10) pro.push((-dif)+'% sub mediana €/mp');
-    if(!o.gm) con.push('curtea liberă nu e scrisă');
-    else if(o.gm<100) con.push('curte sub 100 mp');
+    if(!cl) con.push('curtea liberă nu e scrisă');
+    else if(cl<100) con.push('curte sub 100 mp');
     if(!o.a) con.push('mp utili necunoscuți');
     else if(o.a<70) con.push('doar '+o.a+' mp utili');
     else if(o.a>130) con.push(o.a+' mp utili: de încălzit și zugrăvit');
@@ -1148,6 +1151,9 @@
   }
 
   var TOP_URLS={};
+  // Curtea libera cand anuntul nu o scrie, dar scrie terenul: terenul minus suprafata casei.
+  // O casa nu ocupa pe sol mai mult decat are in total, deci e un minim sigur (gmd).
+  function curteL(o){ return o.gm||o.gmd||0; }
   function dimineata(){
     var box=el("azi");
     if(!AZI||(state.k!=="casa"&&state.k!=="masina"&&state.k!=="ap")){ box.hidden=true; return; }
@@ -1170,11 +1176,11 @@
     // (curte 150-450 mp, 70-100 mp utili, pret mai mic).
     if(state.k==="casa"){
       lista=visible().filter(function(o){return !o.resp;}).map(function(o){
-        var c=o.gm||0, sc=0;
+        var c=curteL(o), sc=0;
         sc+= c>=150&&c<=450?30 : c>450?18 : 12;
         sc+= o.a>=70&&o.a<=100?25 : o.a&&o.a<=130?14 : 4;
         sc+= Math.round((200000-o.p)/200000*25);
-        return {sc:sc,pret:o.p,url:o.u,zona:o.z,mpu:o.a||"?",curte:o.gm||"?",curte_sigura:true,creat:o.d||"",o:o};
+        return {sc:sc,pret:o.p,url:o.u,zona:o.z,mpu:o.a||"?",curte:curteL(o)||"?",curte_sigura:true,curte_min:!o.gm&&!!o.gmd,creat:o.d||"",o:o};
       }).sort(function(a,b){return b.sc-a.sc;}).slice(0,3);
       rezerva=false;
     }
@@ -1231,7 +1237,7 @@
         }
         h.push('<li><a href="'+esc(c.url)+'" target="_blank" rel="noopener">'+nr(c.pret)+' € · '
           +esc(c.zona)+'</a><span class="det">'+c.mpu+' mp utili · curte '
-          +(c.curte_sigura?"":"~")+c.curte+' mp · postat '+esc(c.creat)
+          +(c.curte_min?"≥":c.curte_sigura?"":"~")+c.curte+' mp · postat '+esc(c.creat)
           +(c.stare==="ready_to_use"?' · dat ca gata de locuit':'')+'</span>');
         if(c.demisol) h.push('<span class="alte">Are demisol: e în top doar pentru că prețul e sub 150.000 €.</span>');
         if(c.o) h.push(infoCasa(c.o));
@@ -1261,7 +1267,13 @@
     fetch("biciclete.json?v="+Date.now()).then(function(r){return r.json();}),
     fetch("favorite.json?v="+Date.now()).then(function(r){return r.json();})
       ["catch"](function(){ return {persoane:{},anunturi:{}}; })
-  ]).then(function(res){ IMO=res[0]; CAR=res[1]; BIKE=res[2]; SHARE=res[3]||SHARE; boot(); })
+  ]).then(function(res){ IMO=res[0];
+    IMO.anunturi.forEach(function(o){
+      if(o.k!=="casa"||o.gm||!o.a) return;
+      var m=/teren[^,;]*?(\d+)\s*mp/i.exec(o.g||"");
+      if(m&&+m[1]-o.a>0) o.gmd=+m[1]-o.a;
+    });
+    CAR=res[1]; BIKE=res[2]; SHARE=res[3]||SHARE; boot(); })
   ["catch"](function(){
     el("count").textContent="Nu am putut citi datele — deschide pagina de pe GitHub Pages, nu direct de pe disc.";
     setPortals();
