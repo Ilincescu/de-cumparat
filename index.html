@@ -496,7 +496,7 @@
 
   function render(){
     var list=visible(), g=el("grid"), all=items();
-    if(isCar()&&AZI) dimineata(); // topul de sus urmeaza filtrele
+    if((isCar()||state.k==="casa")&&AZI) dimineata(); // topul de sus urmeaza filtrele
     var n=favCount();
     el("count").textContent=list.length+(list.length===1?" anunț":" anunțuri")+" sub "+money(state.maxp)+
       (n?"  ·  "+n+(n===1?" favorit":" favorite")+" salvate pe dispozitivul ăsta":"");
@@ -840,6 +840,18 @@
       }).sort(function(a,b){return a.sc-b.sc;}).slice(0,3);
       rezerva=false;
     }
+    // La fel pentru case: primele 3 dupa filtrele de sus, cu scorul din tools/azi.js
+    // (curte 150-450 mp, 70-100 mp utili, pret mai mic).
+    if(state.k==="casa"){
+      lista=visible().map(function(o){
+        var c=o.gm||0, sc=0;
+        sc+= c>=150&&c<=450?30 : c>450?18 : 12;
+        sc+= o.a>=70&&o.a<=100?25 : o.a&&o.a<=130?14 : 4;
+        sc+= Math.round((200000-o.p)/200000*25);
+        return {sc:sc,pret:o.p,url:o.u,zona:o.z,mpu:o.a||"?",curte:o.gm||"?",curte_sigura:true,creat:o.d||""};
+      }).sort(function(a,b){return b.sc-a.sc;}).slice(0,3);
+      rezerva=false;
+    }
     var h=['<div class="cap"><div>'
             +'<h2>În dimineața asta</h2>'
             +'<p class="cand">'+esc(AZI.de_la)+' → '+esc(AZI.pana_la)+'</p></div>'
@@ -852,8 +864,9 @@
                   +(s.gasite!=null?' · '+nr(s.gasite)+' găsite':'')+'</span>';
               }).join("")+'</div></div>'];
     if(!lista.length){
-      h.push('<p class="gol">Nimic nou care să bifeze criteriile.</p>');
+      h.push('<p class="gol">'+((masini||state.k==="casa")?'Nimic care să bifeze filtrele de mai jos.':'Nimic nou care să bifeze criteriile.')+'</p>');
     }else{
+      if(state.k==="casa") h.push('<p class="nota">Primele 3 după filtrele de mai jos (preț, mp, curte, zonă): curte 150–450 mp, 70–100 mp utili, mai ieftin.</p>');
       if(masini) h.push('<p class="nota">Primele 3 după filtrele de mai jos (preț, model, an, km): mai nou, mai puțini km, mai ieftin.</p>');
       if(rezerva) h.push('<p class="nota">'+(masini
         ? (lista.some(function(c){return c.nou})
@@ -862,7 +875,7 @@
         : AZI.din_tot_lista ? 'Prea puține noi. Mai jos sunt cele mai bune de pe toată lista.'
         : 'Nimic postat de ieri. Mai jos sunt cele mai bune din ultima săptămână.')+'</p>');
       if(ap) h.push('<p class="nota">Investiție de închiriat: primele 3 din toată lista Storia după anii în care prețul se scoate din chirie (cost total ÷ chiria netă pe an; cost total = preț + 2% comision agenție (0 când anunțul scrie comision 0) + ~1,6% notar și intabulare; chiria estimată = mediana chiriilor de pe Storia, imobiliare.ro, Publi24, lajumate, OLX și Facebook din același cartier cu ±20% mp (minim 5, altfel din tot orașul cu ±15%), bloc nou cu bloc nou, vechi cu vechi, minus o lună goală pe an, două sub 40 mp, impozit 8% și reparații 1% din preț). 2 camere, minim 30 mp, fără mansardă, dezvoltator sau igrasie.</p>');
-      else if(!masini&&!rezerva)
+      else if(!masini&&!rezerva&&state.k!=="casa")
         h.push('<h3>'+AZI.case_noi+' postate, '+AZI.case_trec+' trec de criterii</h3>');
       h.push('<ol>');
       lista.forEach(function(c){
