@@ -14,7 +14,7 @@ const SCRIE = process.argv.includes('--scrie');
 
 // Localitati din judetul Sibiu care nu sunt orasul. Se verifica in titlu si in
 // zona, fiindca anuntul poate avea pinul pe oras si casa in alta comuna.
-const IN_AFARA = /r[aă][sș]inari|al[tț][aâ]na|tili[sș]ca|p[aă]ltini[sș]|[sș]ura mic|[sș]ura mare|bavaria|cisn[aă]die|[sș]elimb[aă]r|nucet|dealul sibiului|tropini|sibiel|t[aă]lmaciu|poplaca|ocna sibiului|sadu|ro[sș]ia|cristian|vurp[aă]r|daia|corn[aă][tț]el|hosman|cop[sș]a|ru[sș]i|slimnic|de vacan[tț]/i;
+const IN_AFARA = /r[aă][sș]inari|al[tț][aâ]na|tili[sș]ca|p[aă]ltini[sș]|[sș]ura mic|[sș]ura mare|bavaria|cisn[aă]die|[sș]elimb[aă]r|nucet|dealul sibiului|tropini|sibiel|t[aă]lmaciu|poplaca|ocna sibiului|sadu|ro[sș]ia|cristian|vurp[aă]r|daia|corn[aă][tț]el|hosman|cop[sș]a|ru[sș]i|slimnic|(?<!locuin[tț][aă] )de vacan[tț]/i;
 
 // „Curtea este comună" nu se prinde cu /curte\s+comun/ - intre cele doua cuvinte
 // incap altele. Asa a trecut de filtru casa de pe Eschil, care o scrie explicit.
@@ -44,7 +44,9 @@ const { SERVITUTE } = require('./servitute');
 const scoase = { afara: [], comuna: [], cladire: [], servitute: [], mansarda: [] };
 j.anunturi = j.anunturi.filter(o => {
   const text = `${o.t || ''} ${o.z || ''} ${o.g || ''}`;
-  if (o.af || IN_AFARA.test(text)) { scoase.afara.push(o); return false; }
+  // Descrierea conteaza: IDFIRm era "Sibiu" in titlu si zona, dar descrierea scria
+  // "situata in Daia, la mai putin de 10 minute de Sibiu" - a intrat in top (2026-12-01).
+  if (o.af || IN_AFARA.test(text) || (o.k === 'casa' && IN_AFARA.test(descriere.get(o.u) || ''))) { scoase.afara.push(o); return false; }
   if (o.c === 'comuna' || CURTE_COMUNA.test(text)) { scoase.comuna.push(o); return false; }
   if (o.k === 'casa' && CLADIRE_COMUNA.test(`${o.t || ''} ${descriere.get(o.u) || ''}`)) { scoase.cladire.push(o); return false; }
   if (o.k === 'casa' && SERVITUTE.test(`${o.t || ''} ${o.warn || ''} ${descriere.get(o.u) || ''}`)) { scoase.servitute.push(o); return false; }

@@ -30,23 +30,38 @@ const fara = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLow
 const cartier = o => fara(String(o.z || '').replace(/\s*\(.*?\)/g, '').replace(/,\s*Sibiu$/i, '').trim());
 const mediana = v => { const s = v.slice().sort((a, b) => a - b); const m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
 
+const { FARA_COMISION, costTotal } = require('./achizitie');
+
 const cale = path.join(RADACINA, 'date.json');
 const j = JSON.parse(fs.readFileSync(cale, 'utf8'));
 
+// Descrierile Storia din ultimul snapshot, ca sa aflu "comision 0". Anunturile din
+// alte surse n-au descriere in date.json: ele pastreaza `fc` pus la intrare
+// (surse-case.js) sau de mana, dupa ce am citit anuntul.
+const dosar = path.join(__dirname, 'snapshots');
+const ultim = fs.existsSync(dosar) ? fs.readdirSync(dosar).filter(x => /^storia-\d{4}-\d{2}-\d{2}\.json$/.test(x)).sort().pop() : null;
+const text = new Map();
+if (ultim) JSON.parse(fs.readFileSync(path.join(dosar, ultim), 'utf8')).forEach(x => text.set(x.url, `${x.titlu || ''} ${x.descriere || ''}`));
+// Costul real: pret + notar/intabulare + comision (0 cand anuntul scrie asa)
+const faraC = o => !!o.fc || FARA_COMISION.test(text.get(o.u) || o.t || '');
+
 // Comparabile: case din oras, vii, nededublate, cu pret si mp utili credibili
 const comp = j.anunturi.filter(o => o.k === 'casa' && !o.mort && !o.dup && !o.af && o.p >= 20000 && o.a >= 40 && o.a <= 300)
-  .map(o => ({ o, c: cartier(o), pmp: o.p / o.a }));
+  .map(o => ({ o, c: cartier(o), pmp: costTotal(o.p, faraC(o)) / o.a }));
 
-let puse = 0, pecartier = 0;
+let puse = 0, pecartier = 0, faraComisionN = 0;
 j.anunturi.forEach(o => {
   if (o.k !== 'casa') return;
-  ['pmp', 'pm', 'pn', 'pmin', 'pmax', 'ps'].forEach(k => delete o[k]);
+  // `fc` ramane: la anunturile din alte surse il pune intrarea sau citirea de mana
+  ['pmp', 'pm', 'pn', 'pmin', 'pmax', 'ps', 'ct'].forEach(k => delete o[k]);
   if (!(o.p >= 20000 && o.a >= 40)) return;
+  if (faraC(o)) { o.fc = true; faraComisionN++; }
+  o.ct = costTotal(o.p, !!o.fc);
   const celelalte = comp.filter(x => x.o !== o);
   const acelasi = celelalte.filter(x => x.c && x.c === cartier(o));
   const baza = acelasi.length >= MIN_CARTIER ? acelasi : celelalte;
   const v = baza.map(x => x.pmp);
-  o.pmp = Math.round(o.p / o.a);
+  o.pmp = Math.round(o.ct / o.a);
   o.pm = Math.round(mediana(v));
   o.pn = v.length;
   o.pmin = Math.round(Math.min(...v));

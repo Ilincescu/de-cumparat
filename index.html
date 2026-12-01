@@ -1121,9 +1121,10 @@
     if(o.pmp&&o.pm){
       dif=Math.round((o.pmp/o.pm-1)*100);
       var fata=dif<=-10?'<b class="ok">'+(-dif)+'% sub</b>':dif>=10?'<b class="rau">'+dif+'% peste</b>':'în jur de ('+(dif>0?'+':'')+dif+'%)';
-      out.push('<span class="det">Cost: <b>'+nr(o.pmp)+' €/mp utili</b> · '+fata+' mediana de '+nr(o.pm)+' €/mp ('+
+      out.push('<span class="det">Cost total ~<b>'+nr(o.ct)+' €</b> (preț + 1,6% notar și intabulare'+(o.fc?', comision 0 după anunț':' + 2% comision')+') · <b>'+nr(o.pmp)+' €/mp utili</b> · '+
+        fata+' mediana de '+nr(o.pm)+' €/mp ('+
         (o.ps==="cartier"?'case din '+esc(String(o.z||'').replace(/,\s*Sibiu$/i,'')):'case din oraș')+', '+o.pn+' anunțuri între '+nr(o.pmin)+' și '+nr(o.pmax)+
-        ' €/mp; prețuri cerute, fără teren și stare)</span>');
+        ' €/mp, același calcul; prețuri cerute, fără teren și stare)</span>');
     }
     if(o.gm) out.push('<span class="det">Curte liberă: <b>'+nr(o.gm)+' mp</b>'+(o.c==="proprie"?' · proprie, după anunț':'')+(o.g&&!/curte/i.test(o.g)?' · '+esc(o.g):'')+'</span>');
     else out.push('<span class="det">Curte liberă: <b>nescrisă în anunț</b>'+(o.g?' · '+esc(o.g):'')+'</span>');
