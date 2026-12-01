@@ -63,7 +63,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-mobilata-2-camere-275546173",
    "warn": "Acelasi imobil ca IDIBj0 de pe Storia - vezi acolo problema cu accesul vecinului din spate.",
    "d": "2026-09-23",
-   "dup": "IDJh35"
+   "dup": "IDJh35",
+   "pmp": 1960,
+   "pm": 1635,
+   "pn": 12,
+   "pmin": 833,
+   "pmax": 2596,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -107,7 +113,13 @@
    "d": "2026-10-02",
    "gm": 120,
    "alte": 2,
-   "resp": true
+   "resp": true,
+   "pmp": 2600,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -125,7 +137,13 @@
    "d": "2026-11-10",
    "d2": true,
    "alte": 1,
-   "resp": true
+   "resp": true,
+   "pmp": 1042,
+   "pm": 1636,
+   "pn": 11,
+   "pmin": 833,
+   "pmax": 2596,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -139,7 +157,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/casa-de-vanzare-zona-calea-surii-mici-IDIx6O",
    "d": "2026-09-18",
-   "resp": true
+   "resp": true,
+   "pmp": 1800,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -155,7 +179,13 @@
    "u": "https://www.storia.ro/ro/oferta/cas-individual-n-lazaret-115-mp-utili-teren-133-mp-d-p-pod-IDIAao",
    "warn": "Cea mai interesanta de azi: doua niveluri independente, fiecare cu acces separat, deci poti locui la unul si inchiria celalalt. Necesita renovare. Acoperis schimbat integral, centrala proprie, izolatie exterioara. Eticheta de locatie zice Lupeni, titlul zice Lazaret - verifica pe harta.",
    "d": "2026-09-20",
-   "d2": true
+   "d2": true,
+   "pmp": 1191,
+   "pm": 1763,
+   "pn": 12,
+   "pmin": 1049,
+   "pmax": 3304,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -172,7 +202,13 @@
    "d": "2026-09-16",
    "gm": 241,
    "d2": true,
-   "dup": "IDIhoz"
+   "dup": "IDIhoz",
+   "pmp": 1158,
+   "pm": 1635,
+   "pn": 12,
+   "pmin": 833,
+   "pmax": 2596,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -231,7 +267,13 @@
    "warn": "Acelasi imobil ca IDImry. Pe imobiliare.ro e listat explicit ca DUPLEX (275573593), desi titlul de pe Storia nu spune.",
    "d": "2026-09-30",
    "d2": true,
-   "alte": 2
+   "alte": 2,
+   "pmp": 1000,
+   "pm": 1692,
+   "pn": 15,
+   "pmin": 1005,
+   "pmax": 4500,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -248,7 +290,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/duplex-de-vanzare-sibiu-terezian-5-camere-275573593",
    "warn": "Acelasi imobil ca IDImry si IDHlw7 de pe Storia. Aici e listat explicit ca duplex, cu 3 bucatarii, 2 bai si 2 pivnite.",
-   "dup": "IDHlw7"
+   "dup": "IDHlw7",
+   "pmp": 1043,
+   "pm": 1668,
+   "pn": 16,
+   "pmin": 1000,
+   "pmax": 4500,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -264,7 +312,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-3-camere-275767795",
    "warn": "Acelasi imobil ca IDHW8J si IDIcpW de pe Storia - vezi acolo descrierea completa.",
-   "alte": 4
+   "alte": 4,
+   "pmp": 2034,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -281,7 +335,13 @@
    "gm": 500,
    "d2": true,
    "warn": "Doua corpuri separate: corpul 1 are living, bucatarie si baie, corpul 2 are 2 camere, bucatarie si baie. Nu se trece direct dintr-unul in altul.",
-   "alte": 1
+   "alte": 1,
+   "pmp": 1636,
+   "pm": 1633,
+   "pn": 11,
+   "pmin": 833,
+   "pmax": 2596,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -313,7 +373,13 @@
    "warn": "Casa insiruita, ultima din sir, deci lipita de vecin pe o latura. Acelasi imobil ca IDICnw (184.000). Constructie noua: intreaba daca pretul include TVA.",
    "d": "2026-09-23",
    "d2": true,
-   "alte": 1
+   "alte": 1,
+   "pmp": 2388,
+   "pm": 1645,
+   "pn": 6,
+   "pmin": 1012,
+   "pmax": 2250,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -326,7 +392,13 @@
    "c": "proprie",
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-zona-piata-cluj-IDHfFn",
-   "d": "2026-09-18"
+   "d": "2026-09-18",
+   "pmp": 1142,
+   "pm": 1848,
+   "pn": 7,
+   "pmin": 1530,
+   "pmax": 4500,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -342,7 +414,13 @@
    "warn": "Duplex nou - intreaba de TVA si de stadiul finisajelor. Detalii neverificate in descriere.",
    "d": "2026-09-18",
    "gm": 300,
-   "d2": true
+   "d2": true,
+   "pmp": 1839,
+   "pm": 2163,
+   "pn": 5,
+   "pmin": 1294,
+   "pmax": 2667,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -371,7 +449,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-arhitectilor-calea-cisnadiei-mobilata-4-camere-275247675",
    "warn": null,
-   "d": "2026-09-18"
+   "d": "2026-09-18",
+   "pmp": 1857,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -387,7 +471,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-ultracentral-4-camere-275999036",
    "warn": "Terenul are doar 21 mp - nu e o curte propriu-zisa.",
    "d": "2026-09-23",
-   "alte": 1
+   "alte": 1,
+   "pmp": 1822,
+   "pm": 1871,
+   "pn": 14,
+   "pmin": 773,
+   "pmax": 3493,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -402,7 +492,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-zona-piata-cluj-IDHeWV",
    "d": "2026-09-18",
    "alte": 2,
-   "resp": true
+   "resp": true,
+   "pmp": 1692,
+   "pm": 1848,
+   "pn": 7,
+   "pmin": 1142,
+   "pmax": 4500,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -430,7 +526,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/cas-5-camere-de-vnzare-sibiu-turnior-240-mp-IDIcCf",
    "d": "2026-09-18",
-   "alte": 1
+   "alte": 1,
+   "pmp": 833,
+   "pm": 1636,
+   "pn": 11,
+   "pmin": 1042,
+   "pmax": 2596,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -447,7 +549,13 @@
    "warn": "Detalii neverificate in descriere.",
    "d": "2026-11-13",
    "alte": 7,
-   "resp": true
+   "resp": true,
+   "pmp": 1598,
+   "pm": 1700,
+   "pn": 8,
+   "pmin": 833,
+   "pmax": 2812,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -463,7 +571,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-resita-4-camere-275997735",
    "warn": "Acelasi imobil ca IDID45 de pe Storia (204.990).",
-   "dup": "IDIzJj"
+   "dup": "IDIzJj",
+   "pmp": 1680,
+   "pm": 1692,
+   "pn": 182,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -478,7 +592,13 @@
    "u": "https://www.storia.ro/ro/oferta/cas-3-camere-decomandate-garaj-cartier-reia-IDIzJj",
    "warn": "Apare si pe imobiliare.ro (275997735). Detalii neverificate in descriere.",
    "d": "2026-11-17",
-   "alte": 1
+   "alte": 1,
+   "pmp": 1598,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -493,7 +613,13 @@
    "u": "https://www.storia.ro/ro/oferta/cas-individual-cu-3-camere-curte-n-sibiu-zona-lupeni-IDIyH3",
    "warn": "Acelasi imobil ca IDJiCe (194.990, TABOO): aceeasi mobila, aceeasi pivnita boltita, aceeasi curte cu vita - comparat pe poze 2026-11-20. Demisol cu bucatarie si o camera, parter cu 3 camere.",
    "d": "2026-11-13",
-   "dup": "IDJiCe"
+   "dup": "IDJiCe",
+   "pmp": 1612,
+   "pm": 1658,
+   "pn": 9,
+   "pmin": 833,
+   "pmax": 2812,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -507,7 +633,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-complet-finisata-3-camere-si-290-mp-teren-IDIdf0",
    "d": "2026-09-18",
-   "gm": 290
+   "gm": 290,
+   "pmp": 1608,
+   "pm": 1368,
+   "pn": 17,
+   "pmin": 963,
+   "pmax": 2083,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -523,7 +655,13 @@
    "u": "https://www.storia.ro/ro/oferta/teren-580-mp-casa-veche-4-cam-zona-henri-coanda-comision-0-IDI0rp",
    "warn": "Se vinde in principal ca teren - casa e veche. Detalii neverificate in descriere.",
    "d": "2026-09-20",
-   "alte": 1
+   "alte": 1,
+   "pmp": 1493,
+   "pm": 1763,
+   "pn": 12,
+   "pmin": 1049,
+   "pmax": 3304,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -537,7 +675,13 @@
    "d": "2026-09-23",
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-mobilata-4-camere-275647919",
-   "warn": "Acelasi imobil ca IDItjs de pe Storia."
+   "warn": "Acelasi imobil ca IDItjs de pe Storia.",
+   "pmp": 2333,
+   "pm": 1644,
+   "pn": 15,
+   "pmin": 1000,
+   "pmax": 4500,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -550,7 +694,13 @@
    "c": "proprie",
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/casa-cu-2-camere-decomandate-335-mp-teren-in-zona-parcul-tineretului-IDI75m",
-   "d": "2026-11-25"
+   "d": "2026-11-25",
+   "pmp": 3393,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -566,7 +716,13 @@
    "u": "https://www.storia.ro/ro/oferta/cas-cu-dou-corpuri-de-cldire-i-teren-de-330-mp-zona-lupeni-IDIzTV",
    "warn": "Doua corpuri de cladire, scrie chiar in titlu - poti locui intr-unul si inchiria celalalt. Detalii neverificate in descriere.",
    "d": "2026-09-20",
-   "d2": true
+   "d2": true,
+   "pmp": 2750,
+   "pm": 1628,
+   "pn": 8,
+   "pmin": 833,
+   "pmax": 2812,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -581,7 +737,13 @@
    "u": "https://www.storia.ro/ro/oferta/triplex-cu-4-camere-in-cartierul-arhitectilor-zona-lidl-IDH2ni",
    "warn": "Triplex, deci lipita de vecini pe doua laturi. Detalii neverificate in descriere.",
    "d": "2026-09-20",
-   "d2": true
+   "d2": true,
+   "pmp": 2250,
+   "pm": 1645,
+   "pn": 6,
+   "pmin": 1012,
+   "pmax": 2388,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -608,7 +770,13 @@
    "c": null,
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-la-cheie-4-camere-decomandate-116-mp-utili-IDI6F8",
-   "d": "2026-09-21"
+   "d": "2026-09-21",
+   "pmp": 1567,
+   "pm": 1368,
+   "pn": 17,
+   "pmin": 963,
+   "pmax": 2083,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -622,7 +790,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-sibiu-4-camere-3-bai-curte-241-mp-gusterita-IDDmUu",
    "d": "2026-09-18",
-   "gm": 241
+   "gm": 241,
+   "pmp": 1752,
+   "pm": 1849,
+   "pn": 21,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -637,7 +811,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-mobilata-cu-4-camere-2-bai-si-garaj-in-gusterita-IDIrXe",
    "warn": "Detalii neverificate in descriere.",
    "d": "2026-11-26",
-   "alte": 19
+   "alte": 19,
+   "pmp": 1849,
+   "pm": 1814,
+   "pn": 21,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -651,7 +831,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-la-cheie-4-camere-decomandate-116-mp-utili-IDIxwU",
    "warn": "Acelasi imobil e listat de trei ori pe Storia, la preturi diferite: IDIxwU 245.000, IDImfS 245.000, IDI6F8 235.000. Suna cu pretul cel mai mic in fata.",
-   "d": "2026-09-20"
+   "d": "2026-09-20",
+   "pmp": 1633,
+   "pm": 1636,
+   "pn": 11,
+   "pmin": 833,
+   "pmax": 2596,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -666,7 +852,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-la-cheie-4-camere-decomandate-si-340-mp-teren-IDIh19",
    "warn": "Apare si pe imobiliare.ro (275885280). Detalii neverificate in descriere.",
-   "d": "2026-09-20"
+   "d": "2026-09-20",
+   "pmp": 1690,
+   "pm": 1633,
+   "pn": 11,
+   "pmin": 833,
+   "pmax": 2596,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -679,7 +871,13 @@
    "c": null,
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-la-cheie-4-camere-decomandate-116-mp-utili-IDImfS",
-   "d": "2026-09-21"
+   "d": "2026-09-21",
+   "pmp": 1633,
+   "pm": 1368,
+   "pn": 17,
+   "pmin": 963,
+   "pmax": 2083,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -694,7 +892,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-tip-duplex-linga-lidl-cartierul-arhitectilor-str-paul-smarande-IDIgPo",
    "warn": "Duplex, deci lipita de vecin. Detalii neverificate in descriere.",
    "d": "2026-09-20",
-   "d2": true
+   "d2": true,
+   "pmp": 2033,
+   "pm": 1645,
+   "pn": 6,
+   "pmin": 1012,
+   "pmax": 2388,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -709,7 +913,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/cas-individual-p-e-de-vnzare-n-sibiu-cartierul-veteranilor-de-rz-IDIia1",
    "warn": "Republicare - acelasi imobil ca IDIBPL si IDIlrT. Interior la rosu.",
-   "d": "2026-09-23"
+   "d": "2026-09-23",
+   "pmp": 951,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "ap",
@@ -1504,7 +1714,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/teren-intravilan-475-mp-cu-cas-turnisor-130-000-IDIwON",
    "warn": null,
-   "d": "2026-09-25"
+   "d": "2026-09-25",
+   "pmp": 1083,
+   "pm": 1871,
+   "pn": 14,
+   "pmin": 773,
+   "pmax": 3493,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -1520,7 +1736,13 @@
    "u": "https://www.storia.ro/ro/oferta/cas-de-vnzare-sibiu-4-camere-central-115-mp-utili-curte-privat-IDHI3s",
    "warn": null,
    "d": "2026-10-31",
-   "alte": 3
+   "alte": 3,
+   "pmp": 1182,
+   "pm": 1700,
+   "pn": 8,
+   "pmin": 833,
+   "pmax": 2812,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -1535,7 +1757,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/casa-ultracentrala-compusa-din-2-garsoniere-zona-teatru-gong-din-sibiu-IDGPS1",
    "warn": null,
-   "d": "2026-09-25"
+   "d": "2026-09-25",
+   "pmp": 2347,
+   "pm": 1839,
+   "pn": 5,
+   "pmin": 1294,
+   "pmax": 2667,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -1551,7 +1779,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-mica-3-dormitoare-curte-mica-60-mp-zona-lupeni-sibiu-IDHefu",
    "warn": null,
    "d": "2026-10-07",
-   "dup": "IDHI3s"
+   "dup": "IDHI3s",
+   "pmp": 1183,
+   "pm": 1658,
+   "pn": 9,
+   "pmin": 833,
+   "pmax": 2812,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -1567,7 +1801,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-singur-in-curte-133mp-teren-zona-lupeni-moara-de-scoarta-IDHdgV",
    "warn": null,
    "d": "2026-10-08",
-   "dup": "IDHI3s"
+   "dup": "IDHI3s",
+   "pmp": 1133,
+   "pm": 1658,
+   "pn": 9,
+   "pmin": 833,
+   "pmax": 2812,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -1582,7 +1822,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/cas-cu-curte-n-sibiu-ultracentral-82-mp-utili-IDFPwD",
    "warn": "Declarata de renovat in fisa tehnica.",
-   "d": "2026-09-25"
+   "d": "2026-09-25",
+   "pmp": 1573,
+   "pm": 2163,
+   "pn": 5,
+   "pmin": 1294,
+   "pmax": 2667,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -1597,7 +1843,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/casa-4-camere-pivnita-curte-individuala-zona-lazaret-IDFLM6",
    "warn": null,
-   "d": "2026-09-25"
+   "d": "2026-09-25",
+   "pmp": 1682,
+   "pm": 1763,
+   "pn": 12,
+   "pmin": 1049,
+   "pmax": 3304,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -1613,7 +1865,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-cu-gradina-de-vanzare-si-curte-pivnita-zona-terezian-sibiu-IDFiHR",
    "warn": "Declarata de renovat in fisa tehnica.",
    "d": "2026-11-13",
-   "alte": 1
+   "alte": 1,
+   "pmp": 1222,
+   "pm": 1692,
+   "pn": 15,
+   "pmin": 1000,
+   "pmax": 4500,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -1628,7 +1886,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/proprietar-casa-cvadruplex-str-zavoi-turnisor-sibiu-IDE7Ue",
    "warn": null,
-   "d": "2026-09-25"
+   "d": "2026-09-25",
+   "pmp": 2229,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -1644,7 +1908,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-cu-teren-de-238-mp-zona-turnisor-IDCPZh",
    "warn": null,
    "d": "2026-09-25",
-   "resp": true
+   "resp": true,
+   "pmp": 2915,
+   "pm": 1826,
+   "pn": 14,
+   "pmin": 773,
+   "pmax": 3493,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -1659,7 +1929,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/casa-2-camere-curte-privata-IDChCO",
    "warn": null,
-   "d": "2026-09-25"
+   "d": "2026-09-25",
+   "pmp": 2160,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "ap",
@@ -2079,7 +2355,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/casa-de-vanzare-teren-412-mp-garaj-terezian-sibiu-comision-0-IDIGCc",
    "warn": null,
-   "d": "2026-09-30"
+   "d": "2026-09-30",
+   "pmp": 1000,
+   "pm": 1455,
+   "pn": 17,
+   "pmin": 963,
+   "pmax": 2083,
+   "ps": "cartier"
   },
   {
    "k": "ap",
@@ -2170,7 +2452,13 @@
    "u": "https://www.storia.ro/ro/oferta/proiect-autorizat-de-reabilitare-casa-individuala-in-centrul-sibiului-IDIII7",
    "warn": "Declarata de renovat in fisa tehnica.",
    "d": "2026-09-30",
-   "alte": 2
+   "alte": 2,
+   "pmp": 971,
+   "pm": 1871,
+   "pn": 14,
+   "pmin": 773,
+   "pmax": 3493,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -2186,7 +2474,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-cu-4-camere-curte-si-garaj-sibiu-zona-lupeni-IDIHAn",
    "warn": null,
    "d": "2026-09-30",
-   "dup": "IDIxDs"
+   "dup": "IDIxDs",
+   "pmp": 1577,
+   "pm": 1658,
+   "pn": 9,
+   "pmin": 833,
+   "pmax": 2812,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -2202,7 +2496,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-de-reabilitat-cu-autorizatie-str-pielarilor-centru-IDIEWv",
    "warn": "Declarata de renovat in fisa tehnica.",
    "d": "2026-09-30",
-   "dup": "IDIII7"
+   "dup": "IDIII7",
+   "pmp": 905,
+   "pm": 1829,
+   "pn": 15,
+   "pmin": 773,
+   "pmax": 3493,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -2217,7 +2517,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/vanzare-teren-cu-casa-in-terezian-IDHOT8",
    "warn": null,
-   "d": "2026-09-30"
+   "d": "2026-09-30",
+   "pmp": 1692,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -2233,7 +2539,13 @@
    "u": "https://www.storia.ro/ro/oferta/cas-3-camere-de-vnzare-lupeni-sibiu-garaj-pivni-IDHM4l",
    "warn": "Declarata de renovat in fisa tehnica.",
    "d": "2026-11-09",
-   "alte": 1
+   "alte": 1,
+   "pmp": 2671,
+   "pm": 1698,
+   "pn": 12,
+   "pmin": 1049,
+   "pmax": 3304,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -2248,7 +2560,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/casa-de-vanzare-200-mp-cu-spatiu-comercial-la-parter-strada-lunga-IDHvT8",
    "warn": null,
-   "d": "2026-10-26"
+   "d": "2026-10-26",
+   "pmp": 1245,
+   "pm": 1692,
+   "pn": 15,
+   "pmin": 1000,
+   "pmax": 4500,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -2264,7 +2582,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-4-camere-3-bai-de-vanzare-in-sibiu-zona-ciresica-IDDRAy",
    "warn": null,
    "d": "2026-09-30",
-   "dup": "IDDaIr"
+   "dup": "IDDaIr",
+   "pmp": 1250,
+   "pm": 1692,
+   "pn": 182,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -2280,7 +2604,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-4-camere-cu-pompa-de-caldura-si-panouri-fotovoltaice-IDDaIr",
    "warn": null,
    "d": "2026-09-30",
-   "alte": 2
+   "alte": 2,
+   "pmp": 1331,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "ap",
@@ -2311,7 +2641,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-4-camere-si-curte-zona-lupeni-IDIJVL",
    "warn": null,
    "d": "2026-10-03",
-   "dup": "IDIxDs"
+   "dup": "IDIxDs",
+   "pmp": 1694,
+   "pm": 1658,
+   "pn": 9,
+   "pmin": 833,
+   "pmax": 2812,
+   "ps": "cartier"
   },
   {
    "k": "ap",
@@ -3858,7 +4194,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-4-camere-si-curte-zona-lupeni-IDIL4j",
    "warn": null,
    "d": "2026-10-05",
-   "dup": "IDIxDs"
+   "dup": "IDIxDs",
+   "pmp": 1694,
+   "pm": 1658,
+   "pn": 9,
+   "pmin": 833,
+   "pmax": 2812,
+   "ps": "cartier"
   },
   {
    "k": "ap",
@@ -3903,7 +4245,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/duplex-de-vanzare-langa-parcul-sub-arini-IDIMH8",
    "warn": null,
-   "d": "2026-10-07"
+   "d": "2026-10-07",
+   "pmp": 3557,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "ap",
@@ -4924,7 +5272,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-cu-4-camere-garaj-110-mp-utili-teren-de-325-mp-IDIRWm",
    "warn": null,
    "d": "2026-11-20",
-   "alte": 6
+   "alte": 6,
+   "pmp": 2088,
+   "pm": 1814,
+   "pn": 21,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -4940,7 +5294,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-in-sibiu-110-mp-utili-teren-de-325-mp-IDIRWD",
    "warn": null,
    "d": "2026-11-20",
-   "dup": "IDIRWm"
+   "dup": "IDIRWm",
+   "pmp": 2088,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "ap",
@@ -5286,7 +5646,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-indiviuala-5-camere-250-mp-teren-zona-gusterita-din-sibiu-IDIUei",
    "warn": null,
    "d": "2026-11-24",
-   "alte": 3
+   "alte": 3,
+   "pmp": 994,
+   "pm": 1849,
+   "pn": 21,
+   "pmin": 1000,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -5302,7 +5668,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-pivnita-450mp-teren-zona-lazaret-IDITFS",
    "warn": "Declarata de renovat in fisa tehnica.",
    "d": "2026-10-16",
-   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-4-camere-276165171"
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-4-camere-276165171",
+   "pmp": 2200,
+   "pm": 1713,
+   "pn": 13,
+   "pmin": 1049,
+   "pmax": 3304,
+   "ps": "cartier"
   },
   {
    "k": "ap",
@@ -5483,7 +5855,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-cu-2-camere-decomandate-335-mp-teren-in-zona-parcul-tineretului-IDIUBT",
    "warn": null,
    "d": "2026-10-18",
-   "dup": "IDJeuZ"
+   "dup": "IDJeuZ",
+   "pmp": 3570,
+   "pm": 1713,
+   "pn": 13,
+   "pmin": 1049,
+   "pmax": 3304,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -5499,7 +5877,13 @@
    "u": "https://www.storia.ro/ro/oferta/cas-4-camere-de-vnzare-sibiu-turnior-140-mp-IDIbVt",
    "warn": null,
    "d": "2026-10-16",
-   "alte": 1
+   "alte": 1,
+   "pmp": 1286,
+   "pm": 1636,
+   "pn": 11,
+   "pmin": 833,
+   "pmax": 2596,
+   "ps": "cartier"
   },
   {
    "k": "ap",
@@ -5681,7 +6065,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-ultracentral-3-camere-276015430",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-10-17"
+   "d": "2026-10-17",
+   "pmp": 1573,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -5759,7 +6149,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-central-mobilata-4-camere-275702658",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-10-17"
+   "d": "2026-10-17",
+   "pmp": 1173,
+   "pm": 1819,
+   "pn": 8,
+   "pmin": 1183,
+   "pmax": 3793,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -5807,7 +6203,13 @@
    "u": "https://www.imobiliare.ro/oferta/duplex-de-vanzare-sibiu-lupeni-mobilat-3-camere-275535191",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "dup": "IDHI3s"
+   "dup": "IDHI3s",
+   "pmp": 1183,
+   "pm": 1658,
+   "pn": 9,
+   "pmin": 833,
+   "pmax": 2812,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -5822,7 +6224,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-mobilata-4-camere-276042592",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-10-17"
+   "d": "2026-10-17",
+   "pmp": 1172,
+   "pm": 1763,
+   "pn": 12,
+   "pmin": 1049,
+   "pmax": 3304,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -5838,7 +6246,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-2-camere-275807195",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "dup": "IDI2ZO"
+   "dup": "IDI2ZO",
+   "pmp": 2800,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -5853,7 +6267,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-central-2-camere-114691",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-10-17"
+   "d": "2026-10-17",
+   "pmp": 1556,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -5915,7 +6335,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-piata-cluj-mobilata-2-camere-275973027",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "alte": 2
+   "alte": 2,
+   "pmp": 2500,
+   "pm": 1826,
+   "pn": 7,
+   "pmin": 1142,
+   "pmax": 4500,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -6005,7 +6431,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-piata-cluj-4-camere-274516074",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-10-17"
+   "d": "2026-10-17",
+   "pmp": 1530,
+   "pm": 1848,
+   "pn": 7,
+   "pmin": 1142,
+   "pmax": 4500,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -6022,7 +6454,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-lazaret-mobilata-3-camere-275556977",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "dup": "IDDphw"
+   "dup": "IDDphw",
+   "pmp": 1812,
+   "pm": 1713,
+   "pn": 13,
+   "pmin": 1049,
+   "pmax": 3304,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -6114,7 +6552,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-3-camere-275493759",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-10-17"
+   "d": "2026-10-17",
+   "pmp": 2125,
+   "pm": 1698,
+   "pn": 12,
+   "pmin": 1049,
+   "pmax": 3304,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -6191,7 +6635,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-3-camere-275567677",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-10-17"
+   "d": "2026-10-17",
+   "pmp": 1752,
+   "pm": 1644,
+   "pn": 15,
+   "pmin": 1000,
+   "pmax": 4500,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -6207,7 +6657,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-3-camere-275859785",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-3-camere-275767795"
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-3-camere-275767795",
+   "pmp": 1989,
+   "pm": 1380,
+   "pn": 5,
+   "pmin": 1194,
+   "pmax": 2034,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -6238,7 +6694,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-4-camere-275857217",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "dup": "IDIbVt"
+   "dup": "IDIbVt",
+   "pmp": 1286,
+   "pm": 1635,
+   "pn": 12,
+   "pmin": 833,
+   "pmax": 2596,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -6255,7 +6717,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-aeroport-4-camere-252457096",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "dup": "IDHHdi"
+   "dup": "IDHHdi",
+   "pmp": 1655,
+   "pm": 1738,
+   "pn": 7,
+   "pmin": 1012,
+   "pmax": 2388,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -6317,7 +6785,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-4-camere-276063283",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "alte": 1
+   "alte": 1,
+   "pmp": 1380,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -6333,7 +6807,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-3-camere-276039476",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "alte": 3
+   "alte": 3,
+   "pmp": 1194,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -6395,7 +6875,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-275807197",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "alte": 3
+   "alte": 3,
+   "pmp": 1363,
+   "pm": 1849,
+   "pn": 21,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -6456,7 +6942,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-5-camere-275994859",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "dup": "IDIcCf"
+   "dup": "IDIcCf",
+   "pmp": 833,
+   "pm": 1635,
+   "pn": 12,
+   "pmin": 833,
+   "pmax": 2596,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -6487,7 +6979,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lupeni-mobilata-4-camere-276039238",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "dup": "IDIxDs"
+   "dup": "IDIxDs",
+   "pmp": 1577,
+   "pm": 1658,
+   "pn": 9,
+   "pmin": 833,
+   "pmax": 2812,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -6503,7 +7001,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lupeni-mobilata-4-camere-275986833",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "dup": "IDIxDs"
+   "dup": "IDIxDs",
+   "pmp": 1680,
+   "pm": 1658,
+   "pn": 9,
+   "pmin": 833,
+   "pmax": 2812,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -6535,7 +7039,13 @@
    "u": "https://www.imobiliare.ro/oferta/duplex-de-vanzare-sibiu-gusterita-mobilat-3-camere-275785753",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "alte": 2
+   "alte": 2,
+   "pmp": 1814,
+   "pm": 1849,
+   "pn": 21,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -6876,7 +7386,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lupeni-3-camere-275715779",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-10-17"
+   "d": "2026-10-17",
+   "pmp": 2812,
+   "pm": 1628,
+   "pn": 8,
+   "pmin": 833,
+   "pmax": 2750,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -6970,7 +7486,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/duplex-de-vanzare-sibiu-central-mobilat-5-camere-275586599",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-10-17"
+   "d": "2026-10-17",
+   "pmp": 1713,
+   "pm": 1747,
+   "pn": 12,
+   "pmin": 1049,
+   "pmax": 3304,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -7032,7 +7554,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-4-camere-276067413",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "alte": 2
+   "alte": 2,
+   "pmp": 2041,
+   "pm": 1633,
+   "pn": 11,
+   "pmin": 833,
+   "pmax": 2596,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -7064,7 +7592,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-10-camere-275964600",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "alte": 2
+   "alte": 2,
+   "pmp": 1000,
+   "pm": 1849,
+   "pn": 21,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -7094,7 +7628,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-aeroport-4-camere-275962442",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-10-17"
+   "d": "2026-10-17",
+   "pmp": 2083,
+   "pm": 1368,
+   "pn": 17,
+   "pmin": 963,
+   "pmax": 1984,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -7109,7 +7649,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-veterani-6-camere-276051414",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-10-17"
+   "d": "2026-10-17",
+   "pmp": 1174,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -7141,7 +7687,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-hipodrom-3-mobilata-4-camere-272738542",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "alte": 1
+   "alte": 1,
+   "pmp": 1359,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -7157,7 +7709,13 @@
    "u": "https://www.olx.ro/d/oferta/casa-4-camere-individuala-cu-etaj-tiglari-IDiU322.html",
    "warn": "Din olx; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "alte": 2
+   "alte": 2,
+   "pmp": 1382,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -7404,7 +7962,13 @@
    "src": "lajumate",
    "u": "https://lajumate.ro/ad/casa-individuala-cu-teren-si-priveliste-spre-munti-16896492",
    "warn": "Din lajumate; detalii neverificate in descriere.",
-   "d": "2026-10-17"
+   "d": "2026-10-17",
+   "pmp": 1129,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -7420,7 +7984,13 @@
    "u": "https://lajumate.ro/ad/casa-individuala-de-vanzare-3-camere-teren-300-mp-zona-turni-17071970",
    "warn": "Din lajumate; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-3-camere-275652268"
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-3-camere-275652268",
+   "pmp": 1688,
+   "pm": 1635,
+   "pn": 12,
+   "pmin": 833,
+   "pmax": 2596,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -7436,7 +8006,13 @@
    "u": "https://lajumate.ro/ad/casa-cu-gradina-de-vanzare-si-curte-pivnita-zona-terezia-17072115",
    "warn": "Din lajumate; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "alte": 1
+   "alte": 1,
+   "pmp": 1333,
+   "pm": 1692,
+   "pn": 15,
+   "pmin": 1000,
+   "pmax": 4500,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -7453,7 +8029,13 @@
    "u": "https://lajumate.ro/ad/casa-mica-3-dormitoare-curte-mica-60-mp-zona-lupeni-sibiu-17072141",
    "warn": "Din lajumate; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "alte": 1
+   "alte": 1,
+   "pmp": 1183,
+   "pm": 1819,
+   "pn": 8,
+   "pmin": 1173,
+   "pmax": 3793,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -7470,7 +8052,13 @@
    "u": "https://lajumate.ro/ad/casa-tip-cvadruplex-82-mp-teren-170mp-cartier-arhitectilor-16985517",
    "warn": "Din lajumate; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "alte": 1
+   "alte": 1,
+   "pmp": 1738,
+   "pm": 1792,
+   "pn": 6,
+   "pmin": 1012,
+   "pmax": 2388,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -7487,7 +8075,13 @@
    "u": "https://lajumate.ro/ad/casa-tip-cvadruplex-82-mp-teren-170mp-cartier-arhitectilor-16985516",
    "warn": "Din lajumate; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "dup": "https://lajumate.ro/ad/casa-tip-cvadruplex-82-mp-teren-170mp-cartier-arhitectilor-16985517"
+   "dup": "https://lajumate.ro/ad/casa-tip-cvadruplex-82-mp-teren-170mp-cartier-arhitectilor-16985517",
+   "pmp": 1738,
+   "pm": 1738,
+   "pn": 7,
+   "pmin": 1012,
+   "pmax": 2388,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -7504,7 +8098,13 @@
    "warn": "Din lajumate; detalii neverificate in descriere.",
    "d": "2026-10-17",
    "alte": 2,
-   "resp": true
+   "resp": true,
+   "pmp": 1829,
+   "pm": 1745,
+   "pn": 8,
+   "pmin": 1173,
+   "pmax": 3793,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -7520,7 +8120,13 @@
    "u": "https://lajumate.ro/ad/casa-in-zona-centrala-16902682",
    "warn": "Din lajumate; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "dup": "https://lajumate.ro/ad/casa-in-zona-centrala-16982999"
+   "dup": "https://lajumate.ro/ad/casa-in-zona-centrala-16982999",
+   "pmp": 1829,
+   "pm": 1810,
+   "pn": 9,
+   "pmin": 1173,
+   "pmax": 3793,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -7537,7 +8143,13 @@
    "u": "https://lajumate.ro/ad/casa-tip-cvadruplex-110-mp-teren-60mp-cartier-arhitectilor-16981074",
    "warn": "Din lajumate; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "alte": 2
+   "alte": 2,
+   "pmp": 1368,
+   "pm": 1885,
+   "pn": 6,
+   "pmin": 1012,
+   "pmax": 2388,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -7554,7 +8166,13 @@
    "u": "https://lajumate.ro/ad/casa-tip-cvadruplex-110-mp-teren-60mp-cartier-arhitectilor-16981073",
    "warn": "Din lajumate; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "dup": "https://lajumate.ro/ad/casa-tip-cvadruplex-110-mp-teren-60mp-cartier-arhitectilor-16981074"
+   "dup": "https://lajumate.ro/ad/casa-tip-cvadruplex-110-mp-teren-60mp-cartier-arhitectilor-16981074",
+   "pmp": 1368,
+   "pm": 1738,
+   "pn": 7,
+   "pmin": 1012,
+   "pmax": 2388,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -7571,7 +8189,13 @@
    "u": "https://lajumate.ro/ad/casa-de-vanzare-cu-teren-412-mp-pivnita-garaj-in-terezian-si-17072277",
    "warn": "Din lajumate; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "dup": "IDHlw7"
+   "dup": "IDHlw7",
+   "pmp": 1000,
+   "pm": 1668,
+   "pn": 16,
+   "pmin": 1000,
+   "pmax": 4500,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -7586,7 +8210,13 @@
    "src": "lajumate",
    "u": "https://lajumate.ro/ad/casa-individuala-3-camere-pivnita-235-mp-teren-zona-veterani-16608999",
    "warn": "Din lajumate; detalii neverificate in descriere.",
-   "d": "2026-10-17"
+   "d": "2026-10-17",
+   "pmp": 1989,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -7602,7 +8232,13 @@
    "u": "https://lajumate.ro/ad/casa-cu-4-camere-singur-in-curte-de-vanzare-in-sibiu-zona-17072349",
    "warn": "Din lajumate; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "alte": 1
+   "alte": 1,
+   "pmp": 1607,
+   "pm": 1636,
+   "pn": 11,
+   "pmin": 833,
+   "pmax": 2596,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -7619,7 +8255,13 @@
    "u": "https://lajumate.ro/ad/casa-insiruita-de-vanzare-arhitectilor-sibiu-3-camere-si-250-17072354",
    "warn": "Din lajumate; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "dup": "IDICOI"
+   "dup": "IDICOI",
+   "pmp": 2388,
+   "pm": 1738,
+   "pn": 7,
+   "pmin": 1012,
+   "pmax": 2388,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -7635,7 +8277,13 @@
    "src": "lajumate",
    "u": "https://lajumate.ro/ad/casa-4-camere-105mpu-2-bai-curte-libera-54mp-cartierul-arhit-17072394",
    "warn": "Din lajumate; detalii neverificate in descriere.",
-   "d": "2026-10-17"
+   "d": "2026-10-17",
+   "pmp": 1810,
+   "pm": 1755,
+   "pn": 8,
+   "pmin": 1173,
+   "pmax": 3793,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -7651,7 +8299,13 @@
    "u": "https://lajumate.ro/ad/proiect-autorizat-de-reabilitare-casa-individuala-in-centrul-17072418",
    "warn": "Din lajumate; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "alte": 1
+   "alte": 1,
+   "pmp": 971,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -7667,7 +8321,13 @@
    "u": "https://lajumate.ro/ad/casa-individuala-de-vanzare-cu-teren-237-mp-garaj-in-zona-lu-17072430",
    "warn": "Din lajumate; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "alte": 1
+   "alte": 1,
+   "pmp": 1680,
+   "pm": 1819,
+   "pn": 8,
+   "pmin": 1173,
+   "pmax": 3793,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -7683,7 +8343,13 @@
    "u": "https://lajumate.ro/ad/casa-individuala-cu-4-camere-curte-si-garaj-sibiu-zona-lu-17061595",
    "warn": "Din lajumate; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "dup": "IDIxDs"
+   "dup": "IDIxDs",
+   "pmp": 1577,
+   "pm": 1658,
+   "pn": 9,
+   "pmin": 833,
+   "pmax": 2812,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -7698,7 +8364,13 @@
    "src": "lajumate",
    "u": "https://lajumate.ro/ad/casa-individuala-si-curte-de-480-mp-zona-piata-cluj-16888998",
    "warn": "Din lajumate; detalii neverificate in descriere.",
-   "d": "2026-10-17"
+   "d": "2026-10-17",
+   "pmp": 1848,
+   "pm": 1826,
+   "pn": 7,
+   "pmin": 1142,
+   "pmax": 4500,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -7714,7 +8386,13 @@
    "src": "lajumate",
    "u": "https://lajumate.ro/ad/casa-tip-duplex-3-camere-200mp-teren-zona-subarini-17050797",
    "warn": "Din lajumate; detalii neverificate in descriere.",
-   "d": "2026-10-17"
+   "d": "2026-10-17",
+   "pmp": 2624,
+   "pm": 1745,
+   "pn": 8,
+   "pmin": 1173,
+   "pmax": 3793,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -7730,7 +8408,13 @@
    "u": "https://lajumate.ro/ad/casa-cu-2-camere-decomandate-335-mp-teren-in-zona-parcul-tin-17072457",
    "warn": "Din lajumate; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "dup": "IDHKlr"
+   "dup": "IDHKlr",
+   "pmp": 3839,
+   "pm": 1829,
+   "pn": 15,
+   "pmin": 773,
+   "pmax": 3493,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -7746,7 +8430,13 @@
    "u": "https://lajumate.ro/ad/casa-individuala-de-vanzare-cu-gradina-acces-auto-si-garaj-t-17072464",
    "warn": "Din lajumate; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-mobilata-3-camere-274166061"
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-mobilata-3-camere-274166061",
+   "pmp": 2281,
+   "pm": 1668,
+   "pn": 16,
+   "pmin": 1000,
+   "pmax": 4500,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -7761,7 +8451,13 @@
    "src": "lajumate",
    "u": "https://lajumate.ro/ad/de-vanzare-vila-noua-159-mp-utili-16197209",
    "warn": "Din lajumate; detalii neverificate in descriere.",
-   "d": "2026-10-17"
+   "d": "2026-10-17",
+   "pmp": 1509,
+   "pm": 1368,
+   "pn": 17,
+   "pmin": 963,
+   "pmax": 2083,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -7776,7 +8472,13 @@
    "src": "lajumate",
    "u": "https://lajumate.ro/ad/de-vanzare-vila-noua-cu-165-mp-utili-orientare-s-e-vedere-15769020",
    "warn": "Din lajumate; detalii neverificate in descriere.",
-   "d": "2026-10-17"
+   "d": "2026-10-17",
+   "pmp": 1455,
+   "pm": 1368,
+   "pn": 17,
+   "pmin": 963,
+   "pmax": 2083,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -7792,7 +8494,13 @@
    "u": "https://lajumate.ro/ad/casa-individuala-4-camere-cu-pompa-de-caldura-si-panouri-fot-17072526",
    "warn": "Din lajumate; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "alte": 1
+   "alte": 1,
+   "pmp": 1331,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -7808,7 +8516,13 @@
    "src": "lajumate",
    "u": "https://lajumate.ro/ad/duplex-pepod-4-camere-curte-amenajata-gata-de-mutare-arhit-17072541",
    "warn": "Din lajumate; detalii neverificate in descriere.",
-   "d": "2026-10-17"
+   "d": "2026-10-17",
+   "pmp": 1984,
+   "pm": 1368,
+   "pn": 17,
+   "pmin": 963,
+   "pmax": 2083,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -7824,7 +8538,13 @@
    "u": "https://lajumate.ro/ad/casa-cu-4-camere-zona-hipodrom-3-16993378",
    "warn": "Din lajumate; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "alte": 1
+   "alte": 1,
+   "pmp": 2717,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -7840,7 +8560,13 @@
    "src": "azura-estate",
    "u": "https://www.azura-estate.ro/casa-vila-4-camere-de-vanzare-turnisor-sibiu-cp3246314/",
    "warn": "Din azura-estate; detalii neverificate in descriere.",
-   "d": "2026-10-17"
+   "d": "2026-10-17",
+   "pmp": 1932,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -7856,7 +8582,13 @@
    "u": "https://www.azura-estate.ro/casa-vila-3-camere-de-vanzare-tiglari-sibiu-cp3236391/",
    "warn": "Din azura-estate; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "alte": 1
+   "alte": 1,
+   "pmp": 2034,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -7872,7 +8604,13 @@
    "u": "https://www.azura-estate.ro/casa-vila-3-camere-de-vanzare-tiglari-sibiu-cp3314734/",
    "warn": "Din azura-estate; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "dup": "https://www.azura-estate.ro/casa-vila-3-camere-de-vanzare-tiglari-sibiu-cp3236391/"
+   "dup": "https://www.azura-estate.ro/casa-vila-3-camere-de-vanzare-tiglari-sibiu-cp3236391/",
+   "pmp": 2011,
+   "pm": 1692,
+   "pn": 182,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -7887,7 +8625,13 @@
    "src": "maac",
    "u": "https://www.maac.ro/casa-vila-4-camere-de-vanzare-piata-cluj-sibiu-cp3260239/",
    "warn": "Din maac; detalii neverificate in descriere.",
-   "d": "2026-10-17"
+   "d": "2026-10-17",
+   "pmp": 2053,
+   "pm": 1826,
+   "pn": 14,
+   "pmin": 773,
+   "pmax": 3493,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -7904,7 +8648,13 @@
    "u": "https://www.azura-estate.ro/casa-vila-3-camere-de-vanzare-gusterita-sibiu-cp3246550/",
    "warn": "Din azura-estate; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "dup": "https://www.imobiliare.ro/oferta/duplex-de-vanzare-sibiu-gusterita-mobilat-3-camere-275785753"
+   "dup": "https://www.imobiliare.ro/oferta/duplex-de-vanzare-sibiu-gusterita-mobilat-3-camere-275785753",
+   "pmp": 1814,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -7920,7 +8670,13 @@
    "src": "azura-estate",
    "u": "https://www.azura-estate.ro/casa-vila-3-camere-de-vanzare-central-sibiu-cp3288668/",
    "warn": "Din azura-estate; detalii neverificate in descriere.",
-   "d": "2026-10-17"
+   "d": "2026-10-17",
+   "pmp": 3793,
+   "pm": 1745,
+   "pn": 8,
+   "pmin": 1173,
+   "pmax": 2624,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -7936,7 +8692,13 @@
    "u": "https://www.sibiuestate.ro/casa-vila-4-camere-de-vanzare-turnisor-sibiu-cp3209801/",
    "warn": "Din sibiuestate; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-4-camere-276067413"
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-4-camere-276067413",
+   "pmp": 2041,
+   "pm": 1635,
+   "pn": 12,
+   "pmin": 833,
+   "pmax": 2596,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -7982,7 +8744,13 @@
    "src": "maac",
    "u": "https://www.maac.ro/casa-vila-3-camere-de-vanzare-gusterita-sibiu-cp3005147/",
    "warn": "Din maac; detalii neverificate in descriere.",
-   "d": "2026-10-20"
+   "d": "2026-10-20",
+   "pmp": 1735,
+   "pm": 1849,
+   "pn": 21,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -7998,7 +8766,13 @@
    "u": "https://www.maac.ro/casa-vila-3-camere-de-vanzare-gusterita-sibiu-cp3241110/",
    "warn": "Din maac; detalii neverificate in descriere.",
    "d": "2026-10-20",
-   "dup": "https://www.imobiliare.ro/oferta/duplex-de-vanzare-sibiu-lazaret-mobilat-3-camere-275780108"
+   "dup": "https://www.imobiliare.ro/oferta/duplex-de-vanzare-sibiu-lazaret-mobilat-3-camere-275780108",
+   "pmp": 1708,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "ap",
@@ -8135,7 +8909,13 @@
    "u": "https://lajumate.ro/ad/casa-individuala-cu-4-camere-230mp-curte-libera-de-vanzare-g-17091031",
    "warn": "Din lajumate; detalii neverificate in descriere.",
    "d": "2026-10-21",
-   "dup": "https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/case-vile/anunt/casa-individuala-cu-4-camere-230mp-curte-libera-de-vanzare-gusterita/33fi6d3573887128e20f1g12e5897dg5.html"
+   "dup": "https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/case-vile/anunt/casa-individuala-cu-4-camere-230mp-curte-libera-de-vanzare-gusterita/33fi6d3573887128e20f1g12e5897dg5.html",
+   "pmp": 2379,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -8152,7 +8932,13 @@
    "u": "https://www.maac.ro/casa-vila-2-camere-de-vanzare-vasile-aaron-sibiu-cp2260724/",
    "warn": "Din maac; detalii neverificate in descriere.",
    "d": "2026-10-22",
-   "dup": "IDIoGl"
+   "dup": "IDIoGl",
+   "pmp": 2440,
+   "pm": 1692,
+   "pn": 182,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -8168,7 +8954,13 @@
    "u": "https://www.maac.ro/casa-vila-3-camere-de-vanzare-lazaret-sibiu-cp2492780/",
    "warn": "Din maac; detalii neverificate in descriere.",
    "d": "2026-10-22",
-   "dup": "IDDphw"
+   "dup": "IDDphw",
+   "pmp": 1812,
+   "pm": 1713,
+   "pn": 13,
+   "pmin": 1049,
+   "pmax": 3304,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -8184,7 +8976,13 @@
    "u": "https://www.maac.ro/casa-vila-2-camere-de-vanzare-terezian-sibiu-cp2116691/",
    "warn": "Din maac; detalii neverificate in descriere.",
    "d": "2026-10-22",
-   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-mobilata-2-camere-276175940"
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-mobilata-2-camere-276175940",
+   "pmp": 2111,
+   "pm": 1668,
+   "pn": 16,
+   "pmin": 1000,
+   "pmax": 4500,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -8199,7 +8997,13 @@
    "src": "maac",
    "u": "https://www.maac.ro/casa-vila-2-camere-de-vanzare-piata-cluj-sibiu-cp2650412/",
    "warn": "Din maac; detalii neverificate in descriere.",
-   "d": "2026-10-22"
+   "d": "2026-10-22",
+   "pmp": 4500,
+   "pm": 1826,
+   "pn": 7,
+   "pmin": 1142,
+   "pmax": 2500,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -8215,7 +9019,13 @@
    "src": "maac",
    "u": "https://www.maac.ro/casa-vila-2-camere-de-vanzare-trei-stejari-sibiu-cp3186866/",
    "warn": "Din maac; detalii neverificate in descriere.",
-   "d": "2026-10-22"
+   "d": "2026-10-22",
+   "pmp": 3286,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -8231,7 +9041,13 @@
    "u": "https://www.maac.ro/casa-vila-4-camere-de-vanzare-turnisor-sibiu-cp1547452/",
    "warn": "Din maac; detalii neverificate in descriere.",
    "d": "2026-10-22",
-   "alte": 1
+   "alte": 1,
+   "pmp": 2490,
+   "pm": 1633,
+   "pn": 11,
+   "pmin": 833,
+   "pmax": 2596,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -8247,7 +9063,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-3-dormitoare-2-bai-in-sibiu-gusterita-IDIXgH",
    "warn": null,
    "d": "2026-10-30",
-   "dup": "IDJibH"
+   "dup": "IDJibH",
+   "pmp": 1894,
+   "pm": 1411,
+   "pn": 18,
+   "pmin": 963,
+   "pmax": 2083,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -8263,7 +9085,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-90-mp-utili-4-camere-si-teren-252-mp-in-sibiu-tiglari-IDIcpW",
    "warn": null,
    "d": "2026-10-22",
-   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-3-camere-275767795"
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-3-camere-275767795",
+   "pmp": 2011,
+   "pm": 1380,
+   "pn": 5,
+   "pmin": 1194,
+   "pmax": 2034,
+   "ps": "cartier"
   },
   {
    "k": "ap",
@@ -8414,7 +9242,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-lazaret-2-camere-276132777",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-10-26"
+   "d": "2026-10-26",
+   "pmp": 1049,
+   "pm": 1763,
+   "pn": 12,
+   "pmin": 1172,
+   "pmax": 3304,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -8429,7 +9263,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-mihai-viteazul-3-camere-275737091",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-10-26"
+   "d": "2026-10-26",
+   "pmp": 594,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 773,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -8445,7 +9285,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-2-camere-276116786",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-10-26",
-   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-2-camere-275737404"
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-2-camere-275737404",
+   "pmp": 735,
+   "pm": 1635,
+   "pn": 12,
+   "pmin": 833,
+   "pmax": 2596,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -8460,7 +9306,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-terezian-mobilata-4-camere-276131076",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-10-26"
+   "d": "2026-10-26",
+   "pmp": 1005,
+   "pm": 1692,
+   "pn": 15,
+   "pmin": 1000,
+   "pmax": 4500,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -8475,7 +9327,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-veterani-6-camere-276119010",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-10-26"
+   "d": "2026-10-26",
+   "pmp": 1127,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -8490,7 +9348,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-3-camere-276121107",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-10-26"
+   "d": "2026-10-26",
+   "pmp": 1976,
+   "pm": 1814,
+   "pn": 21,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -8505,7 +9369,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-276119371",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-10-26"
+   "d": "2026-10-26",
+   "pmp": 1065,
+   "pm": 1849,
+   "pn": 21,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -8521,7 +9391,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-4-camere-276116584",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-10-26",
-   "dup": "IDIRWm"
+   "dup": "IDIRWm",
+   "pmp": 2227,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -8537,7 +9413,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-central-4-camere-275466990",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-10-26"
+   "d": "2026-10-26",
+   "pmp": 1566,
+   "pm": 1819,
+   "pn": 8,
+   "pmin": 1173,
+   "pmax": 3793,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -8553,7 +9435,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/duplex-de-vanzare-sibiu-turnisor-mobilat-2-camere-275675779",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-10-26"
+   "d": "2026-10-26",
+   "pmp": 2596,
+   "pm": 1633,
+   "pn": 11,
+   "pmin": 833,
+   "pmax": 2490,
+   "ps": "cartier"
   },
   {
    "k": "ap",
@@ -8811,7 +9699,13 @@
    "u": "https://www.maac.ro/casa-vila-2-camere-de-vanzare-gusterita-sibiu-cp3267362/",
    "warn": "Din maac; detalii neverificate in descriere.",
    "d": "2026-10-28",
-   "dup": "IDI2ZO"
+   "dup": "IDI2ZO",
+   "pmp": 2800,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -8827,7 +9721,13 @@
    "u": "https://www.maac.ro/casa-vila-4-camere-de-vanzare-tiglari-sibiu-cp3047110/",
    "warn": "Din maac; detalii neverificate in descriere.",
    "d": "2026-10-28",
-   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-4-camere-276063283"
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-4-camere-276063283",
+   "pmp": 1380,
+   "pm": 1380,
+   "pn": 5,
+   "pmin": 1194,
+   "pmax": 2034,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -8843,7 +9743,13 @@
    "u": "https://www.maac.ro/casa-vila-4-camere-de-vanzare-gusterita-sibiu-cp3266320/",
    "warn": "Din maac; detalii neverificate in descriere.",
    "d": "2026-10-28",
-   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-275807197"
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-275807197",
+   "pmp": 1363,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -8858,7 +9764,13 @@
    "src": "sibiuestate",
    "u": "https://www.sibiuestate.ro/casa-vila-4-camere-de-vanzare-exterior-nord-sibiu-cp3506831/",
    "warn": "Din sibiuestate; detalii neverificate in descriere.",
-   "d": "2026-10-28"
+   "d": "2026-10-28",
+   "pmp": 1833,
+   "pm": 1368,
+   "pn": 17,
+   "pmin": 963,
+   "pmax": 2083,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -8874,7 +9786,13 @@
    "u": "https://www.storia.ro/ro/oferta/comision-0-casa-in-zona-centrala-teren-228-mp-cu-autorizatie-IDJ1vO",
    "warn": null,
    "d": "2026-10-28",
-   "dup": "IDIII7"
+   "dup": "IDIII7",
+   "pmp": 905,
+   "pm": 1829,
+   "pn": 15,
+   "pmin": 773,
+   "pmax": 3493,
+   "ps": "cartier"
   },
   {
    "k": "ap",
@@ -8981,7 +9899,13 @@
    "u": "https://www.maac.ro/casa-vila-3-camere-de-vanzare-tiglari-sibiu-cp3447194/",
    "warn": "Din maac; detalii neverificate in descriere.",
    "d": "2026-10-29",
-   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-3-camere-276039476"
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-3-camere-276039476",
+   "pmp": 1194,
+   "pm": 1380,
+   "pn": 5,
+   "pmin": 1194,
+   "pmax": 2034,
+   "ps": "cartier"
   },
   {
    "k": "ap",
@@ -9073,7 +9997,13 @@
    "u": "https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/case-vile/anunt/schimba-apartamentul-cu-aceasta-casa-cu-3-dormitoare-si-60-mp-curte/760e530i5d127dd4d8f1f989i606h690.html",
    "warn": "Din publi24; detalii neverificate in descriere.",
    "d": "2026-10-30",
-   "dup": "https://lajumate.ro/ad/casa-mica-3-dormitoare-curte-mica-60-mp-zona-lupeni-sibiu-17072141"
+   "dup": "https://lajumate.ro/ad/casa-mica-3-dormitoare-curte-mica-60-mp-zona-lupeni-sibiu-17072141",
+   "pmp": 1183,
+   "pm": 1810,
+   "pn": 9,
+   "pmin": 1173,
+   "pmax": 3793,
+   "ps": "cartier"
   },
   {
    "k": "ap",
@@ -9196,7 +10126,13 @@
    "u": "https://www.facebook.com/marketplace/item/2472986393192709/",
    "warn": "Din facebook; detalii neverificate in descriere.",
    "d": "2026-11-01",
-   "dup": "https://www.imobiliare.ro/oferta/duplex-de-vanzare-sibiu-gusterita-mobilat-3-camere-275785753"
+   "dup": "https://www.imobiliare.ro/oferta/duplex-de-vanzare-sibiu-gusterita-mobilat-3-camere-275785753",
+   "pmp": 1814,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -9211,7 +10147,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-turnisor-3-camere-276143525",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-11-01"
+   "d": "2026-11-01",
+   "pmp": 1475,
+   "pm": 1636,
+   "pn": 11,
+   "pmin": 833,
+   "pmax": 2596,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -9227,7 +10169,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-ultracentral-2-camere-276015430",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-11-01",
-   "alte": 1
+   "alte": 1,
+   "pmp": 2345,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -9243,7 +10191,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-276151686",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-11-01",
-   "dup": "IDIrXe"
+   "dup": "IDIrXe",
+   "pmp": 1894,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -9260,7 +10214,13 @@
    "u": "https://www.olx.ro/d/oferta/vand-duplex-in-sibiu-singur-in-curte-zona-piata-cluj-IDkyKNu.html",
    "warn": "Din olx; detalii neverificate in descriere.",
    "d": "2026-11-01",
-   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-piata-cluj-mobilata-2-camere-275973027"
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-piata-cluj-mobilata-2-camere-275973027",
+   "pmp": 3000,
+   "pm": 1837,
+   "pn": 8,
+   "pmin": 1142,
+   "pmax": 4500,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -9276,7 +10236,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-4-camere-276165171",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-11-03",
-   "alte": 1
+   "alte": 1,
+   "pmp": 433,
+   "pm": 1713,
+   "pn": 13,
+   "pmin": 1049,
+   "pmax": 3304,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -9292,7 +10258,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-gusterita-4-camere-276160436",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-11-03"
+   "d": "2026-11-03",
+   "pmp": 2186,
+   "pm": 1814,
+   "pn": 21,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -9307,7 +10279,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/vand-casa-moderna-4-camere-cu-terasa-gusterita-sibiu-IDJ5gr",
    "warn": null,
-   "d": "2026-11-03"
+   "d": "2026-11-03",
+   "pmp": 2188,
+   "pm": 1814,
+   "pn": 21,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -9322,7 +10300,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-in-sibiu-teren-428-mp-IDHW2K",
    "warn": null,
-   "d": "2026-11-03"
+   "d": "2026-11-03",
+   "pmp": 2281,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -9339,7 +10323,13 @@
    "warn": null,
    "d": "2026-11-03",
    "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-2-camere-272377513",
-   "resp": true
+   "resp": true,
+   "pmp": 2250,
+   "pm": 1635,
+   "pn": 12,
+   "pmin": 833,
+   "pmax": 2596,
+   "ps": "cartier"
   },
   {
    "k": "ap",
@@ -9492,7 +10482,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/casa-tip-cvadruplex-110-mp-teren-60mp-cartier-arhitectilor-IDHZsz",
    "warn": null,
-   "d": "2026-11-04"
+   "d": "2026-11-04",
+   "pmp": 1368,
+   "pm": 1455,
+   "pn": 17,
+   "pmin": 963,
+   "pmax": 2083,
+   "ps": "cartier"
   },
   {
    "k": "ap",
@@ -9629,7 +10625,13 @@
    "u": "https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/case-vile/anunt/casa-individuala-de-vanzare-cu-teren-237-mp-garaj-in-zona-lupeni-sibiu/gg979f79353h775e1e2538916e990f1e.html",
    "warn": "Din publi24; detalii neverificate in descriere.",
    "d": "2026-11-09",
-   "dup": "https://lajumate.ro/ad/casa-individuala-de-vanzare-cu-teren-237-mp-garaj-in-zona-lu-17072430"
+   "dup": "https://lajumate.ro/ad/casa-individuala-de-vanzare-cu-teren-237-mp-garaj-in-zona-lu-17072430",
+   "pmp": 1680,
+   "pm": 1810,
+   "pn": 9,
+   "pmin": 1173,
+   "pmax": 3793,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -9644,7 +10646,13 @@
    "src": "maac",
    "u": "https://www.maac.ro/casa-vila-3-camere-de-vanzare-orasul-de-jos-sibiu-cp1885192/",
    "warn": "Din maac; detalii neverificate in descriere.",
-   "d": "2026-11-09"
+   "d": "2026-11-09",
+   "pmp": 1330,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -9660,7 +10668,13 @@
    "u": "https://www.maac.ro/casa-vila-4-camere-de-vanzare-terezian-sibiu-cp2643500/",
    "warn": "Din maac; detalii neverificate in descriere.",
    "d": "2026-11-09",
-   "alte": 1
+   "alte": 1,
+   "pmp": 1768,
+   "pm": 1644,
+   "pn": 15,
+   "pmin": 1000,
+   "pmax": 4500,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -9675,7 +10689,13 @@
    "src": "maac",
    "u": "https://www.maac.ro/casa-vila-4-camere-de-vanzare-central-sibiu-cp2975676/",
    "warn": "Din maac; detalii neverificate in descriere.",
-   "d": "2026-11-09"
+   "d": "2026-11-09",
+   "pmp": 1981,
+   "pm": 1745,
+   "pn": 8,
+   "pmin": 1173,
+   "pmax": 3793,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -9690,7 +10710,13 @@
    "src": "maac",
    "u": "https://www.maac.ro/casa-vila-4-camere-de-vanzare-ultracentral-sibiu-cp2984595/",
    "warn": "Din maac; detalii neverificate in descriere.",
-   "d": "2026-11-09"
+   "d": "2026-11-09",
+   "pmp": 2667,
+   "pm": 1839,
+   "pn": 5,
+   "pmin": 1294,
+   "pmax": 2347,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -9706,7 +10732,13 @@
    "u": "https://www.maac.ro/casa-vila-10-camere-de-vanzare-gusterita-sibiu-cp3362970/",
    "warn": "Din maac; detalii neverificate in descriere.",
    "d": "2026-11-09",
-   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-10-camere-275964600"
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-10-camere-275964600",
+   "pmp": 1000,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -9722,7 +10754,13 @@
    "u": "https://www.maac.ro/casa-vila-4-camere-de-vanzare-hipodrom-3-sibiu-cp2835268/",
    "warn": "Din maac; detalii neverificate in descriere.",
    "d": "2026-11-09",
-   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-hipodrom-3-mobilata-4-camere-272738542"
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-hipodrom-3-mobilata-4-camere-272738542",
+   "pmp": 1359,
+   "pm": 1692,
+   "pn": 182,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -9738,7 +10776,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-mobilata-2-camere-276175940",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-11-09",
-   "alte": 1
+   "alte": 1,
+   "pmp": 2000,
+   "pm": 1644,
+   "pn": 15,
+   "pmin": 1000,
+   "pmax": 4500,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -9753,7 +10797,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-mobilata-4-camere-276166025",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-11-09"
+   "d": "2026-11-09",
+   "pmp": 1826,
+   "pm": 1848,
+   "pn": 7,
+   "pmin": 1142,
+   "pmax": 4500,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -9768,7 +10818,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-mobilata-5-camere-275826647",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-11-09"
+   "d": "2026-11-09",
+   "pmp": 1692,
+   "pm": 1644,
+   "pn": 15,
+   "pmin": 1000,
+   "pmax": 4500,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -9783,7 +10839,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-4-camere-275994784",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-11-09"
+   "d": "2026-11-09",
+   "pmp": 2300,
+   "pm": 1644,
+   "pn": 15,
+   "pmin": 1000,
+   "pmax": 4500,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -9799,7 +10861,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-276183274",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-11-09",
-   "dup": "IDIrXe"
+   "dup": "IDIrXe",
+   "pmp": 1893,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -9814,7 +10882,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-veterani-4-camere-276005810",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-11-09"
+   "d": "2026-11-09",
+   "pmp": 913,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -9830,7 +10904,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-ultracentral-mobilata-4-camere-275468515",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-11-09"
+   "d": "2026-11-09",
+   "pmp": 2667,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -9845,7 +10925,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/proiect-autorizat-de-reabilitare-casa-individuala-in-centrul-sibiului-IDJ8i5",
    "warn": null,
-   "d": "2026-11-09"
+   "d": "2026-11-09",
+   "pmp": 971,
+   "pm": 1455,
+   "pn": 17,
+   "pmin": 963,
+   "pmax": 2083,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -9861,7 +10947,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-mobilata-cu-4-camere-2-bai-si-garaj-in-gusterita-IDJ8aZ",
    "warn": null,
    "d": "2026-11-29",
-   "dup": "IDIrXe"
+   "dup": "IDIrXe",
+   "pmp": 1849,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -9877,7 +10969,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-in-sibiu-110-mpu-teren-325-mp-4-camere-garaj-IDJ2iU",
    "warn": null,
    "d": "2026-11-09",
-   "dup": "IDIRWm"
+   "dup": "IDIRWm",
+   "pmp": 2135,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -9892,7 +10990,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-curte-generoasa-si-intimitate-o-combinatie-rara-IDIXOt",
    "warn": null,
-   "d": "2026-11-09"
+   "d": "2026-11-09",
+   "pmp": 2490,
+   "pm": 1814,
+   "pn": 21,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -9907,7 +11011,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/cas-de-vnzare-cu-potenial-comercial-n-zona-terezian-sibiu-IDDZ4p",
    "warn": null,
-   "d": "2026-11-09"
+   "d": "2026-11-09",
+   "pmp": 1277,
+   "pm": 1871,
+   "pn": 14,
+   "pmin": 773,
+   "pmax": 3493,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -9924,7 +11034,13 @@
    "warn": null,
    "d": "2026-11-09",
    "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-2-camere-275737404",
-   "resp": true
+   "resp": true,
+   "pmp": 2915,
+   "pm": 1635,
+   "pn": 12,
+   "pmin": 833,
+   "pmax": 2596,
+   "ps": "cartier"
   },
   {
    "k": "ap",
@@ -10467,7 +11583,13 @@
    "u": "https://www.maac.ro/casa-vila-2-camere-de-vanzare-piata-cluj-sibiu-cp3361205/",
    "warn": "Din maac; detalii neverificate in descriere.",
    "d": "2026-11-10",
-   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-piata-cluj-mobilata-2-camere-275973027"
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-piata-cluj-mobilata-2-camere-275973027",
+   "pmp": 2500,
+   "pm": 1837,
+   "pn": 8,
+   "pmin": 1142,
+   "pmax": 4500,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -10483,7 +11605,13 @@
    "u": "https://www.maac.ro/casa-vila-3-camere-de-vanzare-tiglari-sibiu-cp3307534/",
    "warn": "Din maac; detalii neverificate in descriere.",
    "d": "2026-11-10",
-   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-3-camere-275994856"
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-3-camere-275994856",
+   "pmp": 1713,
+   "pm": 1380,
+   "pn": 5,
+   "pmin": 1194,
+   "pmax": 2034,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -10529,7 +11657,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/duplex-de-vanzare-sibiu-aeroport-2-camere-276188644",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-11-10"
+   "d": "2026-11-10",
+   "pmp": 1150,
+   "pm": 1455,
+   "pn": 17,
+   "pmin": 963,
+   "pmax": 2083,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -10545,7 +11679,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-6-camere-276188719",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-11-10",
-   "alte": 4
+   "alte": 4,
+   "pmp": 1211,
+   "pm": 1692,
+   "pn": 15,
+   "pmin": 1000,
+   "pmax": 4500,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -10560,7 +11700,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/investitie-turistica-casa-4-camere-de-vanzare-central-sibiu-IDJaSQ",
    "warn": null,
-   "d": "2026-11-10"
+   "d": "2026-11-10",
+   "pmp": 2812,
+   "pm": 1826,
+   "pn": 14,
+   "pmin": 773,
+   "pmax": 3493,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -10575,7 +11721,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-4-camere-cu-pompa-de-caldura-si-panouri-fotovoltaice-IDJaxM",
    "warn": null,
-   "d": "2026-11-10"
+   "d": "2026-11-10",
+   "pmp": 1331,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -10591,7 +11743,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-5-camere-cu-teren-de-190-mp-in-terezian-IDJao8",
    "warn": null,
    "d": "2026-11-10",
-   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-6-camere-276188719"
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-6-camere-276188719",
+   "pmp": 1870,
+   "pm": 1668,
+   "pn": 16,
+   "pmin": 1000,
+   "pmax": 4500,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -10607,7 +11765,13 @@
    "u": "https://www.storia.ro/ro/oferta/cas-259-tip-duplex-2-camere-113-mp-zona-semaforului-sibiu-IDJane",
    "warn": "Declarata de renovat in fisa tehnica.",
    "d": "2026-11-10",
-   "dup": "IDCj1H"
+   "dup": "IDCj1H",
+   "pmp": 2600,
+   "pm": 1692,
+   "pn": 182,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -10622,7 +11786,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-116-mp-utili-in-zona-moara-de-scoarta-IDIIkJ",
    "warn": null,
-   "d": "2026-11-10"
+   "d": "2026-11-10",
+   "pmp": 1172,
+   "pm": 1700,
+   "pn": 8,
+   "pmin": 833,
+   "pmax": 2812,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -10637,7 +11807,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/casa-in-zona-centrala-IDI0GT",
    "warn": null,
-   "d": "2026-11-10"
+   "d": "2026-11-10",
+   "pmp": 1829,
+   "pm": 1867,
+   "pn": 14,
+   "pmin": 773,
+   "pmax": 3493,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -10653,7 +11829,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-de-vanzare-amplasata-spitalul-judetean-si-promenada-mall-sibiu-IDHKlr",
    "warn": null,
    "d": "2026-11-10",
-   "alte": 3
+   "alte": 3,
+   "pmp": 3493,
+   "pm": 1826,
+   "pn": 14,
+   "pmin": 773,
+   "pmax": 2915,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -10668,7 +11850,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/casa-de-vnzare-construcie-2012-guteria-IDFhBe",
    "warn": null,
-   "d": "2026-11-10"
+   "d": "2026-11-10",
+   "pmp": 1354,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "ap",
@@ -11073,7 +12261,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-3-camere-275994823",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-11-11"
+   "d": "2026-11-11",
+   "pmp": 1571,
+   "pm": 1763,
+   "pn": 12,
+   "pmin": 1049,
+   "pmax": 3304,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -11089,7 +12283,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-276175593",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-11-11",
-   "dup": "IDIrXe"
+   "dup": "IDIrXe",
+   "pmp": 783,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -11104,7 +12304,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-3-camere-276123560",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-11-11"
+   "d": "2026-11-11",
+   "pmp": 713,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "ap",
@@ -11244,7 +12450,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-lazaret-3-camere-1-275715943",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-11-13"
+   "d": "2026-11-13",
+   "pmp": 833,
+   "pm": 1700,
+   "pn": 8,
+   "pmin": 1172,
+   "pmax": 2812,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -11259,7 +12471,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-arhitectilor-calea-cisnadiei-3-camere-271267604",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-11-13"
+   "d": "2026-11-13",
+   "pmp": 1012,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -11274,7 +12492,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-arhitectilor-calea-cisnadiei-3-camere-273002167",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-11-13"
+   "d": "2026-11-13",
+   "pmp": 1012,
+   "pm": 1885,
+   "pn": 6,
+   "pmin": 1368,
+   "pmax": 2388,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -11290,7 +12514,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-arhitectilor-calea-cisnadiei-4-camere-275493905",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-11-13"
+   "d": "2026-11-13",
+   "pmp": 1552,
+   "pm": 1885,
+   "pn": 6,
+   "pmin": 1012,
+   "pmax": 2388,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -11306,7 +12536,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-5-camere-276198839",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-11-13",
-   "dup": "IDIUei"
+   "dup": "IDIUei",
+   "pmp": 1500,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -11321,7 +12557,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-arhitectilor-calea-cisnadiei-4-camere-271268214",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-11-13"
+   "d": "2026-11-13",
+   "pmp": 3033,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -11337,7 +12579,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/duplex-de-vanzare-sibiu-central-3-camere-276200928",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-11-13"
+   "d": "2026-11-13",
+   "pmp": 597,
+   "pm": 1810,
+   "pn": 9,
+   "pmin": 1173,
+   "pmax": 3793,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -11353,7 +12601,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-sub-arini-3-camere-276201301",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-11-13",
-   "alte": 1
+   "alte": 1,
+   "pmp": 773,
+   "pm": 1871,
+   "pn": 14,
+   "pmin": 971,
+   "pmax": 3493,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -11369,7 +12623,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-4-camere-276201294",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-11-13",
-   "dup": "IDIRWm"
+   "dup": "IDIRWm",
+   "pmp": 2090,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -11385,7 +12645,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-276200656",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-11-13",
-   "dup": "IDIrXe"
+   "dup": "IDIrXe",
+   "pmp": 766,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -11401,7 +12667,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-276197753",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-11-13",
-   "dup": "IDIrXe"
+   "dup": "IDIrXe",
+   "pmp": 766,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -11417,7 +12689,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-276203532",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-11-13",
-   "dup": "IDIrXe"
+   "dup": "IDIrXe",
+   "pmp": 1916,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -11433,7 +12711,13 @@
    "u": "https://www.storia.ro/ro/oferta/cas-4-camere-de-vnzare-sibiu-guteria-120-mp-IDJdeG",
    "warn": null,
    "d": "2026-11-13",
-   "dup": "IDIrXe"
+   "dup": "IDIrXe",
+   "pmp": 1916,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -11448,7 +12732,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/vand-casa-d-p-e-3-camere-2-bai-strand-IDJcO9",
    "warn": null,
-   "d": "2026-11-13"
+   "d": "2026-11-13",
+   "pmp": 2200,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -11464,7 +12754,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-cu-gradina-de-vanzare-si-curte-pivnita-zona-terezian-sibiu-IDJcB2",
    "warn": null,
    "d": "2026-11-13",
-   "dup": "IDFiHR"
+   "dup": "IDFiHR",
+   "pmp": 1222,
+   "pm": 1668,
+   "pn": 16,
+   "pmin": 1000,
+   "pmax": 4500,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -11480,7 +12776,13 @@
    "u": "https://www.storia.ro/ro/oferta/cas-individual-aproape-de-parcul-sub-ariniteren-291-mp-comision-0-IDJc6a",
    "warn": null,
    "d": "2026-11-13",
-   "alte": 1
+   "alte": 1,
+   "pmp": 2163,
+   "pm": 1839,
+   "pn": 5,
+   "pmin": 1294,
+   "pmax": 2667,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -11496,7 +12798,13 @@
    "u": "https://www.storia.ro/ro/oferta/cas-de-vnzare-guteria-sibiu-250-mp-teren-415-mp-IDIt2I",
    "warn": null,
    "d": "2026-11-13",
-   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-10-camere-275964600"
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-10-camere-275964600",
+   "pmp": 1000,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -11512,7 +12820,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-singur-in-curte-335-mp-teren-si-acces-auto-in-zona-promenada-mall-IDI6Ld",
    "warn": null,
    "d": "2026-11-13",
-   "alte": 1
+   "alte": 1,
+   "pmp": 3448,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -11527,7 +12841,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/casa-in-centrul-vechi-i-4-camere-i-108-mp-i-70-mp-teren-IDGH7l",
    "warn": null,
-   "d": "2026-11-13"
+   "d": "2026-11-13",
+   "pmp": 1981,
+   "pm": 1826,
+   "pn": 14,
+   "pmin": 773,
+   "pmax": 3493,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -11543,7 +12863,13 @@
    "u": "https://www.storia.ro/ro/oferta/cas-i-184-mpu-i-teras-i-curte-privat-panouri-fotovoltaice-i-cires-IDFKQb",
    "warn": null,
    "d": "2026-11-13",
-   "dup": "IDDaIr"
+   "dup": "IDDaIr",
+   "pmp": 1359,
+   "pm": 1692,
+   "pn": 182,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -11558,7 +12884,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/cas-spaioas-i-6-camere-i-teren-845-mp-i-zon-de-case-i-privelite-s-IDFIRm",
    "warn": null,
-   "d": "2026-11-13"
+   "d": "2026-11-13",
+   "pmp": 963,
+   "pm": 1455,
+   "pn": 17,
+   "pmin": 971,
+   "pmax": 2083,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -11575,7 +12907,13 @@
    "warn": null,
    "d": "2026-11-13",
    "dup": "https://www.maac.ro/casa-vila-4-camere-de-vanzare-terezian-sibiu-cp2643500/",
-   "resp": true
+   "resp": true,
+   "pmp": 1768,
+   "pm": 1668,
+   "pn": 16,
+   "pmin": 1000,
+   "pmax": 4500,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -11590,7 +12928,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/oportunitate-rara-imobil-p-e-m-109mp-nivel-central-IDB8EU",
    "warn": "Declarata de renovat in fisa tehnica.",
-   "d": "2026-11-13"
+   "d": "2026-11-13",
+   "pmp": 1330,
+   "pm": 1871,
+   "pn": 14,
+   "pmin": 773,
+   "pmax": 3493,
+   "ps": "cartier"
   },
   {
    "k": "ap",
@@ -12102,7 +13446,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-276207487",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-11-17",
-   "dup": "IDIrXe"
+   "dup": "IDIrXe",
+   "pmp": 1916,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -12118,7 +13468,13 @@
    "u": "https://www.olx.ro/d/oferta/casa-de-vanzare-in-sibiu-proprietar-IDl6zzc.html",
    "warn": "Din olx; detalii neverificate in descriere.",
    "d": "2026-11-17",
-   "dup": "IDIrXe"
+   "dup": "IDIrXe",
+   "pmp": 1916,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -12134,7 +13490,13 @@
    "u": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc",
    "warn": null,
    "d": "2026-11-25",
-   "dup": "IDIrXe"
+   "dup": "IDIrXe",
+   "pmp": 1913,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -12149,7 +13511,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/casa-mica-3-dormitoare-curte-mica-60-mp-zona-lupeni-sibiu-IDJeGC",
    "warn": null,
-   "d": "2026-11-17"
+   "d": "2026-11-17",
+   "pmp": 1183,
+   "pm": 1455,
+   "pn": 17,
+   "pmin": 963,
+   "pmax": 2083,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -12165,7 +13533,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-cu-335-mp-teren-in-zona-parcul-tineretului-IDJeuZ",
    "warn": null,
    "d": "2026-11-18",
-   "alte": 1
+   "alte": 1,
+   "pmp": 3304,
+   "pm": 1698,
+   "pn": 12,
+   "pmin": 1049,
+   "pmax": 2671,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -12181,7 +13555,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-cu-5-camere-cu-teren-de-190-mp-in-terezian-IDJdQS",
    "warn": null,
    "d": "2026-11-17",
-   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-6-camere-276188719"
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-6-camere-276188719",
+   "pmp": 1840,
+   "pm": 1668,
+   "pn": 16,
+   "pmin": 1000,
+   "pmax": 4500,
+   "ps": "cartier"
   },
   {
    "k": "ap",
@@ -12453,7 +13833,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-276219153",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-11-18",
-   "alte": 1
+   "alte": 1,
+   "pmp": 1613,
+   "pm": 1849,
+   "pn": 21,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -12469,7 +13855,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-5-camere-276207408",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-11-18",
-   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-6-camere-276188719"
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-6-camere-276188719",
+   "pmp": 1840,
+   "pm": 1668,
+   "pn": 16,
+   "pmin": 1000,
+   "pmax": 4500,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -12485,7 +13877,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-5-camere-276188719",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-11-18",
-   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-6-camere-276188719"
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-6-camere-276188719",
+   "pmp": 1840,
+   "pm": 1668,
+   "pn": 16,
+   "pmin": 1000,
+   "pmax": 4500,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -12501,7 +13899,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-cu-5-camere-de-vanzare-in-sibiu-IDJgGU",
    "warn": null,
    "d": "2026-11-26",
-   "dup": "IDIUei"
+   "dup": "IDIUei",
+   "pmp": 1333,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -12516,7 +13920,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/duplex-de-vanzare-4-camere-si-filigorie-128mp-zona-gusterita-sibiu-IDJgD4",
    "warn": null,
-   "d": "2026-11-18"
+   "d": "2026-11-18",
+   "pmp": 1367,
+   "pm": 1849,
+   "pn": 21,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -12532,7 +13942,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-3-camere-anexa-deschidere-la-2-strazi-gusterita-IDJgsz",
    "warn": "Declarata de renovat in fisa tehnica.",
    "d": "2026-11-18",
-   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-276219153"
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-276219153",
+   "pmp": 1613,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -12548,7 +13964,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-cu-demisol-parter-130-mp-utili-curte-237-mp-IDIwOL",
    "warn": null,
    "d": "2026-11-28",
-   "dup": "IDIxDs"
+   "dup": "IDIxDs",
+   "pmp": 1500,
+   "pm": 1658,
+   "pn": 9,
+   "pmin": 833,
+   "pmax": 2812,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -12564,7 +13986,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-zona-vasile-milea-IDIoGl",
    "warn": null,
    "d": "2026-11-18",
-   "alte": 2
+   "alte": 2,
+   "pmp": 2440,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -12579,7 +14007,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/casa-cu-4-camere-zona-hipodrom-3-IDI6wq",
    "warn": null,
-   "d": "2026-11-18"
+   "d": "2026-11-18",
+   "pmp": 2717,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "ap",
@@ -12926,7 +14360,13 @@
    "u": "https://lajumate.ro/ad/casa-noua-120mp-teren-100mp-zona-gusterita-17052070",
    "warn": "Din lajumate; detalii neverificate in descriere.",
    "d": "2026-11-20",
-   "dup": "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-gusterita-4-camere-276019557"
+   "dup": "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-gusterita-4-camere-276019557",
+   "pmp": 1833,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -12942,7 +14382,13 @@
    "u": "https://www.sibiuestate.ro/casa-vila-4-camere-de-vanzare-gusterita-sibiu-cp3549510/",
    "warn": "Din sibiuestate; detalii neverificate in descriere.",
    "d": "2026-11-20",
-   "dup": "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-gusterita-4-camere-276019557"
+   "dup": "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-gusterita-4-camere-276019557",
+   "pmp": 1833,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -12973,7 +14419,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-piata-cluj-2-camere-276217893",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-11-20"
+   "d": "2026-11-20",
+   "pmp": 1221,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -12988,7 +14440,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lupeni-3-camere-275638188",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-11-20"
+   "d": "2026-11-20",
+   "pmp": 1741,
+   "pm": 1628,
+   "pn": 8,
+   "pmin": 833,
+   "pmax": 2812,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -13004,7 +14462,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-piata-cluj-4-camere-276087138",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-11-20",
-   "dup": "https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/case-vile/anunt/casa-individuala-si-curte-de-480-mp-zona-piata-cluj/f6fed8g5i92170101gg5516d1g7i2507.html"
+   "dup": "https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/case-vile/anunt/casa-individuala-si-curte-de-480-mp-zona-piata-cluj/f6fed8g5i92170101gg5516d1g7i2507.html",
+   "pmp": 1768,
+   "pm": 1837,
+   "pn": 8,
+   "pmin": 1142,
+   "pmax": 4500,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -13020,7 +14484,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-piata-cluj-4-camere-276213784",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-11-20",
-   "dup": "IDHeWV"
+   "dup": "IDHeWV",
+   "pmp": 2135,
+   "pm": 1837,
+   "pn": 8,
+   "pmin": 1142,
+   "pmax": 4500,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -13037,7 +14507,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-gusterita-4-camere-276210215",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-11-20",
-   "dup": "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-gusterita-4-camere-276019557"
+   "dup": "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-gusterita-4-camere-276019557",
+   "pmp": 1833,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -13054,7 +14530,13 @@
    "u": "https://www.imobiliare.ro/oferta/duplex-de-vanzare-sibiu-strand-3-camere-276201284",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-11-20",
-   "alte": 1
+   "alte": 1,
+   "pmp": 2200,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -13069,7 +14551,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-276225743",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-11-20"
+   "d": "2026-11-20",
+   "pmp": 2087,
+   "pm": 1814,
+   "pn": 21,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -13085,7 +14573,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-276224731",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-11-20",
-   "dup": "IDIRWm"
+   "dup": "IDIRWm",
+   "pmp": 2088,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -13100,7 +14594,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-276224300",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-11-20"
+   "d": "2026-11-20",
+   "pmp": 1852,
+   "pm": 1814,
+   "pn": 21,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -13116,7 +14616,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-276228418",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-11-20",
-   "dup": "IDIrXe"
+   "dup": "IDIrXe",
+   "pmp": 1917,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -13132,7 +14638,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-calea-dumbravii-4-camere-276227318",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-11-20",
-   "alte": 1
+   "alte": 1,
+   "pmp": 1389,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -13149,7 +14661,13 @@
    "u": "https://www.olx.ro/d/oferta/vand-casa-d-p-e-3-camere-2-bai-strand-IDl6yom.html",
    "warn": "Din olx; detalii neverificate in descriere.",
    "d": "2026-11-20",
-   "dup": "https://www.imobiliare.ro/oferta/duplex-de-vanzare-sibiu-strand-3-camere-276201284"
+   "dup": "https://www.imobiliare.ro/oferta/duplex-de-vanzare-sibiu-strand-3-camere-276201284",
+   "pmp": 2200,
+   "pm": 1692,
+   "pn": 182,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -13165,7 +14683,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-cu-teren-237-mp-garaj-in-zona-lupeni-sibiu-IDJiCe",
    "warn": null,
    "d": "2026-11-20",
-   "alte": 1
+   "alte": 1,
+   "pmp": 1598,
+   "pm": 1849,
+   "pn": 21,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -13181,7 +14705,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-cu-4camere-si-teren-300-mp-gusterita-sibiu-IDJibH",
    "warn": null,
    "d": "2026-11-20",
-   "alte": 1
+   "alte": 1,
+   "pmp": 1917,
+   "pm": 1368,
+   "pn": 17,
+   "pmin": 963,
+   "pmax": 2083,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -13197,7 +14727,13 @@
    "u": "https://www.storia.ro/ro/oferta/cas-259-individual-259-renovat-259-4-camere-garaj-537i-curt-IDJht8",
    "warn": null,
    "d": "2026-11-26",
-   "dup": "IDIrXe"
+   "dup": "IDIrXe",
+   "pmp": 1851,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -13213,7 +14749,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-2-camere-curte-140-mp-zona-turnisor-IDJh35",
    "warn": null,
    "d": "2026-11-20",
-   "alte": 2
+   "alte": 2,
+   "pmp": 1960,
+   "pm": 1633,
+   "pn": 11,
+   "pmin": 833,
+   "pmax": 2596,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -13229,7 +14771,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-de-vanzare-in-sibiu-proprietar-IDJcXI",
    "warn": null,
    "d": "2026-11-23",
-   "dup": "IDIrXe"
+   "dup": "IDIrXe",
+   "pmp": 1913,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -13244,7 +14792,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/casa-de-vanzare-in-sibiu-zona-lupeni-IDJ2LV",
    "warn": null,
-   "d": "2026-11-20"
+   "d": "2026-11-20",
+   "pmp": 1658,
+   "pm": 1670,
+   "pn": 8,
+   "pmin": 833,
+   "pmax": 2812,
+   "ps": "cartier"
   },
   {
    "k": "ap",
@@ -13515,7 +15069,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-ultracentral-4-camere-276135629",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-11-21",
-   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-ultracentral-4-camere-275999036"
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-ultracentral-4-camere-275999036",
+   "pmp": 1822,
+   "pm": 1829,
+   "pn": 15,
+   "pmin": 773,
+   "pmax": 3493,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -13531,7 +15091,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-calea-dumbravii-4-camere-276234244",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-11-21",
-   "dup": "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-calea-dumbravii-4-camere-276227318"
+   "dup": "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-calea-dumbravii-4-camere-276227318",
+   "pmp": 1389,
+   "pm": 1692,
+   "pn": 182,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "ap",
@@ -13681,7 +15247,13 @@
    "src": "lajumate",
    "u": "https://lajumate.ro/ad/casa-de-vanzare-tocile-17124159",
    "warn": "Din lajumate; detalii neverificate in descriere.",
-   "d": "2026-11-22"
+   "d": "2026-11-22",
+   "pmp": 1100,
+   "pm": 1455,
+   "pn": 17,
+   "pmin": 963,
+   "pmax": 2083,
+   "ps": "cartier"
   },
   {
    "k": "ap",
@@ -13711,7 +15283,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/casa-tip-triplex-98-mp-utili-complet-mobilata-si-utilata-IDJjHq",
    "warn": null,
-   "d": "2026-11-23"
+   "d": "2026-11-23",
+   "pmp": 2541,
+   "pm": 1644,
+   "pn": 15,
+   "pmin": 1000,
+   "pmax": 4500,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -13726,7 +15304,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-mobilata-3-camere-275560947",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-11-23"
+   "d": "2026-11-23",
+   "pmp": 1018,
+   "pm": 1692,
+   "pn": 15,
+   "pmin": 1000,
+   "pmax": 4500,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -13758,7 +15342,13 @@
    "u": "https://www.maac.ro/casa-vila-2-camere-de-vanzare-ultracentral-sibiu-cp2850584/",
    "warn": "Din maac; detalii neverificate in descriere.",
    "d": "2026-11-24",
-   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-ultracentral-2-camere-276015430"
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-ultracentral-2-camere-276015430",
+   "pmp": 2345,
+   "pm": 1692,
+   "pn": 182,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -13774,7 +15364,13 @@
    "u": "https://www.maac.ro/casa-vila-2-camere-de-vanzare-piata-cluj-sibiu-cp3005248/",
    "warn": "Din maac; detalii neverificate in descriere.",
    "d": "2026-11-24",
-   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-piata-cluj-2-camere-275994813"
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-piata-cluj-2-camere-275994813",
+   "pmp": 1644,
+   "pm": 1837,
+   "pn": 8,
+   "pmin": 1142,
+   "pmax": 4500,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -13789,7 +15385,13 @@
    "src": "maac",
    "u": "https://www.maac.ro/casa-vila-4-camere-de-vanzare-periferie-sibiu-cp2969419/",
    "warn": "Din maac; detalii neverificate in descriere.",
-   "d": "2026-11-24"
+   "d": "2026-11-24",
+   "pmp": 1097,
+   "pm": 1455,
+   "pn": 17,
+   "pmin": 963,
+   "pmax": 2083,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -13805,7 +15407,13 @@
    "u": "https://www.maac.ro/casa-vila-3-camere-de-vanzare-lazaret-sibiu-cp2911348/",
    "warn": "Din maac; detalii neverificate in descriere.",
    "d": "2026-11-24",
-   "alte": 1
+   "alte": 1,
+   "pmp": 1818,
+   "pm": 1698,
+   "pn": 12,
+   "pmin": 1049,
+   "pmax": 3304,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -13821,7 +15429,13 @@
    "u": "https://www.olx.ro/d/oferta/casa-3-camere-gradina-574-mp-IDl8djS.html",
    "warn": "Din olx; detalii neverificate in descriere.",
    "d": "2026-11-24",
-   "resp": true
+   "resp": true,
+   "pmp": 1528,
+   "pm": 1849,
+   "pn": 21,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -13837,7 +15451,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-4-camere-teren-300-de-mp-zona-gusterita-sibiu-IDJk3x",
    "warn": null,
    "d": "2026-11-24",
-   "dup": "IDIrXe"
+   "dup": "IDIrXe",
+   "pmp": 1642,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -13853,7 +15473,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-d-p-pod-teren-252-mp-baie-cu-geam-si-curte-in-sibiu-IDHW8J",
    "warn": null,
    "d": "2026-11-24",
-   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-3-camere-275767795"
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-3-camere-275767795",
+   "pmp": 2034,
+   "pm": 1380,
+   "pn": 5,
+   "pmin": 1194,
+   "pmax": 2034,
+   "ps": "cartier"
   },
   {
    "k": "ap",
@@ -13959,7 +15585,13 @@
    "u": "https://www.azura-estate.ro/casa-vila-4-camere-de-vanzare-gusterita-sibiu-cp3537719/",
    "warn": "Din azura-estate; detalii neverificate in descriere.",
    "d": "2026-11-25",
-   "dup": "IDIrXe"
+   "dup": "IDIrXe",
+   "pmp": 1913,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -13974,7 +15606,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/cas-individual-recent-renovat-guteria-4-camereteren-300-mp-IDJkQo",
    "warn": null,
-   "d": "2026-11-25"
+   "d": "2026-11-25",
+   "pmp": 1913,
+   "pm": 1826,
+   "pn": 14,
+   "pmin": 773,
+   "pmax": 3493,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -13990,7 +15628,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-tip-duplex-teren-335-mp-acces-auto-trei-stejari-IDHZQM",
    "warn": "Declarata de renovat in fisa tehnica.",
    "d": "2026-11-25",
-   "dup": "IDI6Ld"
+   "dup": "IDI6Ld",
+   "pmp": 2857,
+   "pm": 1692,
+   "pn": 182,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -14006,7 +15650,13 @@
    "u": "https://www.storia.ro/ro/oferta/cas-modern-low-e-independent-energetic-construcie-la-comand-IDGXS9",
    "warn": null,
    "d": "2026-11-25",
-   "resp": true
+   "resp": true,
+   "pmp": 1097,
+   "pm": 1871,
+   "pn": 14,
+   "pmin": 773,
+   "pmax": 3493,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -14022,7 +15672,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-i-acces-auto-i-piata-cluj-kogalniceanu-IDGPlk",
    "warn": "Declarata de renovat in fisa tehnica.",
    "d": "2026-11-25",
-   "resp": true
+   "resp": true,
+   "pmp": 1644,
+   "pm": 1692,
+   "pn": 15,
+   "pmin": 1000,
+   "pmax": 4500,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -14038,7 +15694,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-i-100-mp-utili-i-teren-600-mp-turnisor-IDGrIn",
    "warn": null,
    "d": "2026-11-25",
-   "dup": "https://www.maac.ro/casa-vila-4-camere-de-vanzare-turnisor-sibiu-cp1547452/"
+   "dup": "https://www.maac.ro/casa-vila-4-camere-de-vanzare-turnisor-sibiu-cp1547452/",
+   "pmp": 2490,
+   "pm": 1635,
+   "pn": 12,
+   "pmin": 833,
+   "pmax": 2596,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -14054,7 +15716,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-teren-359-mp-pivnita-lazaret-IDGptL",
    "warn": null,
    "d": "2026-11-25",
-   "resp": true
+   "resp": true,
+   "pmp": 1818,
+   "pm": 1628,
+   "pn": 8,
+   "pmin": 833,
+   "pmax": 2812,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -14070,7 +15738,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-single-de-vanzare-sibiu-zona-milea-teren-329-mp-IDGlPb",
    "warn": null,
    "d": "2026-11-25",
-   "resp": true
+   "resp": true,
+   "pmp": 3250,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -14085,7 +15759,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/casa-individual-teren-328-mp-piaa-cluj-IDEpQI",
    "warn": null,
-   "d": "2026-11-25"
+   "d": "2026-11-25",
+   "pmp": 4500,
+   "pm": 1644,
+   "pn": 15,
+   "pmin": 1000,
+   "pmax": 2541,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -14101,7 +15781,13 @@
    "u": "https://www.storia.ro/ro/oferta/cas-3-camere-i-pivni-i-lazaret-IDDphw",
    "warn": null,
    "d": "2026-11-25",
-   "alte": 2
+   "alte": 2,
+   "pmp": 1812,
+   "pm": 1698,
+   "pn": 12,
+   "pmin": 1049,
+   "pmax": 3304,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -14117,7 +15803,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-tip-duplex-2-camere-zona-vasile-aron-IDChbD",
    "warn": null,
    "d": "2026-11-25",
-   "dup": "IDIoGl"
+   "dup": "IDIoGl",
+   "pmp": 2440,
+   "pm": 1692,
+   "pn": 182,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "ap",
@@ -14597,7 +16289,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/casa-3-camere-piata-cibin-sibiu-IDwU5E",
    "warn": null,
-   "d": "2026-11-26"
+   "d": "2026-11-26",
+   "pmp": 1294,
+   "pm": 2163,
+   "pn": 5,
+   "pmin": 1573,
+   "pmax": 2667,
+   "ps": "cartier"
   },
   {
    "k": "ap",
@@ -14718,7 +16416,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-3-camere-1-275767795",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-11-26",
-   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-3-camere-275767795"
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-3-camere-275767795",
+   "pmp": 2034,
+   "pm": 1380,
+   "pn": 5,
+   "pmin": 1194,
+   "pmax": 2034,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -14733,7 +16437,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-gusterita-4-camere-276251684",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-11-26"
+   "d": "2026-11-26",
+   "pmp": 2086,
+   "pm": 1814,
+   "pn": 21,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -14749,7 +16459,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-276244071",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-11-26",
-   "dup": "IDIrXe"
+   "dup": "IDIrXe",
+   "pmp": 1913,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -14765,7 +16481,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-276239997",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-11-26",
-   "dup": "IDIRWm"
+   "dup": "IDIRWm",
+   "pmp": 2090,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -14781,7 +16503,13 @@
    "u": "https://www.novaimob.ro/casa-vila-4-camere-de-vanzare-lazaret-sibiu-cp3238577/",
    "warn": "Din novaimob; detalii neverificate in descriere.",
    "d": "2026-11-27",
-   "alte": 1
+   "alte": 1,
+   "pmp": 2499,
+   "pm": 1826,
+   "pn": 14,
+   "pmin": 773,
+   "pmax": 3493,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -14797,7 +16525,13 @@
    "u": "https://www.storia.ro/ro/oferta/cas-individual-zona-centralateren-291-mp-comision-0-IDJmCl",
    "warn": null,
    "d": "2026-11-27",
-   "dup": "IDJc6a"
+   "dup": "IDJc6a",
+   "pmp": 2163,
+   "pm": 2001,
+   "pn": 6,
+   "pmin": 1294,
+   "pmax": 2667,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -14813,7 +16547,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-cu-comision-0-zona-lazaret-lupeni-IDHVgo",
    "warn": "Declarata de renovat in fisa tehnica.",
    "d": "2026-11-27",
-   "dup": "https://www.novaimob.ro/casa-vila-4-camere-de-vanzare-lazaret-sibiu-cp3238577/"
+   "dup": "https://www.novaimob.ro/casa-vila-4-camere-de-vanzare-lazaret-sibiu-cp3238577/",
+   "pmp": 2499,
+   "pm": 1829,
+   "pn": 15,
+   "pmin": 773,
+   "pmax": 3493,
+   "ps": "cartier"
   },
   {
    "k": "ap",
@@ -14963,7 +16703,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-4-camere-275773912",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-11-27"
+   "d": "2026-11-27",
+   "pmp": 2499,
+   "pm": 1698,
+   "pn": 12,
+   "pmin": 1049,
+   "pmax": 3304,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -14993,7 +16739,13 @@
    "src": "olx",
    "u": "https://www.olx.ro/d/oferta/case-de-vanzare-sibiu-IDhu4tK.html",
    "warn": "Din olx; detalii neverificate in descriere.",
-   "d": "2026-11-28"
+   "d": "2026-11-28",
+   "pmp": 1333,
+   "pm": 1455,
+   "pn": 17,
+   "pmin": 963,
+   "pmax": 2083,
+   "ps": "cartier"
   },
   {
    "k": "ap",
@@ -15113,7 +16865,13 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/casa-la-pret-de-apartament-in-gusterita-oportunitate-rara-IDFYSP",
    "warn": null,
-   "d": "2026-11-29"
+   "d": "2026-11-29",
+   "pmp": 1883,
+   "pm": 1814,
+   "pn": 21,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "ap",
@@ -15207,7 +16965,13 @@
    "u": "https://www.storia.ro/ro/oferta/cas-de-vnzare-sibiu-3-camere-tiglari-159-mp-anex-IDIHFT",
    "warn": null,
    "d": "2026-12-01",
-   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-3-camere-276039476"
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-3-camere-276039476",
+   "pmp": 1194,
+   "pm": 1380,
+   "pn": 5,
+   "pmin": 1194,
+   "pmax": 2034,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -15223,7 +16987,13 @@
    "u": "https://www.storia.ro/ro/oferta/casa-de-vnzare-sibiu-2-camere-gusteria-50-mp-curte-IDI2ZO",
    "warn": null,
    "d": "2026-12-01",
-   "alte": 3
+   "alte": 3,
+   "pmp": 2800,
+   "pm": 1814,
+   "pn": 21,
+   "pmin": 994,
+   "pmax": 2490,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -15239,7 +17009,13 @@
    "u": "https://www.storia.ro/ro/oferta/cas-4-camere-guteria-sibiu-146-mp-teren-326-mp-IDI2JG",
    "warn": null,
    "d": "2026-12-01",
-   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-275807197"
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-275807197",
+   "pmp": 1363,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -15255,7 +17031,13 @@
    "u": "https://www.storia.ro/ro/oferta/cas-individual-p-1-137-mp-utili-4-camere-acces-auto-zona-lac-IDHZPP",
    "warn": null,
    "d": "2026-12-01",
-   "dup": "IDiU322"
+   "dup": "IDiU322",
+   "pmp": 1423,
+   "pm": 1380,
+   "pn": 5,
+   "pmin": 1194,
+   "pmax": 2034,
+   "ps": "cartier"
   },
   {
    "k": "ap",
@@ -15346,7 +17128,13 @@
    "u": "https://www.facebook.com/marketplace/item/1575919497655581/",
    "warn": "Din facebook; detalii neverificate in descriere.",
    "d": "2026-12-01",
-   "alte": 1
+   "alte": 1,
+   "pmp": 1205,
+   "pm": 1692,
+   "pn": 181,
+   "pmin": 594,
+   "pmax": 4500,
+   "ps": "oras"
   },
   {
    "k": "casa",
@@ -15362,7 +17150,13 @@
    "u": "https://www.facebook.com/marketplace/item/1704868217276596/",
    "warn": "Din facebook; detalii neverificate in descriere.",
    "d": "2026-12-01",
-   "dup": "https://www.facebook.com/marketplace/item/1575919497655581/"
+   "dup": "https://www.facebook.com/marketplace/item/1575919497655581/",
+   "pmp": 1205,
+   "pm": 1380,
+   "pn": 5,
+   "pmin": 1194,
+   "pmax": 2034,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -15378,7 +17172,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-2-camere-276263055",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-12-01",
-   "dup": "IDI2ZO"
+   "dup": "IDI2ZO",
+   "pmp": 2800,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -15394,7 +17194,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-3-camere-276262965",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-12-01",
-   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-3-camere-276039476"
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-3-camere-276039476",
+   "pmp": 1194,
+   "pm": 1380,
+   "pn": 5,
+   "pmin": 1194,
+   "pmax": 2034,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -15409,7 +17215,13 @@
    "src": "imobiliare",
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-piata-cluj-4-camere-276263030",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
-   "d": "2026-12-01"
+   "d": "2026-12-01",
+   "pmp": 2053,
+   "pm": 1826,
+   "pn": 7,
+   "pmin": 1142,
+   "pmax": 4500,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -15425,7 +17237,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-4-camere-276263024",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-12-01",
-   "dup": "IDiU322"
+   "dup": "IDiU322",
+   "pmp": 1423,
+   "pm": 1380,
+   "pn": 5,
+   "pmin": 1194,
+   "pmax": 2034,
+   "ps": "cartier"
   },
   {
    "k": "casa",
@@ -15441,7 +17259,13 @@
    "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-276263060",
    "warn": "Din imobiliare; detalii neverificate in descriere.",
    "d": "2026-12-01",
-   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-275807197"
+   "dup": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-275807197",
+   "pmp": 1363,
+   "pm": 1832,
+   "pn": 22,
+   "pmin": 994,
+   "pmax": 2800,
+   "ps": "cartier"
   }
  ]
 }

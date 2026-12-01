@@ -108,6 +108,8 @@ function numara() {
   ruleaza('node', ['tools/publica.js', '--scrie']);
   ruleaza('node', ['tools/curata.js', '--scrie']);
   ruleaza('node', ['tools/marcheaza-dubluri.js', '--scrie']);
+  // Cost pe mp utili si pretul fata de piata, pentru cardurile din top (dupa dubluri: nu le numara)
+  ruleaza('node', ['tools/piata-case.js', '--scrie'], true);
   ruleaza('node', ['tools/oferte-tari.js', '--scrie']);
   ruleaza('node', ['tools/istoric.js'], true);
   ruleaza('node', ['tools/azi.js', '--scrie'], true);

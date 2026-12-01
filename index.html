@@ -155,6 +155,9 @@
   .azi li a:hover{text-decoration:underline}
   .azi .det{display:block;font-size:13px;color:var(--muted)}
   .azi .alte{display:block;font-size:12px;color:var(--warn);margin-top:3px}
+  .azi .pc{display:block;font-size:12.5px;color:var(--muted);margin-top:3px;line-height:1.4}
+  .azi .pc.pro b{color:var(--accent)} .azi .pc.con b{color:var(--warn)}
+  .azi .det b.ok{color:var(--accent)} .azi .det b.rau{color:var(--warn)}
   .azi .alte a{color:var(--warn);font-weight:600}
   .azi .nota{font-size:13px;color:var(--warn);background:var(--warn-soft);
     border-radius:8px;padding:6px 10px;margin:0 0 10px}
@@ -1104,6 +1107,40 @@
   // apartament si bicicleta nu am inca un clasament de dimineata, deci dispare.
   var AZI=null;
 
+  // Cardul unei case din top: cost pe mp utili, fata de piata, avantaje, dezavantaje.
+  // Doar din ce e in date.json (tools/piata-case.js pune pmp/pm/pn/pmin/pmax/ps); nu
+  // inventeaza nimic: ce lipseste din anunt apare la dezavantaje, nu ca "probabil".
+  // Mediana e a preturilor CERUTE si nu tine cont de teren si de stare.
+  function infoCasa(o){
+    var pro=[], con=[], out=[], dif=null;
+    if(o.pmp&&o.pm){
+      dif=Math.round((o.pmp/o.pm-1)*100);
+      var fata=dif<=-10?'<b class="ok">'+(-dif)+'% sub</b>':dif>=10?'<b class="rau">'+dif+'% peste</b>':'în jur de ('+(dif>0?'+':'')+dif+'%)';
+      out.push('<span class="det">Cost: <b>'+nr(o.pmp)+' €/mp utili</b> · '+fata+' mediana de '+nr(o.pm)+' €/mp ('+
+        (o.ps==="cartier"?'case din '+esc(String(o.z||'').replace(/,\s*Sibiu$/i,'')):'case din oraș')+', '+o.pn+' anunțuri între '+nr(o.pmin)+' și '+nr(o.pmax)+
+        ' €/mp; prețuri cerute, fără teren și stare)</span>');
+    }
+    if(o.gm) out.push('<span class="det">Curte liberă: <b>'+nr(o.gm)+' mp</b>'+(o.c==="proprie"?' · proprie, după anunț':'')+(o.g&&!/curte/i.test(o.g)?' · '+esc(o.g):'')+'</span>');
+    else out.push('<span class="det">Curte liberă: <b>nescrisă în anunț</b>'+(o.g?' · '+esc(o.g):'')+'</span>');
+    if(o.gm>=150&&o.gm<=450) pro.push('curte '+nr(o.gm)+' mp, în banda bună (150–450)');
+    else if(o.gm>450) pro.push('curte mare, '+nr(o.gm)+' mp');
+    else if(o.gm>=100) pro.push('curte '+nr(o.gm)+' mp, peste minimul de 100');
+    if(o.a>=70&&o.a<=100) pro.push(o.a+' mp utili, în banda ta (70–100)');
+    if(o.c==="proprie") pro.push('curte proprie, după anunț');
+    if(dif!==null&&dif<=-10) pro.push((-dif)+'% sub mediana €/mp');
+    if(!o.gm) con.push('curtea liberă nu e scrisă');
+    else if(o.gm<100) con.push('curte sub 100 mp');
+    if(!o.a) con.push('mp utili necunoscuți');
+    else if(o.a<70) con.push('doar '+o.a+' mp utili');
+    else if(o.a>130) con.push(o.a+' mp utili: de încălzit și zugrăvit');
+    if(dif!==null&&dif>=10) con.push(dif+'% peste mediana €/mp');
+    if(o.src&&o.src!=="storia") con.push('din '+esc(o.src)+': n-am verificat anunțul întreg');
+    if(o.alte) con.push('aceeași casă la încă '+o.alte+' '+(o.alte===1?'anunț':'anunțuri'));
+    out.push('<span class="pc pro"><b>Avantaje:</b> '+(pro.length?pro.join(' · '):'nimic notabil în datele salvate')+'</span>');
+    out.push('<span class="pc con"><b>Dezavantaje:</b> '+(con.length?con.join(' · '):'nimic notat în datele salvate')+'</span>');
+    return out.join("");
+  }
+
   function dimineata(){
     var box=el("azi");
     if(!AZI||(state.k!=="casa"&&state.k!=="masina"&&state.k!=="ap")){ box.hidden=true; return; }
@@ -1130,7 +1167,7 @@
         sc+= c>=150&&c<=450?30 : c>450?18 : 12;
         sc+= o.a>=70&&o.a<=100?25 : o.a&&o.a<=130?14 : 4;
         sc+= Math.round((200000-o.p)/200000*25);
-        return {sc:sc,pret:o.p,url:o.u,zona:o.z,mpu:o.a||"?",curte:o.gm||"?",curte_sigura:true,creat:o.d||""};
+        return {sc:sc,pret:o.p,url:o.u,zona:o.z,mpu:o.a||"?",curte:o.gm||"?",curte_sigura:true,creat:o.d||"",o:o};
       }).sort(function(a,b){return b.sc-a.sc;}).slice(0,3);
       rezerva=false;
     }
@@ -1187,6 +1224,7 @@
           +(c.curte_sigura?"":"~")+c.curte+' mp · postat '+esc(c.creat)
           +(c.stare==="ready_to_use"?' · dat ca gata de locuit':'')+'</span>');
         if(c.demisol) h.push('<span class="alte">Are demisol: e în top doar pentru că prețul e sub 150.000 €.</span>');
+        if(c.o) h.push(infoCasa(c.o));
         if(c.alte&&c.alte.length){
           var max=c.alte[c.alte.length-1].pret;
           h.push('<span class="alte">Aceeași casă la încă '+c.alte.length
