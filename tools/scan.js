@@ -22,6 +22,7 @@ const path = require('path');
 const crypto = require('crypto');
 const { avertisment: avertismentCurea } = require('./curea-ulei');
 const { CLADIRE_COMUNA } = require('./cladire-comuna');
+const { SERVITUTE } = require('./servitute');
 
 const RADACINA = path.join(__dirname, '..');
 const UA = { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)', 'Accept': 'text/html' };
@@ -43,6 +44,7 @@ const EXCLUDERI = [
   { cheie: 'doua corpuri', re: /dou[aă]\s+corpuri|2\s+corpuri|dou[aă]\s+locuin[tț]e/i },
   // Doar la case: apartamentul la casa e cautat (regula e in cladire-comuna.js)
   { cheie: 'cladire comuna', re: CLADIRE_COMUNA, doar: 'casa' },
+  { cheie: 'servitute', re: SERVITUTE, doar: 'casa' },
   { cheie: 'nefinisata', re: /la\s+alb|la\s+ro[sș]u|stadiul\s+de\s+gri|semifinisat/i },
   // Igrasia e blocker (2026-10-26). Anunturile scriu mai des "fara infiltratii",
   // de aceea negatia din fata nu declanseaza. Aceeasi regula in surse-case.js si azi.js.

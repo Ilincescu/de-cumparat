@@ -1,8 +1,8 @@
 {
- "generat": "2026-12-01 09:00",
+ "generat": "2026-12-01 11:14",
  "de_la": "2026-11-30",
  "pana_la": "2026-12-01",
- "case_noi": 0,
+ "case_noi": 3,
  "case_trec": 0,
  "din_rezerva": true,
  "din_tot_lista": true,
@@ -125,13 +125,7 @@
    "veche": false
   }
  ],
- "nu_am_cautat": [
-  {
-   "nume": "OLX",
-   "pentru": "case",
-   "motiv": "nu le-am citit azi"
-  }
- ],
+ "nu_am_cautat": [],
  "case": [
   {
    "pret": 145000,
@@ -143,6 +137,7 @@
    "zona": "Gusterita, Sibiu",
    "stare": "ready_to_use",
    "creat": "2026-01-08",
+   "sursa": "storia",
    "repostat": true,
    "alte": [],
    "titlu": "Casa la pret de apartament in Gusterita – oportunitate rara!",
@@ -160,6 +155,7 @@
    "an": "1980",
    "stare": "ready_to_use",
    "creat": "2024-09-19",
+   "sursa": "storia",
    "repostat": true,
    "alte": [],
    "titlu": "Casă 2 camere de vânzare | Sibiu, Terezian | 90 mp",
@@ -167,21 +163,20 @@
    "scor": 80
   },
   {
-   "pret": 199000,
-   "mpu": 146,
-   "curte": 224,
+   "pret": 170000,
+   "mpu": 80,
+   "curte": 264,
    "curte_sigura": false,
-   "teren": 326,
+   "teren": 320,
    "demisol": false,
-   "zona": "Gusterita, Sibiu",
-   "an": "2000",
-   "stare": "ready_to_use",
-   "creat": "2026-07-29",
+   "zona": "Lazaret",
+   "creat": "2026-10-17",
+   "sursa": "imobiliare",
    "repostat": false,
    "alte": [],
-   "titlu": "Casă 4 camere | Gușterița, Sibiu | 146 mp, teren 326 mp",
-   "url": "https://www.storia.ro/ro/oferta/cas-4-camere-guteria-sibiu-146-mp-teren-326-mp-IDI2JG",
-   "scor": 46
+   "titlu": "Casa individuala de Vanzare in Sibiu, 80 mp utili, teren de 320 mp",
+   "url": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-3-camere-275493759",
+   "scor": 59
   }
  ],
  "masini": [

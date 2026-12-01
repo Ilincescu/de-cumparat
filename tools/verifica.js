@@ -40,6 +40,7 @@ const CAMPURI = [
 const IN_TEXT = [
   ['incalzire', /centrala?\s+termic|calorifer|[iî]nc[aă]lzire|sob[aă]|teracot|[iî]n pardoseal/i],
   ['curte comuna', /curt[eiă][^.!?]{0,40}comun|comun[ăa][^.!?]{0,40}curt|cot[aă]\s+parte|[iî]n\s+indiviziune/i],
+  ['servitute / acces prin curtea altuia', require('./servitute').SERVITUTE],
   ['doua corpuri', /2 corpuri|dou[aă] corpuri|garsonier|duplex|triplex|cvadruplex/i],
   ['umezeala', /igrasie|mucegai|umezeal|infiltrat/i],
   ['curte pavata', /curte pavat|curte betonat|pavaj|dale/i],

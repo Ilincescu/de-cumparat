@@ -151,6 +151,42 @@
    "pret": 198000,
    "zona": "Terezian",
    "motiv": "vazuta la fata locului de Mihai (2026-11-24): casa e impartita in doua de un zid intre fata si spate, in fata e un magazin de asigurari, nu exista gard intre magazin si curte, iar curtea arata complet altfel decat in poze. Anuntul zice \"casa individuala\" si nu pomeneste nimic; incalca regula \"singur in cladire si in curte\". Probabil cei 44 mp dintre 156 construit si 112 util sunt magazinul (ipoteza). Poate fi aceeasi casa ca IDHeWV, respinsa ieri tot pentru biroul de asigurari de la fatada (acelasi pret, 117 vs 112 mp, 433 vs 450 mp teren) - neconfirmat"
+  },
+  {
+   "id": "IDHAdu",
+   "ce": "Turnisor, casa individuala 3 camere, 64 mp utili, teren 300 mp, 1970",
+   "pret": 108000,
+   "motiv": "accesul se face prin curtea altei case (servitute), iar gradina nu pare mare in poze (Mihai, 2026-12-01; il notase si pe 2026-09-18)"
+  },
+  {
+   "id": "IDIia5",
+   "ce": "Turnisor, aceeasi casa ca IDHAdu, republicata",
+   "pret": 108000,
+   "motiv": "acelasi imobil ca IDHAdu, respins"
+  },
+  {
+   "id": "IDIxDs",
+   "ce": "Lupeni, casa individuala 4 camere, 122 mp utili, teren 237 mp, 1980, TABOO",
+   "pret": 194990,
+   "motiv": "demisol locuit (bucatarie, camera, hol sub nivelul curtii) si pivnita cu tencuiala cazuta pe bolta, din poze; curte betonata si pavata, fara gradina verde (Mihai, 2026-12-01)"
+  },
+  {
+   "id": "IDl8djS",
+   "ce": "Gusterita, strada Podului, 3 camere, 72 mp, gradina 574 mp, OLX, proprietar",
+   "pret": 115000,
+   "motiv": "anuntul scrie \"in curte mai locuieste o familie\", deci nu e singur in curte (regula din 2026-11-22). Citit din anunt pe 2026-12-01, pozele nevazute"
+  },
+  {
+   "id": "https://lajumate.ro/ad/casa-in-zona-centrala-16982999",
+   "ce": "Central, casa 2 camere, 82 mp, curte 200 mp (dupa agentie), lajumate/homezz, firma",
+   "pret": 150000,
+   "motiv": "anuntul nu are nicio poza (homezz: fara imagine), deci nu se poate verifica nimic: igrasie, scara interioara, curtea (Mihai, 2026-12-01)"
+  },
+  {
+   "id": "IDCj1H",
+   "ce": "Vasile Aaron, casa 2 camere, 50 mp utili, teren 120 mp, GRN Top Invest",
+   "pret": 130000,
+   "motiv": "curte libera doar 60 mp din cei 120 mp de teren (anuntul: \"teren liber 60 mp\"), sub 100; fisa Storia o da inșiruita; necesita renovare (Mihai, 2026-12-01)"
   }
  ],
  "apartamente": [

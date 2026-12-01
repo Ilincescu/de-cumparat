@@ -1,0 +1,64 @@
+// Cost pe mp utili si pretul fata de piata, pentru fiecare casa din date.json.
+//
+//   node tools/piata-case.js            proba
+//   node tools/piata-case.js --scrie    scrie campurile in date.json
+//
+// Mihai, 2026-12-01: "la fiecare card din top sa fie cat e metrul patrat ca si
+// cost, metrul util, cat e curtea libera, avantaje, dezavantaje, daca e sub
+// pretul pietei sau nu, ca la masini". Cardul din pagina citeste campurile de aici.
+//
+// Pe fiecare casa scrie:
+//   pmp   pretul cerut / mp utili (rotunjit)
+//   pm    mediana €/mp utili a celorlalte case comparabile
+//   pn    cate case au intrat in mediana
+//   pmin, pmax   intervalul lor
+//   ps    "cartier" daca au fost cel putin 5 in acelasi cartier, altfel "oras"
+//
+// Ce NU face: nu tine cont de teren si de stare. €/mp utili premiaza casa mica
+// cu curte mare si pedepseste casa mare fara curte, de aceea cardul o spune si
+// regulile (REGULI.md §3) interzic clasamentul dupa €/mp: aici doar se afiseaza.
+// Prețul cerut nu e pretul pietei; mediana e a preturilor cerute.
+
+const fs = require('fs');
+const path = require('path');
+
+const RADACINA = path.join(__dirname, '..');
+const SCRIE = process.argv.includes('--scrie');
+const MIN_CARTIER = 5;
+
+const fara = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+const cartier = o => fara(String(o.z || '').replace(/\s*\(.*?\)/g, '').replace(/,\s*Sibiu$/i, '').trim());
+const mediana = v => { const s = v.slice().sort((a, b) => a - b); const m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
+
+const cale = path.join(RADACINA, 'date.json');
+const j = JSON.parse(fs.readFileSync(cale, 'utf8'));
+
+// Comparabile: case din oras, vii, nededublate, cu pret si mp utili credibili
+const comp = j.anunturi.filter(o => o.k === 'casa' && !o.mort && !o.dup && !o.af && o.p >= 20000 && o.a >= 40 && o.a <= 300)
+  .map(o => ({ o, c: cartier(o), pmp: o.p / o.a }));
+
+let puse = 0, pecartier = 0;
+j.anunturi.forEach(o => {
+  if (o.k !== 'casa') return;
+  ['pmp', 'pm', 'pn', 'pmin', 'pmax', 'ps'].forEach(k => delete o[k]);
+  if (!(o.p >= 20000 && o.a >= 40)) return;
+  const celelalte = comp.filter(x => x.o !== o);
+  const acelasi = celelalte.filter(x => x.c && x.c === cartier(o));
+  const baza = acelasi.length >= MIN_CARTIER ? acelasi : celelalte;
+  const v = baza.map(x => x.pmp);
+  o.pmp = Math.round(o.p / o.a);
+  o.pm = Math.round(mediana(v));
+  o.pn = v.length;
+  o.pmin = Math.round(Math.min(...v));
+  o.pmax = Math.round(Math.max(...v));
+  o.ps = baza === acelasi ? 'cartier' : 'oras';
+  puse++; if (o.ps === 'cartier') pecartier++;
+});
+
+console.log(`case cu cost/mp calculat: ${puse} (${pecartier} fata de cartier, ${puse - pecartier} fata de oras)`);
+const z = j.anunturi.find(o => (o.u || '').endsWith('IDFYSP'));
+if (z && z.pmp) console.log(`  ex. Gusterita 145.000: ${z.pmp} €/mp, mediana ${z.pm} (n=${z.pn}, ${z.pmin}-${z.pmax}, ${z.ps})`);
+
+if (!SCRIE) { console.log('\n(proba; ruleaza cu --scrie ca sa salvez)'); process.exit(0); }
+fs.writeFileSync(cale, JSON.stringify(j, null, 1));
+console.log('scris in date.json');

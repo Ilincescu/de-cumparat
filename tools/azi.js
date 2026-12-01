@@ -36,7 +36,7 @@ const COMUNA = /curt[eiă][^.!?]{0,40}comun|comun[ăa][^.!?]{0,40}curt|cot[aă][
 // "Compartimentata in doua apartamente a cate 2 camere" e acelasi lucru cu
 // doua corpuri, scris altfel - asa a trecut casa din Moara de Scoarta.
 const CORPURI = /2 corpuri|dou[aă] corpuri|duplex|triplex|cvadruplex|garsonier|[iî]n[sș]iruit|dou[aă]\s+apartamente|2\s+apartamente|multifamilial|dou[aă]\s+locuin[tț]e|2\s+locuin[tț]e|dou[aă]\s+unit[aă][tț]i/i;
-const SERVITUTE = /servitute|drept de trecere|acces prin curtea/i;
+const { SERVITUTE } = require('./servitute');
 // Apartament la casa, etaj sau parter de vila: regula e in cladire-comuna.js
 const { CLADIRE_COMUNA } = require('./cladire-comuna');
 // Igrasia e blocker. Snapshotul are si excluderea din scan.js, dar doar din ziua
@@ -84,7 +84,9 @@ function curteLibera(x) {
   // Fisa si descrierea nu sunt mereu de acord - 150 mp in fisa, 133 in text la
   // aceeasi casa. Iau cifra mica: daca ma insel, ma insel in defavoarea casei.
   const dinText = t.match(TEREN_TEXT);
-  const teren = Math.min(...[x.teren, dinText && Number(dinText[1])].filter(Boolean));
+  // Fara teren in fisa si in text, Math.min() da Infinity si curtea iesea "infinita".
+  const cifre = [x.teren, dinText && Number(dinText[1])].filter(Boolean);
+  const teren = cifre.length ? Math.min(...cifre) : null;
 
   const a = t.match(AMPRENTA);
   if (teren && a) return { mp: Math.max(0, teren - Number(a[1])), sigur: true };
@@ -437,10 +439,16 @@ function nuAmCautat() {
   surse().forEach(s => { if (!s.cand || s.cand.slice(0, 10) !== AZI) out.push({ nume: s.nume, pentru: s.pentru === 'mașini' ? 'masini' : 'case', motiv: s.cand ? `ultima căutare: ${s.stare}` : 'n-a rulat niciodată' }); });
   const dir = path.join(__dirname, 'externe');
   const azi = f => { try { return fs.statSync(path.join(dir, f)).mtime.toISOString().slice(0, 10) === AZI; } catch (e) { return false; } };
-  [['OLX', ['olx-raw.json', 'olx-chirii.json']],
-   ['imobiliare.ro', ['imobiliare-raw.json', 'imobiliare-chirii.json']],
-   ['Facebook', ['facebook-raw.json', 'facebook-chirii.json']]]
-    .forEach(([nume, fis]) => { if (!fis.every(azi)) out.push({ nume, pentru: 'case', motiv: 'nu le-am citit azi' }); });
+  // Fisierele din tools/externe nu sunt in git: ce a citit cloud-ul dimineata nu
+  // exista pe laptop. Jurnalul cautari.json e in git, deci o citire de azi e
+  // dovedita si de el (2026-12-01: OLX citit in cloud la 06:10 aparea "necitit").
+  let jurnal = {};
+  try { jurnal = JSON.parse(fs.readFileSync(path.join(__dirname, 'cautari.json'), 'utf8')); } catch (e) { /* inca nimic */ }
+  const jurnalAzi = k => !!(jurnal[k] && String(jurnal[k].cand).slice(0, 10) === AZI);
+  [['OLX', 'olx', ['olx-raw.json', 'olx-chirii.json']],
+   ['imobiliare.ro', 'imobiliare', ['imobiliare-raw.json', 'imobiliare-chirii.json']],
+   ['Facebook', 'facebook', ['facebook-raw.json', 'facebook-chirii.json']]]
+    .forEach(([nume, cheie, fis]) => { if (!fis.every(azi) && !jurnalAzi(cheie)) out.push({ nume, pentru: 'case', motiv: 'nu le-am citit azi' }); });
   return out;
 }
 
@@ -559,7 +567,24 @@ const UA_SIMPLU = { 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)' };
 
 (async () => {
 
-const toateCasele = azi.filter(x => x.tip === 'casa');
+// Casele din celelalte surse (imobiliare.ro, Facebook, OLX, publi24, lajumate,
+// agentii) stau in date.json, nu in snapshotul Storia, si pana la 2026-12-01
+// n-au intrat niciodata in top (Mihai: "nu stiam ca nu pui in top casele din
+// toate sursele"). Le aduc in forma anuntului Storia, ca sa treaca prin aceleasi
+// filtre si prin aceeasi grupare pe proprietate. Au doar titlu, zona, mp utili si
+// teren - fara descriere intreaga; excluderile de text s-au aplicat la intrarea
+// lor in date.json (surse-case.js).
+function caseExterne() {
+  const nr = (re, s) => { const m = String(s || '').match(re); return m ? Number(m[1]) : null; };
+  return JSON.parse(fs.readFileSync(path.join(RADACINA, 'date.json'), 'utf8')).anunturi
+    .filter(o => o.k === 'casa' && o.src && o.src !== 'storia' && !o.mort && !o.dup && !o.af && o.p && o.u)
+    .map(o => ({
+      tip: 'casa', sursa: o.src, titlu: o.t, descriere: o.g || '', pret: o.p, mpu: o.a || null,
+      camere: o.r || null, zona: o.z, url: o.u, creat: o.d,
+      teren: nr(/teren\s*(\d+)/i, o.g), exclus: null,
+    }));
+}
+const toateCasele = azi.filter(x => x.tip === 'casa').concat(caseExterne());
 const index = indexeazaGrupuri(toateCasele);
 const caseNoi = toateCasele.filter(esteNou);
 let { trec, picate } = alege(caseNoi, index);
@@ -636,6 +661,7 @@ topCase.forEach(({ x, alte, demisol }, i) => {
   if (demisol) console.log(`   ! are demisol - intră doar pentru că e sub ${PRET_DEMISOL.toLocaleString('ro-RO')} €`);
   console.log(`   ${String(x.titlu).slice(0, 66)}`);
   const repus = !dinRezerva && vazute.has(idAnunt(x.url)) ? ' · repostat, îl aveam deja' : '';
+  if (x.sursa) console.log(`   din ${x.sursa}; fără descriere întreagă, verifică în anunț`);
   console.log(`   postat ${x.creat}${x.stare === 'ready_to_use' ? ' · dat ca gata de locuit' : ''}${repus}`);
   console.log(`   ${x.url}`);
   if (alte.length) {
@@ -706,7 +732,7 @@ if (scrie) {
       const c = curteLibera(x);
       return {
         pret: x.pret, mpu: x.mpu, curte: c.mp, curte_sigura: c.sigur, teren: x.teren, demisol,
-        zona: x.zona, an: x.an, stare: x.stare, creat: x.creat,
+        zona: x.zona, an: x.an, stare: x.stare, creat: x.creat, sursa: x.sursa || 'storia',
         repostat: vazute.has(idAnunt(x.url)), alte,
         titlu: x.titlu, url: x.url, scor: p,
       };

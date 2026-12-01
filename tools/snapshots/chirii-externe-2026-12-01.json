@@ -1,27 +1,5 @@
 [
  {
-  "id": "publi24:54di894093f87043eiheif16fh17ddid.html",
-  "url": "https://www.publi24.ro/anunturi/imobiliare/de-inchiriat/apartamente/apartamente-2-camere/anunt/ap-2-camere-decomandate-valea-aurie-et-1/54di894093f87043eiheif16fh17ddid.html",
-  "chirie": 300,
-  "mp": 50,
-  "etaj": null,
-  "cartier": "Valea Aurie",
-  "postat": null,
-  "sursa": "publi24",
-  "titlu": "ap 2 camere decomandate valea aurie et 1"
- },
- {
-  "id": "publi24:07hf12gg010i769f141f8h6gg75f4398.html",
-  "url": "https://www.publi24.ro/anunturi/imobiliare/de-inchiriat/apartamente/apartamente-2-camere/anunt/inchiriez-apartament-2-camere/07hf12gg010i769f141f8h6gg75f4398.html",
-  "chirie": 400,
-  "mp": 54,
-  "etaj": null,
-  "cartier": "Fara cartier",
-  "postat": null,
-  "sursa": "publi24",
-  "titlu": "inchiriez apartament 2 camere"
- },
- {
   "id": "publi24:7id2geg9d8i57f8h2f998eh48g4i4155.html",
   "url": "https://www.publi24.ro/anunturi/imobiliare/de-inchiriat/apartamente/apartamente-2-camere/anunt/apartament-cu-2-camere-cu-gradina-de-inchiriat/7id2geg9d8i57f8h2f998eh48g4i4155.html",
   "chirie": 500,
@@ -218,6 +196,28 @@
   "postat": null,
   "sursa": "publi24",
   "titlu": "Apartament de inchiriat mobilat utilat 2 camere 80 mpu in Sibiu"
+ },
+ {
+  "id": "publi24:5e2g8ef4f5757f7224314200fe2gfge0.html",
+  "url": "https://www.publi24.ro/anunturi/imobiliare/de-inchiriat/apartamente/apartamente-2-camere/anunt/apartament-de-inchiriat/5e2g8ef4f5757f7224314200fe2gfge0.html",
+  "chirie": 370,
+  "mp": 52,
+  "etaj": null,
+  "cartier": "Fara cartier",
+  "postat": null,
+  "sursa": "publi24",
+  "titlu": "Apartament de închiriat"
+ },
+ {
+  "id": "publi24:07hf12gg010i769f141f8h6gg75f4398.html",
+  "url": "https://www.publi24.ro/anunturi/imobiliare/de-inchiriat/apartamente/apartamente-2-camere/anunt/inchiriez-apartament-2-camere/07hf12gg010i769f141f8h6gg75f4398.html",
+  "chirie": 400,
+  "mp": 54,
+  "etaj": null,
+  "cartier": "Fara cartier",
+  "postat": null,
+  "sursa": "publi24",
+  "titlu": "inchiriez apartament 2 camere"
  },
  {
   "id": "publi24:hgfd1h4fhd517ih8dh4782i0fie3h81g.html",
@@ -440,15 +440,15 @@
   "titlu": "Apartament de inchiriat 2 camere 37mp mobilat utilat Mihai Viteazu"
  },
  {
-  "id": "publi24:84h2823g66f874e2d7fe1391gei36i2h.html",
-  "url": "https://www.publi24.ro/anunturi/imobiliare/de-inchiriat/apartamente/apartamente-2-camere/anunt/apartament-2-camere-de-inchiriat-mobilat-modern-pivnita-dioda-sibiu/84h2823g66f874e2d7fe1391gei36i2h.html",
-  "chirie": 550,
-  "mp": 45,
+  "id": "publi24:d9ef958815ii7413d9dh52gdg865gd95.html",
+  "url": "https://www.publi24.ro/anunturi/imobiliare/de-inchiriat/apartamente/apartamente-2-camere/anunt/prima-inchiriere-ap-lux-2-camere-si-gradina-dedeman/d9ef958815ii7413d9dh52gdg865gd95.html",
+  "chirie": 500,
+  "mp": 55,
   "etaj": null,
-  "cartier": "Centrul Istoric",
+  "cartier": "Fara cartier",
   "postat": null,
   "sursa": "publi24",
-  "titlu": "Apartament 2 camere de inchiriat mobilat modern pivnita Dioda Sibiu"
+  "titlu": "Prima inchiriere Ap lux 2 camere și grădină Dedeman"
  },
  {
   "id": "publi24:99h9e2h599017gfgef82f43dege7dif2.html",
@@ -460,6 +460,17 @@
   "postat": null,
   "sursa": "publi24",
   "titlu": "Apartament de inchiriat 2 camere zona Turnisor Sibiu 70 mpu si balcon"
+ },
+ {
+  "id": "publi24:84h2823g66f874e2d7fe1391gei36i2h.html",
+  "url": "https://www.publi24.ro/anunturi/imobiliare/de-inchiriat/apartamente/apartamente-2-camere/anunt/apartament-2-camere-de-inchiriat-mobilat-modern-pivnita-dioda-sibiu/84h2823g66f874e2d7fe1391gei36i2h.html",
+  "chirie": 550,
+  "mp": 45,
+  "etaj": null,
+  "cartier": "Centrul Istoric",
+  "postat": null,
+  "sursa": "publi24",
+  "titlu": "Apartament 2 camere de inchiriat mobilat modern pivnita Dioda Sibiu"
  },
  {
   "id": "publi24:gh5f4i05d01e7i96d1g4g41f3859g893.html",
@@ -572,17 +583,6 @@
   "titlu": "Persoană fizică închiriez apartament 2 camere"
  },
  {
-  "id": "publi24:5e2g8ef4f5757f7224314200fe2gfge0.html",
-  "url": "https://www.publi24.ro/anunturi/imobiliare/de-inchiriat/apartamente/apartamente-2-camere/anunt/apartament-de-inchiriat/5e2g8ef4f5757f7224314200fe2gfge0.html",
-  "chirie": 370,
-  "mp": 52,
-  "etaj": null,
-  "cartier": "Fara cartier",
-  "postat": null,
-  "sursa": "publi24",
-  "titlu": "Apartament de închiriat"
- },
- {
   "id": "publi24:ehh77e1i26i2751i20hhd4fdhi3ff33f.html",
   "url": "https://www.publi24.ro/anunturi/imobiliare/de-inchiriat/apartamente/apartamente-2-camere/anunt/inchiriez-urgent-apartament-2-cam-conf-1/ehh77e1i26i2751i20hhd4fdhi3ff33f.html",
   "chirie": 430,
@@ -616,15 +616,15 @@
   "titlu": "Apartament de inchiriat 2 camere Mihai Viteazul Cedonia"
  },
  {
-  "id": "publi24:d9ef958815ii7413d9dh52gdg865gd95.html",
-  "url": "https://www.publi24.ro/anunturi/imobiliare/de-inchiriat/apartamente/apartamente-2-camere/anunt/prima-inchiriere-ap-lux-2-camere-si-gradina-dedeman/d9ef958815ii7413d9dh52gdg865gd95.html",
-  "chirie": 500,
-  "mp": 55,
+  "id": "publi24:54di894093f87043eiheif16fh17ddid.html",
+  "url": "https://www.publi24.ro/anunturi/imobiliare/de-inchiriat/apartamente/apartamente-2-camere/anunt/ap-2-camere-decomandate-valea-aurie-et-1/54di894093f87043eiheif16fh17ddid.html",
+  "chirie": 300,
+  "mp": 50,
   "etaj": null,
-  "cartier": "Fara cartier",
+  "cartier": "Valea Aurie",
   "postat": null,
   "sursa": "publi24",
-  "titlu": "Prima inchiriere Ap lux 2 camere și grădină Dedeman"
+  "titlu": "ap 2 camere decomandate valea aurie et 1"
  },
  {
   "id": "publi24:0ehd10h0i9197f362e816316982h9ge4.html",

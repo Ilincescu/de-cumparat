@@ -19,6 +19,9 @@ function curteDinDescriere(text) {
     /(?:teren|curte|gr[aă]din[aă])\s+liber[aă]?\s*(?:de|:)?\s*(\d{2,4})\s*(?:mp|m2|m²)/i,
     /(?:curte|gr[aă]din[aă])\s+(?:proprie\s+)?(?:de|cu)\s*(\d{2,4})\s*(?:mp|m2|m²)/i,
     /(\d{2,4})\s*(?:mp|m2|m²)\s+(?:de\s+)?(?:teren\s+liber|curte|gr[aă]din[aă])/i,
+    // "Suprafata curte: 200 mp" (IDFYSP, 2026-12-01): fisa din text, fara "de"/"cu"
+    // intre cuvant si cifra. Fara asta casa lipsea din topul paginii, care cere gm.
+    /(?:curte|gr[aă]din[aă])\s*:\s*(\d{2,4})\s*(?:mp|m2|m²)/i,
   ];
   for (const re of tipare) {
     const m = text.match(re);
