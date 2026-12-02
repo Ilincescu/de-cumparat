@@ -1,5 +1,5 @@
 {
-  "actualizat": "2026-10-26",
+  "actualizat": "2026-12-02",
   "note": "Lista comuna de favorite si comentarii, vizibila pe toate dispozitivele si la amandoi. Se editeaza direct de pe GitHub. Forma: sub 'anunturi', cheia e linkul exact al anuntului asa cum apare in date.json / masini.json / biciclete.json; 'fav' e lista celor care l-au pus la favorite; 'note' sunt comentariile, fiecare cu autorul lui. Numele afisate vin din 'persoane'.",
   "persoane": {
     "mihai": "Mihai",
@@ -188,6 +188,16 @@
           "cine": "mihai",
           "d": "2026-11-03",
           "text": "Aceeasi casa (se vede din poze) cu un alt anunt, 129.900 EUR, tel. 0754 699 994 (nu se stie daca e agentie sau proprietar; anul acolo 1975, la Luana 1980): https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-in-cartierul-turnisor-teren-292-mp-IDGNdM (pe Storia 25 mar - 13 oct 2026). Acolo scrie 41,9 mp utili, ~55 mp construiti, intabulata; Luana scrie 60 mp. De intrebat: cati mp sunt in CF si daca incaperea cu intrare din curte e intabulata. E de vanzare de mult: Luana are anuntul din 10 mar 2023, pret neschimbat 135.000 EUR din 25 sep 2026 - loc de negociere, pornind de la 129.900. In poze: fara igrasie vizibila, vopsea crapata la colturile tavanului in bucataria cu centrala, soclu placat cu piatra spre curte (de vazut pe dinauntru), podul nu apare in poze."
+        }
+      ]
+    },
+    "https://www.storia.ro/ro/oferta/casa-la-pret-de-apartament-in-gusterita-oportunitate-rara-IDFYSP": {
+      "fav": [],
+      "note": [
+        {
+          "cine": "mihai",
+          "d": "2026-12-02",
+          "text": "Strada Piotr Ilici Ceaikovski nr. 29, Gusterita. Vorbit cu agentul (GDN Imobiliare, Adriana Popa): este disponibila, comision 2% nenegociabil, vor plata cash (fara credit). In spatele casei este un depozit (de aflat al cui este si daca e acces separat prin curte). Acoperisul a fost refacut acum ~5 ani. Mp utili apar in acte. Din videoul de prezentare: din bucatarie se intra in baie si camara, apoi sunt 2 camere."
         }
       ]
     }
