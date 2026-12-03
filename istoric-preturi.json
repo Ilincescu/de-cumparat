@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-02",
+ "actualizat": "2026-12-03",
  "note": "Istoric de preturi. Cheia e ID-ul de la capatul linkului. Fiecare intrare are linkul, titlul si lista de preturi observate, cu data. Se scrie o valoare noua doar cand pretul se schimba.",
  "anunturi": {
   "IDIFiL": {
@@ -55,7 +55,7 @@
      "p": 158000
     },
     {
-     "d": "2026-09-28",
+     "d": "2026-09-25",
      "p": 165000
     }
    ]
@@ -507,7 +507,7 @@
      "p": 199990
     },
     {
-     "d": "2026-09-28",
+     "d": "2026-09-25",
      "p": 185000
     }
    ]
@@ -1811,7 +1811,7 @@
      "p": 75000
     },
     {
-     "d": "2026-09-28",
+     "d": "2026-09-25",
      "p": 92000
     }
    ]
@@ -3013,7 +3013,7 @@
      "p": 77000
     },
     {
-     "d": "2026-09-28",
+     "d": "2026-09-25",
      "p": 110000
     }
    ]
@@ -3025,6 +3025,10 @@
     {
      "d": "2026-09-13",
      "p": 68000
+    },
+    {
+     "d": "2026-09-25",
+     "p": 55000
     },
     {
      "d": "2026-09-28",
@@ -3205,7 +3209,7 @@
      "p": 85900
     },
     {
-     "d": "2026-09-28",
+     "d": "2026-09-25",
      "p": 81990
     },
     {
@@ -4469,7 +4473,7 @@
      "p": 89000
     },
     {
-     "d": "2026-10-04",
+     "d": "2026-09-25",
      "p": 84999
     }
    ]
@@ -15149,6 +15153,10 @@
     {
      "d": "2026-10-04",
      "p": 101990
+    },
+    {
+     "d": "2026-12-03",
+     "p": 99800
     }
    ]
   },
@@ -36543,6 +36551,10 @@
     {
      "d": "2026-11-09",
      "p": 63000
+    },
+    {
+     "d": "2026-12-03",
+     "p": 60000
     }
    ]
   },
@@ -37563,6 +37575,10 @@
     {
      "d": "2026-11-10",
      "p": 77000
+    },
+    {
+     "d": "2026-12-03",
+     "p": 76990
     }
    ]
   },
@@ -40369,6 +40385,10 @@
     {
      "d": "2026-11-17",
      "p": 99500
+    },
+    {
+     "d": "2026-12-03",
+     "p": 98900
     }
    ]
   },
@@ -47501,6 +47521,316 @@
     {
      "d": "2026-12-02",
      "p": 85000
+    }
+   ]
+  },
+  "IDJdfq": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-de-vanzare-56-mp-aleea-buia-zona-mihai-viteazul-IDJdfq",
+   "t": "Apartament 2 camere de vanzare 56 mp Aleea Buia zona Mihai Viteazul",
+   "preturi": [
+    {
+     "d": "2026-12-03",
+     "p": 109500
+    }
+   ]
+  },
+  "IDJb8R": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-39-mp-utili-decomandat-mobilat-utilat-balcon-8-mp-IDJb8R",
+   "t": "Apartament 2 camere 39 mp utili decomandat mobilat utilat balcon 8 mp",
+   "preturi": [
+    {
+     "d": "2026-12-03",
+     "p": 103000
+    }
+   ]
+  },
+  "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-3-camere-276270491": {
+   "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-3-camere-276270491",
+   "t": "Comision 0% Casa Individuala cu Curte si Gradina 232 mp - str. Varului Tiglari",
+   "preturi": [
+    {
+     "d": "2026-12-02",
+     "p": 125000
+    }
+   ]
+  },
+  "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-3-camere-276219484": {
+   "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-3-camere-276219484",
+   "t": "Casă 3 camere de vânzare | Sibiu, Gușterița | 80 mp",
+   "preturi": [
+    {
+     "d": "2026-12-02",
+     "p": 129000
+    }
+   ]
+  },
+  "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-piata-cluj-4-camere-276270559": {
+   "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-piata-cluj-4-camere-276270559",
+   "t": "Casa singur in curte cu teren 433 mp | Piata Cluj - Terezian",
+   "preturi": [
+    {
+     "d": "2026-12-02",
+     "p": 199000
+    }
+   ]
+  },
+  "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-276268227": {
+   "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-276268227",
+   "t": "Casa individuala mobilata cu 4 camere 2 bai si garaj in Gusterita",
+   "preturi": [
+    {
+     "d": "2026-12-02",
+     "p": 223700
+    }
+   ]
+  },
+  "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-4-camere-275764055": {
+   "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-4-camere-275764055",
+   "t": "Casa individuala in Sibiu | Lazaret, Lupeni | D+P+Pod",
+   "preturi": [
+    {
+     "d": "2026-12-02",
+     "p": 249900
+    }
+   ]
+  },
+  "ID7HR87k": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/opel-crossland-x-ver-1-2-elegance-paket-ID7HR87k.html",
+   "t": "Opel Crossland X 1.2 Elegance Paket",
+   "preturi": [
+    {
+     "d": "2026-12-02",
+     "p": 9499
+    }
+   ]
+  },
+  "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-OLX_ID7HR8cB.html": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-OLX_ID7HR8cB.html",
+   "t": "Dacia Sandero Stepway",
+   "preturi": [
+    {
+     "d": "2026-12-02",
+     "p": 11000
+    }
+   ]
+  },
+  "ID7HR8hj": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-ver-tce-90-mt6-essential-ID7HR8hj.html",
+   "t": "Dacia Sandero Stepway TCe 90 MT6 Essential",
+   "preturi": [
+    {
+     "d": "2026-12-02",
+     "p": 11500
+    }
+   ]
+  },
+  "ID7HR6gl": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/ford-puma-ID7HR6gl.html",
+   "t": "Ford Puma",
+   "preturi": [
+    {
+     "d": "2026-12-02",
+     "p": 11999
+    }
+   ]
+  },
+  "ID7HR8gI": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/mg-zs-ver-ice-1-5-vti-tech-luxury-ID7HR8gI.html",
+   "t": "MG ZS ICE 1.5 VTI-tech Luxury",
+   "preturi": [
+    {
+     "d": "2026-12-02",
+     "p": 12590
+    }
+   ]
+  },
+  "https://www.autovit.ro/autoturisme/anunt/dacia-duster-OLX_ID7HR8gi.html": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-OLX_ID7HR8gi.html",
+   "t": "Dacia Duster",
+   "preturi": [
+    {
+     "d": "2026-12-02",
+     "p": 12700
+    }
+   ]
+  },
+  "ID7HR3u0": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/opel-grandland-x-ver-1-5-start-stop-edition-ID7HR3u0.html",
+   "t": "Opel Grandland X 1.5 START/STOP Edition",
+   "preturi": [
+    {
+     "d": "2026-12-02",
+     "p": 13000
+    }
+   ]
+  },
+  "https://www.autovit.ro/autoturisme/anunt/peugeot-3008-OLX_ID7HR8et.html": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/peugeot-3008-OLX_ID7HR8et.html",
+   "t": "Peugeot 3008",
+   "preturi": [
+    {
+     "d": "2026-12-02",
+     "p": 13200
+    }
+   ]
+  },
+  "ID7HR8oh": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/mg-zs-ver-1-5-gsl-5mt-excite-ID7HR8oh.html",
+   "t": "MG ZS 1.5 GSL 5MT Excite",
+   "preturi": [
+    {
+     "d": "2026-12-02",
+     "p": 13990
+    }
+   ]
+  },
+  "ID7HR8g6": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/skoda-kamiq-ver-1-0-tsi-style-ID7HR8g6.html",
+   "t": "Skoda Kamiq 1.0 TSI Style",
+   "preturi": [
+    {
+     "d": "2026-12-02",
+     "p": 15000
+    }
+   ]
+  },
+  "ID7HR8ha": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/renault-captur-ver-tce-160-edc-gpf-intens-ID7HR8ha.html",
+   "t": "Renault Captur TCe 160 EDC GPF INTENS",
+   "preturi": [
+    {
+     "d": "2026-12-02",
+     "p": 15200
+    }
+   ]
+  },
+  "ID7HQZl9": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/seat-arona-ID7HQZl9.html",
+   "t": "Seat Arona",
+   "preturi": [
+    {
+     "d": "2026-12-02",
+     "p": 15500
+    }
+   ]
+  },
+  "ID7HR8kh": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/ford-puma-ver-1-0-ecoboost-mhev-titanium-ID7HR8kh.html",
+   "t": "Ford Puma 1.0 EcoBoost MHEV Titanium",
+   "preturi": [
+    {
+     "d": "2026-12-02",
+     "p": 15850
+    }
+   ]
+  },
+  "ID7HR8kY": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/ford-puma-ver-1-0-ecoboost-mhev-st-line-x-ID7HR8kY.html",
+   "t": "Ford Puma 1.0 EcoBoost MHEV ST Line X",
+   "preturi": [
+    {
+     "d": "2026-12-02",
+     "p": 15990
+    }
+   ]
+  },
+  "ID7HR85w": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-ver-tce-150-4wd-journey-ID7HR85w.html",
+   "t": "Dacia Duster TCe 150 4WD Journey",
+   "preturi": [
+    {
+     "d": "2026-12-02",
+     "p": 16000
+    }
+   ]
+  },
+  "ID7HR7ID": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/skoda-kamiq-ver-1-5-tsi-ambition-ID7HR7ID.html",
+   "t": "Skoda Kamiq 1.5 TSI Ambition",
+   "preturi": [
+    {
+     "d": "2026-12-02",
+     "p": 16000
+    }
+   ]
+  },
+  "ID7HR2ZA": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/renault-arkana-ID7HR2ZA.html",
+   "t": "Renault Arkana",
+   "preturi": [
+    {
+     "d": "2026-12-02",
+     "p": 16000
+    }
+   ]
+  },
+  "ID7HR8go": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/ssangyong-tivoli-grand-ver-1-5-t-gdi-style-ID7HR8go.html",
+   "t": "SsangYong Tivoli Grand 1.5 T-GDI STYLE",
+   "preturi": [
+    {
+     "d": "2026-12-02",
+     "p": 16290
+    }
+   ]
+  },
+  "ID7HR8o7": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/opel-mokka-ver-mokka-e-ultimate-ID7HR8o7.html",
+   "t": "Opel Mokka Mokka-e Ultimate",
+   "preturi": [
+    {
+     "d": "2026-12-02",
+     "p": 16950
+    }
+   ]
+  },
+  "ID7HR8h4": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/hyundai-kona-ver-select-ID7HR8h4.html",
+   "t": "Hyundai KONA Select",
+   "preturi": [
+    {
+     "d": "2026-12-02",
+     "p": 16990
+    }
+   ]
+  },
+  "ID7HQZs5": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/mg-ehs-ver-1-5t-gdi-luxury-ID7HQZs5.html",
+   "t": "MG EHS 1.5T-GDI Luxury",
+   "preturi": [
+    {
+     "d": "2026-12-02",
+     "p": 16990
+    }
+   ]
+  },
+  "ID7HR4Rk": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/volkswagen-t-cross-ver-1-0-tsi-dsg-life-ID7HR4Rk.html",
+   "t": "Volkswagen T-Cross 1.0 TSI DSG Life",
+   "preturi": [
+    {
+     "d": "2026-12-02",
+     "p": 17000
+    }
+   ]
+  },
+  "ID7HR8pG": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/hyundai-tucson-ID7HR8pG.html",
+   "t": "Hyundai Tucson",
+   "preturi": [
+    {
+     "d": "2026-12-02",
+     "p": 17500
+    }
+   ]
+  },
+  "ID7HR07C": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-ver-tce-130-4x2-mhev-extreme-ID7HR07C.html",
+   "t": "Dacia Duster TCe 130 4X2 MHEV Extreme",
+   "preturi": [
+    {
+     "d": "2026-12-02",
+     "p": 17500
     }
    ]
   }

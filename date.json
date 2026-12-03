@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-02 19:24",
+ "actualizat": "2026-12-03 07:00",
  "buget_total": 250000,
  "note": "Editeaza fisierul asta ca sa adaugi/stergi anunturi. Campuri: k = casa|ap, p = pret EUR, t = titlu, z = zona, r = camere, a = mp utili (null daca nu se stie), g = curte/teren (null daca nu se stie), c = proprie|comuna|null, af = true daca e in afara orasului Sibiu, src = storia|olx|facebook|publi24, u = link, d = data la care anuntul a fost vazut ultima oara. Criterii fixe: casa cu curte proprie si minim 50 mp utili; apartament de 2 camere, fara mansarda, fara apartamente de la dezvoltator (ansambluri noi, la alb, Magnolia/Residence si similare).",
  "observatii_casa": [
@@ -11084,7 +11084,7 @@
   },
   {
    "k": "ap",
-   "p": 63000,
+   "p": 60000,
    "t": "Apartament 2 camere de vanzare etaj 2 Tiglari Sibiu Comision 0",
    "z": "Veteranilor De Razboi, Sibiu",
    "r": 2,
@@ -11095,7 +11095,7 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-de-vanzare-etaj-2-tiglari-sibiu-comision-0-IDJ7yE",
    "warn": null,
-   "d": "2026-11-09"
+   "d": "2026-12-03"
   },
   {
    "k": "ap",
@@ -17865,6 +17865,36 @@
    "u": "https://www.storia.ro/ro/oferta/2-garsoniere-de-vanzare-zona-turnisor-IDGN8T",
    "warn": null,
    "d": "2026-12-02"
+  },
+  {
+   "k": "ap",
+   "p": 109500,
+   "t": "Apartament 2 camere de vanzare 56 mp Aleea Buia zona Mihai Viteazul",
+   "z": "Trei Stejari, Sibiu",
+   "r": 2,
+   "a": 56,
+   "g": null,
+   "gm": null,
+   "c": null,
+   "src": "storia",
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-de-vanzare-56-mp-aleea-buia-zona-mihai-viteazul-IDJdfq",
+   "warn": null,
+   "d": "2026-12-03"
+  },
+  {
+   "k": "ap",
+   "p": 103000,
+   "t": "Apartament 2 camere 39 mp utili decomandat mobilat utilat balcon 8 mp",
+   "z": "Hipodrom I, Sibiu",
+   "r": 2,
+   "a": 39,
+   "g": null,
+   "gm": null,
+   "c": null,
+   "src": "storia",
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-39-mp-utili-decomandat-mobilat-utilat-balcon-8-mp-IDJb8R",
+   "warn": null,
+   "d": "2026-12-03"
   }
  ]
 }
