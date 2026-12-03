@@ -1,5 +1,5 @@
 {
- "generat": "2026-12-03 09:38",
+ "generat": "2026-12-03 09:43",
  "de_la": "2026-12-02",
  "pana_la": "2026-12-03",
  "case_noi": 0,
@@ -13,53 +13,20 @@
  "chirii_din": "2026-12-03",
  "apartamente": [
   {
-   "alte": [
-    {
-     "pret": 49990,
-     "url": "https://www.storia.ro/ro/oferta/apartament-de-vanzare-cu-2-camere-in-zona-tiglari-sibiu-IDED8z"
-    }
-   ],
-   "pret": 49990,
-   "mpu": 30,
-   "zona": "Tiglari, Sibiu",
-   "creat": "2026-11-13",
-   "chirie": 330,
-   "chirie_din": "oras",
-   "chirie_n": 5,
-   "chirie_mp": [
-    26,
-    35
-   ],
-   "ani": 20.4,
-   "net": 2536,
-   "luni_goale": 2,
-   "cost_total": 51790,
-   "fara_comision": false,
-   "riscuri": [
-    "zona din anunț Tiglari, pinul Storia Veteranilor De Razboi",
-    "parter"
-   ],
-   "la_casa": false,
-   "nou": false,
-   "titlu": "Apartament de vanzare cu 2 camere in zona Tiglari Sibiu",
-   "url": "https://www.storia.ro/ro/oferta/apartament-de-vanzare-cu-2-camere-in-zona-tiglari-sibiu-IDJejJ",
-   "scor": 20.421119041047277
-  },
-  {
    "alte": [],
    "pret": 54000,
    "mpu": 36,
    "zona": "Lazaret, Sibiu",
    "creat": "2024-08-22",
-   "chirie": 340,
-   "chirie_din": "oras",
-   "chirie_n": 60,
+   "chirie": 400,
+   "chirie_din": "Lazaret",
+   "chirie_n": 5,
    "chirie_mp": [
-    31,
-    41
+    29,
+    43
    ],
-   "ani": 21.6,
-   "net": 2588,
+   "ani": 17.8,
+   "net": 3140,
    "luni_goale": 2,
    "cost_total": 55944,
    "fara_comision": false,
@@ -71,7 +38,7 @@
    "nou": false,
    "titlu": "Apartament 2 camere zona Lazaret",
    "url": "https://www.storia.ro/ro/oferta/apartament-2-camere-zona-lazaret-IDBcBD",
-   "scor": 21.616692426584233
+   "scor": 17.81656050955414
   },
   {
    "alte": [],
@@ -82,7 +49,7 @@
    "stare": "ready_to_use",
    "chirie": 410,
    "chirie_din": "Centrul Istoric",
-   "chirie_n": 20,
+   "chirie_n": 29,
    "chirie_mp": [
     39,
     59
@@ -101,6 +68,39 @@
    "titlu": "Apartament etajul 1 la casa cu 2 camere in zona Centrala din Sibiu",
    "url": "https://www.storia.ro/ro/oferta/apartament-etajul-1-la-casa-cu-2-camere-in-zona-centrala-din-sibiu-IDIZ4M",
    "scor": 22.08174960528624
+  },
+  {
+   "alte": [
+    {
+     "pret": 49990,
+     "url": "https://www.storia.ro/ro/oferta/apartament-de-vanzare-cu-2-camere-in-zona-tiglari-sibiu-IDED8z"
+    }
+   ],
+   "pret": 49990,
+   "mpu": 30,
+   "zona": "Tiglari, Sibiu",
+   "creat": "2026-11-13",
+   "chirie": 300,
+   "chirie_din": "oras",
+   "chirie_n": 7,
+   "chirie_mp": [
+    26,
+    35
+   ],
+   "ani": 22.9,
+   "net": 2260,
+   "luni_goale": 2,
+   "cost_total": 51790,
+   "fara_comision": false,
+   "riscuri": [
+    "zona din anunț Tiglari, pinul Storia Veteranilor De Razboi",
+    "parter"
+   ],
+   "la_casa": false,
+   "nou": false,
+   "titlu": "Apartament de vanzare cu 2 camere in zona Tiglari Sibiu",
+   "url": "https://www.storia.ro/ro/oferta/apartament-de-vanzare-cu-2-camere-in-zona-tiglari-sibiu-IDJejJ",
+   "scor": 22.914915269235877
   }
  ],
  "surse": [
