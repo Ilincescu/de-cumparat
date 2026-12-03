@@ -32,3 +32,17 @@ Pentru cele vechi am verificat in `__NEXT_DATA__` ca sunt active si ca numarul d
 **Masini, top (schimbat dupa modificarile de pe laptop din 1-2 dec.):** Sandero Stepway ECO-G Extreme+ 2025, 13.000 km, Selimbar, 14.900 €; VW T-Cross 2026, 1 km, Corunca, 16.100 €; Sandero Stepway ECO-G 120 Extreme 2026, 10.977 km, Brasov, 16.335 €. Toate peste vechiul plafon de 10.000 €.
 
 **Ce a picat:** nimic; niciun script nu s-a oprit, update.js a urcat singur commit-ul de date. imobiliare.ro si Facebook n-au fost citite si raman in ultima-rulare.json ca lipsa_browser.
+
+## Completare de pe laptop (3 dec, ~09:30)
+
+Iesirea a fost prin reteaua biroului Visma din Sibiu (AS39260), nu prin VPN-ul din Oslo blocat de Storia. Storia nu a fost citita in completare. Toate cele 6 fisiere din browser sunt de azi; `update.js --doar-browser` a rulat de doua ori (a doua oara dupa reparatia de mai jos).
+
+- **imobiliare.ro case:** 706 carduri in 25 de pagini, 261 pana in 250.000 €. Am deschis 2 anunturi pentru descriere (casa cu 2 camere din Terezian, 94.900 €, si casa cu 2 camere din Turnisor, 85.000 €), ca sa nu dau de blocarea de dupa ~50 de cereri. 125 trec filtrele, **0 noi** (restul sunt deja in lista sau exclusi: 81 in afara orasului, 18 cu doua corpuri, 15 cu curte comuna, 7 in cladire comuna).
+- **imobiliare.ro chirii 2 camere:** 637 de anunturi in 22 de pagini; **578 intra in calculul chiriei** (268 cu cartier).
+- **Facebook case:** 30 de carduri (cont logat, niciun anunt de partener), 21 de descrieri luate. 9 in oras, 3 trec filtrele, **0 noi**.
+- **Facebook chirii:** 38 de anunturi cu descriere, 7 intra in calcul (restul n-au suprafata scrisa).
+- **OLX:** refacute si de pe laptop, ca fisierele din cloud nu sunt aici: 63 de case (61 cu descriere), 114 chirii (92 cu suprafata).
+
+**Reparat:** din 18 nov. `chirii-externe.js` arunca toate chiriile de pe imobiliare.ro (0 in fiecare zi, fata de ~570 inainte). Pretul vine ca numar, iar scriptul cauta semnul €. Cu reparatia, chiria estimata pentru apartamentul din Lazaret a urcat de la ~340 la ~400 €/luna (mediana Lazaret), iar el a trecut pe locul 1.
+
+**Top:** aceleasi 3 case si 3 apartamente ca dimineata, doar alta ordine la apartamente (Lazaret, Centrul Istoric, Tiglari). Nu e nimic nou de verificat in poze.
