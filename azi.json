@@ -1,5 +1,5 @@
 {
- "generat": "2026-12-03 05:00",
+ "generat": "2026-12-03 05:01",
  "de_la": "2026-12-02",
  "pana_la": "2026-12-03",
  "case_noi": 0,
@@ -75,31 +75,32 @@
   },
   {
    "alte": [],
-   "pret": 79900,
-   "mpu": 43,
-   "zona": "Terezian, Sibiu",
-   "creat": "2026-11-16",
+   "pret": 72900,
+   "mpu": 49,
+   "zona": "Centrul Istoric, Sibiu",
+   "creat": "2026-10-23",
    "stare": "ready_to_use",
-   "chirie": 450,
-   "chirie_din": "Terezian",
-   "chirie_n": 10,
+   "chirie": 410,
+   "chirie_din": "Centrul Istoric",
+   "chirie_n": 20,
    "chirie_mp": [
-    34,
-    52
+    39,
+    59
    ],
-   "ani": 22,
-   "net": 3755,
+   "ani": 22.1,
+   "net": 3420,
    "luni_goale": 1,
-   "cost_total": 82776,
+   "cost_total": 75524,
    "fara_comision": false,
    "riscuri": [
-    "bloc din 1968"
+    "bloc din 1900",
+    "nu scrie de centrală proprie"
    ],
-   "la_casa": false,
+   "la_casa": true,
    "nou": false,
-   "titlu": "Apartament cu 2 camere și balcon în Terezian",
-   "url": "https://www.storia.ro/ro/oferta/apartament-cu-2-camere-i-balcon-n-terezian-IDJf5M",
-   "scor": 22.044207723035953
+   "titlu": "Apartament etajul 1 la casa cu 2 camere in zona Centrala din Sibiu",
+   "url": "https://www.storia.ro/ro/oferta/apartament-etajul-1-la-casa-cu-2-camere-in-zona-centrala-din-sibiu-IDIZ4M",
+   "scor": 22.08174960528624
   }
  ],
  "surse": [
