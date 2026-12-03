@@ -1,5 +1,5 @@
 {
- "generat": "2026-12-03 05:01",
+ "generat": "2026-12-03 09:38",
  "de_la": "2026-12-02",
  "pana_la": "2026-12-03",
  "case_noi": 0,
@@ -125,18 +125,7 @@
    "veche": false
   }
  ],
- "nu_am_cautat": [
-  {
-   "nume": "imobiliare.ro",
-   "pentru": "case",
-   "motiv": "nu le-am citit azi"
-  },
-  {
-   "nume": "Facebook",
-   "pentru": "case",
-   "motiv": "nu le-am citit azi"
-  }
- ],
+ "nu_am_cautat": [],
  "case": [
   {
    "pret": 125000,
