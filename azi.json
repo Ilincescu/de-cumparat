@@ -1,5 +1,5 @@
 {
- "generat": "2026-12-04 05:05",
+ "generat": "2026-12-04 08:53",
  "de_la": "2026-12-03",
  "pana_la": "2026-12-04",
  "case_noi": 1,
@@ -13,53 +13,20 @@
  "chirii_din": "2026-12-04",
  "apartamente": [
   {
-   "alte": [
-    {
-     "pret": 49990,
-     "url": "https://www.storia.ro/ro/oferta/apartament-de-vanzare-cu-2-camere-in-zona-tiglari-sibiu-IDED8z"
-    }
-   ],
-   "pret": 49990,
-   "mpu": 30,
-   "zona": "Tiglari, Sibiu",
-   "creat": "2026-11-13",
-   "chirie": 330,
-   "chirie_din": "oras",
-   "chirie_n": 5,
-   "chirie_mp": [
-    26,
-    35
-   ],
-   "ani": 20.4,
-   "net": 2536,
-   "luni_goale": 2,
-   "cost_total": 51790,
-   "fara_comision": false,
-   "riscuri": [
-    "zona din anunț Tiglari, pinul Storia Veteranilor De Razboi",
-    "parter"
-   ],
-   "la_casa": false,
-   "nou": false,
-   "titlu": "Apartament de vanzare cu 2 camere in zona Tiglari Sibiu",
-   "url": "https://www.storia.ro/ro/oferta/apartament-de-vanzare-cu-2-camere-in-zona-tiglari-sibiu-IDJejJ",
-   "scor": 20.421119041047277
-  },
-  {
    "alte": [],
    "pret": 54000,
    "mpu": 36,
    "zona": "Lazaret, Sibiu",
    "creat": "2024-08-22",
-   "chirie": 340,
-   "chirie_din": "oras",
-   "chirie_n": 65,
+   "chirie": 420,
+   "chirie_din": "Lazaret",
+   "chirie_n": 6,
    "chirie_mp": [
-    31,
-    41
+    29,
+    43
    ],
-   "ani": 21.6,
-   "net": 2588,
+   "ani": 16.8,
+   "net": 3324,
    "luni_goale": 2,
    "cost_total": 55944,
    "fara_comision": false,
@@ -71,41 +38,69 @@
    "nou": false,
    "titlu": "Apartament 2 camere zona Lazaret",
    "url": "https://www.storia.ro/ro/oferta/apartament-2-camere-zona-lazaret-IDBcBD",
-   "scor": 21.616692426584233
+   "scor": 16.830324909747294
   },
   {
    "alte": [
     {
-     "pret": 78000,
-     "url": "https://www.storia.ro/ro/oferta/apartament-2-camere-parter-terezian-IDIzgQ"
+     "pret": 49990,
+     "url": "https://www.storia.ro/ro/oferta/apartament-de-vanzare-cu-2-camere-in-zona-tiglari-sibiu-IDED8z"
     }
    ],
-   "pret": 78000,
-   "mpu": 46,
-   "zona": "Terezian, Sibiu",
-   "creat": "2026-06-24",
-   "stare": "ready_to_use",
-   "chirie": 430,
-   "chirie_din": "Terezian",
-   "chirie_n": 18,
+   "pret": 49990,
+   "mpu": 30,
+   "zona": "Tiglari, Sibiu",
+   "creat": "2026-11-13",
+   "chirie": 350,
+   "chirie_din": "oras",
+   "chirie_n": 8,
    "chirie_mp": [
-    37,
-    55
+    26,
+    35
    ],
-   "ani": 22.6,
-   "net": 3572,
-   "luni_goale": 1,
-   "cost_total": 80808,
+   "ani": 19,
+   "net": 2720,
+   "luni_goale": 2,
+   "cost_total": 51790,
    "fara_comision": false,
    "riscuri": [
-    "parter",
-    "nu scrie de centrală proprie"
+    "zona din anunț Tiglari, pinul Storia Veteranilor De Razboi",
+    "parter"
    ],
    "la_casa": false,
    "nou": false,
-   "titlu": "Apartament 2 camere de vanzare - 46 MPU - Parter - Terezian Sibiu",
-   "url": "https://www.storia.ro/ro/oferta/apartament-2-camere-de-vanzare-46-mpu-parter-terezian-sibiu-IDHGRd",
-   "scor": 22.625153992608354
+   "titlu": "Apartament de vanzare cu 2 camere in zona Tiglari Sibiu",
+   "url": "https://www.storia.ro/ro/oferta/apartament-de-vanzare-cu-2-camere-in-zona-tiglari-sibiu-IDJejJ",
+   "scor": 19.03974118598581
+  },
+  {
+   "alte": [],
+   "pret": 58400,
+   "mpu": 38,
+   "zona": "Tiglari, Sibiu",
+   "creat": "2026-09-02",
+   "chirie": 350,
+   "chirie_din": "oras",
+   "chirie_n": 126,
+   "chirie_mp": [
+    32,
+    44
+   ],
+   "ani": 23,
+   "net": 2636,
+   "luni_goale": 2,
+   "cost_total": 60502,
+   "fara_comision": false,
+   "riscuri": [
+    "zona din anunț Tiglari, pinul Storia Terezian",
+    "parter",
+    "bloc din 1977"
+   ],
+   "la_casa": false,
+   "nou": false,
+   "titlu": "Apartament 2 camere zona Lacul lui Binder",
+   "url": "https://www.storia.ro/ro/oferta/apartament-2-camere-zona-lacul-lui-binder-IDIp0Z",
+   "scor": 22.952200303490137
   }
  ],
  "surse": [
@@ -130,18 +125,7 @@
    "veche": false
   }
  ],
- "nu_am_cautat": [
-  {
-   "nume": "imobiliare.ro",
-   "pentru": "case",
-   "motiv": "nu le-am citit azi"
-  },
-  {
-   "nume": "Facebook",
-   "pentru": "case",
-   "motiv": "nu le-am citit azi"
-  }
- ],
+ "nu_am_cautat": [],
  "case": [
   {
    "pret": 125000,

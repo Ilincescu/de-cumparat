@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-04 07:04",
+ "actualizat": "2026-12-04 08:53",
  "buget_total": 250000,
  "note": "Editeaza fisierul asta ca sa adaugi/stergi anunturi. Campuri: k = casa|ap, p = pret EUR, t = titlu, z = zona, r = camere, a = mp utili (null daca nu se stie), g = curte/teren (null daca nu se stie), c = proprie|comuna|null, af = true daca e in afara orasului Sibiu, src = storia|olx|facebook|publi24, u = link, d = data la care anuntul a fost vazut ultima oara. Criterii fixe: casa cu curte proprie si minim 50 mp utili; apartament de 2 camere, fara mansarda, fara apartamente de la dezvoltator (ansambluri noi, la alb, Magnolia/Residence si similare).",
  "observatii_casa": [
@@ -568,7 +568,7 @@
    "u": "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-cu-teren-237-mp-garaj-in-zona-lupeni-sibiu-IDIxDs",
    "warn": "Detalii neverificate in descriere.",
    "d": "2026-11-13",
-   "alte": 6,
+   "alte": 7,
    "resp": true,
    "ct": 202010,
    "pmp": 1656,
@@ -4127,21 +4127,6 @@
    "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-decomandat-zona-vasile-aaron-IDIMAN",
    "warn": null,
    "d": "2026-11-17"
-  },
-  {
-   "k": "ap",
-   "p": 84900,
-   "t": "Apartament de vânzare Sibiu | Turnișor | 2 camere | 54 mp",
-   "z": "Turnisor, Sibiu",
-   "r": 2,
-   "a": 54,
-   "g": null,
-   "gm": null,
-   "c": null,
-   "src": "storia",
-   "u": "https://www.storia.ro/ro/oferta/apartament-de-vnzare-sibiu-turnior-2-camere-54-mp-IDIMz5",
-   "warn": "Declarata de renovat in fisa tehnica.",
-   "d": "2026-12-04"
   },
   {
    "k": "ap",
@@ -17845,6 +17830,44 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-de-vnzare-sibiu-vasile-aaron-42-mp-IDIo5S",
    "warn": null,
+   "d": "2026-12-04"
+  },
+  {
+   "k": "casa",
+   "p": 195000,
+   "t": "CASĂ 3 CAMERE DECOMANDATE + GARAJ – CARTIER REȘIȚA",
+   "z": "Lupeni",
+   "r": 3,
+   "a": 122,
+   "g": null,
+   "gm": null,
+   "c": null,
+   "src": "imobiliare",
+   "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-resita-mobilata-3-camere-276272237",
+   "warn": "Din imobiliare; detalii neverificate in descriere.",
+   "d": "2026-12-04",
+   "dup": "IDIxDs",
+   "ct": 202020,
+   "pmp": 1656,
+   "pm": 1718,
+   "pn": 9,
+   "pmin": 863,
+   "pmax": 2913,
+   "ps": "cartier"
+  },
+  {
+   "k": "ap",
+   "p": 84900,
+   "t": "Apartament de vânzare Sibiu | Turnișor | 2 camere | 54 mp",
+   "z": "Turnisor, Sibiu",
+   "r": 2,
+   "a": 54,
+   "g": null,
+   "gm": null,
+   "c": null,
+   "src": "storia",
+   "u": "https://www.storia.ro/ro/oferta/apartament-de-vnzare-sibiu-turnior-2-camere-54-mp-IDIMz5",
+   "warn": "Declarata de renovat in fisa tehnica.",
    "d": "2026-12-04"
   }
  ]
