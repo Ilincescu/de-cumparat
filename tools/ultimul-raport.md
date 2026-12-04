@@ -1,48 +1,45 @@
-# Raport 3 dec 2026
+# Raport 4 dec 2026
 
-**Rulare din cloud** (sarcina programata, fara laptop). Au lipsit **imobiliare.ro** (403 din cloud) si **Facebook Marketplace** (cere login din cloud), adica pasii b), c), e) si f), case si chirii. Verificarea VPN cu ipinfo.io a fost sarita: iesirea e prin Google Cloud. Rularea de pe 2 dec. s-a facut de pe laptop.
+**Rulare din cloud** (sarcina programata, fara laptop). Au lipsit **imobiliare.ro** (403 din cloud) si **Facebook Marketplace** (cere login din cloud), adica pasii b), c), e) si f), case si chirii. Verificarea VPN cu ipinfo.io a fost sarita: iesirea e prin Google Cloud.
 
-**Surse citite:** Storia (case, apartamente, chirii), Autovit (plus dorintele si hibride.js, nou in update.js), publi24, lajumate/homezz, agentiile, licitatiile si ANAF fara browser; OLX case si OLX chirii cu Playwright (script Node). Linkurile moarte au fost verificate. piata-case.js (nou) a rulat si el.
+**Surse citite:** Storia (case, apartamente, chirii), Autovit (plus dorintele si hibride.js), publi24, lajumate/homezz, agentiile, licitatiile si ANAF fara browser; OLX case si OLX chirii cu Playwright (script Node). Linkurile moarte au fost verificate.
 
 **Din browser:**
-- OLX case: 63 de anunturi OLX, 61 cu descriere. 15 in oras, 5 trec filtrele, 0 noi.
-- OLX chirii: 113 (112 deschise), 77 intrate in chirii-externe.
+- OLX case: doar **17** anunturi OLX (de obicei ~70), toate cu descriere. 16 in oras, 5 trec filtrele, 0 noi. Am verificat: paginile raspund 200 si au cate 40 de carduri, dar acum doar 1-2 pe pagina sunt anunturi OLX proprii (restul sunt copii Storia), iar OLX arata 256 de rezultate in total (pe 26 nov. erau 335). Pare o schimbare pe OLX, nu in scriptul de citire.
+- OLX chirii: 112 (111 deschise), 75 intrate in chirii-externe.
 
-**Liste:** case 438 -> 438, apartamente 591 -> 593, masini 1.201 -> 1.203, biciclete 25.
-- publica.js: 0 anunturi moarte, 134 noi; curata.js a scos apoi 132 (date.json 1.163 -> 1.031).
-- Linkuri: date.json 699 vii, 0 moarte, 330 incerte (lasate in lista); masini.json 641 vii, 549 moarte, 13 incerte; biciclete 8 vii, 14 moarte, 3 incerte.
-- Surse fara browser: publi24 38 trec filtrele, lajumate 26, agentii 8, toate 0 noi; licitatii si ANAF 0 case.
-- Dorinte: Ford SUV verde 23 de anunturi (cel mai ieftin 19.500 €), MG EHS plug-in 21 (cel mai ieftin 14.980 €).
+**Liste:** case 438 -> 439, apartamente 593 -> 589, masini 1.203 -> 1.231, biciclete 25.
+- publica.js (la reluare, vezi "Ce a picat"): 16 anunturi moarte scoase, 141 noi; curata.js a scos apoi 128 (date.json 1.156 -> 1.028).
+- Linkuri: date.json 682 vii, 18 moarte, 333 incerte (lasate in lista); masini.json 653 vii, 563 moarte, 15 incerte; biciclete 8 vii, 14 moarte, 3 incerte.
+- Surse fara browser: publi24 40 trec filtrele, 2 noi (acelasi anunt de doua ori: casa cu 3 camere si garaj, cartier Resita, 195.000 € - https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/case-vile/anunt/casa-3-camere-decomandate-garaj-cartier-resita/e11g7731dh4871dhe49i096228hd4h25.html); lajumate 26, agentii 8, 0 noi; licitatii si ANAF 0 case.
+- Dorinte: Ford SUV verde 23 de anunturi (cel mai ieftin 19.850 €), MG EHS plug-in 20 (cel mai ieftin 14.980 €).
 
-**Storia, 2 -> 3 dec:** 5 anunturi noi, 4 disparute, 3 preturi schimbate (snapshot -> 1.524). Scaderi mici la apartamente: 2 camere Tiglari etaj 2, 63.000 -> 60.000 €; 2 camere 56 mp, 101.990 -> 99.800 €.
+**Storia, 3 -> 4 dec:** 26 de anunturi noi, 50 disparute, 26 de preturi schimbate (snapshot 1.524 -> 1.508).
+- **Pret scazut in top:** apartamentul la etajul 1 al unei case din Centrul Istoric (IDIZ4M), 72.900 -> **65.900 €**.
+- **Dublura legata:** acelasi apartament a aparut a treia oara, ca IDJqq7, tot la 65.900 € si cu aceleasi 9 poze (hash identic, 9 din 9). L-am legat in date.json cu `"dup": "IDIZ4M"` si un warn (IDJo7J era deja legat pe 29 nov.), apoi am rulat `node tools/azi.js --scrie`.
+- case: casa renovata cu 4 camere si garaj in Gusterita, 229.500 -> 223.700 €; casa cu 4 camere, 103 mp, 223.700 -> 222.900 €. Niciuna in top.
 
-**Respins azi: 1 apartament**
-- apartamentul cu 2 camere, 43 mp, etaj 1/3, bloc din 1968, Terezian, langa Parcul Terezian, 79.900 € (IDJf5M), intrat azi pe locul 3: puncte negre (aspect de mucegai) in partea de jos a tocului usii de la debara in care sta masina de spalat (poza 8). Pe peretele din sufragerie, langa fotoliu, e si o pata inchisa (poza 4), dar aceea pare murdarie. Adaugat in tools/respinse.json, apoi `node tools/azi.js --scrie`. In locul lui a revenit IDIZ4M.
+**Respinse azi: 0.**
 
-**Poze din top:** pozele noi le-am luat din pagina HTML a anuntului (`__NEXT_DATA__`) si le-am vazut pe toate, la marime mare.
-- **casa cu 3 camere din Tiglari, Strada Varului, 75 mp, teren 232 mp, 125.000 €, comision 0 (noua pe locul 1, aparuta pe Storia pe 2 dec.)** - 13 din 13 poze. Casa veche din 1965, caramida, geamuri de lemn, sobe de teracota plus calorifere, **de renovat complet** (agentia o spune). Tip "casa vagon": lunga si ingusta, cu o galerie (gang) inchisa cu geamuri pe toata lungimea si scari in jos spre pivnita de 10 mp. Doua bai, bucataria in capatul galeriei, accesibila si din camera (dupa agentie). Fara igrasie vizibila pe peretii interiori; tavanul holului e fisurat. Curtea e o fasie ingusta pavata pe langa peretele casei vecine (care sta pe linia de hotar), cu iesire spre poarta la strada, iar in spate o gradina de iarba inchisa cu ziduri de caramida. **Atentie:** poza cu gradina poarta eticheta "Poza editata cu AI" - de vazut pe viu cum arata. Agentie: VIANTO Properties - https://www.storia.ro/ro/oferta/comision-0-casa-individuala-cu-curte-si-gradina-232-mp-str-varului-IDJpWv
+**Poze din top:**
+- **casa din Tiglari, Strada Varului, 125.000 €, comision 0 (locul 1)** - are acum 14 poze (ieri 13). Poza noua e **releveul**, care arata altceva decat anuntul:
+  - **2 camere** (18,4 si 16,2 mp), nu 3 cum scrie agentia.
+  - 74,6 mp "utili" la parter includ si un **garaj de 11,4 mp**, deci locuinta are cam 63 mp, plus o pivnita de 10,4 mp.
+  - Restul: bucatarie de 11,4 mp, cu usa din camera de 16,2 mp; doua holuri (7,0 si 5,7 mp), o baie de 2,6 mp si un WC de 1,9 mp.
+  - Ramane peste pragul de 50 mp utili, deci n-am scos-o, dar e mai mica decat pare.
+  - Celelalte 13 poze, vazute ieri: fara igrasie vizibila, de renovat complet. Poza cu gradina e "editata cu AI".
+  - https://www.storia.ro/ro/oferta/comision-0-casa-individuala-cu-curte-si-gradina-232-mp-str-varului-IDJpWv
 - casa cu 2 camere din Gusterita, 77 mp, 145.000 € - 13 poze (aceleasi) - https://www.storia.ro/ro/oferta/casa-la-pret-de-apartament-in-gusterita-oportunitate-rara-IDFYSP
 - casa cu 2 camere din Terezian (zona Marmelada), 90 mp, 180.000 € - 5 poze (aceleasi) - https://www.storia.ro/ro/oferta/cas-2-camere-de-vnzare-sibiu-terezian-90-mp-IDBsmy
 - apartamentul din Tiglari, 30 mp, 49.990 € - 8 poze (aceleasi) - https://www.storia.ro/ro/oferta/apartament-de-vanzare-cu-2-camere-in-zona-tiglari-sibiu-IDJejJ
 - apartamentul din Lazaret, 36 mp, 54.000 € - 8 poze (aceleasi) - https://www.storia.ro/ro/oferta/apartament-2-camere-zona-lazaret-IDBcBD
-- apartamentul la etajul 1 al unei case din Centrul Istoric, 49 mp, 72.900 € - 9 poze (aceleasi) - https://www.storia.ro/ro/oferta/apartament-etajul-1-la-casa-cu-2-camere-in-zona-centrala-din-sibiu-IDIZ4M
+- **apartamentul cu 2 camere din Terezian, str. Rusciorului, parter, 46 mp, 78.000 € (nou in top)** - 7 din 7 poze, vazute la marime mare. Fara igrasie, fara scara interioara, fara subsol. Doua camere de locuit (living si dormitor), bucatarie separata cu masina de spalat si centrala pe perete (fisa scrie "incalzire urbana", de intrebat), baie cu dus. Renovat, se vinde mobilat. Agentie: Living Vision - https://www.storia.ro/ro/oferta/apartament-2-camere-de-vanzare-46-mpu-parter-terezian-sibiu-IDHGRd
 
-Pentru cele vechi am verificat in `__NEXT_DATA__` ca sunt active si ca numarul de poze si pretul nu s-au schimbat. Casa cu 4 camere din Gusterita (IDI2JG) a iesit din top fata de 1 dec.
+Apartamentul din Centrul Istoric (IDIZ4M), acum la 65.900 €, a iesit de pe locul 3 dupa recalcularea de azi.
 
-**Masini, top (schimbat dupa modificarile de pe laptop din 1-2 dec.):** Sandero Stepway ECO-G Extreme+ 2025, 13.000 km, Selimbar, 14.900 €; VW T-Cross 2026, 1 km, Corunca, 16.100 €; Sandero Stepway ECO-G 120 Extreme 2026, 10.977 km, Brasov, 16.335 €. Toate peste vechiul plafon de 10.000 €.
+**Masini, top:** Sandero Stepway ECO-G 120 Extreme 2026, 5 km, Sfantu Gheorghe, 16.900 €; MG HS 1.5T-GDI Aut. 2024, 58.000 km, Satu Mare, 15.499 €; Sandero Stepway 2022, 50.000 km, Iasi, 10.700 €.
 
-**Ce a picat:** nimic; niciun script nu s-a oprit, update.js a urcat singur commit-ul de date. imobiliare.ro si Facebook n-au fost citite si raman in ultima-rulare.json ca lipsa_browser.
-
-## Completare de pe laptop (3 dec, ~09:30)
-
-Iesirea a fost prin reteaua biroului Visma din Sibiu (AS39260), nu prin VPN-ul din Oslo blocat de Storia. Storia nu a fost citita in completare. Toate cele 6 fisiere din browser sunt de azi; `update.js --doar-browser` a rulat de doua ori (a doua oara dupa reparatia de mai jos).
-
-- **imobiliare.ro case:** 706 carduri in 25 de pagini, 261 pana in 250.000 €. Am deschis 2 anunturi pentru descriere (casa cu 2 camere din Terezian, 94.900 €, si casa cu 2 camere din Turnisor, 85.000 €), ca sa nu dau de blocarea de dupa ~50 de cereri. 125 trec filtrele, **0 noi** (restul sunt deja in lista sau exclusi: 81 in afara orasului, 18 cu doua corpuri, 15 cu curte comuna, 7 in cladire comuna).
-- **imobiliare.ro chirii 2 camere:** 637 de anunturi in 22 de pagini; **578 intra in calculul chiriei** (268 cu cartier).
-- **Facebook case:** 30 de carduri (cont logat, niciun anunt de partener), 21 de descrieri luate. 9 in oras, 3 trec filtrele, **0 noi**.
-- **Facebook chirii:** 38 de anunturi cu descriere, 7 intra in calcul (restul n-au suprafata scrisa).
-- **OLX:** refacute si de pe laptop, ca fisierele din cloud nu sunt aici: 63 de case (61 cu descriere), 114 chirii (92 cu suprafata).
-
-**Reparat:** din 18 nov. `chirii-externe.js` arunca toate chiriile de pe imobiliare.ro (0 in fiecare zi, fata de ~570 inainte). Pretul vine ca numar, iar scriptul cauta semnul €. Cu reparatia, chiria estimata pentru apartamentul din Lazaret a urcat de la ~340 la ~400 €/luna (mediana Lazaret), iar el a trecut pe locul 1.
-
-**Top:** aceleasi 3 case si 3 apartamente ca dimineata, doar alta ordine la apartamente (Lazaret, Centrul Istoric, Tiglari). Nu e nimic nou de verificat in poze.
+**Ce a picat:**
+- `node tools/scan.js storia`, in update.js: `EROARE: cautare status 500` (Storia a raspuns 500 la cautare; pas optional, update.js a continuat fara snapshot Storia de azi). L-am rulat o data separat dupa update.js si a mers: 256 de case si 1.252 de apartamente in oras, snapshot storia-2026-12-04.json cu 1.508 anunturi. Apoi am refacut, in ordinea din update.js, pasii de dupa scanare: publica, curata, marcheaza-dubluri, piata-case, oferte-tari, istoric, azi si arhiva. Toate au mers.
+- OLX case: mult mai putine anunturi decat de obicei (vezi sus).
+- imobiliare.ro si Facebook n-au fost citite si raman in ultima-rulare.json ca lipsa_browser. Tot acolo, update.js a trecut `tools/scan.js storia` la "esuate", dar scanarea a fost refacuta cu succes.
