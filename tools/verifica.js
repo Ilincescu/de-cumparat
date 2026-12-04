@@ -101,7 +101,7 @@ function duplicate(id, ch) {
 async function poze(id, ad) {
   const dest = path.join(RADACINA, 'poze', 'verificari', id);
   fs.mkdirSync(dest, { recursive: true });
-  const img = (ad.images || []).map(i => i.medium || i.large).filter(Boolean);
+  const img = (ad.images || []).map(i => i.medium || i.large || i.url).filter(Boolean);
   let n = 0;
   for (let k = 0; k < img.length; k++) {
     const nume = path.join(dest, String(k + 1).padStart(2, '0') + '.jpg');

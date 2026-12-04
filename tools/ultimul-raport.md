@@ -43,3 +43,20 @@ Apartamentul din Centrul Istoric (IDIZ4M), acum la 65.900 €, a iesit de pe loc
 - `node tools/scan.js storia`, in update.js: `EROARE: cautare status 500` (Storia a raspuns 500 la cautare; pas optional, update.js a continuat fara snapshot Storia de azi). L-am rulat o data separat dupa update.js si a mers: 256 de case si 1.252 de apartamente in oras, snapshot storia-2026-12-04.json cu 1.508 anunturi. Apoi am refacut, in ordinea din update.js, pasii de dupa scanare: publica, curata, marcheaza-dubluri, piata-case, oferte-tari, istoric, azi si arhiva. Toate au mers.
 - OLX case: mult mai putine anunturi decat de obicei (vezi sus).
 - imobiliare.ro si Facebook n-au fost citite si raman in ultima-rulare.json ca lipsa_browser. Tot acolo, update.js a trecut `tools/scan.js storia` la "esuate", dar scanarea a fost refacuta cu succes.
+
+## Completare de pe laptop (4 dec, 08:25-09:00)
+
+Iesirea e prin Digi (AS8708), nu prin VPN-ul Visma. `node tools/update.js --doar-browser`: case 439 -> 440, apartamente 589, ultima-rulare.json fara esuate si fara lipsa_browser.
+
+| Sursa | Ce a adus |
+|---|---|
+| imobiliare.ro case | 727 de anunturi, 270 sub 250.000 €, **1 nou**: casa cu 3 camere si garaj din Resita, 195.000 € - e aceeasi casa ca IDIxDs, legata ca dublura. 0 anunturi deschise: 403 deja dupa 22 + 25 de cereri |
+| imobiliare.ro chirii | 634 de anunturi, 591 intra in calculul chiriei |
+| Facebook case | 30 de carduri, 25 de case, 25 cu descriere (cu cont), 0 noi |
+| Facebook chirii | 103 anunturi (ieri 38), toate cu descriere, 23 intra in calcul (restul n-au suprafata scrisa) |
+| OLX, refacut pe laptop | 17 case (la fel ca in cloud, doar 7 pagini de rezultate), 112 chirii, 75 in calcul |
+
+- **Topul:** aceleasi 3 case. La apartamente a intrat **apartamentul cu 2 camere de langa Lacul lui Binder, Tiglari, parter, 38 mp, 58.400 €** - https://www.storia.ro/ro/oferta/apartament-2-camere-zona-lacul-lui-binder-IDIp0Z
+  - 6 din 6 poze vazute. Fara igrasie, fara scara interioara, nu e demisol. Renovat recent (parchet, calorifere noi), baie cu faianta noua.
+  - Doua camere cu geam si calorifer, dar a doua e ingusta (cam 2 m latime, are frigiderul in ea). Fara releveu. Descrierea: nedecomandat, hol, living, dormitor, baie, bucatarie separata, centrala proprie, bloc din 1977.
+- **Reparat:** `verifica.js` salva 0 poze la anunturile Storia: pagina da acum pozele doar in campul `url`, iar scriptul citea `medium`/`large`. Aceeasi citire era si in `arhiva.js`, `dubluri.js` si `scan.js`; am adaugat `url` in toate patru. Dupa reparatie arhiva.js a luat poze la inca 15 anunturi (fara poze: 21 -> 6).

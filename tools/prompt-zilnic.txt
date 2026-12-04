@@ -47,7 +47,8 @@ singur pe cele salvate azi:
     data.blocks[].segments[].value. Dupa 22+24 de cereri mai incap doar ~25
     deschideri (2026-11-09: 403 dupa 21+24+27): alege intai casele din oras, fara curte comuna/duplex/doua
     corpuri, cele mai ieftine. 2026-11-20 si 2026-11-25: 403 deja dupa
-    22+25+2 - nu conta pe mai mult de 2 deschideri; limita variaza, deci salveaza cardurile cu filename INAINTE de
+    22+25+2 - nu conta pe mai mult de 2 deschideri (2026-12-04: 403 chiar
+    dupa 22+25, 0 deschideri, iar pagina 26 a dat si ea 403); limita variaza, deci salveaza cardurile cu filename INAINTE de
     deschideri (window.__im) si scrie-le iar dupa. Pentru restul ajunge cardul:
     surse-case.js scoate oricum casele pe care Storia le-a exclus (acelasi pret
     si teren).
@@ -118,7 +119,9 @@ singur pe cele salvate azi:
     pagina) pana nu mai apar anunturi noi; din fiecare <article>: {u fara
     ?query, t, p: suma din "N € / luna" (numai cu punct ca separator de
     mii: cardul are inainte "1 / 13" de la poze, si "13 380 €" a iesit 13380
-    pe 2026-11-18), mp: din "camere N mp", desc: zona de
+    pe 2026-11-18; cauta pretul imediat DUPA titlu, fiindca un titlu
+    terminat in cifra se lipeste de pret - "etaj 2" + "380 €" = "2380 €",
+    27 de chirii fara pret pe 2026-12-04), mp: din "camere N mp", desc: zona de
     dupa "/ luna" + slug-ul + textul cardului}. Nu deschide anunturile (403
     dupa ~100 de cereri).
  f) Facebook chirii -> tools/externe/facebook-chirii.json

@@ -96,7 +96,7 @@ async function hashuriPoze(url, cate = 4) {
   if (!r.ok) return { hashuri: [], blocat: false };
   const a = ((await r.json()).pageProps || {}).ad;
   if (!a) return { hashuri: [], blocat: false };
-  const poze = (a.images || []).map(i => i.medium || i.large).filter(Boolean).slice(0, cate);
+  const poze = (a.images || []).map(i => i.medium || i.large || i.url).filter(Boolean).slice(0, cate);
   const out = [];
   let blocat = false;
   for (const u of poze) {

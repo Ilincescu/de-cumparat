@@ -147,7 +147,7 @@ async function poze(arhiva) {
       fs.readdirSync(ver).filter(f => f.endsWith('.jpg')).sort().slice(0, MAX_POZE).forEach(f => fs.copyFileSync(path.join(ver, f), path.join(dest, f)));
     } else if (arhiva[id].sursa === 'storia' && !arhiva[id].disparut) {
       const ad = await fisaStoria(String(arhiva[id].u).split('/oferta/')[1]).catch(() => null);
-      const img = ad ? (ad.images || []).map(i => i.medium || i.large).filter(Boolean).slice(0, MAX_POZE) : [];
+      const img = ad ? (ad.images || []).map(i => i.medium || i.large || i.url).filter(Boolean).slice(0, MAX_POZE) : [];
       for (let k = 0; k < img.length; k++) {
         const r = await fetch(img[k], { headers: UA }).catch(() => null);
         if (r && r.ok) fs.writeFileSync(path.join(dest, String(k + 1).padStart(2, '0') + '.jpg'), Buffer.from(await r.arrayBuffer()));
