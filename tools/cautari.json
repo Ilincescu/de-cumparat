@@ -1,10 +1,10 @@
 {
  "Autovit": {
   "ce": "2020+, sub 17500 €, sub 100000 km, toată țara",
-  "cand": "2026-12-03 04:52",
-  "gasite": 2518,
-  "potrivite": 409,
-  "adaugate": 2
+  "cand": "2026-12-04 04:50",
+  "gasite": 2550,
+  "potrivite": 413,
+  "adaugate": 27
  },
  "Storia": {
   "ce": "case și apartamente în orașul Sibiu, sub 250.000 €",
@@ -15,25 +15,25 @@
  },
  "publi24": {
   "ce": "case in orasul Sibiu",
-  "cand": "2026-12-03 04:52",
-  "gasite": 273,
-  "noi": 0
+  "cand": "2026-12-04 04:51",
+  "gasite": 275,
+  "noi": 2
  },
  "lajumate": {
   "ce": "case in orasul Sibiu",
-  "cand": "2026-12-03 04:52",
-  "gasite": 185,
+  "cand": "2026-12-04 04:51",
+  "gasite": 184,
   "noi": 0
  },
  "agentii": {
   "ce": "case in orasul Sibiu",
-  "cand": "2026-12-03 04:53",
-  "gasite": 154,
+  "cand": "2026-12-04 04:52",
+  "gasite": 156,
   "noi": 0
  },
  "licitatii": {
   "ce": "case in orasul Sibiu",
-  "cand": "2026-12-03 04:53",
+  "cand": "2026-12-04 04:52",
   "gasite": 0,
   "noi": 0
  },
@@ -45,8 +45,8 @@
  },
  "olx": {
   "ce": "case in orasul Sibiu",
-  "cand": "2026-12-03 09:40",
-  "gasite": 15,
+  "cand": "2026-12-04 04:52",
+  "gasite": 16,
   "noi": 0
  },
  "facebook": {
@@ -57,14 +57,14 @@
  },
  "anaf": {
   "ce": "case in orasul Sibiu",
-  "cand": "2026-12-03 04:53",
+  "cand": "2026-12-04 04:52",
   "gasite": 0,
   "noi": 0
  },
  "anaf-masini": {
   "ce": "autoturisme la licitatie, judetul Sibiu",
-  "cand": "2026-12-03 04:53",
-  "gasite": 9,
-  "noi": 0
+  "cand": "2026-12-04 04:52",
+  "gasite": 10,
+  "noi": 1
  }
 }

@@ -1,32 +1,65 @@
 {
- "generat": "2026-12-03 09:43",
+ "generat": "2026-12-04 04:59",
  "de_la": "2026-12-02",
  "pana_la": "2026-12-03",
- "case_noi": 0,
+ "case_noi": 1,
  "case_trec": 0,
  "din_rezerva": true,
  "din_tot_lista": true,
- "masini_din_rezerva": true,
+ "masini_din_rezerva": false,
  "ap_noi": 0,
  "ap_trec": 0,
  "ap_din_rezerva": false,
- "chirii_din": "2026-12-03",
+ "chirii_din": "2026-12-04",
  "apartamente": [
+  {
+   "alte": [
+    {
+     "pret": 49990,
+     "url": "https://www.storia.ro/ro/oferta/apartament-de-vanzare-cu-2-camere-in-zona-tiglari-sibiu-IDED8z"
+    }
+   ],
+   "pret": 49990,
+   "mpu": 30,
+   "zona": "Tiglari, Sibiu",
+   "creat": "2026-11-13",
+   "chirie": 330,
+   "chirie_din": "oras",
+   "chirie_n": 5,
+   "chirie_mp": [
+    26,
+    35
+   ],
+   "ani": 20.4,
+   "net": 2536,
+   "luni_goale": 2,
+   "cost_total": 51790,
+   "fara_comision": false,
+   "riscuri": [
+    "zona din anunț Tiglari, pinul Storia Veteranilor De Razboi",
+    "parter"
+   ],
+   "la_casa": false,
+   "nou": false,
+   "titlu": "Apartament de vanzare cu 2 camere in zona Tiglari Sibiu",
+   "url": "https://www.storia.ro/ro/oferta/apartament-de-vanzare-cu-2-camere-in-zona-tiglari-sibiu-IDJejJ",
+   "scor": 20.421119041047277
+  },
   {
    "alte": [],
    "pret": 54000,
    "mpu": 36,
    "zona": "Lazaret, Sibiu",
    "creat": "2024-08-22",
-   "chirie": 400,
-   "chirie_din": "Lazaret",
-   "chirie_n": 5,
+   "chirie": 340,
+   "chirie_din": "oras",
+   "chirie_n": 65,
    "chirie_mp": [
-    29,
-    43
+    31,
+    41
    ],
-   "ani": 17.8,
-   "net": 3140,
+   "ani": 21.6,
+   "net": 2588,
    "luni_goale": 2,
    "cost_total": 55944,
    "fara_comision": false,
@@ -38,7 +71,7 @@
    "nou": false,
    "titlu": "Apartament 2 camere zona Lazaret",
    "url": "https://www.storia.ro/ro/oferta/apartament-2-camere-zona-lazaret-IDBcBD",
-   "scor": 17.81656050955414
+   "scor": 21.616692426584233
   },
   {
    "alte": [],
@@ -49,7 +82,7 @@
    "stare": "ready_to_use",
    "chirie": 410,
    "chirie_din": "Centrul Istoric",
-   "chirie_n": 29,
+   "chirie_n": 20,
    "chirie_mp": [
     39,
     59
@@ -68,39 +101,6 @@
    "titlu": "Apartament etajul 1 la casa cu 2 camere in zona Centrala din Sibiu",
    "url": "https://www.storia.ro/ro/oferta/apartament-etajul-1-la-casa-cu-2-camere-in-zona-centrala-din-sibiu-IDIZ4M",
    "scor": 22.08174960528624
-  },
-  {
-   "alte": [
-    {
-     "pret": 49990,
-     "url": "https://www.storia.ro/ro/oferta/apartament-de-vanzare-cu-2-camere-in-zona-tiglari-sibiu-IDED8z"
-    }
-   ],
-   "pret": 49990,
-   "mpu": 30,
-   "zona": "Tiglari, Sibiu",
-   "creat": "2026-11-13",
-   "chirie": 300,
-   "chirie_din": "oras",
-   "chirie_n": 7,
-   "chirie_mp": [
-    26,
-    35
-   ],
-   "ani": 22.9,
-   "net": 2260,
-   "luni_goale": 2,
-   "cost_total": 51790,
-   "fara_comision": false,
-   "riscuri": [
-    "zona din anunț Tiglari, pinul Storia Veteranilor De Razboi",
-    "parter"
-   ],
-   "la_casa": false,
-   "nou": false,
-   "titlu": "Apartament de vanzare cu 2 camere in zona Tiglari Sibiu",
-   "url": "https://www.storia.ro/ro/oferta/apartament-de-vanzare-cu-2-camere-in-zona-tiglari-sibiu-IDJejJ",
-   "scor": 22.914915269235877
   }
  ],
  "surse": [
@@ -111,21 +111,37 @@
    "ce": "case și apartamente în orașul Sibiu, sub 250.000 €",
    "gasite": 1524,
    "potrivite": 257,
-   "stare": "azi",
+   "stare": "ieri",
    "veche": false
   },
   {
    "nume": "Autovit",
    "pentru": "mașini",
-   "cand": "2026-12-03 04:52",
+   "cand": "2026-12-04 04:50",
    "ce": "2020+, sub 17500 €, sub 100000 km, toată țara",
-   "gasite": 2518,
-   "potrivite": 409,
+   "gasite": 2550,
+   "potrivite": 413,
    "stare": "azi",
    "veche": false
   }
  ],
- "nu_am_cautat": [],
+ "nu_am_cautat": [
+  {
+   "nume": "Storia",
+   "pentru": "case",
+   "motiv": "ultima căutare: ieri"
+  },
+  {
+   "nume": "imobiliare.ro",
+   "pentru": "case",
+   "motiv": "nu le-am citit azi"
+  },
+  {
+   "nume": "Facebook",
+   "pentru": "case",
+   "motiv": "nu le-am citit azi"
+  }
+ ],
  "case": [
   {
    "pret": 125000,
@@ -183,37 +199,37 @@
  ],
  "masini": [
   {
-   "pret": 14900,
-   "model": "Dacia Sandero Stepway ECO-G 100 MT6 Extreme+",
-   "an": 2025,
-   "km": 13000,
-   "zona": "Selimbar",
-   "warn": null,
-   "url": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-ver-eco-g-100-mt6-extremeplus-ID7HR6kf.html",
-   "scor": 93,
-   "nou": false
-  },
-  {
-   "pret": 16100,
-   "model": "Volkswagen T-Cross",
-   "an": 2026,
-   "km": 1,
-   "zona": "Corunca",
-   "warn": null,
-   "url": "https://www.autovit.ro/autoturisme/anunt/volkswagen-t-cross-ID7HR06A.html",
-   "scor": 88,
-   "nou": false
-  },
-  {
-   "pret": 16335,
+   "pret": 16900,
    "model": "Dacia Sandero Stepway ECO-G 120 Extreme",
    "an": 2026,
-   "km": 10977,
-   "zona": "Brasov",
+   "km": 5,
+   "zona": "Sfantu Gheorghe",
    "warn": null,
-   "url": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-ver-eco-g-120-extreme-ID7HR2H6.html",
-   "scor": 85,
-   "nou": false
+   "url": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-ver-eco-g-120-extreme-ID7HR8GP.html",
+   "scor": 87,
+   "nou": true
+  },
+  {
+   "pret": 15499,
+   "model": "MG HS 1.5T-GDI Aut. Comfort",
+   "an": 2024,
+   "km": 58000,
+   "zona": "Satu Mare",
+   "warn": null,
+   "url": "https://www.autovit.ro/autoturisme/anunt/mg-hs-ver-1-5t-gdi-aut-comfort-ID7HR8NW.html",
+   "scor": 56,
+   "nou": true
+  },
+  {
+   "pret": 10700,
+   "model": "Dacia Sandero Stepway",
+   "an": 2022,
+   "km": 50000,
+   "zona": "Iasi",
+   "warn": null,
+   "url": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-OLX_ID7HR8Ot.html",
+   "scor": 49,
+   "nou": true
   }
  ]
 }
