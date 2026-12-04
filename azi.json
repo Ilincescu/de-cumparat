@@ -1,45 +1,17 @@
 {
- "generat": "2026-12-04 08:53",
+ "generat": "2026-12-04 20:39",
  "de_la": "2026-12-03",
  "pana_la": "2026-12-04",
- "case_noi": 1,
+ "case_noi": 9,
  "case_trec": 0,
  "din_rezerva": true,
  "din_tot_lista": true,
- "masini_din_rezerva": true,
- "ap_noi": 0,
- "ap_trec": 0,
+ "masini_din_rezerva": false,
+ "ap_noi": 10,
+ "ap_trec": 2,
  "ap_din_rezerva": false,
  "chirii_din": "2026-12-04",
  "apartamente": [
-  {
-   "alte": [],
-   "pret": 54000,
-   "mpu": 36,
-   "zona": "Lazaret, Sibiu",
-   "creat": "2024-08-22",
-   "chirie": 420,
-   "chirie_din": "Lazaret",
-   "chirie_n": 6,
-   "chirie_mp": [
-    29,
-    43
-   ],
-   "ani": 16.8,
-   "net": 3324,
-   "luni_goale": 2,
-   "cost_total": 55944,
-   "fara_comision": false,
-   "riscuri": [
-    "zona din anunț Lazaret, pinul Storia Strand I",
-    "nu scrie de centrală proprie"
-   ],
-   "la_casa": false,
-   "nou": false,
-   "titlu": "Apartament 2 camere zona Lazaret",
-   "url": "https://www.storia.ro/ro/oferta/apartament-2-camere-zona-lazaret-IDBcBD",
-   "scor": 16.830324909747294
-  },
   {
    "alte": [
     {
@@ -53,7 +25,7 @@
    "creat": "2026-11-13",
    "chirie": 350,
    "chirie_din": "oras",
-   "chirie_n": 8,
+   "chirie_n": 6,
    "chirie_mp": [
     26,
     35
@@ -74,53 +46,86 @@
    "scor": 19.03974118598581
   },
   {
-   "alte": [],
-   "pret": 58400,
-   "mpu": 38,
-   "zona": "Tiglari, Sibiu",
-   "creat": "2026-09-02",
-   "chirie": 350,
-   "chirie_din": "oras",
-   "chirie_n": 126,
-   "chirie_mp": [
-    32,
-    44
+   "alte": [
+    {
+     "pret": 78000,
+     "url": "https://www.storia.ro/ro/oferta/apartament-2-camere-parter-terezian-IDIzgQ"
+    }
    ],
-   "ani": 23,
-   "net": 2636,
-   "luni_goale": 2,
-   "cost_total": 60502,
+   "pret": 78000,
+   "mpu": 46,
+   "zona": "Terezian, Sibiu",
+   "creat": "2026-06-24",
+   "stare": "ready_to_use",
+   "chirie": 450,
+   "chirie_din": "Terezian",
+   "chirie_n": 14,
+   "chirie_mp": [
+    37,
+    55
+   ],
+   "ani": 21.4,
+   "net": 3774,
+   "luni_goale": 1,
+   "cost_total": 80808,
    "fara_comision": false,
    "riscuri": [
-    "zona din anunț Tiglari, pinul Storia Terezian",
     "parter",
-    "bloc din 1977"
+    "nu scrie de centrală proprie"
    ],
    "la_casa": false,
    "nou": false,
-   "titlu": "Apartament 2 camere zona Lacul lui Binder",
-   "url": "https://www.storia.ro/ro/oferta/apartament-2-camere-zona-lacul-lui-binder-IDIp0Z",
-   "scor": 22.952200303490137
+   "titlu": "Apartament 2 camere de vanzare - 46 MPU - Parter - Terezian Sibiu",
+   "url": "https://www.storia.ro/ro/oferta/apartament-2-camere-de-vanzare-46-mpu-parter-terezian-sibiu-IDHGRd",
+   "scor": 21.41176470588235
+  },
+  {
+   "alte": [],
+   "pret": 54000,
+   "mpu": 36,
+   "zona": "Lazaret, Sibiu",
+   "creat": "2024-08-22",
+   "chirie": 340,
+   "chirie_din": "oras",
+   "chirie_n": 49,
+   "chirie_mp": [
+    31,
+    41
+   ],
+   "ani": 21.6,
+   "net": 2588,
+   "luni_goale": 2,
+   "cost_total": 55944,
+   "fara_comision": false,
+   "riscuri": [
+    "zona din anunț Lazaret, pinul Storia Strand I",
+    "nu scrie de centrală proprie"
+   ],
+   "la_casa": false,
+   "nou": false,
+   "titlu": "Apartament 2 camere zona Lazaret",
+   "url": "https://www.storia.ro/ro/oferta/apartament-2-camere-zona-lazaret-IDBcBD",
+   "scor": 21.616692426584233
   }
  ],
  "surse": [
   {
    "nume": "Storia",
    "pentru": "case",
-   "cand": "2026-12-04 05:00",
+   "cand": "2026-12-04 20:30",
    "ce": "case și apartamente în orașul Sibiu, sub 250.000 €",
-   "gasite": 1508,
-   "potrivite": 256,
+   "gasite": 1492,
+   "potrivite": 259,
    "stare": "azi",
    "veche": false
   },
   {
    "nume": "Autovit",
    "pentru": "mașini",
-   "cand": "2026-12-04 04:50",
+   "cand": "2026-12-04 20:32",
    "ce": "2020+, sub 17500 €, sub 100000 km, toată țara",
-   "gasite": 2550,
-   "potrivite": 413,
+   "gasite": 2553,
+   "potrivite": 414,
    "stare": "azi",
    "veche": false
   }
@@ -183,37 +188,37 @@
  ],
  "masini": [
   {
-   "pret": 14900,
-   "model": "Dacia Sandero Stepway ECO-G 100 MT6 Extreme+",
+   "pret": 16390,
+   "model": "KGM Tivoli",
    "an": 2025,
-   "km": 13000,
-   "zona": "Selimbar",
-   "warn": null,
-   "url": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-ver-eco-g-100-mt6-extremeplus-ID7HR6kf.html",
-   "scor": 93,
-   "nou": false
-  },
-  {
-   "pret": 16100,
-   "model": "Volkswagen T-Cross",
-   "an": 2026,
    "km": 1,
-   "zona": "Corunca",
+   "zona": "Brasov",
    "warn": null,
-   "url": "https://www.autovit.ro/autoturisme/anunt/volkswagen-t-cross-ID7HR06A.html",
-   "scor": 88,
-   "nou": false
+   "url": "https://www.autovit.ro/autoturisme/anunt/kg-mobility-tivoli-ID7HR8Z5.html",
+   "scor": 80,
+   "nou": true
   },
   {
-   "pret": 16900,
-   "model": "Dacia Sandero Stepway ECO-G 120 Extreme",
-   "an": 2026,
-   "km": 5,
-   "zona": "Sfantu Gheorghe",
+   "pret": 11500,
+   "model": "Jeep Compass",
+   "an": 2022,
+   "km": 91000,
+   "zona": "Sebes",
    "warn": null,
-   "url": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-ver-eco-g-120-extreme-ID7HR8GP.html",
-   "scor": 87,
-   "nou": false
+   "url": "https://www.autovit.ro/autoturisme/anunt/jeep-compass-OLX_ID7HR94J.html",
+   "scor": 36,
+   "nou": true
+  },
+  {
+   "pret": 9500,
+   "model": "Ford Puma",
+   "an": 2021,
+   "km": 73000,
+   "zona": "Sebes",
+   "warn": null,
+   "url": "https://www.autovit.ro/autoturisme/anunt/ford-puma-OLX_ID7HR94K.html",
+   "scor": 35,
+   "nou": true
   }
  ]
 }

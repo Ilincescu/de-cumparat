@@ -765,7 +765,9 @@
    "warn": null,
    "d": "2026-09-29",
    "gj": false,
-   "avc": "2026-10-17"
+   "avc": "2026-10-17",
+   "mort": true,
+   "mort_din": "2026-12-04"
   },
   {
    "m": "Dacia Sandero Stepway 1.0 SCe Ambiance",
@@ -833,7 +835,9 @@
    "avc": "2026-12-01",
    "lc": "2026-12-01",
    "ic": "2026-12-01",
-   "cl": "Negru"
+   "cl": "Negru",
+   "mort": true,
+   "mort_din": "2026-12-04"
   },
   {
    "m": "Volkswagen T-Cross 1.0 TSI DSG Style",
@@ -1018,6 +1022,17 @@
    "d": "2026-09-24",
    "gj": false,
    "avc": "2026-10-17"
+  },
+  {
+   "m": "Audi Q5",
+   "an": 2013,
+   "km": null,
+   "p": 7899,
+   "z": "Sibiu (licitatie ANAF)",
+   "src": "anaf",
+   "u": "https://elicitatii.anaf.ro/publicitate/produs/12600035459000000049103-autoturism-marca-audi-model-q5",
+   "warn": "Licitatie ANAF: pornire 42195 lei, licitatia din 2027-01-02. Fara km in anunt; se cumpara cum e, fara garantie.",
+   "d": "2026-12-04"
   },
   {
    "m": "Volkswagen Tiguan",
@@ -2779,6 +2794,26 @@
    "ic": "2026-12-01"
   },
   {
+   "m": "Ford Puma",
+   "an": 2021,
+   "km": 73000,
+   "cp": 125,
+   "f": "hibrid",
+   "cl": "Alb",
+   "p": 9500,
+   "z": "Sebes",
+   "src": "autovit",
+   "u": "https://www.autovit.ro/autoturisme/anunt/ford-puma-OLX_ID7HR94K.html",
+   "warn": null,
+   "d": "2026-12-04",
+   "ic": "2026-12-04",
+   "lc": "2026-12-04",
+   "avc": "2026-12-04",
+   "tip": "MHEV",
+   "cv": "manuala",
+   "hb": "2026-12-04"
+  },
+  {
    "m": "Dacia Sandero Stepway",
    "an": 2022,
    "km": 90050,
@@ -2993,7 +3028,9 @@
    "avc": "2026-12-01",
    "lc": "2026-12-01",
    "ic": "2026-12-01",
-   "cl": "Rosu"
+   "cl": "Rosu",
+   "mort": true,
+   "mort_din": "2026-12-04"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost Titanium",
@@ -3597,7 +3634,9 @@
    "d": "2026-11-04",
    "avc": "2026-12-01",
    "lc": "2026-12-01",
-   "ic": "2026-12-01"
+   "ic": "2026-12-01",
+   "mort": true,
+   "mort_din": "2026-12-04"
   },
   {
    "m": "Renault Express",
@@ -4082,6 +4121,23 @@
    "avc": "2026-11-17",
    "mort": true,
    "mort_din": "2026-12-04"
+  },
+  {
+   "m": "Ford Puma 1.0 EcoBoost MHEV Titanium",
+   "an": 2022,
+   "km": 84000,
+   "cp": 125,
+   "f": "benzina",
+   "cl": "Alb",
+   "p": 10350,
+   "z": "Constanta",
+   "src": "autovit",
+   "u": "https://www.autovit.ro/autoturisme/anunt/ford-puma-ver-1-0-ecoboost-mhev-titanium-ID7HR8Yr.html",
+   "warn": "Motor cu curea de distributie in baie de ulei (PureTech sau 1.0 EcoBoost) - cere dovada schimbarii ei.",
+   "d": "2026-12-04",
+   "ic": "2026-12-04",
+   "lc": "2026-12-04",
+   "avc": "2026-12-04"
   },
   {
    "m": "Dacia Duster 1.6 SCe Comfort",
@@ -4692,6 +4748,24 @@
    "avc": "2026-12-01"
   },
   {
+   "m": "Peugeot 2008 1.5 BlueHDI STT Active",
+   "an": 2020,
+   "km": 96000,
+   "cp": 100,
+   "f": "diesel",
+   "cl": "Portocaliu",
+   "p": 10600,
+   "z": "Barlad",
+   "src": "autovit",
+   "u": "https://www.autovit.ro/autoturisme/anunt/peugeot-2008-ver-1-5-bluehdi-stt-active-ID7HR8Vl.html",
+   "warn": null,
+   "d": "2026-12-04",
+   "ic": "2026-12-04",
+   "lc": "2026-12-04",
+   "avc": "2026-12-04",
+   "tare": "21% sub mediana a 19 anunturi asemanatoare (13.490 €)"
+  },
+  {
    "m": "Peugeot 3008 PureTech 130 Stop & Start GPF EAT8 Allure",
    "an": 2020,
    "km": 96613,
@@ -5209,6 +5283,23 @@
    "ic": "2026-12-01"
   },
   {
+   "m": "Opel Crossland X 1.2 Start/Stop Elegance",
+   "an": 2020,
+   "km": 72400,
+   "cp": 130,
+   "f": "benzina",
+   "cl": "Rosu",
+   "p": 10900,
+   "z": "Voluntari",
+   "src": "autovit",
+   "u": "https://www.autovit.ro/autoturisme/anunt/opel-crossland-x-ver-1-2-start-stop-elegance-ID7HR8TO.html",
+   "warn": "Motor cu curea de distributie in baie de ulei (PureTech sau 1.0 EcoBoost) - cere dovada schimbarii ei.",
+   "d": "2026-12-04",
+   "ic": "2026-12-04",
+   "lc": "2026-12-04",
+   "avc": "2026-12-04"
+  },
+  {
    "m": "Suzuki Vitara 1.6 4X4 Luxus",
    "an": 2015,
    "km": 99000,
@@ -5631,9 +5722,7 @@
    "warn": null,
    "d": "2026-10-12",
    "avc": "2026-10-17",
-   "gj": false,
-   "mort": true,
-   "mort_din": "2026-12-04"
+   "gj": false
   },
   {
    "m": "Opel Crossland",
@@ -7070,7 +7159,9 @@
    "avc": "2026-12-01",
    "lc": "2026-12-01",
    "ic": "2026-12-01",
-   "cl": "Albastru"
+   "cl": "Albastru",
+   "mort": true,
+   "mort_din": "2026-12-04"
   },
   {
    "m": "Ford EcoSport 1.0 EcoBoost ST-Line",
@@ -7139,6 +7230,23 @@
    "ic": "2026-12-02",
    "lc": "2026-12-02",
    "avc": "2026-12-02"
+  },
+  {
+   "m": "Jeep Compass",
+   "an": 2022,
+   "km": 91000,
+   "cp": 140,
+   "f": "benzina",
+   "cl": null,
+   "p": 11500,
+   "z": "Sebes",
+   "src": "autovit",
+   "u": "https://www.autovit.ro/autoturisme/anunt/jeep-compass-OLX_ID7HR94J.html",
+   "warn": null,
+   "d": "2026-12-04",
+   "ic": "2026-12-04",
+   "lc": "2026-12-04",
+   "avc": "2026-12-04"
   },
   {
    "m": "Ford EcoSport 1.0 EcoBoost ST-Line",
@@ -7239,6 +7347,23 @@
    "lc": "2026-12-01",
    "ic": "2026-12-01",
    "cl": "Rosu"
+  },
+  {
+   "m": "Ford Puma",
+   "an": 2021,
+   "km": 82170,
+   "cp": 125,
+   "f": "benzina",
+   "cl": "Alb",
+   "p": 11690,
+   "z": "Bucuresti",
+   "src": "autovit",
+   "u": "https://www.autovit.ro/autoturisme/anunt/ford-puma-ID7HR963.html",
+   "warn": "Motor cu curea de distributie in baie de ulei (PureTech sau 1.0 EcoBoost) - cere dovada schimbarii ei.",
+   "d": "2026-12-04",
+   "ic": "2026-12-04",
+   "lc": "2026-12-04",
+   "avc": "2026-12-04"
   },
   {
    "m": "Dacia Sandero Stepway TCe 90 MT6 Expression",
@@ -8569,7 +8694,9 @@
    "avc": "2026-12-01",
    "lc": "2026-12-01",
    "ic": "2026-12-01",
-   "cl": "Verde"
+   "cl": "Verde",
+   "mort": true,
+   "mort_din": "2026-12-04"
   },
   {
    "m": "Dacia Duster TCe 90 Comfort",
@@ -10030,7 +10157,9 @@
    "avc": "2026-12-01",
    "lc": "2026-12-01",
    "ic": "2026-12-01",
-   "cl": "Alb"
+   "cl": "Alb",
+   "mort": true,
+   "mort_din": "2026-12-04"
   },
   {
    "m": "Dacia Duster",
@@ -11742,6 +11871,24 @@
    "avc": "2026-12-04"
   },
   {
+   "m": "Peugeot 3008 1.2 PureTech 130 EAT8 Allure Pack",
+   "an": 2022,
+   "km": 93000,
+   "cp": 130,
+   "f": "benzina",
+   "cl": "Negru",
+   "p": 13491,
+   "z": "Braila",
+   "src": "autovit",
+   "u": "https://www.autovit.ro/autoturisme/anunt/peugeot-3008-ver-1-2-puretech-130-eat8-allure-pack-ID7HR8DF.html",
+   "warn": "Motor cu curea de distributie in baie de ulei (PureTech sau 1.0 EcoBoost) - cere dovada schimbarii ei.",
+   "d": "2026-12-04",
+   "ic": "2026-12-04",
+   "lc": "2026-12-04",
+   "avc": "2026-12-04",
+   "inm": "neinmatricul"
+  },
+  {
    "m": "Volkswagen T-Cross 1.0 TSI Style",
    "an": 2023,
    "km": 100000,
@@ -12146,6 +12293,23 @@
    "u": "https://www.autovit.ro/autoturisme/anunt/ford-puma-ver-1-0-ecoboost-aut-titanium-ID7HR8BC.html",
    "warn": "Motor cu curea de distributie in baie de ulei (PureTech sau 1.0 EcoBoost) - cere dovada schimbarii ei.",
    "d": "2026-12-03",
+   "ic": "2026-12-04",
+   "lc": "2026-12-04",
+   "avc": "2026-12-04"
+  },
+  {
+   "m": "Ford EcoSport",
+   "an": 2022,
+   "km": 33600,
+   "cp": 125,
+   "f": "benzina",
+   "cl": null,
+   "p": 13500,
+   "z": "Ploiesti",
+   "src": "autovit",
+   "u": "https://www.autovit.ro/autoturisme/anunt/ford-ecosport-ID7HR8Vj.html",
+   "warn": "Motor cu curea de distributie in baie de ulei (PureTech sau 1.0 EcoBoost) - cere dovada schimbarii ei.",
+   "d": "2026-12-04",
    "ic": "2026-12-04",
    "lc": "2026-12-04",
    "avc": "2026-12-04"
@@ -12988,9 +13152,7 @@
    "warn": null,
    "d": "2026-09-21",
    "avc": "2026-10-17",
-   "gj": false,
-   "mort": true,
-   "mort_din": "2026-12-04"
+   "gj": false
   },
   {
    "m": "Dacia Duster 1.5 Blue dCi Prestige",
@@ -13022,7 +13184,9 @@
    "d": "2026-11-04",
    "avc": "2026-12-01",
    "lc": "2026-12-01",
-   "ic": "2026-12-01"
+   "ic": "2026-12-01",
+   "mort": true,
+   "mort_din": "2026-12-04"
   },
   {
    "m": "Citroën C5 Aircross",
@@ -14158,7 +14322,9 @@
    "avc": "2026-12-01",
    "lc": "2026-12-01",
    "ic": "2026-12-01",
-   "cl": "Alb"
+   "cl": "Alb",
+   "mort": true,
+   "mort_din": "2026-12-04"
   },
   {
    "m": "Ford Kuga 1.5 EcoBoost FWD Titanium",
@@ -15038,6 +15204,23 @@
    "ic": "2026-12-01",
    "lc": "2026-12-01",
    "avc": "2026-12-01"
+  },
+  {
+   "m": "Dacia Duster Blue dCi 115 4X4 Expression",
+   "an": 2022,
+   "km": 73035,
+   "cp": 115,
+   "f": "diesel",
+   "cl": "Alb",
+   "p": 14500,
+   "z": "Otopeni",
+   "src": "autovit",
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-ver-blue-dci-115-4x4-expression-ID7HR8Tu.html",
+   "warn": null,
+   "d": "2026-12-04",
+   "ic": "2026-12-04",
+   "lc": "2026-12-04",
+   "avc": "2026-12-04"
   },
   {
    "m": "Renault Arkana 140 EDC Intens",
@@ -17542,7 +17725,9 @@
    "d": "2026-11-04",
    "ic": "2026-12-01",
    "lc": "2026-12-01",
-   "avc": "2026-12-01"
+   "avc": "2026-12-01",
+   "mort": true,
+   "mort_din": "2026-12-04"
   },
   {
    "m": "Jeep Renegade 1.3 T-GDI 4xe Automatik S-Edition",
@@ -17819,7 +18004,46 @@
    "d": "2026-12-02",
    "ic": "2026-12-02",
    "lc": "2026-12-02",
-   "avc": "2026-12-02"
+   "avc": "2026-12-02",
+   "mort": true,
+   "mort_din": "2026-12-04"
+  },
+  {
+   "m": "Kia Sportage",
+   "an": 2021,
+   "km": 54000,
+   "cp": null,
+   "f": "benzina",
+   "cl": null,
+   "p": 15500,
+   "z": "Galati",
+   "src": "autovit",
+   "u": "https://www.autovit.ro/autoturisme/anunt/kia-sportage-OLX_ID7HR926.html",
+   "warn": null,
+   "d": "2026-12-04",
+   "ic": "2026-12-04",
+   "lc": "2026-12-04",
+   "avc": "2026-12-04"
+  },
+  {
+   "m": "Renault Arkana E-Tech 145 Evolution",
+   "an": 2021,
+   "km": 87869,
+   "cp": 145,
+   "f": "hibrid",
+   "cl": "Albastru",
+   "p": 15500,
+   "z": "Iasi",
+   "src": "autovit",
+   "u": "https://www.autovit.ro/autoturisme/anunt/renault-arkana-ver-e-tech-145-evolution-ID7HR2ZA.html",
+   "warn": null,
+   "d": "2026-12-01",
+   "ic": "2026-12-04",
+   "lc": "2026-12-04",
+   "avc": "2026-12-04",
+   "tip": "HEV",
+   "cv": "automata",
+   "hb": "2026-12-04"
   },
   {
    "m": "Ford Puma",
@@ -18026,7 +18250,9 @@
    "d": "2026-11-04",
    "ic": "2026-12-01",
    "lc": "2026-12-01",
-   "avc": "2026-12-01"
+   "avc": "2026-12-01",
+   "mort": true,
+   "mort_din": "2026-12-04"
   },
   {
    "m": "Renault Koleos",
@@ -18186,6 +18412,26 @@
    "ic": "2026-12-01",
    "lc": "2026-12-01",
    "avc": "2026-12-01"
+  },
+  {
+   "m": "Mazda CX-30",
+   "an": 2021,
+   "km": 84000,
+   "cp": 122,
+   "f": "hibrid",
+   "cl": null,
+   "p": 15900,
+   "z": "Bucuresti",
+   "src": "autovit",
+   "u": "https://www.autovit.ro/autoturisme/anunt/mazda-cx-30-OLX_ID7HR91l.html",
+   "warn": null,
+   "d": "2026-12-04",
+   "ic": "2026-12-04",
+   "lc": "2026-12-04",
+   "avc": "2026-12-04",
+   "tip": "MHEV",
+   "cv": "manuala",
+   "hb": "2026-12-04"
   },
   {
    "m": "Peugeot 2008 PureTech 155 EAT8 GT Pack",
@@ -18727,6 +18973,23 @@
    "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-ver-blue-dci-115-4wd-comfort-ID7HR8Cq.html",
    "warn": null,
    "d": "2026-12-03",
+   "ic": "2026-12-04",
+   "lc": "2026-12-04",
+   "avc": "2026-12-04"
+  },
+  {
+   "m": "KGM Tivoli",
+   "an": 2025,
+   "km": 1,
+   "cp": 163,
+   "f": "benzina",
+   "cl": "Albastru",
+   "p": 16390,
+   "z": "Brasov",
+   "src": "autovit",
+   "u": "https://www.autovit.ro/autoturisme/anunt/kg-mobility-tivoli-ID7HR8Z5.html",
+   "warn": null,
+   "d": "2026-12-04",
    "ic": "2026-12-04",
    "lc": "2026-12-04",
    "avc": "2026-12-04"
@@ -20214,6 +20477,26 @@
    "avc": "2026-12-01"
   },
   {
+   "m": "Renault Arkana E-TECH 145 R.S.LINE",
+   "an": 2021,
+   "km": 86000,
+   "cp": 143,
+   "f": "hibrid",
+   "cl": "Portocaliu",
+   "p": 17350,
+   "z": "Bucuresti",
+   "src": "autovit",
+   "u": "https://www.autovit.ro/autoturisme/anunt/renault-arkana-ver-e-tech-145-r-s-line-ID7HR8Sn.html",
+   "warn": null,
+   "d": "2026-12-04",
+   "ic": "2026-12-04",
+   "lc": "2026-12-04",
+   "avc": "2026-12-04",
+   "tip": "HEV",
+   "cv": "automata",
+   "hb": "2026-12-04"
+  },
+  {
    "m": "Ford Kuga 2.5 Duratec PHEV ST Line",
    "an": 2020,
    "km": 74225,
@@ -20234,7 +20517,26 @@
    "cv": "automata",
    "bat": 14.4,
    "aut": 56,
-   "abs": "aut"
+   "abs": "aut",
+   "mort": true,
+   "mort_din": "2026-12-04"
+  },
+  {
+   "m": "Kia Sportage 1.6 DSL MHEV 7DCT HP 4x4 Style",
+   "an": 2021,
+   "km": 58190,
+   "cp": 136,
+   "f": "diesel",
+   "cl": "Alb",
+   "p": 17390,
+   "z": "Nicolae Balcescu",
+   "src": "autovit",
+   "u": "https://www.autovit.ro/autoturisme/anunt/kia-sportage-ver-1-6-dsl-mhev-7dct-hp-4x4-style-ID7HQZN0.html",
+   "warn": null,
+   "d": "2026-12-02",
+   "ic": "2026-12-04",
+   "lc": "2026-12-04",
+   "avc": "2026-12-04"
   },
   {
    "m": "Dacia Duster",
@@ -20683,6 +20985,23 @@
    "avc": "2026-12-02"
   },
   {
+   "m": "Peugeot 2008 PureTech 100 Stop&Start Allure",
+   "an": 2024,
+   "km": 45000,
+   "cp": 101,
+   "f": "benzina",
+   "cl": null,
+   "p": 17500,
+   "z": "Bucuresti",
+   "src": "autovit",
+   "u": "https://www.autovit.ro/autoturisme/anunt/peugeot-2008-ver-puretech-100-stop-start-allure-ID7HR8V2.html",
+   "warn": "Motor cu curea de distributie in baie de ulei (PureTech sau 1.0 EcoBoost) - cere dovada schimbarii ei.",
+   "d": "2026-12-04",
+   "ic": "2026-12-04",
+   "lc": "2026-12-04",
+   "avc": "2026-12-04"
+  },
+  {
    "m": "Dacia Duster TCe 150 4WD Sondermodell Extreme",
    "an": 2022,
    "km": 50273,
@@ -20747,17 +21066,6 @@
    "ic": "2026-12-01",
    "lc": "2026-12-01",
    "avc": "2026-12-01"
-  },
-  {
-   "m": "Audi Q5",
-   "an": 2013,
-   "km": null,
-   "p": 7899,
-   "z": "Sibiu (licitatie ANAF)",
-   "src": "anaf",
-   "u": "https://elicitatii.anaf.ro/publicitate/produs/12600035459000000049103-autoturism-marca-audi-model-q5",
-   "warn": "Licitatie ANAF: pornire 42195 lei, licitatia din 2027-01-02. Fara km in anunt; se cumpara cum e, fara garantie.",
-   "d": "2026-12-04"
   }
  ]
 }
