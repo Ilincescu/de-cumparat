@@ -111,6 +111,7 @@ async function citeste(page, url) {
   if (process.env.DRY) { console.log(L.map(x => x.join('-')).join('\n')); return; } // DRY=1: doar ordinea
   const b = await chromium.launch();
   const t0 = Date.now();
+  let picateLaRand = 0;
   for (const [f, t, z] of L) {
     const key = `${f}-${t}-${z}`;
     if (rez[key] && !rez[key].fail) continue;
@@ -137,7 +138,11 @@ async function citeste(page, url) {
     rez[key] = e;
     fs.writeFileSync(out, JSON.stringify(rez, null, 1));
     console.log(key, e.fail || `${e.pret} € ${e.companii} prin ${e.escala} (${e.rezultate_citite} rez., ${e.incercari} înc.)`);
-    await new Promise(res => setTimeout(res, 4000 + Math.random() * 4000));
+    // 5 decembrie: 6 „Oops” au venit înaintea captcha-ului. După o căutare picată, pauză lungă;
+    // după 3 picate la rând, oprire (restul rămâne necitit, deci primul la rularea următoare).
+    picateLaRand = e.fail ? picateLaRand + 1 : 0;
+    if (picateLaRand >= 3) { console.log('3 căutări picate la rând — opresc'); break; }
+    await new Promise(res => setTimeout(res, e.fail ? 60000 : 4000 + Math.random() * 4000));
   }
   console.log('durata', Math.round((Date.now() - t0) / 60000), 'min');
   await b.close();

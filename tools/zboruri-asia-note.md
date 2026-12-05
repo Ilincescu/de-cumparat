@@ -37,19 +37,17 @@ care nu mai e adevărată în loc să adaugi una care o contrazice.
 - Ordinea: întâi cheile necitite, apoi cele citite cel mai demult (din zboruri-asia.json); `DRY=1` o arată.
 - La combinare: ultima citire a fiecărui sens din ultimele 4 zile, cu data citirii scrisă pe rând.
 
-## Rularea din 1 decembrie 2026
+## Rulările din 1 și 3 decembrie 2026
 
-- 6 min 23 s: 8 căutări din prima (84–106 rezultate), captcha la a 9-a (SIN→OTP, 27 mar). Cu 2 încercări
-  pe căutare și fără „Oops” s-au citit dublu față de 29 nov. KUL→OTP: 377 € pe 7, 28, 30 mar; 738 € pe 3 apr.
-- Două trasee combinate: BKK→KUL 882 € (27 feb – 30 mar), BKK→SIN 956 €. Dusurile spre Bangkok din 27 nov
-  ies din fereastra de 4 zile pe 3 dec: atunci scriptul le ia primele (cele mai vechi), cum trebuie.
+- 1 dec: 8 citite, captcha la a 9-a. 3 dec: 38 citite în 26 min, captcha la a 39-a. Combinate: BKK→KUL 882 €,
+  BKK→SIN 956 € (1 dec); KUL→BKK 1.014 €, DPS→SIN 1.044 €, SIN→BKK 1.118 €, HAN→BKK 1.228 € (3 dec).
+- După 4 zile un sens iese din fereastră; traseul rămâne pe rândul vechi, cu datele citirii, până se recitește.
 
-## Rularea din 3 decembrie 2026
+## Rularea din 5 decembrie 2026
 
-- 26 min, 38 de căutări citite (34 din prima, 4 din a doua), niciuna parțială, captcha la a 39-a (OTP→HAN 6 mar).
-- Patru trasee noi combinate: KUL→BKK 1.014 €, DPS→SIN 1.044 €, SIN→BKK 1.118 €, HAN→BKK 1.228 €.
-- Fereastra de 4 zile a scos dusurile OTP→BKK din 27 nov, deci BKK→KUL/SIN/SGN au rămas pe rândurile vechi.
-  Data viitoare scriptul le ia primele: OTP→HAN 6 mar, SGN→OTP (necitit), apoi OTP→BKK.
+- 12 min: 4 citite (SGN→OTP 728–938 €), 6 picate cu „Oops”/rezultate necitibile, apoi captcha la a 11-a.
+  „Oops” la rând vine înaintea captcha-ului. Reparat: pauză de 60 s după o căutare picată, oprire după 3 la rând.
+- Durata: 26–31 de zile (REGULI.md, 4 dec), deși config-ul are min 25; la combinare se aplică 26.
 
 ## Reper, 22 noiembrie 2026 (de persoană, din București)
 

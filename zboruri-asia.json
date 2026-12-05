@@ -1067,6 +1067,125 @@
     },
     "BKK-SGN": null
    }
+  },
+  {
+   "data": "2026-12-05",
+   "sursa": "Playwright (tools/zboruri-asia.js), Google Flights, hl=en, curr=EUR, gl=RO, 1 adult, economy; fara SERPAPI_KEY",
+   "sensuri": {
+    "OTP-HAN-2027-03-06": {
+     "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20HAN%20from%20OTP%20on%202027-03-06&hl=en&curr=EUR&gl=RO",
+     "fail": "Google Flights: „Oops, something went wrong” (2 încercări)",
+     "incercari": 2
+    },
+    "SGN-OTP-2027-03-07": {
+     "pret": 728,
+     "companii": "Turkish Airlines",
+     "escala": "Istanbul",
+     "durata": "15 hr 25 min",
+     "escala_durata": "3 hr",
+     "rezultate_citite": 89,
+     "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20OTP%20from%20SGN%20on%202027-03-07&hl=en&curr=EUR&gl=RO",
+     "incercari": 2
+    },
+    "SGN-OTP-2027-03-13": {
+     "pret": 818,
+     "companii": "Turkish Airlines",
+     "escala": "Istanbul",
+     "durata": "15 hr 25 min",
+     "escala_durata": "3 hr",
+     "rezultate_citite": 69,
+     "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20OTP%20from%20SGN%20on%202027-03-13&hl=en&curr=EUR&gl=RO",
+     "incercari": 1
+    },
+    "SGN-OTP-2027-03-20": {
+     "pret": 818,
+     "companii": "Turkish Airlines",
+     "escala": "Istanbul",
+     "durata": "15 hr 25 min",
+     "escala_durata": "3 hr",
+     "rezultate_citite": 66,
+     "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20OTP%20from%20SGN%20on%202027-03-20&hl=en&curr=EUR&gl=RO",
+     "incercari": 1
+    },
+    "SGN-OTP-2027-03-27": {
+     "pret": 938,
+     "companii": "Turkish Airlines",
+     "escala": "Istanbul",
+     "durata": "14 hr 20 min",
+     "escala_durata": "1 hr 55 min",
+     "rezultate_citite": 76,
+     "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20OTP%20from%20SGN%20on%202027-03-27&hl=en&curr=EUR&gl=RO",
+     "incercari": 2
+    },
+    "SGN-OTP-2027-03-28": {
+     "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20OTP%20from%20SGN%20on%202027-03-28&hl=en&curr=EUR&gl=RO",
+     "fail": "Google Flights: „Oops, something went wrong” (2 încercări)",
+     "incercari": 2
+    },
+    "SGN-OTP-2027-03-30": {
+     "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20OTP%20from%20SGN%20on%202027-03-30&hl=en&curr=EUR&gl=RO",
+     "fail": "pagina s-a încărcat, dar rezultatele nu s-au putut citi (2 încercări)",
+     "incercari": 2
+    },
+    "SGN-OTP-2027-04-03": {
+     "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20OTP%20from%20SGN%20on%202027-04-03&hl=en&curr=EUR&gl=RO",
+     "fail": "Google Flights: „Oops, something went wrong” (2 încercări)",
+     "incercari": 2
+    },
+    "OTP-BKK-2027-03-01": {
+     "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20BKK%20from%20OTP%20on%202027-03-01&hl=en&curr=EUR&gl=RO",
+     "fail": "Google Flights: „Oops, something went wrong” (2 încercări)",
+     "incercari": 2
+    },
+    "OTP-BKK-2027-03-06": {
+     "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20BKK%20from%20OTP%20on%202027-03-06&hl=en&curr=EUR&gl=RO",
+     "fail": "Google Flights: „Oops, something went wrong” (2 încercări)",
+     "incercari": 2
+    },
+    "OTP-BKK-2027-02-07": {
+     "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20BKK%20from%20OTP%20on%202027-02-07&hl=en&curr=EUR&gl=RO",
+     "fail": "captcha Google (pagina „unusual traffic”)",
+     "incercari": 1
+    }
+   },
+   "nota": "4 cautari citite (SGN->OTP 7, 13, 20, 27 mar), 6 picate ('Oops' sau rezultate necitibile), captcha la a 11-a, 07:42-07:54 UTC. Combinatiile sunt cele din 3 dec (inca in fereastra de 4 zile); BKK-KUL, BKK-SIN, BKK-SGN fara dusuri OTP->BKK recente. Durata 26-31 zile (REGULI.md, 4 dec).",
+   "cea_mai_buna_combinatie": {
+    "BKK-KUL": null,
+    "BKK-SIN": null,
+    "DPS-SIN": {
+     "pret": 1044,
+     "dus": "OTP-DPS-2027-02-27",
+     "dus_citit": "2026-12-03",
+     "intors": "SIN-OTP-2027-03-30",
+     "intors_citit": "2026-12-03",
+     "zile": 31
+    },
+    "SIN-BKK": {
+     "pret": 1118,
+     "dus": "OTP-SIN-2027-03-01",
+     "dus_citit": "2026-12-03",
+     "intors": "BKK-OTP-2027-03-30",
+     "intors_citit": "2026-12-03",
+     "zile": 29
+    },
+    "KUL-BKK": {
+     "pret": 1014,
+     "dus": "OTP-KUL-2027-03-01",
+     "dus_citit": "2026-12-03",
+     "intors": "BKK-OTP-2027-03-30",
+     "intors_citit": "2026-12-03",
+     "zile": 29
+    },
+    "HAN-BKK": {
+     "pret": 1228,
+     "dus": "OTP-HAN-2027-02-27",
+     "dus_citit": "2026-12-03",
+     "intors": "BKK-OTP-2027-03-30",
+     "intors_citit": "2026-12-03",
+     "zile": 31
+    },
+    "BKK-SGN": null
+   }
   }
  ]
 }
