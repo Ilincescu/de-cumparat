@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-04",
+ "actualizat": "2026-12-05",
  "note": "Istoric de preturi. Cheia e ID-ul de la capatul linkului. Fiecare intrare are linkul, titlul si lista de preturi observate, cu data. Se scrie o valoare noua doar cand pretul se schimba.",
  "anunturi": {
   "IDIFiL": {
@@ -55,7 +55,7 @@
      "p": 158000
     },
     {
-     "d": "2026-09-28",
+     "d": "2026-09-25",
      "p": 165000
     }
    ]
@@ -507,7 +507,7 @@
      "p": 199990
     },
     {
-     "d": "2026-09-28",
+     "d": "2026-09-25",
      "p": 185000
     }
    ]
@@ -1815,7 +1815,7 @@
      "p": 75000
     },
     {
-     "d": "2026-09-28",
+     "d": "2026-09-25",
      "p": 92000
     }
    ]
@@ -3021,7 +3021,7 @@
      "p": 77000
     },
     {
-     "d": "2026-09-28",
+     "d": "2026-09-25",
      "p": 110000
     }
    ]
@@ -3033,6 +3033,10 @@
     {
      "d": "2026-09-13",
      "p": 68000
+    },
+    {
+     "d": "2026-09-25",
+     "p": 55000
     },
     {
      "d": "2026-09-28",
@@ -3213,7 +3217,7 @@
      "p": 85900
     },
     {
-     "d": "2026-09-28",
+     "d": "2026-09-25",
      "p": 81990
     },
     {
@@ -4477,7 +4481,7 @@
      "p": 89000
     },
     {
-     "d": "2026-10-04",
+     "d": "2026-09-25",
      "p": 84999
     }
    ]
@@ -14419,6 +14423,10 @@
     {
      "d": "2026-11-21",
      "p": 75000
+    },
+    {
+     "d": "2026-12-04",
+     "p": 80000
     }
    ]
   },
@@ -36277,6 +36285,10 @@
     {
      "d": "2026-11-09",
      "p": 71000
+    },
+    {
+     "d": "2026-12-04",
+     "p": 69999
     }
    ]
   },
@@ -39247,6 +39259,10 @@
     {
      "d": "2026-11-13",
      "p": 49900
+    },
+    {
+     "d": "2026-12-05",
+     "p": 47990
     }
    ]
   },
@@ -40497,6 +40513,10 @@
     {
      "d": "2026-11-17",
      "p": 71000
+    },
+    {
+     "d": "2026-12-04",
+     "p": 69999
     }
    ]
   },
@@ -41265,6 +41285,10 @@
     {
      "d": "2026-11-18",
      "p": 72000
+    },
+    {
+     "d": "2026-12-04",
+     "p": 71500
     }
    ]
   },
@@ -44826,7 +44850,7 @@
     },
     {
      "d": "2026-12-04",
-     "p": 65900
+     "p": 65800
     }
    ]
   },
@@ -47547,6 +47571,10 @@
     {
      "d": "2026-12-02",
      "p": 83990
+    },
+    {
+     "d": "2026-12-04",
+     "p": 79999
     }
    ]
   },
@@ -48587,6 +48615,236 @@
     {
      "d": "2026-12-04",
      "p": 195000
+    }
+   ]
+  },
+  "https://www.imobiliare.ro/oferta/duplex-de-vanzare-sibiu-vasile-aaron-2-camere-276280517": {
+   "u": "https://www.imobiliare.ro/oferta/duplex-de-vanzare-sibiu-vasile-aaron-2-camere-276280517",
+   "t": "Casă duplex 2 camere de vânzare | Sibiu, Vasile Aaron",
+   "preturi": [
+    {
+     "d": "2026-12-04",
+     "p": 130000
+    }
+   ]
+  },
+  "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-4-camere-276276744": {
+   "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-4-camere-276276744",
+   "t": "Casa - singur in curte - 4 camere - 3 bai - 618 mp - cartier Gusterita",
+   "preturi": [
+    {
+     "d": "2026-12-04",
+     "p": 169000
+    }
+   ]
+  },
+  "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-276269170": {
+   "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-276269170",
+   "t": "Casa individuala mobilata cu 4 camere 2 bai si garaj in Gusterita",
+   "preturi": [
+    {
+     "d": "2026-12-04",
+     "p": 223700
+    }
+   ]
+  },
+  "https://www.olx.ro/d/oferta/case-de-vanzare-sibiu-IDhu4tK.html?search_reason=search%7Corganic": {
+   "u": "https://www.olx.ro/d/oferta/case-de-vanzare-sibiu-IDhu4tK.html?search_reason=search%7Corganic",
+   "t": "Case de vanzare sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-04",
+     "p": 139999
+    }
+   ]
+  },
+  "https://www.olx.ro/d/oferta/vand-duplex-in-sibiu-singur-in-curte-zona-piata-cluj-IDkyKNu.html?search_reason=search%7Corganic": {
+   "u": "https://www.olx.ro/d/oferta/vand-duplex-in-sibiu-singur-in-curte-zona-piata-cluj-IDkyKNu.html?search_reason=search%7Corganic",
+   "t": "Vând duplex in Sibiu, singur in curte, zona Piața Cluj!",
+   "preturi": [
+    {
+     "d": "2026-12-04",
+     "p": 180007
+    }
+   ]
+  },
+  "https://www.olx.ro/d/oferta/casa-4-camere-individuala-cu-etaj-tiglari-IDiU322.html?search_reason=search%7Corganic": {
+   "u": "https://www.olx.ro/d/oferta/casa-4-camere-individuala-cu-etaj-tiglari-IDiU322.html?search_reason=search%7Corganic",
+   "t": "Casa 4 camere, individuala cu etaj, Tiglari",
+   "preturi": [
+    {
+     "d": "2026-12-04",
+     "p": 187500
+    }
+   ]
+  },
+  "https://www.olx.ro/d/oferta/vand-casa-d-p-e-3-camere-2-bai-strand-IDl6yom.html?search_reason=search%7Corganic": {
+   "u": "https://www.olx.ro/d/oferta/vand-casa-d-p-e-3-camere-2-bai-strand-IDl6yom.html?search_reason=search%7Corganic",
+   "t": "Vand casa D+P+E - 3 camere - 2 bai - Strand",
+   "preturi": [
+    {
+     "d": "2026-12-04",
+     "p": 220000
+    }
+   ]
+  },
+  "https://www.olx.ro/d/oferta/casa-de-vanzare-in-sibiu-proprietar-IDl6zzc.html?search_reason=search%7Corganic": {
+   "u": "https://www.olx.ro/d/oferta/casa-de-vanzare-in-sibiu-proprietar-IDl6zzc.html?search_reason=search%7Corganic",
+   "t": "Casa de vanzare in Sibiu - PROPRIETAR",
+   "preturi": [
+    {
+     "d": "2026-12-04",
+     "p": 223700
+    }
+   ]
+  },
+  "https://www.autovit.ro/autoturisme/anunt/ford-puma-OLX_ID7HR94K.html": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/ford-puma-OLX_ID7HR94K.html",
+   "t": "Ford Puma",
+   "preturi": [
+    {
+     "d": "2026-12-04",
+     "p": 9500
+    }
+   ]
+  },
+  "ID7HR8Yr": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/ford-puma-ver-1-0-ecoboost-mhev-titanium-ID7HR8Yr.html",
+   "t": "Ford Puma 1.0 EcoBoost MHEV Titanium",
+   "preturi": [
+    {
+     "d": "2026-12-04",
+     "p": 10350
+    }
+   ]
+  },
+  "ID7HR8Vl": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/peugeot-2008-ver-1-5-bluehdi-stt-active-ID7HR8Vl.html",
+   "t": "Peugeot 2008 1.5 BlueHDI STT Active",
+   "preturi": [
+    {
+     "d": "2026-12-04",
+     "p": 10600
+    }
+   ]
+  },
+  "ID7HR8TO": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/opel-crossland-x-ver-1-2-start-stop-elegance-ID7HR8TO.html",
+   "t": "Opel Crossland X 1.2 Start/Stop Elegance",
+   "preturi": [
+    {
+     "d": "2026-12-04",
+     "p": 10900
+    }
+   ]
+  },
+  "https://www.autovit.ro/autoturisme/anunt/jeep-compass-OLX_ID7HR94J.html": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/jeep-compass-OLX_ID7HR94J.html",
+   "t": "Jeep Compass",
+   "preturi": [
+    {
+     "d": "2026-12-04",
+     "p": 11500
+    }
+   ]
+  },
+  "ID7HR963": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/ford-puma-ID7HR963.html",
+   "t": "Ford Puma",
+   "preturi": [
+    {
+     "d": "2026-12-04",
+     "p": 11690
+    }
+   ]
+  },
+  "ID7HR8DF": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/peugeot-3008-ver-1-2-puretech-130-eat8-allure-pack-ID7HR8DF.html",
+   "t": "Peugeot 3008 1.2 PureTech 130 EAT8 Allure Pack",
+   "preturi": [
+    {
+     "d": "2026-12-04",
+     "p": 13491
+    }
+   ]
+  },
+  "ID7HR8Vj": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/ford-ecosport-ID7HR8Vj.html",
+   "t": "Ford EcoSport",
+   "preturi": [
+    {
+     "d": "2026-12-04",
+     "p": 13500
+    }
+   ]
+  },
+  "ID7HR8Tu": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-ver-blue-dci-115-4x4-expression-ID7HR8Tu.html",
+   "t": "Dacia Duster Blue dCi 115 4X4 Expression",
+   "preturi": [
+    {
+     "d": "2026-12-04",
+     "p": 14500
+    }
+   ]
+  },
+  "https://www.autovit.ro/autoturisme/anunt/kia-sportage-OLX_ID7HR926.html": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/kia-sportage-OLX_ID7HR926.html",
+   "t": "Kia Sportage",
+   "preturi": [
+    {
+     "d": "2026-12-04",
+     "p": 15500
+    }
+   ]
+  },
+  "https://www.autovit.ro/autoturisme/anunt/mazda-cx-30-OLX_ID7HR91l.html": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/mazda-cx-30-OLX_ID7HR91l.html",
+   "t": "Mazda CX-30",
+   "preturi": [
+    {
+     "d": "2026-12-04",
+     "p": 15900
+    }
+   ]
+  },
+  "ID7HR8Z5": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/kg-mobility-tivoli-ID7HR8Z5.html",
+   "t": "KGM Tivoli",
+   "preturi": [
+    {
+     "d": "2026-12-04",
+     "p": 16390
+    }
+   ]
+  },
+  "ID7HR8Sn": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/renault-arkana-ver-e-tech-145-r-s-line-ID7HR8Sn.html",
+   "t": "Renault Arkana E-TECH 145 R.S.LINE",
+   "preturi": [
+    {
+     "d": "2026-12-04",
+     "p": 17350
+    }
+   ]
+  },
+  "ID7HQZN0": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/kia-sportage-ver-1-6-dsl-mhev-7dct-hp-4x4-style-ID7HQZN0.html",
+   "t": "Kia Sportage 1.6 DSL MHEV 7DCT HP 4x4 Style",
+   "preturi": [
+    {
+     "d": "2026-12-04",
+     "p": 17390
+    }
+   ]
+  },
+  "ID7HR8V2": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/peugeot-2008-ver-puretech-100-stop-start-allure-ID7HR8V2.html",
+   "t": "Peugeot 2008 PureTech 100 Stop&Start Allure",
+   "preturi": [
+    {
+     "d": "2026-12-04",
+     "p": 17500
     }
    ]
   }

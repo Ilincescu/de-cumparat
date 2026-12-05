@@ -1,16 +1,16 @@
 {
- "generat": "2026-12-04 20:39",
- "de_la": "2026-12-03",
- "pana_la": "2026-12-04",
- "case_noi": 9,
+ "generat": "2026-12-05 04:59",
+ "de_la": "2026-12-04",
+ "pana_la": "2026-12-05",
+ "case_noi": 0,
  "case_trec": 0,
  "din_rezerva": true,
  "din_tot_lista": true,
- "masini_din_rezerva": false,
- "ap_noi": 10,
- "ap_trec": 2,
+ "masini_din_rezerva": true,
+ "ap_noi": 0,
+ "ap_trec": 0,
  "ap_din_rezerva": false,
- "chirii_din": "2026-12-04",
+ "chirii_din": "2026-12-05",
  "apartamente": [
   {
    "alte": [
@@ -25,7 +25,7 @@
    "creat": "2026-11-13",
    "chirie": 350,
    "chirie_din": "oras",
-   "chirie_n": 6,
+   "chirie_n": 7,
    "chirie_mp": [
     26,
     35
@@ -59,7 +59,7 @@
    "stare": "ready_to_use",
    "chirie": 450,
    "chirie_din": "Terezian",
-   "chirie_n": 14,
+   "chirie_n": 16,
    "chirie_mp": [
     37,
     55
@@ -87,7 +87,7 @@
    "creat": "2024-08-22",
    "chirie": 340,
    "chirie_din": "oras",
-   "chirie_n": 49,
+   "chirie_n": 67,
    "chirie_mp": [
     31,
     41
@@ -112,25 +112,36 @@
   {
    "nume": "Storia",
    "pentru": "case",
-   "cand": "2026-12-04 20:30",
+   "cand": "2026-12-05 04:48",
    "ce": "case și apartamente în orașul Sibiu, sub 250.000 €",
-   "gasite": 1492,
-   "potrivite": 259,
+   "gasite": 1489,
+   "potrivite": 258,
    "stare": "azi",
    "veche": false
   },
   {
    "nume": "Autovit",
    "pentru": "mașini",
-   "cand": "2026-12-04 20:32",
+   "cand": "2026-12-05 04:51",
    "ce": "2020+, sub 17500 €, sub 100000 km, toată țara",
-   "gasite": 2553,
-   "potrivite": 414,
+   "gasite": 2551,
+   "potrivite": 418,
    "stare": "azi",
    "veche": false
   }
  ],
- "nu_am_cautat": [],
+ "nu_am_cautat": [
+  {
+   "nume": "imobiliare.ro",
+   "pentru": "case",
+   "motiv": "nu le-am citit azi"
+  },
+  {
+   "nume": "Facebook",
+   "pentru": "case",
+   "motiv": "nu le-am citit azi"
+  }
+ ],
  "case": [
   {
    "pret": 125000,
@@ -188,37 +199,37 @@
  ],
  "masini": [
   {
-   "pret": 16390,
-   "model": "KGM Tivoli",
+   "pret": 14900,
+   "model": "Dacia Sandero Stepway ECO-G 100 MT6 Extreme+",
    "an": 2025,
+   "km": 13000,
+   "zona": "Selimbar",
+   "warn": null,
+   "url": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-ver-eco-g-100-mt6-extremeplus-ID7HR6kf.html",
+   "scor": 93,
+   "nou": false
+  },
+  {
+   "pret": 16100,
+   "model": "Volkswagen T-Cross",
+   "an": 2026,
    "km": 1,
-   "zona": "Brasov",
+   "zona": "Corunca",
    "warn": null,
-   "url": "https://www.autovit.ro/autoturisme/anunt/kg-mobility-tivoli-ID7HR8Z5.html",
-   "scor": 80,
-   "nou": true
+   "url": "https://www.autovit.ro/autoturisme/anunt/volkswagen-t-cross-ID7HR06A.html",
+   "scor": 88,
+   "nou": false
   },
   {
-   "pret": 11500,
-   "model": "Jeep Compass",
-   "an": 2022,
-   "km": 91000,
-   "zona": "Sebes",
+   "pret": 16900,
+   "model": "Dacia Sandero Stepway ECO-G 120 Extreme",
+   "an": 2026,
+   "km": 5,
+   "zona": "Sfantu Gheorghe",
    "warn": null,
-   "url": "https://www.autovit.ro/autoturisme/anunt/jeep-compass-OLX_ID7HR94J.html",
-   "scor": 36,
-   "nou": true
-  },
-  {
-   "pret": 9500,
-   "model": "Ford Puma",
-   "an": 2021,
-   "km": 73000,
-   "zona": "Sebes",
-   "warn": null,
-   "url": "https://www.autovit.ro/autoturisme/anunt/ford-puma-OLX_ID7HR94K.html",
-   "scor": 35,
-   "nou": true
+   "url": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-ver-eco-g-120-extreme-ID7HR8GP.html",
+   "scor": 87,
+   "nou": false
   }
  ]
 }

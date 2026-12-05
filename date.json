@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-04 20:38",
+ "actualizat": "2026-12-05 06:59",
  "buget_total": 250000,
  "note": "Editeaza fisierul asta ca sa adaugi/stergi anunturi. Campuri: k = casa|ap, p = pret EUR, t = titlu, z = zona, r = camere, a = mp utili (null daca nu se stie), g = curte/teren (null daca nu se stie), c = proprie|comuna|null, af = true daca e in afara orasului Sibiu, src = storia|olx|facebook|publi24, u = link, d = data la care anuntul a fost vazut ultima oara. Criterii fixe: casa cu curte proprie si minim 50 mp utili; apartament de 2 camere, fara mansarda, fara apartamente de la dezvoltator (ansambluri noi, la alb, Magnolia/Residence si similare).",
  "observatii_casa": [
@@ -8062,7 +8062,7 @@
    "u": "https://lajumate.ro/ad/casa-individuala-de-vanzare-cu-teren-237-mp-garaj-in-zona-lu-17072430",
    "warn": "Din lajumate; detalii neverificate in descriere.",
    "d": "2026-10-17",
-   "dup": "https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/case-vile/anunt/casa-3-camere-decomandate-garaj-cartier-resita/e11g7731dh4871dhe49i096228hd4h25.html",
+   "dup": "https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/case-vile/anunt/casa-3-camere-decomandate-garaj-cartier-resita/382f55fd7787741gd52h99hgd15i9f90.html",
    "ct": 212370,
    "pmp": 1741,
    "pm": 1885,
@@ -10233,7 +10233,7 @@
    "u": "https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/case-vile/anunt/casa-individuala-de-vanzare-cu-teren-237-mp-garaj-in-zona-lupeni-sibiu/gg979f79353h775e1e2538916e990f1e.html",
    "warn": "Din publi24; detalii neverificate in descriere.",
    "d": "2026-11-09",
-   "dup": "https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/case-vile/anunt/casa-3-camere-decomandate-garaj-cartier-resita/e11g7731dh4871dhe49i096228hd4h25.html",
+   "dup": "https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/case-vile/anunt/casa-3-camere-decomandate-garaj-cartier-resita/382f55fd7787741gd52h99hgd15i9f90.html",
    "ct": 212370,
    "pmp": 1741,
    "pm": 1885,
@@ -17384,26 +17384,10 @@
    "gm": null,
    "c": "proprie",
    "src": "publi24",
-   "u": "https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/case-vile/anunt/casa-3-camere-decomandate-garaj-cartier-resita/e11g7731dh4871dhe49i096228hd4h25.html",
-   "warn": "Din publi24; detalii neverificate in descriere.",
-   "d": "2026-12-04",
-   "alte": 3
-  },
-  {
-   "k": "casa",
-   "p": 195000,
-   "t": "CASĂ 3 CAMERE DECOMANDATE + GARAJ – CARTIER REȘIȚA",
-   "z": "Central",
-   "r": 3,
-   "a": null,
-   "g": "teren 237 mp",
-   "gm": null,
-   "c": "proprie",
-   "src": "publi24",
    "u": "https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/case-vile/anunt/casa-3-camere-decomandate-garaj-cartier-resita/382f55fd7787741gd52h99hgd15i9f90.html",
    "warn": "Din publi24; detalii neverificate in descriere.",
    "d": "2026-12-04",
-   "dup": "https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/case-vile/anunt/casa-3-camere-decomandate-garaj-cartier-resita/e11g7731dh4871dhe49i096228hd4h25.html"
+   "alte": 2
   },
   {
    "k": "casa",

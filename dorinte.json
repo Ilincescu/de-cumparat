@@ -1,12 +1,12 @@
 {
- "actualizat": "2026-12-04",
+ "actualizat": "2026-12-05",
  "grupuri": [
   {
    "id": "ford-verde",
    "nume": "Ford SUV verde",
    "nota": "Urmarit din 4 noiembrie (\"Ford verde, daca vezi ceva sa imi zici\"). Puma si Kuga: motoarele 1.0 si 1.5 EcoBoost au cureaua in baie de ulei.",
    "reper": null,
-   "total": 22,
+   "total": 21,
    "anunturi": [
     {
      "m": "Ford Kuga",
@@ -77,7 +77,7 @@
     "p": 14500,
     "nota": "50-60 km pe electric, motor 1.5 benzina"
    },
-   "total": 26,
+   "total": 25,
    "anunturi": [
     {
      "m": "MG EHS 1.5T-GDI Comfort",
