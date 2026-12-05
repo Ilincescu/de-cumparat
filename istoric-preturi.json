@@ -55,7 +55,7 @@
      "p": 158000
     },
     {
-     "d": "2026-09-25",
+     "d": "2026-09-28",
      "p": 165000
     }
    ]
@@ -507,7 +507,7 @@
      "p": 199990
     },
     {
-     "d": "2026-09-25",
+     "d": "2026-09-28",
      "p": 185000
     }
    ]
@@ -1815,7 +1815,7 @@
      "p": 75000
     },
     {
-     "d": "2026-09-25",
+     "d": "2026-09-28",
      "p": 92000
     }
    ]
@@ -3021,7 +3021,7 @@
      "p": 77000
     },
     {
-     "d": "2026-09-25",
+     "d": "2026-09-28",
      "p": 110000
     }
    ]
@@ -3033,10 +3033,6 @@
     {
      "d": "2026-09-13",
      "p": 68000
-    },
-    {
-     "d": "2026-09-25",
-     "p": 55000
     },
     {
      "d": "2026-09-28",
@@ -3217,7 +3213,7 @@
      "p": 85900
     },
     {
-     "d": "2026-09-25",
+     "d": "2026-09-28",
      "p": 81990
     },
     {
@@ -4481,7 +4477,7 @@
      "p": 89000
     },
     {
-     "d": "2026-09-25",
+     "d": "2026-10-04",
      "p": 84999
     }
    ]
@@ -48844,6 +48840,46 @@
    "preturi": [
     {
      "d": "2026-12-04",
+     "p": 17500
+    }
+   ]
+  },
+  "ID7HR96O": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-ver-tce-150-edc-extreme-ID7HR96O.html",
+   "t": "Dacia Duster TCe 150 EDC Extreme",
+   "preturi": [
+    {
+     "d": "2026-12-05",
+     "p": 4999
+    }
+   ]
+  },
+  "ID7HR97j": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/seat-arona-ID7HR97j.html",
+   "t": "Seat Arona",
+   "preturi": [
+    {
+     "d": "2026-12-05",
+     "p": 8450
+    }
+   ]
+  },
+  "ID7HR96M": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-ver-eco-g-100-mt6-extremeplus-ID7HR96M.html",
+   "t": "Dacia Sandero Stepway ECO-G 100 MT6 Extreme+",
+   "preturi": [
+    {
+     "d": "2026-12-05",
+     "p": 15300
+    }
+   ]
+  },
+  "ID7HR7tL": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-ver-blue-dci-115-4x4-expression-ID7HR7tL.html",
+   "t": "Dacia Duster Blue dCi 115 4X4 Expression",
+   "preturi": [
+    {
+     "d": "2026-12-05",
      "p": 17500
     }
    ]
