@@ -52,6 +52,20 @@ singur pe cele salvate azi:
     deschideri (window.__im) si scrie-le iar dupa. Pentru restul ajunge cardul:
     surse-case.js scoate oricum casele pe care Storia le-a exclus (acelasi pret
     si teren).
+    PAGINA 1 se ia cu fetch pe location.pathname FARA ?page= (?page=1 da 404,
+    2026-12-05), iar DOM-ul paginii deschise are doar ~6 <article> hidratate.
+    2026-12-05: 22 (e) + 22 (e, refacut) + 25 de pagini + 26 de deschideri
+    au mers inainte de 403, deci limita nu e fixa - incearca perechi pana la
+    primul 403 si opreste-te acolo.
+ TEXTUL CARDURILOR LA b) SI e): pe un document din DOMParser, innerText e
+    textContent fara randuri noi (nu are layout), iar pe imobiliare.ro e gol
+    chiar si cu cardul copiat in pagina. Linia de dupa pret ("380 €" / "/ luna",
+    "3 camere" / "109 mp") NU se poate gasi asa: ia "liniile" din nodurile de
+    text (document.createTreeWalker(el, NodeFilter.SHOW_TEXT), cate un nod pe
+    linie). 2026-12-05: cu innerText, 632 din 640 de chirii au iesit fara pret
+    si pasul e) a trebuit refacut (22 de cereri pierdute din limita). Tine HTML-ul
+    paginilor in window (window.__icHtml[pg]), ca o reparsare sa nu mai ceara
+    nimic. Verifica numarul de anunturi fara pret INAINTE sa treci la pasul urmator.
  c) Facebook Marketplace -> tools/externe/facebook-raw.json
     browser_navigate la
     https://www.facebook.com/marketplace/sibiu/search/?query=casa%20de%20vanzare
@@ -69,8 +83,11 @@ singur pe cele salvate azi:
     Descrierea, CU CONT (titlul paginii e "(1) Facebook", apar Notificari):
     browser_run_code_unsafe cu p = await page.context().newPage(), p.goto pe
     fiecare /marketplace/item/<id>/, click pe "Vezi mai mult", innerText
-    taiat inainte de "Detaliile vanzatorului", de la ultimul "Descriere"
-    (sau "Detalii"); apoi p.close() si scrie rezultatele in window.__fb cu
+    taiat inainte de "Detaliile vanzatorului" (sau "Informatii despre
+    vanzator"), de la ultimul "Descriere" sau, daca lipseste, de la PRIMUL
+    "Detalii" - nu de la ultimul: textul anuntului are des "Detalii si
+    vizionari: 07..." si descrierea ramanea doar cu telefonul (2026-12-05);
+    apoi p.close() si scrie rezultatele in window.__fb cu
     page.evaluate. Tab-ul de cautare ramane neatins. 2026-11-25: 13 din 13
     descrieri in ~1 minut, iar click-ul pe card dadea 0 (lista se reordona
     si cardul nu mai aparea). La browser_run_code_unsafe, filename INCARCA

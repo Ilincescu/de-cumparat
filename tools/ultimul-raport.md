@@ -34,3 +34,25 @@ Apartamentul din Centrul Istoric (IDIZ4M, 65.900 €) e tot activ; dublura IDJqq
 **Ce a picat:**
 - Nimic din update.js.
 - imobiliare.ro si Facebook n-au fost citite (raman "DE RELUAT" in arhiva.js si lipsa_browser in ultima-rulare.json).
+
+## Completare de pe laptop
+
+Iesire prin Digi (ipinfo: AS8708 DIGI ROMANIA, Sibiu), fara VPN. Pasii a)-f) din browser, apoi `update.js --doar-browser`, care a mers cap-coada, cu push.
+
+**imobiliare.ro:**
+- Chirii 2 camere: 640 de anunturi pe 22 de pagini, 638 cu pret si 639 cu mp. Au intrat 596 in chirii-externe (289 cu cartier).
+- Case: toate cele 731 de pe 25 de pagini, din care 274 pana in 250.000 €. Dintre ele, 123 trec filtrele, 0 noi. Am deschis 26 de anunturi pentru descriere, pana la primul 403.
+
+**Facebook:**
+- Case: 25 de anunturi, toate cu descriere (cont logat). 10 in oras, 2 trec filtrele, 0 noi.
+- Chirii: 90 de carduri pastrate, toate cu descriere. 20 au intrat in chirii-externe.
+
+**OLX, recitit de pe laptop:** 18 case si 110 chirii, la fel ca in cloud.
+
+**Liste:** case 450 si apartamente 579, neschimbate.
+
+**Top:** casele au ramas aceleasi. La apartamente, chiriile noi de pe imobiliare.ro au urcat chiria estimata in Lazaret de la 340 la 400 €. Asa ca apartamentul din Lazaret (54.000 €) a trecut pe locul 1. Apartamentul din Terezian, str. Rusciorului (78.000 €), a iesit din top. A intrat apartamentul din Tiglari de 40 mp, 63.500 €, pus pe 4 decembrie: https://www.storia.ro/ro/oferta/apartament-de-vanzare-IDJqVC
+
+**Poze:** am verificat apartamentul nou din top, toate cele 9 poze. E curat: renovat, cu doua camere de locuit (living si dormitor) si bucatarie separata. Nu are igrasie, scara interioara sau subsol. De intrebat de centrala (anuntul nu scrie de ea). **Respinse: 0.**
+
+**Ce a picat:** nimic. imobiliare.ro a dat 403 abia la deschiderea anunturilor, dupa cele 26 de descrieri.
