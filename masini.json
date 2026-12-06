@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-05",
+ "actualizat": "2026-12-06",
  "buget": 10000,
  "note": "Masini cautate pe Autovit si OLX: buget 10.000 EUR (pana la 15.000 doar pentru o oferta rara), garda inalta, drum lung, piese ieftine in Romania. Campuri: m = model, an, km, cp, f = combustibil, p = pret EUR, z = locatie, u = link, warn = capcana de stiut, d = data vazuta.",
  "observatii": [
@@ -242,7 +242,7 @@
    "gj": false,
    "avc": "2026-10-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Suzuki Vitara",
@@ -258,7 +258,7 @@
    "d": "2026-09-29",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Hyundai Tucson 2.0 CRDI VGT 4WD",
@@ -275,7 +275,7 @@
    "gj": false,
    "avc": "2026-10-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Suzuki Vitara",
@@ -292,7 +292,7 @@
    "gj": false,
    "avc": "2026-10-19",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Suzuki Vitara",
@@ -323,7 +323,7 @@
    "d": "2026-09-29",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Nissan Qashqai",
@@ -340,7 +340,7 @@
    "gj": false,
    "avc": "2026-10-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Renault Arkana MHEV 160 EDC RS Line",
@@ -372,7 +372,7 @@
    "warn": null,
    "d": "2026-10-01",
    "mort": true,
-   "mort_din": "2026-12-05",
+   "mort_din": "2026-12-06",
    "gj": false
   },
   {
@@ -390,7 +390,7 @@
    "lc": "2026-11-24",
    "avc": "2026-11-24",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster TCe 150 EDC Extreme",
@@ -407,7 +407,7 @@
    "lc": "2026-12-01",
    "avc": "2026-12-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster TCe 150 EDC Extreme",
@@ -426,7 +426,7 @@
    "lc": "2026-12-03",
    "avc": "2026-12-03",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster TCe 150 EDC Extreme",
@@ -443,7 +443,26 @@
    "d": "2026-12-04",
    "ic": "2026-12-05",
    "lc": "2026-12-05",
-   "avc": "2026-12-05"
+   "avc": "2026-12-05",
+   "mort": true,
+   "mort_din": "2026-12-06"
+  },
+  {
+   "m": "Dacia Duster TCe 150 EDC Extreme",
+   "an": 2022,
+   "km": 17699,
+   "cp": 150,
+   "f": "benzina",
+   "cl": "Portocaliu",
+   "p": 4999,
+   "z": "Bucuresti",
+   "src": "autovit",
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-ver-tce-150-edc-extreme-ID7HR9b8.html",
+   "warn": null,
+   "d": "2026-12-05",
+   "ic": "2026-12-06",
+   "lc": "2026-12-06",
+   "avc": "2026-12-06"
   },
   {
    "m": "Volkswagen Tiguan 2.0 TSI 4Motion Sport & Style",
@@ -459,7 +478,7 @@
    "d": "2026-09-24",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Volkswagen Tiguan",
@@ -476,7 +495,7 @@
    "gj": false,
    "avc": "2026-10-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Fiat 500X 1.3l FIREFLY DDCT FWD City Cross",
@@ -510,7 +529,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway 1.0 SCe Ambiance",
@@ -525,7 +544,7 @@
    "warn": null,
    "d": "2026-09-25",
    "mort": true,
-   "mort_din": "2026-12-05",
+   "mort_din": "2026-12-06",
    "gj": false
   },
   {
@@ -554,7 +573,7 @@
    "gj": false,
    "avc": "2026-10-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Crossland X",
@@ -587,7 +606,7 @@
    "gj": false,
    "avc": "2026-10-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Mitsubishi Space Star",
@@ -603,7 +622,7 @@
    "d": "2026-09-25",
    "gj": true,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway",
@@ -637,7 +656,24 @@
    "d": "2026-10-30",
    "avc": "2026-10-31",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
+  },
+  {
+   "m": "Dacia Sandero Stepway",
+   "an": 2020,
+   "km": 88000,
+   "cp": 101,
+   "f": "benzina",
+   "cl": "Negru",
+   "p": 6900,
+   "z": "Galati",
+   "src": "autovit",
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-OLX_ID7HR9fu.html",
+   "warn": null,
+   "d": "2026-12-05",
+   "ic": "2026-12-06",
+   "lc": "2026-12-06",
+   "avc": "2026-12-06"
   },
   {
    "m": "Dacia Dokker",
@@ -653,7 +689,7 @@
    "d": "2026-10-25",
    "avc": "2026-10-26",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Crossland 1.2 ECOTEC Start/Stop Enjoy",
@@ -734,7 +770,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Nissan Qashqai 1.6 CVT Acenta",
@@ -751,7 +787,7 @@
    "gj": false,
    "avc": "2026-10-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero",
@@ -767,7 +803,7 @@
    "d": "2026-09-25",
    "gj": true,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Nissan Qashqai 1.2 DIG-T TEKNA+",
@@ -784,7 +820,7 @@
    "gj": false,
    "avc": "2026-10-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway 1.0 SCe Ambiance",
@@ -801,7 +837,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Hyundai Tucson",
@@ -818,7 +854,7 @@
    "gj": false,
    "avc": "2026-10-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Volkswagen Tiguan 2.0 TDI DPF 4Motion Life",
@@ -835,7 +871,7 @@
    "gj": false,
    "avc": "2026-10-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway",
@@ -854,7 +890,7 @@
    "ic": "2026-12-01",
    "cl": "Negru",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Volkswagen T-Cross 1.0 TSI DSG Style",
@@ -871,7 +907,7 @@
    "lc": "2026-11-28",
    "avc": "2026-11-28",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Dokker 1.5 Blue dCi Ambiance",
@@ -888,7 +924,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Mazda CX-5",
@@ -904,7 +940,7 @@
    "d": "2026-09-24",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Nissan Qashqai",
@@ -920,7 +956,7 @@
    "d": "2026-09-24",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Renault Express",
@@ -970,7 +1006,7 @@
    "d": "2026-09-24",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Nissan Qashqai 1.2 DIG-T Start/Stop Acenta",
@@ -987,7 +1023,7 @@
    "gj": false,
    "avc": "2026-10-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster Blue dCi 115 4WD Comfort",
@@ -1023,7 +1059,7 @@
    "av_motiv": "campul Avariata: Da",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Nissan Qashqai",
@@ -1065,7 +1101,7 @@
    "d": "2026-09-24",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway 0.9 TCe Easy-R SL Techroad",
@@ -1099,7 +1135,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Crossland X 1.2 Start/Stop Design Line",
@@ -1132,7 +1168,7 @@
    "d": "2026-11-11",
    "avc": "2026-11-11",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Dokker 1.5 Blue dCi Ambiance",
@@ -1185,7 +1221,7 @@
    "av_motiv": "campul Avariata: Da",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Crossland 1.2 Start/Stop Edition",
@@ -1202,7 +1238,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster TCe 100 Essential",
@@ -1238,7 +1274,7 @@
    "ic": "2026-12-01",
    "cl": "Albastru",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway",
@@ -1255,7 +1291,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford EcoSport",
@@ -1303,7 +1339,24 @@
    "d": "2026-09-26",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
+  },
+  {
+   "m": "Dacia Logan Stepway",
+   "an": 2020,
+   "km": 43000,
+   "cp": 90,
+   "f": "benzina + gpl",
+   "cl": "Albastru",
+   "p": 8199,
+   "z": "Corabia",
+   "src": "autovit",
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-dacia-logan-stepway-OLX_ID7HR9cR.html",
+   "warn": null,
+   "d": "2026-12-05",
+   "ic": "2026-12-06",
+   "lc": "2026-12-06",
+   "avc": "2026-12-06"
   },
   {
    "m": "Hyundai Tucson",
@@ -1321,7 +1374,7 @@
    "av": true,
    "av_motiv": "descrierea: \"avariat\"",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway",
@@ -1336,7 +1389,7 @@
    "warn": null,
    "d": "2026-10-05",
    "mort": true,
-   "mort_din": "2026-12-05",
+   "mort_din": "2026-12-06",
    "gj": false
   },
   {
@@ -1370,7 +1423,7 @@
    "gj": false,
    "avc": "2026-10-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford EcoSport 1.0 EcoBoost Titanium",
@@ -1434,7 +1487,7 @@
    "warn": null,
    "d": "2026-10-05",
    "mort": true,
-   "mort_din": "2026-12-05",
+   "mort_din": "2026-12-06",
    "gj": false
   },
   {
@@ -1450,7 +1503,7 @@
    "warn": "Motor cu curea de distributie in baie de ulei (PureTech sau 1.0 EcoBoost) - cere dovada schimbarii ei.",
    "d": "2026-09-14",
    "mort": true,
-   "mort_din": "2026-12-05",
+   "mort_din": "2026-12-06",
    "gj": false
   },
   {
@@ -1468,7 +1521,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway",
@@ -1485,7 +1538,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Dokker TCe 100 GPF Start",
@@ -1515,7 +1568,7 @@
    "warn": null,
    "d": "2026-09-14",
    "mort": true,
-   "mort_din": "2026-12-05",
+   "mort_din": "2026-12-06",
    "gj": false
   },
   {
@@ -1533,7 +1586,7 @@
    "gj": false,
    "avc": "2026-10-26",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway TCe 90 Essential",
@@ -1548,7 +1601,7 @@
    "warn": null,
    "d": "2026-09-18",
    "mort": true,
-   "mort_din": "2026-12-05",
+   "mort_din": "2026-12-06",
    "gj": false
   },
   {
@@ -1566,7 +1619,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Citroën C3 AIRCROSS",
@@ -1600,7 +1653,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Crossland",
@@ -1634,7 +1687,7 @@
    "lc": "2026-11-24",
    "avc": "2026-11-24",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Logan Stepway",
@@ -1715,7 +1768,7 @@
    "warn": null,
    "d": "2026-09-28",
    "mort": true,
-   "mort_din": "2026-12-05",
+   "mort_din": "2026-12-06",
    "gj": false
   },
   {
@@ -1732,7 +1785,7 @@
    "d": "2026-10-23",
    "avc": "2026-10-26",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Volkswagen Tiguan 1.4 TSI BMT Sport&Style",
@@ -1766,7 +1819,7 @@
    "av": true,
    "av_motiv": "campul Avariata: Da",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Crossland",
@@ -1783,7 +1836,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Dokker 1.5 Blue dCi Laureate",
@@ -1799,7 +1852,7 @@
    "d": "2026-11-03",
    "avc": "2026-11-03",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford EcoSport",
@@ -1832,7 +1885,7 @@
    "d": "2026-09-21",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Grandland X 1.2 Turbo START/STOP AT8 Business Edition",
@@ -1848,7 +1901,7 @@
    "d": "2026-10-26",
    "avc": "2026-10-26",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Crossland 1.2 Turbo Start/Stop Aut. Enjoy",
@@ -1883,7 +1936,7 @@
    "gj": false,
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Crossland 1.2 ECOTEC Start/Stop Enjoy",
@@ -1917,7 +1970,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Crossland X 1.2 Turbo Start/Stop Aut. 2020",
@@ -1934,7 +1987,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Crossland X",
@@ -1968,7 +2021,7 @@
    "gj": false,
    "avc": "2026-10-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Volkswagen Tiguan 1.4 TSI BlueMotion Technology Cup Sport & Style",
@@ -1985,7 +2038,7 @@
    "gj": false,
    "avc": "2026-10-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Dokker 1.5 Blue dCi Laureate",
@@ -2019,7 +2072,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Nissan Qashqai 1.5 DCI DPF Visia",
@@ -2036,7 +2089,7 @@
    "gj": false,
    "avc": "2026-10-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford EcoSport 1.0 EcoBoost Titanium",
@@ -2085,7 +2138,7 @@
    "warn": null,
    "d": "2026-09-09",
    "mort": true,
-   "mort_din": "2026-12-05",
+   "mort_din": "2026-12-06",
    "gj": false
   },
   {
@@ -2170,7 +2223,7 @@
    "d": "2026-09-24",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Volkswagen Tiguan 1.4 TSI BMT Trend & Fun",
@@ -2202,7 +2255,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Crossland",
@@ -2219,7 +2272,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway",
@@ -2236,7 +2289,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Crossland X",
@@ -2252,7 +2305,7 @@
    "d": "2026-11-07",
    "avc": "2026-11-09",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Hyundai KONA 136CP Highway",
@@ -2275,7 +2328,9 @@
    "bat": 39,
    "aut": 305,
    "abs": "bat,aut",
-   "cl": "Negru"
+   "cl": "Negru",
+   "mort": true,
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Crossland X",
@@ -2291,7 +2346,7 @@
    "d": "2026-11-10",
    "avc": "2026-11-11",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Crossland X",
@@ -2322,7 +2377,7 @@
    "d": "2026-09-24",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway",
@@ -2339,7 +2394,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway TCe 90 MT6 Comfort",
@@ -2356,7 +2411,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Crossland X 1.2 Start/Stop Design Line",
@@ -2374,7 +2429,7 @@
    "lc": "2026-12-01",
    "ic": "2026-12-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Dokker 1.5 Blue dCi Laureate",
@@ -2440,7 +2495,7 @@
    "lc": "2026-12-01",
    "ic": "2026-12-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Crossland 1.2 Start/Stop Enjoy",
@@ -2509,7 +2564,7 @@
    "warn": null,
    "d": "2026-10-02",
    "mort": true,
-   "mort_din": "2026-12-05",
+   "mort_din": "2026-12-06",
    "gj": false
   },
   {
@@ -2527,7 +2582,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway TCe 90 MT6 Extreme",
@@ -2561,7 +2616,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster TCe 90 Comfort",
@@ -2594,7 +2649,7 @@
    "d": "2026-09-29",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway 1.5 Blue dCi",
@@ -2611,7 +2666,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway",
@@ -2628,7 +2683,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford EcoSport 1.0 EcoBoost Titanium",
@@ -2644,7 +2699,7 @@
    "d": "2026-10-24",
    "avc": "2026-10-26",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Nissan Qashqai 1.2 DIG-T Xtronic N-Vision",
@@ -2676,7 +2731,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Mazda CX-5 CD175 4x4 AT Revolution Top",
@@ -2706,7 +2761,7 @@
    "warn": null,
    "d": "2026-10-04",
    "mort": true,
-   "mort_din": "2026-12-05",
+   "mort_din": "2026-12-06",
    "gj": false
   },
   {
@@ -2724,7 +2779,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford EcoSport 1.0 EcoBoost ST-Line",
@@ -2741,7 +2796,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Crossland X 1.2 Elegance Paket",
@@ -2775,7 +2830,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Grandland X 1.2 Turbo START/STOP Aut. Ultimate",
@@ -2792,7 +2847,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway ECO-G 100 MT6 Comfort",
@@ -2809,7 +2864,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Renault Express",
@@ -2860,7 +2915,7 @@
    "warn": null,
    "d": "2026-09-14",
    "mort": true,
-   "mort_din": "2026-12-05",
+   "mort_din": "2026-12-06",
    "gj": false
   },
   {
@@ -2931,6 +2986,23 @@
    "ic": "2026-12-01"
   },
   {
+   "m": "Dacia Sandero Stepway",
+   "an": 2021,
+   "km": 51500,
+   "cp": 90,
+   "f": "benzina",
+   "cl": "Rosu",
+   "p": 9700,
+   "z": "Bucuresti",
+   "src": "autovit",
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-OLX_ID7HR9hw.html",
+   "warn": null,
+   "d": "2026-12-05",
+   "ic": "2026-12-06",
+   "lc": "2026-12-06",
+   "avc": "2026-12-06"
+  },
+  {
    "m": "Volkswagen Tiguan 2.0 TDI 4Motion DSG BMT Track & Style",
    "an": 2012,
    "km": 136214,
@@ -2960,7 +3032,7 @@
    "gj": true,
    "avc": "2026-10-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster TCe 100 Comfort",
@@ -2977,7 +3049,7 @@
    "gj": false,
    "avc": "2026-10-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford EcoSport 1.0 EcoBoost Titanium",
@@ -3011,7 +3083,7 @@
    "gj": false,
    "avc": "2026-10-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway",
@@ -3045,7 +3117,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Citroën C3 AIRCROSS 1.5 BlueHDi S&S EAT6 Feel",
@@ -3064,7 +3136,7 @@
    "ic": "2026-12-01",
    "cl": "Rosu",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost Titanium",
@@ -3099,7 +3171,7 @@
    "av": true,
    "av_motiv": "descrierea: \"lovita\"",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Combo 1.5 L2H1 Start/Stop Edition XL",
@@ -3118,7 +3190,7 @@
    "lc": "2026-12-01",
    "ic": "2026-12-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Crossland 1.2 Start/Stop Automatik 2020",
@@ -3133,7 +3205,7 @@
    "warn": "Motor cu curea de distributie in baie de ulei (PureTech sau 1.0 EcoBoost) - cere dovada schimbarii ei.",
    "d": "2026-09-12",
    "mort": true,
-   "mort_din": "2026-12-05",
+   "mort_din": "2026-12-06",
    "gj": false
   },
   {
@@ -3167,7 +3239,7 @@
    "d": "2026-10-30",
    "avc": "2026-10-31",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Dokker TCe 102 GPF Laureate",
@@ -3201,7 +3273,7 @@
    "lc": "2026-11-25",
    "avc": "2026-11-25",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford EcoSport 1.0 EcoBoost Titanium",
@@ -3233,7 +3305,7 @@
    "warn": null,
    "d": "2026-09-11",
    "mort": true,
-   "mort_din": "2026-12-05",
+   "mort_din": "2026-12-06",
    "gj": false
   },
   {
@@ -3267,7 +3339,7 @@
    "gj": false,
    "avc": "2026-10-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Nissan Qashqai 1.5 DCI N-Connecta",
@@ -3299,7 +3371,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford EcoSport",
@@ -3348,7 +3420,7 @@
    "d": "2026-10-24",
    "avc": "2026-10-26",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford EcoSport 1.0 EcoBoost Connected",
@@ -3397,7 +3469,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Mazda CX-5 CD150 4x4 AT",
@@ -3416,7 +3488,7 @@
    "av": true,
    "av_motiv": "campul Avariata: Da",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Nissan Qashqai 1.2 DIG-T Start/Stop Acenta",
@@ -3433,7 +3505,7 @@
    "gj": false,
    "avc": "2026-10-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Hyundai Tucson 1.6 GDI 2WD Trend",
@@ -3449,7 +3521,7 @@
    "d": "2026-09-24",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford EcoSport 1.0 EcoBoost Active",
@@ -3466,7 +3538,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway ECO-G 100 MT6 Comfort",
@@ -3483,7 +3555,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Renault Express",
@@ -3498,7 +3570,7 @@
    "warn": null,
    "d": "2026-09-15",
    "mort": true,
-   "mort_din": "2026-12-05",
+   "mort_din": "2026-12-06",
    "gj": false
   },
   {
@@ -3533,7 +3605,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway TCe 90 MT6 Comfort",
@@ -3567,7 +3639,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway TCe 90 MT6 Comfort",
@@ -3584,7 +3656,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway TCe 90 MT6 Comfort",
@@ -3601,7 +3673,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway TCe 90 Comfort",
@@ -3618,7 +3690,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Renault Express",
@@ -3635,7 +3707,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford EcoSport 1.0 EcoBoost Active",
@@ -3668,9 +3740,7 @@
    "d": "2026-11-04",
    "avc": "2026-12-01",
    "lc": "2026-12-01",
-   "ic": "2026-12-01",
-   "mort": true,
-   "mort_din": "2026-12-05"
+   "ic": "2026-12-01"
   },
   {
    "m": "Renault Express",
@@ -3737,7 +3807,7 @@
    "lc": "2026-11-23",
    "leasing": "Predare Leasing\\u003c/strong\\u003e\\u003c/b\\u003e\\u003c/p\\u003e\\u003cp\\u003e\\u003",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Nissan Qashqai",
@@ -3768,7 +3838,7 @@
    "d": "2026-09-24",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Volkswagen Polo",
@@ -3785,7 +3855,7 @@
    "gj": true,
    "avc": "2026-10-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma",
@@ -3802,7 +3872,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Grandland X 1.2 Turbo START/STOP Aut. Enjoy",
@@ -3871,7 +3941,9 @@
    "ic": "2026-12-01",
    "hb": "2026-12-01",
    "tip": "HIB",
-   "cv": "manuala"
+   "cv": "manuala",
+   "mort": true,
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway TCe 90 MT6 Comfort",
@@ -3921,7 +3993,7 @@
    "d": "2026-11-17",
    "avc": "2026-11-18",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Nissan Qashqai",
@@ -3938,7 +4010,7 @@
    "gj": false,
    "avc": "2026-10-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster TCe 100 Comfort",
@@ -3954,7 +4026,7 @@
    "d": "2026-09-14",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster TCe 90 Essential",
@@ -3970,7 +4042,7 @@
    "d": "2026-09-14",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford EcoSport 1.0 EcoBoost Titanium",
@@ -4004,7 +4076,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Kia Sportage 1.6 GDI 6MT 4x2 Classic",
@@ -4021,7 +4093,7 @@
    "gj": false,
    "avc": "2026-10-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma",
@@ -4038,7 +4110,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "SsangYong Tivoli 1.5 GDI  Turbo STYLE",
@@ -4073,7 +4145,7 @@
    "gj": false,
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008 PureTech 130 Active Pack",
@@ -4089,7 +4161,7 @@
    "d": "2026-09-21",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Mazda CX-5 CD175 4x4 Revolution Top",
@@ -4121,7 +4193,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway TCe 90 MT6 Expression",
@@ -4154,7 +4226,7 @@
    "d": "2026-11-16",
    "avc": "2026-11-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost MHEV Titanium",
@@ -4205,7 +4277,7 @@
    "gj": false,
    "avc": "2026-10-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost Titanium",
@@ -4221,7 +4293,7 @@
    "d": "2026-11-12",
    "avc": "2026-11-13",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost Titanium",
@@ -4237,7 +4309,7 @@
    "d": "2026-11-10",
    "avc": "2026-11-10",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Mazda CX-5 CD150 4x4 AT Revolution",
@@ -4254,7 +4326,7 @@
    "gj": false,
    "avc": "2026-10-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Suzuki Vitara 1.0 Boosterjet Comfort",
@@ -4270,7 +4342,7 @@
    "d": "2026-09-24",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Dokker 1.6 SCe Basic",
@@ -4302,7 +4374,7 @@
    "warn": "Motor PureTech cu curea de distributie in baie de ulei - cere dovada schimbarii ei.",
    "d": "2026-09-13",
    "mort": true,
-   "mort_din": "2026-12-05",
+   "mort_din": "2026-12-06",
    "gj": false
   },
   {
@@ -4319,7 +4391,7 @@
    "d": "2026-11-05",
    "avc": "2026-11-09",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Renault Express",
@@ -4336,7 +4408,9 @@
    "avc": "2026-12-01",
    "gj": false,
    "lc": "2026-12-01",
-   "ic": "2026-12-01"
+   "ic": "2026-12-01",
+   "mort": true,
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Renault Express",
@@ -4354,7 +4428,7 @@
    "gj": false,
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford EcoSport 1.0 EcoBoost",
@@ -4488,7 +4562,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway TCe 90 MT6 Comfort",
@@ -4503,7 +4577,7 @@
    "warn": null,
    "d": "2026-09-17",
    "mort": true,
-   "mort_din": "2026-12-05",
+   "mort_din": "2026-12-06",
    "gj": false
   },
   {
@@ -4520,7 +4594,7 @@
    "d": "2026-09-14",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Nissan Qashqai 1.2 DIG-T 360",
@@ -4552,7 +4626,7 @@
    "gj": false,
    "avc": "2026-10-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Mazda CX-5",
@@ -4567,7 +4641,7 @@
    "warn": null,
    "d": "2026-09-30",
    "mort": true,
-   "mort_din": "2026-12-05",
+   "mort_din": "2026-12-06",
    "gj": false
   },
   {
@@ -4585,7 +4659,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost Hybrid ST-LINE X",
@@ -4602,7 +4676,7 @@
    "gj": false,
    "avc": "2026-10-19",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford EcoSport 1.0 EcoBoost Active",
@@ -4636,7 +4710,7 @@
    "gj": false,
    "avc": "2026-10-26",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster",
@@ -4655,7 +4729,7 @@
    "av_motiv": "descrierea: \"avariat\"",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Crossland",
@@ -4671,7 +4745,7 @@
    "d": "2026-10-18",
    "avc": "2026-10-19",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost Titanium",
@@ -4687,7 +4761,7 @@
    "d": "2026-11-03",
    "avc": "2026-11-04",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Dokker 1.5 Blue dCi Ambiance",
@@ -4746,7 +4820,7 @@
    "d": "2026-09-24",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Citroën C3 AIRCROSS 1.5 BlueHDi S&S EAT6 Shine",
@@ -4762,7 +4836,7 @@
    "d": "2026-11-09",
    "avc": "2026-11-10",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Mokka 1.2 DI Turbo Enjoy",
@@ -4797,7 +4871,7 @@
    "ic": "2026-12-04",
    "lc": "2026-12-04",
    "avc": "2026-12-04",
-   "tare": "21% sub mediana a 19 anunturi asemanatoare (13.490 €)"
+   "tare": "21% sub mediana a 18 anunturi asemanatoare (13.490 €)"
   },
   {
    "m": "Peugeot 3008 PureTech 130 Stop & Start GPF EAT8 Allure",
@@ -4814,7 +4888,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Crossland X 1.2 Start/Stop Elegance",
@@ -4832,7 +4906,7 @@
    "lc": "2026-12-01",
    "ic": "2026-12-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway ECO-G 100 MT6 Expression",
@@ -4849,7 +4923,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost MHEV Titanium",
@@ -4882,7 +4956,7 @@
    "d": "2026-09-24",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost Titanium",
@@ -4898,7 +4972,7 @@
    "d": "2026-10-27",
    "avc": "2026-10-28",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Renault Express",
@@ -4948,7 +5022,7 @@
    "d": "2026-09-25",
    "gj": true,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost Titanium",
@@ -4965,7 +5039,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Crossland 1.2 Turbo Start/Stop Aut. Ultimate",
@@ -4982,7 +5056,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost Titanium",
@@ -4998,7 +5072,7 @@
    "d": "2026-10-24",
    "avc": "2026-10-26",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost MHEV ST Line",
@@ -5017,7 +5091,7 @@
    "lc": "2026-12-01",
    "ic": "2026-12-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma",
@@ -5034,7 +5108,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster ECO-G 100 Prestige Plus",
@@ -5067,7 +5141,7 @@
    "gj": false,
    "avc": "2026-10-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Mazda CX-5 SKYACTIV-D 150 Center-Line",
@@ -5083,7 +5157,7 @@
    "d": "2026-09-24",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Astra",
@@ -5100,7 +5174,7 @@
    "gj": true,
    "avc": "2026-10-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Nissan Qashqai",
@@ -5116,7 +5190,7 @@
    "d": "2026-09-29",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 3008 PureTech 130 Stop & Start GPF Active Business-Paket",
@@ -5148,7 +5222,7 @@
    "warn": null,
    "d": "2026-10-02",
    "mort": true,
-   "mort_din": "2026-12-05",
+   "mort_din": "2026-12-06",
    "gj": false
   },
   {
@@ -5166,7 +5240,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Citroën C3 AIRCROSS 1.2 PureTech S&S EAT6 Shine",
@@ -5200,7 +5274,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster",
@@ -5233,7 +5307,7 @@
    "d": "2026-11-07",
    "avc": "2026-11-09",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Crossland X 1.2 Automatik GS Line",
@@ -5265,7 +5339,7 @@
    "d": "2026-11-13",
    "avc": "2026-11-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster Blue dCi 115 4WD Comfort",
@@ -5363,7 +5437,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Crossland 1.2 Start/Stop Aut. Elegance",
@@ -5380,7 +5454,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford EcoSport 1.0 EcoBoost Titanium",
@@ -5413,7 +5487,7 @@
    "d": "2026-09-29",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Dokker",
@@ -5461,7 +5535,7 @@
    "d": "2026-09-24",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008 1.2 PureTech Allure",
@@ -5478,7 +5552,7 @@
    "gj": false,
    "avc": "2026-10-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Nissan Qashqai 1.5 DCI TEKNA+",
@@ -5525,7 +5599,7 @@
    "gj": false,
    "avc": "2026-10-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford EcoSport 1.0 EcoBoost Titanium",
@@ -5576,7 +5650,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost Titanium",
@@ -5592,7 +5666,7 @@
    "d": "2026-11-03",
    "avc": "2026-11-04",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford EcoSport 1.0 EcoBoost Titanium",
@@ -5642,7 +5716,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Nissan Qashqai 1.6 DCI TEKNA",
@@ -5658,7 +5732,7 @@
    "d": "2026-09-24",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Nissan Qashqai 1.5 DCI ACENTA",
@@ -5675,7 +5749,7 @@
    "gj": false,
    "avc": "2026-10-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Kia Sportage",
@@ -5691,7 +5765,7 @@
    "d": "2026-09-24",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway TCe 90 CVT Extreme",
@@ -5708,7 +5782,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Crossland 1.2 Turbo Start/Stop Aut. Innovation",
@@ -5723,7 +5797,7 @@
    "warn": "Motor PureTech (la Opel scris 1.2 Turbo) cu curea de distributie in baie de ulei - cere dovada schimbarii ei.",
    "d": "2026-09-15",
    "mort": true,
-   "mort_din": "2026-12-05",
+   "mort_din": "2026-12-06",
    "gj": false
   },
   {
@@ -5741,7 +5815,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster",
@@ -5775,7 +5849,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster TCe 130 2WD Sondermodell Extreme",
@@ -5791,7 +5865,7 @@
    "d": "2026-11-07",
    "avc": "2026-11-09",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Jeep Renegade 1.0 Turbo 4x2 M6 Longitude",
@@ -5808,7 +5882,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Crossland X",
@@ -5859,7 +5933,7 @@
    "d": "2026-09-14",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Jeep Compass 1.4 MultiAir 4x2",
@@ -5890,7 +5964,7 @@
    "d": "2026-09-24",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Suzuki Swift 1.2 Dualjet 12V MHEV Passion",
@@ -5907,7 +5981,7 @@
    "gj": true,
    "avc": "2026-10-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Crossland",
@@ -5922,7 +5996,7 @@
    "warn": "Motor cu curea de distributie in baie de ulei (PureTech sau 1.0 EcoBoost) - cere dovada schimbarii ei.",
    "d": "2026-10-01",
    "mort": true,
-   "mort_din": "2026-12-05",
+   "mort_din": "2026-12-06",
    "gj": false
   },
   {
@@ -5940,7 +6014,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway TCe 90 MT6 Essential",
@@ -5957,7 +6031,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008 1.2 PureTech BVM6 STT Active Pack",
@@ -6008,7 +6082,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster",
@@ -6025,7 +6099,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway ECO-G 100 MT5 Journey",
@@ -6042,7 +6116,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway TCe 90 MT6 Comfort",
@@ -6074,7 +6148,7 @@
    "d": "2026-11-04",
    "avc": "2026-11-09",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway TCe 90 MT6 Comfort",
@@ -6090,7 +6164,7 @@
    "d": "2026-11-12",
    "avc": "2026-11-13",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "BMW X6",
@@ -6110,7 +6184,7 @@
    "ic": "2026-12-01",
    "cl": "Negru",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway",
@@ -6143,7 +6217,7 @@
    "d": "2026-11-12",
    "avc": "2026-11-13",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Kia Sportage 1.6 GDI 6MT 4x2 Style",
@@ -6159,7 +6233,7 @@
    "d": "2026-09-24",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Renault Captur TCe 90 Zen",
@@ -6210,7 +6284,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster",
@@ -6227,7 +6301,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Nissan Qashqai 1.5 DCI Start/Stop N-Connecta",
@@ -6259,7 +6333,9 @@
    "avc": "2026-12-01",
    "gj": false,
    "lc": "2026-12-01",
-   "ic": "2026-12-01"
+   "ic": "2026-12-01",
+   "mort": true,
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster TCe 100 Comfort",
@@ -6276,7 +6352,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Grandland X 1.2 Turbo ecoTEC START/STOP Selection",
@@ -6293,7 +6369,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Renault Express",
@@ -6309,7 +6385,7 @@
    "d": "2026-11-03",
    "avc": "2026-11-04",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway ECO-G 100 MT6 Comfort",
@@ -6393,7 +6469,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway TCe 90 MT6 Expression",
@@ -6411,7 +6487,7 @@
    "gj": false,
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Crossland 1.2 Start/Stop Edition",
@@ -6428,7 +6504,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Nissan Qashqai 1.6L dCi Start/Stop 4X4-i N-Connecta",
@@ -6444,7 +6520,7 @@
    "d": "2026-09-24",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Nissan Qashqai",
@@ -6460,7 +6536,7 @@
    "d": "2026-09-24",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008 1.2 PureTech EAT8 STT Active Pack",
@@ -6475,7 +6551,7 @@
    "warn": "Motor PureTech cu curea de distributie in baie de ulei - cere dovada schimbarii ei.",
    "d": "2026-10-05",
    "mort": true,
-   "mort_din": "2026-12-05",
+   "mort_din": "2026-12-06",
    "gj": false
   },
   {
@@ -6493,7 +6569,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway TCe 90 MT6 Comfort",
@@ -6510,7 +6586,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford EcoSport 1.0 EcoBoost Titanium",
@@ -6542,7 +6618,7 @@
    "warn": "Motor cu curea de distributie in baie de ulei (PureTech sau 1.0 EcoBoost) - cere dovada schimbarii ei.",
    "d": "2026-10-09",
    "mort": true,
-   "mort_din": "2026-12-05",
+   "mort_din": "2026-12-06",
    "gj": false
   },
   {
@@ -6594,7 +6670,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster ECO-G 100 SL BlueLine",
@@ -6609,7 +6685,7 @@
    "warn": null,
    "d": "2026-09-13",
    "mort": true,
-   "mort_din": "2026-12-05",
+   "mort_din": "2026-12-06",
    "gj": false
   },
   {
@@ -6643,7 +6719,7 @@
    "d": "2026-10-21",
    "avc": "2026-10-22",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Renault Captur TCe 100 Life",
@@ -6659,7 +6735,7 @@
    "d": "2026-11-04",
    "avc": "2026-11-09",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway TCe 90 MT6 Expression",
@@ -6727,7 +6803,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008",
@@ -6761,7 +6837,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Renault Captur",
@@ -6778,7 +6854,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster",
@@ -6810,7 +6886,7 @@
    "d": "2026-09-24",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Nissan Qashqai",
@@ -6826,7 +6902,7 @@
    "d": "2026-09-24",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Nissan Qashqai 1.6 DCI Start/Stop X-TRONIC Tekna",
@@ -6842,7 +6918,7 @@
    "d": "2026-09-24",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Kia Sportage 2,0 CRDI AWD Aut. Platinum",
@@ -6874,7 +6950,7 @@
    "gj": false,
    "avc": "2026-10-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma",
@@ -6891,7 +6967,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford EcoSport 1.0 EcoBoost Titanium",
@@ -6908,7 +6984,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway",
@@ -6923,7 +6999,7 @@
    "warn": null,
    "d": "2026-10-04",
    "mort": true,
-   "mort_din": "2026-12-05",
+   "mort_din": "2026-12-06",
    "gj": false
   },
   {
@@ -6941,7 +7017,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008 1.5 BlueHDI FAP Active",
@@ -6958,7 +7034,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Renault Express",
@@ -7009,7 +7085,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster Blue dCi 115 Comfort",
@@ -7026,7 +7102,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Grandland 1.2 Turbo START/STOP GS Line",
@@ -7043,7 +7119,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Dokker TCe 130 GPF Stepway",
@@ -7060,7 +7136,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway",
@@ -7077,7 +7153,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford EcoSport 1.0 EcoBoost ST-Line",
@@ -7197,7 +7273,7 @@
    "ic": "2026-12-01",
    "cl": "Albastru",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford EcoSport 1.0 EcoBoost ST-Line",
@@ -7299,7 +7375,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Suzuki Vitara",
@@ -7315,7 +7391,7 @@
    "d": "2026-09-24",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Crossland X",
@@ -7331,7 +7407,7 @@
    "d": "2026-11-03",
    "avc": "2026-11-04",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster TCe 150 EDC Prestige",
@@ -7348,7 +7424,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster TCe 90 Comfort",
@@ -7365,7 +7441,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster ECO-G 100 Comfort",
@@ -7402,6 +7478,23 @@
    "avc": "2026-12-04"
   },
   {
+   "m": "Dacia Sandero Stepway TCe 90 CVT Extreme",
+   "an": 2022,
+   "km": 55000,
+   "cp": 90,
+   "f": "benzina",
+   "cl": "Albastru",
+   "p": 11699,
+   "z": "Bradu",
+   "src": "autovit",
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-ver-tce-90-cvt-extreme-ID7HR9if.html",
+   "warn": null,
+   "d": "2026-12-05",
+   "ic": "2026-12-06",
+   "lc": "2026-12-06",
+   "avc": "2026-12-06"
+  },
+  {
    "m": "Dacia Sandero Stepway TCe 90 MT6 Expression",
    "an": 2023,
    "km": 43942,
@@ -7433,7 +7526,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Hyundai KONA 1.0 T-GDI 2WD Comfort",
@@ -7466,7 +7559,7 @@
    "d": "2026-10-19",
    "avc": "2026-10-20",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway",
@@ -7483,7 +7576,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma",
@@ -7520,7 +7613,7 @@
    "d": "2026-11-03",
    "avc": "2026-11-04",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008 PureTech 130 EAT8 GT",
@@ -7537,7 +7630,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost MHEV ST Line",
@@ -7554,7 +7647,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Renault Express",
@@ -7588,7 +7681,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Skoda Kamiq 1.0 TSI Active",
@@ -7605,7 +7698,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Crossland 1.2 Start/Stop Aut. Edition",
@@ -7622,7 +7715,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Renault Express",
@@ -7641,7 +7734,7 @@
    "ic": "2026-12-01",
    "cl": "Alb",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster TCe 130 2WD Prestige+",
@@ -7693,7 +7786,7 @@
    "gj": false,
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008 PureTech 100 Stop&Start Active Pack",
@@ -7777,7 +7870,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "SsangYong Tivoli Grand 1.5 T-GDI STYLE",
@@ -7826,7 +7919,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway ECO-G 100 MT6 Comfort",
@@ -7843,7 +7936,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Volkswagen T-Cross 1.0 TSI OPF DSG ACTIVE",
@@ -7894,7 +7987,7 @@
    "gj": false,
    "avc": "2026-10-21",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Suzuki Vitara",
@@ -7926,7 +8019,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster",
@@ -7944,7 +8037,7 @@
    "gj": false,
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma",
@@ -7961,7 +8054,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost Hybrid TITANIUM DESIGN",
@@ -7978,7 +8071,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost MHEV Titanium",
@@ -8011,7 +8104,7 @@
    "d": "2026-10-23",
    "avc": "2026-10-26",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Grandland X",
@@ -8027,7 +8120,7 @@
    "d": "2026-10-23",
    "avc": "2026-10-26",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma",
@@ -8043,7 +8136,7 @@
    "d": "2026-10-28",
    "avc": "2026-10-29",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster ECO-G 100 Comfort",
@@ -8059,7 +8152,7 @@
    "d": "2026-10-29",
    "avc": "2026-10-30",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost MHEV Titanium",
@@ -8093,7 +8186,7 @@
    "lc": "2026-12-01",
    "ic": "2026-12-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway TCe 90 CVT Comfort",
@@ -8109,7 +8202,7 @@
    "d": "2026-11-03",
    "avc": "2026-11-04",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma",
@@ -8125,7 +8218,7 @@
    "d": "2026-11-07",
    "avc": "2026-11-09",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway",
@@ -8141,7 +8234,7 @@
    "d": "2026-11-06",
    "avc": "2026-11-09",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway",
@@ -8157,7 +8250,7 @@
    "d": "2026-11-10",
    "avc": "2026-11-10",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma",
@@ -8189,7 +8282,7 @@
    "d": "2026-11-15",
    "avc": "2026-11-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost Titanium",
@@ -8306,7 +8399,7 @@
    "d": "2026-09-24",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway TCe 90 MT6 Extreme",
@@ -8356,7 +8449,7 @@
    "d": "2026-10-29",
    "avc": "2026-10-30",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster 1.5 dCi Comfort",
@@ -8389,7 +8482,7 @@
    "d": "2026-11-15",
    "avc": "2026-11-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway TCe 90 CVT Extreme",
@@ -8442,7 +8535,7 @@
    "av_motiv": "descrierea: \"lovita\"",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.5 EcoBlue Titanium",
@@ -8476,7 +8569,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost MHEV Titanium",
@@ -8493,7 +8586,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway TCe 90 MT6 Comfort",
@@ -8509,7 +8602,7 @@
    "d": "2026-10-20",
    "avc": "2026-10-21",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Renault Captur",
@@ -8526,7 +8619,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Hyundai KONA",
@@ -8542,7 +8635,7 @@
    "d": "2026-10-30",
    "avc": "2026-10-31",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost MHEV ST Line",
@@ -8558,7 +8651,7 @@
    "d": "2026-11-11",
    "avc": "2026-11-13",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Hyundai KONA 1.0 T-GDI 120 CP 6MT 2WD Highway",
@@ -8593,7 +8686,7 @@
    "gj": false,
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Citroën C5 Aircross",
@@ -8610,7 +8703,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster",
@@ -8644,7 +8737,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway TCe 90 CVT Extreme",
@@ -8660,7 +8753,7 @@
    "d": "2026-11-12",
    "avc": "2026-11-13",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster 1.5 Blue dCi Prestige",
@@ -8677,7 +8770,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "SsangYong Tivoli Grand",
@@ -8696,7 +8789,7 @@
    "ic": "2026-12-01",
    "cl": "Alb",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost MHEV Titanium",
@@ -8732,7 +8825,7 @@
    "ic": "2026-12-01",
    "cl": "Verde",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster TCe 90 Comfort",
@@ -8751,7 +8844,7 @@
    "lc": "2026-12-01",
    "ic": "2026-12-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway ECO-G 100 MT6 Extreme",
@@ -8802,7 +8895,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008 1.2 L PureTech STT EAT8 Active",
@@ -8819,7 +8912,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster TCe 150 EDC Prestige",
@@ -8853,7 +8946,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster",
@@ -8884,7 +8977,7 @@
    "d": "2026-11-03",
    "avc": "2026-11-04",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008",
@@ -8900,7 +8993,7 @@
    "d": "2026-11-13",
    "avc": "2026-11-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008",
@@ -8984,7 +9077,9 @@
    "d": "2026-11-05",
    "avc": "2026-12-01",
    "lc": "2026-12-01",
-   "ic": "2026-12-01"
+   "ic": "2026-12-01",
+   "mort": true,
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008 PureTech 100 Stop&Start Active",
@@ -9001,7 +9096,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway TCe 90 CVT Extreme",
@@ -9035,7 +9130,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster",
@@ -9053,7 +9148,7 @@
    "gj": false,
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Volkswagen T-Cross 1.0 TSI OPF DSG Life",
@@ -9071,7 +9166,7 @@
    "lc": "2026-12-01",
    "ic": "2026-12-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost Hybrid TITANIUM",
@@ -9106,7 +9201,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster ECO-G 100 Prestige",
@@ -9123,7 +9218,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost MHEV Titanium",
@@ -9140,7 +9235,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster Blue dCi 115 2WD Prestige",
@@ -9173,7 +9268,7 @@
    "d": "2026-10-20",
    "avc": "2026-10-21",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Volkswagen T-Cross 1.0 TSI Life",
@@ -9291,7 +9386,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008 PureTech 130 EAT8 GT",
@@ -9340,7 +9435,7 @@
    "gj": false,
    "avc": "2026-10-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Suzuki Vitara 1.4 Passion",
@@ -9357,7 +9452,7 @@
    "gj": false,
    "avc": "2026-10-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008",
@@ -9374,7 +9469,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma",
@@ -9391,7 +9486,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Renault Captur",
@@ -9425,7 +9520,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Hyundai KONA 1.0 T-GDI 120 CP 6MT 2WD Highway",
@@ -9442,7 +9537,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Renault Captur TCe 90 Evolution",
@@ -9459,7 +9554,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008 1.2 PureTech EAT8 STT Allure Pack",
@@ -9476,7 +9571,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster TCe 130 2WD GPF Comfort",
@@ -9526,7 +9621,7 @@
    "d": "2026-10-19",
    "avc": "2026-10-20",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma",
@@ -9542,7 +9637,7 @@
    "d": "2026-10-19",
    "avc": "2026-10-20",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Kia Sportage",
@@ -9558,7 +9653,7 @@
    "d": "2026-10-22",
    "avc": "2026-10-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008",
@@ -9574,7 +9669,7 @@
    "d": "2026-10-22",
    "avc": "2026-10-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Kia Sportage",
@@ -9590,7 +9685,7 @@
    "d": "2026-10-28",
    "avc": "2026-10-29",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008",
@@ -9606,7 +9701,7 @@
    "d": "2026-10-30",
    "avc": "2026-10-31",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford EcoSport",
@@ -9641,7 +9736,7 @@
    "lc": "2026-12-01",
    "ic": "2026-12-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Hyundai KONA 1.0 T-GDI 2WD Comfort",
@@ -9674,7 +9769,7 @@
    "d": "2026-11-03",
    "avc": "2026-11-04",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Grandland 1.2 Turbo START/STOP AT8 GS",
@@ -9692,7 +9787,7 @@
    "lc": "2026-12-01",
    "ic": "2026-12-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost Hybrid TITANIUM DESIGN",
@@ -9810,7 +9905,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford EcoSport",
@@ -9827,7 +9922,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford EcoSport",
@@ -9843,7 +9938,7 @@
    "d": "2026-10-26",
    "avc": "2026-10-26",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford EcoSport",
@@ -9877,7 +9972,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway ECO-G 100 MT6 Extreme+",
@@ -9894,7 +9989,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008 1.2 PureTech BVM6 STT Active Pack",
@@ -9993,7 +10088,26 @@
    "d": "2026-11-26",
    "lc": "2026-12-01",
    "avc": "2026-12-01",
-   "ic": "2026-12-01"
+   "ic": "2026-12-01",
+   "mort": true,
+   "mort_din": "2026-12-06"
+  },
+  {
+   "m": "Dacia Sandero Stepway ECO-G 100 MT6 Extreme+",
+   "an": 2024,
+   "km": 37000,
+   "cp": 100,
+   "f": "benzina + gpl",
+   "cl": "Alb",
+   "p": 12600,
+   "z": "Bucuresti",
+   "src": "autovit",
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-ver-eco-g-100-mt6-extremeplus-ID7HR9c0.html",
+   "warn": null,
+   "d": "2026-12-05",
+   "ic": "2026-12-06",
+   "lc": "2026-12-06",
+   "avc": "2026-12-06"
   },
   {
    "m": "Peugeot 3008 1.2 PureTech 130 EAT8 Active Pack",
@@ -10010,7 +10124,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway TCe 90 CVT Comfort",
@@ -10045,7 +10159,7 @@
    "gj": false,
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway TCe 90 MT6 Expression",
@@ -10077,7 +10191,7 @@
    "d": "2026-09-24",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster TCe 90 Comfort",
@@ -10094,7 +10208,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "SsangYong Tivoli",
@@ -10143,7 +10257,7 @@
    "d": "2026-10-27",
    "avc": "2026-10-28",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Crossland X 1.2 Automatik Elegance",
@@ -10195,7 +10309,7 @@
    "ic": "2026-12-01",
    "cl": "Alb",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster",
@@ -10246,7 +10360,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster ECO-G 100 Prestige",
@@ -10262,7 +10376,7 @@
    "d": "2026-11-03",
    "avc": "2026-11-04",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster 1.5 Blue dCi 4WD Comfort",
@@ -10311,7 +10425,7 @@
    "d": "2026-10-17",
    "avc": "2026-10-18",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Renault Captur TCe 90 Intens",
@@ -10344,7 +10458,7 @@
    "d": "2026-11-20",
    "avc": "2026-11-21",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Volkswagen T-Cross 1.0 TSI OPF UNITED",
@@ -10361,7 +10475,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008 PureTech 130 EAT8 Allure Pack",
@@ -10428,7 +10542,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 3008",
@@ -10464,7 +10578,7 @@
    "lc": "2026-12-01",
    "ic": "2026-12-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost Titanium",
@@ -10481,7 +10595,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Renault Captur TCe 90 Zen",
@@ -10617,7 +10731,7 @@
    "gj": false,
    "avc": "2026-10-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway",
@@ -10668,7 +10782,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Combo 1.2 L2H1 Start/Stop Edition XL",
@@ -10685,7 +10799,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway",
@@ -10736,7 +10850,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008",
@@ -10769,7 +10883,7 @@
    "d": "2026-10-17",
    "avc": "2026-10-18",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway TCe 90 Comfort",
@@ -10819,7 +10933,7 @@
    "d": "2026-10-27",
    "avc": "2026-10-28",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost MHEV Titanium",
@@ -10869,7 +10983,7 @@
    "d": "2026-11-11",
    "avc": "2026-11-20",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Volkswagen T-Cross 1.0 TSI Trend",
@@ -10903,7 +11017,7 @@
    "avc": "2026-12-01",
    "ic": "2026-12-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Suzuki Vitara 1.4 Boosterjet MHEV Passion",
@@ -10920,7 +11034,7 @@
    "lc": "2026-11-27",
    "avc": "2026-11-27",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Mokka 1.2 DI Turbo Elegance",
@@ -10989,7 +11103,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster",
@@ -11023,7 +11137,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster",
@@ -11040,7 +11154,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Crossland 1.2 Business Elegance",
@@ -11074,7 +11188,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008",
@@ -11091,7 +11205,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway ECO-G 100 MT6 Extreme+",
@@ -11124,7 +11238,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008 1.2 PureTech BVM6 STT Active Pack",
@@ -11141,7 +11255,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster TCe 100 Essential",
@@ -11159,7 +11273,7 @@
    "gj": false,
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Skoda Kamiq",
@@ -11176,7 +11290,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "SsangYong Tivoli",
@@ -11193,7 +11307,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster",
@@ -11209,7 +11323,7 @@
    "d": "2026-10-17",
    "avc": "2026-10-18",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway",
@@ -11226,7 +11340,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Skoda Kamiq 1.0 TSI Ambition",
@@ -11243,7 +11357,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Opel Grandland X 1.5 START/STOP Edition",
@@ -11277,7 +11391,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster 1.5 Blue dCi 4WD SL BlueLine",
@@ -11348,7 +11462,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Hyundai KONA 1.0 T-GDI 120 CP 6MT 2WD Highway",
@@ -11365,7 +11479,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster",
@@ -11398,7 +11512,7 @@
    "d": "2026-10-22",
    "avc": "2026-10-26",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster",
@@ -11449,7 +11563,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 3008 PureTech 130 Stop & Start GPF EAT8 Active",
@@ -11465,7 +11579,7 @@
    "d": "2026-10-06",
    "avc": "2026-10-26",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008 1.2 L PureTech STT EAT8 Allure",
@@ -11499,7 +11613,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster",
@@ -11566,7 +11680,7 @@
    "d": "2026-11-08",
    "avc": "2026-11-09",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost MHEV Titanium",
@@ -11634,7 +11748,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008 1.2 L PureTech STT Allure",
@@ -11651,7 +11765,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "SsangYong Tivoli 1.5 T-GDi 2WD Automatik Sapphire",
@@ -11701,7 +11815,7 @@
    "d": "2026-11-12",
    "avc": "2026-11-13",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma",
@@ -11755,7 +11869,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma",
@@ -11788,7 +11902,7 @@
    "d": "2026-10-21",
    "avc": "2026-10-22",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster",
@@ -11805,7 +11919,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Renault Captur TCe 140 EDC Zen",
@@ -11821,7 +11935,7 @@
    "d": "2026-10-30",
    "avc": "2026-10-31",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008 1.2 L PureTech STT EAT8 Allure",
@@ -11939,7 +12053,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost Titanium",
@@ -11957,7 +12071,7 @@
    "lc": "2026-12-01",
    "ic": "2026-12-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster Blue dCi 115 Prestige",
@@ -11974,7 +12088,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Hyundai KONA",
@@ -11991,7 +12105,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway ECO-G 100 MT6 Extreme",
@@ -12008,7 +12122,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma",
@@ -12042,7 +12156,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Kuga 2.0 EcoBlue mHEV FWD ST Line X",
@@ -12059,7 +12173,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma",
@@ -12076,7 +12190,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost Titanium",
@@ -12093,7 +12207,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "SsangYong Tivoli",
@@ -12110,7 +12224,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma",
@@ -12127,7 +12241,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost MHEV Titanium X",
@@ -12144,7 +12258,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway",
@@ -12160,7 +12274,7 @@
    "d": "2026-10-19",
    "avc": "2026-10-20",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Kuga",
@@ -12177,7 +12291,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway",
@@ -12194,7 +12308,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster Blue dCi 115 4X4 Extreme",
@@ -12213,7 +12327,7 @@
    "ic": "2026-12-01",
    "cl": "Albastru",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Nissan Qashqai 1.3 138CP 2WD N-Connecta",
@@ -12432,7 +12546,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway",
@@ -12483,7 +12597,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster 1.5 Blue dCi 4WD Essential",
@@ -12500,7 +12614,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost MHEV Titanium",
@@ -12517,7 +12631,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost MHEV Titanium",
@@ -12536,7 +12650,7 @@
    "lc": "2026-12-01",
    "ic": "2026-12-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma",
@@ -12585,7 +12699,7 @@
    "d": "2026-11-03",
    "avc": "2026-11-04",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Nissan Qashqai",
@@ -12601,7 +12715,7 @@
    "d": "2026-11-05",
    "avc": "2026-11-09",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Nissan Qashqai",
@@ -12617,7 +12731,7 @@
    "d": "2026-11-11",
    "avc": "2026-11-11",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster",
@@ -12651,7 +12765,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Renault Captur",
@@ -12700,7 +12814,7 @@
    "d": "2026-11-21",
    "avc": "2026-11-22",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma",
@@ -12717,7 +12831,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost MHEV Aut. Titanium",
@@ -12736,7 +12850,7 @@
    "lc": "2026-12-01",
    "ic": "2026-12-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma",
@@ -12753,7 +12867,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster Blue dCi 115 Comfort",
@@ -12770,7 +12884,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma",
@@ -12803,7 +12917,7 @@
    "d": "2026-11-03",
    "avc": "2026-11-04",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 5008",
@@ -12820,7 +12934,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008 PureTech 130 EAT8 GT",
@@ -12836,7 +12950,7 @@
    "d": "2026-11-09",
    "avc": "2026-11-10",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008 PureTech 130 EAT8 Active",
@@ -12869,7 +12983,7 @@
    "d": "2026-11-01",
    "avc": "2026-11-03",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster TCe 150 EDC SL Prestige Extreme",
@@ -12886,7 +13000,9 @@
    "avc": "2026-12-01",
    "lc": "2026-12-01",
    "ic": "2026-12-01",
-   "cl": "Portocaliu"
+   "cl": "Portocaliu",
+   "mort": true,
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway",
@@ -12903,7 +13019,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Hyundai KONA 1.0 T-GDI 120 CP 6MT 2WD Highway",
@@ -12937,7 +13053,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Suzuki Vitara",
@@ -12954,7 +13070,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008",
@@ -12971,7 +13087,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008",
@@ -12987,7 +13103,7 @@
    "d": "2026-10-27",
    "avc": "2026-10-28",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway TCe 90 MT6 Extreme",
@@ -13054,7 +13170,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 3008 1.2 PureTech 130 S&S BVM6 Active Pack",
@@ -13088,7 +13204,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost MHEV Titanium",
@@ -13122,7 +13238,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Hyundai KONA",
@@ -13139,7 +13255,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster TCe 150 EDC Comfort",
@@ -13224,7 +13340,7 @@
    "lc": "2026-12-01",
    "ic": "2026-12-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Citroën C5 Aircross",
@@ -13342,7 +13458,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Volkswagen T-Roc",
@@ -13375,7 +13491,7 @@
    "d": "2026-10-21",
    "avc": "2026-10-22",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Suzuki Vitara 1.4 Boosterjet MHEV Passion",
@@ -13391,7 +13507,7 @@
    "d": "2026-10-21",
    "avc": "2026-10-22",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway TCe 90 MT6 Comfort",
@@ -13407,7 +13523,7 @@
    "d": "2026-11-17",
    "avc": "2026-11-18",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Volkswagen T-Cross 1.0 TSI Life",
@@ -13476,7 +13592,7 @@
    "gj": false,
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Volkswagen T-Cross 1.0 TSI OPF Life",
@@ -13510,7 +13626,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Nissan Qashqai",
@@ -13527,7 +13643,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.5 EcoBlue Titanium",
@@ -13544,7 +13660,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma",
@@ -13562,7 +13678,7 @@
    "gj": false,
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost MHEV Titanium",
@@ -13614,7 +13730,7 @@
    "gj": false,
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Kuga",
@@ -13663,7 +13779,7 @@
    "d": "2026-10-14",
    "avc": "2026-10-27",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008 1.5 BlueHDI EAT8 STT Allure Pack",
@@ -13680,7 +13796,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Volkswagen T-Cross 1.0 TSI Life",
@@ -13713,7 +13829,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Nissan Juke DIG-T DCT N-Connecta",
@@ -13731,7 +13847,7 @@
    "lc": "2026-12-01",
    "ic": "2026-12-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster 1.5 Blue dCi Comfort",
@@ -13764,7 +13880,7 @@
    "d": "2026-11-06",
    "avc": "2026-11-09",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster Blue dCi 115 2WD Prestige",
@@ -13800,7 +13916,7 @@
    "ic": "2026-12-01",
    "cl": "Negru",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster TCe 90 Essential",
@@ -13833,7 +13949,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 3008 1.2 PureTech 130 EAT8 Active Pack",
@@ -13918,7 +14034,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Volkswagen T-Cross 1.0 TSI Life",
@@ -13951,7 +14067,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008",
@@ -13968,7 +14084,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 3008 1.2 PureTech Turbo S&S Allure",
@@ -14001,7 +14117,7 @@
    "d": "2026-10-31",
    "avc": "2026-11-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost MHEV Titanium",
@@ -14036,7 +14152,7 @@
    "avc": "2026-12-01",
    "ic": "2026-12-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Renault Captur",
@@ -14106,7 +14222,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Renault Express",
@@ -14123,7 +14239,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Audi Q3 45 TFSIe S tronic",
@@ -14140,7 +14256,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008 1.5 BlueHDI BVM6 STT Active Pack",
@@ -14174,7 +14290,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway",
@@ -14191,7 +14307,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Suzuki Vitara 1.4 Boosterjet MHEV Passion",
@@ -14208,7 +14324,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma",
@@ -14242,7 +14358,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma",
@@ -14292,7 +14408,7 @@
    "d": "2026-10-28",
    "avc": "2026-10-29",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma",
@@ -14308,7 +14424,7 @@
    "d": "2026-10-17",
    "avc": "2026-11-13",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster ECO-G 100 Journey+",
@@ -14326,7 +14442,7 @@
    "lc": "2026-12-01",
    "ic": "2026-12-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Renault Captur TCe EDC FAP Intens",
@@ -14362,7 +14478,7 @@
    "ic": "2026-12-01",
    "cl": "Alb",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Kuga 1.5 EcoBoost FWD Titanium",
@@ -14379,7 +14495,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma",
@@ -14466,7 +14582,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Skoda Kamiq",
@@ -14484,7 +14600,7 @@
    "gj": false,
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 3008 1.2 PureTech Turbo S&S GT-Line",
@@ -14501,7 +14617,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway TCe 90 CVT Extreme",
@@ -14552,7 +14668,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Kuga 1.5 EcoBoost 2WD Titanium",
@@ -14569,7 +14685,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway ECO-G 100 MT6 Extreme+",
@@ -14602,7 +14718,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway TCe 90 MT6 Comfort",
@@ -14619,7 +14735,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Kuga 2.0 EcoBlue mHEV FWD ST Line",
@@ -14653,7 +14769,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster ECO-G 100 Comfort",
@@ -14670,7 +14786,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Jeep Renegade 1.5 FWD AT7 MHEV",
@@ -14769,7 +14885,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma",
@@ -14806,7 +14922,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Suzuki Vitara 1.4 Boosterjet MHEV Passion",
@@ -14871,7 +14987,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008 1.2 L PureTech STT EAT8 GT Line",
@@ -14922,7 +15038,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008",
@@ -14939,7 +15055,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster 1.5 Blue dCi Comfort",
@@ -14956,7 +15072,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost MHEV ST Line X",
@@ -14973,7 +15089,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost MHEV Titanium X",
@@ -15008,7 +15124,7 @@
    "gj": false,
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Volkswagen T-Roc 1.0 TSI Design",
@@ -15025,7 +15141,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster ECO-G 100 SL BlueLine",
@@ -15075,7 +15191,7 @@
    "d": "2026-10-20",
    "avc": "2026-10-21",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Renault Captur",
@@ -15091,7 +15207,7 @@
    "d": "2026-10-21",
    "avc": "2026-10-22",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway TCe 90 CVT Expression",
@@ -15107,7 +15223,7 @@
    "d": "2026-10-21",
    "avc": "2026-10-22",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Skoda Kamiq",
@@ -15140,7 +15256,7 @@
    "d": "2026-10-21",
    "avc": "2026-10-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008",
@@ -15157,7 +15273,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008 1.2 L PureTech STT EAT8 GT Line",
@@ -15174,7 +15290,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost MHEV ST Line",
@@ -15208,7 +15324,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008 PureTech 130 EAT8 Active",
@@ -15275,7 +15391,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma",
@@ -15291,7 +15407,7 @@
    "d": "2026-10-28",
    "avc": "2026-10-29",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Kia Sportage 1.6 DSL 7DCT HP 4x2 GT Line",
@@ -15308,7 +15424,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Renault Captur MHEV 140 Techno",
@@ -15324,7 +15440,7 @@
    "d": "2026-11-10",
    "avc": "2026-11-10",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster TCe 130 Journey",
@@ -15341,7 +15457,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008 1.2 PureTech EAT8 STT Active Pack",
@@ -15392,7 +15508,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Hyundai KONA",
@@ -15458,7 +15574,7 @@
    "d": "2026-10-23",
    "avc": "2026-10-26",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Volkswagen T-Cross 1.0 TSI Life",
@@ -15475,7 +15591,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster Blue dCi 115 4WD Comfort",
@@ -15542,7 +15658,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster Blue dCi 115 4WD Comfort",
@@ -15559,7 +15675,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster 1.5 Blue dCi 4WD Prestige",
@@ -15576,7 +15692,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster TCe 130 GPF Prestige jante 17\"",
@@ -15592,7 +15708,7 @@
    "d": "2026-10-20",
    "avc": "2026-10-21",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Suzuki Vitara 1.4 Boosterjet MHEV Cool",
@@ -15611,7 +15727,7 @@
    "ic": "2026-12-01",
    "cl": "Argintiu",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Kuga 1.5 EcoBlue A8 FWD Titanium",
@@ -15644,7 +15760,7 @@
    "d": "2026-11-07",
    "avc": "2026-11-17",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Suzuki S-Cross 1.4 Boosterjet Mild Hybrid AllGrip Passion",
@@ -15661,7 +15777,9 @@
    "avc": "2026-12-01",
    "lc": "2026-12-01",
    "ic": "2026-12-01",
-   "cl": "Albastru"
+   "cl": "Albastru",
+   "mort": true,
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Renault Captur TCe EDC FAP Intens",
@@ -15796,7 +15914,7 @@
    "gj": false,
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Hyundai KONA 1.0 T-GDI 120 CP 7 DCT 2WD Highway",
@@ -15813,7 +15931,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008",
@@ -15829,7 +15947,7 @@
    "d": "2026-10-01",
    "avc": "2026-10-19",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Kia Sportage 1.6 DSL MHEV 6MT HP 4x2 Classic",
@@ -15861,7 +15979,7 @@
    "d": "2026-10-29",
    "avc": "2026-10-30",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Volkswagen T-Cross",
@@ -15895,7 +16013,7 @@
    "lc": "2026-12-01",
    "ic": "2026-12-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "KGM Tivoli",
@@ -15962,7 +16080,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster Blue dCi 115 Expression",
@@ -15995,7 +16113,9 @@
    "d": "2026-11-12",
    "avc": "2026-12-01",
    "lc": "2026-12-01",
-   "ic": "2026-12-01"
+   "ic": "2026-12-01",
+   "mort": true,
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma",
@@ -16013,7 +16133,7 @@
    "gj": false,
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Renault Captur E-TECH Full 145 Equilibre",
@@ -16050,7 +16170,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster",
@@ -16067,7 +16187,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Volkswagen Caddy",
@@ -16084,7 +16204,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost MHEV ST Line",
@@ -16118,7 +16238,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Kuga 1.5 EcoBoost 2x4 Cool & Connect",
@@ -16170,7 +16290,7 @@
    "gj": false,
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Suzuki S-Cross 1.4 Boosterjet Mild Hybrid Cool",
@@ -16186,7 +16306,7 @@
    "d": "2026-10-16",
    "avc": "2026-10-30",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 5008",
@@ -16203,7 +16323,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008",
@@ -16219,7 +16339,7 @@
    "d": "2026-10-29",
    "avc": "2026-11-03",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway TCe 90 CVT Extreme",
@@ -16253,7 +16373,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Kuga",
@@ -16271,7 +16391,7 @@
    "lc": "2026-12-01",
    "ic": "2026-12-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Nissan Juke",
@@ -16322,7 +16442,7 @@
    "lc": "2026-12-01",
    "ic": "2026-12-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008 1.2 L PureTech STT EAT8 GT Line",
@@ -16454,7 +16574,9 @@
    "d": "2026-11-05",
    "avc": "2026-11-09",
    "av": true,
-   "av_motiv": "descrierea: \"accidentat\""
+   "av_motiv": "descrierea: \"accidentat\"",
+   "mort": true,
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway ECO-G 100 MT6 Expression",
@@ -16471,7 +16593,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Kia Sportage 1.6 DSL MHEV 7DCT HP 4x4 Plus",
@@ -16488,7 +16610,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster TCe 150 EDC Prestige",
@@ -16506,7 +16628,7 @@
    "gj": false,
    "lc": "2026-11-26",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster Blue dCi 115 4WD Prestige",
@@ -16524,7 +16646,7 @@
    "lc": "2026-12-01",
    "ic": "2026-12-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster 1.5 dCi 4WD Comfort",
@@ -16541,7 +16663,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost Titanium",
@@ -16574,7 +16696,7 @@
    "d": "2026-10-18",
    "avc": "2026-11-09",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Volkswagen T-Cross 1.0 TSI DSG Style",
@@ -16590,7 +16712,7 @@
    "d": "2026-11-02",
    "avc": "2026-11-09",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Renault Captur TCe 140 EDC Intense",
@@ -16690,7 +16812,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster Blue dCi 115 4WD Comfort",
@@ -16795,7 +16917,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway ECO-G 100 MT6 Expression",
@@ -16811,7 +16933,7 @@
    "d": "2026-10-20",
    "avc": "2026-10-21",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma",
@@ -16843,7 +16965,7 @@
    "d": "2026-10-21",
    "avc": "2026-10-22",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Renault Captur",
@@ -16859,7 +16981,7 @@
    "d": "2026-10-12",
    "avc": "2026-10-22",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Volkswagen T-Cross",
@@ -16894,7 +17016,7 @@
    "av": true,
    "av_motiv": "descrierea: \"accidentat\"",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Citroën C5 Aircross",
@@ -16910,7 +17032,7 @@
    "d": "2026-10-23",
    "avc": "2026-10-26",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008 1.2L PureTech 130 S&S EAT8 Allure",
@@ -16959,7 +17081,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway",
@@ -16977,7 +17099,7 @@
    "av": true,
    "av_motiv": "descrierea: \"accidentat\"",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Volkswagen T-Cross",
@@ -16993,7 +17115,7 @@
    "d": "2026-10-16",
    "avc": "2026-10-30",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma",
@@ -17178,7 +17300,9 @@
    "d": "2026-11-05",
    "lc": "2026-12-01",
    "avc": "2026-12-01",
-   "ic": "2026-12-01"
+   "ic": "2026-12-01",
+   "mort": true,
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Hyundai Tucson 1.6 GDI 2WD 6MT Comfort",
@@ -17198,6 +17322,23 @@
    "cl": "Alb"
   },
   {
+   "m": "Dacia Duster 1.5 Blue dCi 4WD Comfort",
+   "an": 2022,
+   "km": 100000,
+   "cp": 115,
+   "f": "diesel",
+   "cl": "Alb",
+   "p": 14990,
+   "z": "Otopeni",
+   "src": "autovit",
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-ver-1-5-blue-dci-4wd-comfort-ID7HR900.html",
+   "warn": null,
+   "d": "2026-12-05",
+   "ic": "2026-12-06",
+   "lc": "2026-12-06",
+   "avc": "2026-12-06"
+  },
+  {
    "m": "Renault Arkana E-TECH Full 145 Evolution",
    "an": 2023,
    "km": 99120,
@@ -17211,7 +17352,7 @@
    "d": "2026-10-26",
    "avc": "2026-10-26",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster Blue dCi 115 2WD Prestige",
@@ -17243,7 +17384,7 @@
    "d": "2026-11-02",
    "avc": "2026-11-03",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Renault Captur TCe EDC FAP Zen",
@@ -17277,7 +17418,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Volkswagen T-Cross 1.0 TSI Style",
@@ -17294,7 +17435,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma",
@@ -17313,7 +17454,7 @@
    "ic": "2026-12-01",
    "cl": "Alb",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Jeep Renegade 1.3 T-GDI 4xe Automatik Trailhawk",
@@ -17329,7 +17470,7 @@
    "d": "2026-10-11",
    "avc": "2026-10-30",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Kuga",
@@ -17345,7 +17486,7 @@
    "d": "2026-10-09",
    "avc": "2026-11-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Kuga",
@@ -17362,7 +17503,7 @@
    "avc": "2026-11-23",
    "lc": "2026-11-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Kuga 1.5 EcoBlue Aut. TITANIUM",
@@ -17394,7 +17535,7 @@
    "d": "2026-10-10",
    "avc": "2026-11-09",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster",
@@ -17412,7 +17553,7 @@
    "lc": "2026-12-01",
    "ic": "2026-12-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Renault Captur TCe 90 Zen",
@@ -17446,7 +17587,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster",
@@ -17463,7 +17604,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster",
@@ -17480,7 +17621,7 @@
    "avc": "2026-10-17",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Suzuki Vitara 1.4 Boosterjet MHEV Luxus",
@@ -17513,7 +17654,7 @@
    "d": "2026-10-07",
    "avc": "2026-10-19",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma",
@@ -17529,7 +17670,7 @@
    "d": "2026-10-17",
    "avc": "2026-10-21",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster",
@@ -17545,7 +17686,7 @@
    "d": "2026-10-19",
    "avc": "2026-10-22",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Kia Sportage 1.6 CRDI 2WD Eco-Dynamics+ (48V M-H) DCT GT-line",
@@ -17561,7 +17702,7 @@
    "d": "2026-10-07",
    "avc": "2026-10-26",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Kia Sportage 1.6 T-GDI 7DCT 4x4 Style",
@@ -17577,7 +17718,7 @@
    "d": "2026-10-04",
    "avc": "2026-10-31",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 2008 1.2 PureTech EAT8 STT Allure Pack",
@@ -17765,7 +17906,7 @@
    "lc": "2026-12-01",
    "avc": "2026-12-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Jeep Renegade 1.3 T-GDI 4xe Automatik S-Edition",
@@ -18061,7 +18202,7 @@
    "lc": "2026-12-02",
    "avc": "2026-12-02",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Kia Sportage",
@@ -18307,7 +18448,7 @@
    "lc": "2026-12-01",
    "avc": "2026-12-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Renault Koleos",
@@ -18432,7 +18573,9 @@
    "d": "2026-11-05",
    "ic": "2026-12-01",
    "lc": "2026-12-01",
-   "avc": "2026-12-01"
+   "avc": "2026-12-01",
+   "mort": true,
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Suzuki S-Cross",
@@ -18487,6 +18630,40 @@
    "tip": "MHEV",
    "cv": "manuala",
    "hb": "2026-12-04"
+  },
+  {
+   "m": "Skoda Kamiq 1.0 TSI DSG Style",
+   "an": 2020,
+   "km": 49000,
+   "cp": 115,
+   "f": "benzina",
+   "cl": "Albastru",
+   "p": 15900,
+   "z": "Bucuresti",
+   "src": "autovit",
+   "u": "https://www.autovit.ro/autoturisme/anunt/skoda-kamiq-ver-1-0-tsi-dsg-style-ID7HR9h5.html",
+   "warn": null,
+   "d": "2026-12-05",
+   "ic": "2026-12-06",
+   "lc": "2026-12-06",
+   "avc": "2026-12-06"
+  },
+  {
+   "m": "Skoda Kamiq 1.0 TSI Ambition",
+   "an": 2023,
+   "km": 36217,
+   "cp": 110,
+   "f": "benzina",
+   "cl": "Albastru",
+   "p": 15901,
+   "z": "Bacau",
+   "src": "autovit",
+   "u": "https://www.autovit.ro/autoturisme/anunt/skoda-kamiq-ver-1-0-tsi-ambition-ID7HR9cf.html",
+   "warn": null,
+   "d": "2026-12-05",
+   "ic": "2026-12-06",
+   "lc": "2026-12-06",
+   "avc": "2026-12-06"
   },
   {
    "m": "Peugeot 2008 PureTech 155 EAT8 GT Pack",
@@ -18579,7 +18756,7 @@
    "aut": 50,
    "abs": "bat,aut",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost MHEV ST Line X",
@@ -18597,6 +18774,23 @@
    "ic": "2026-12-02",
    "lc": "2026-12-02",
    "avc": "2026-12-02"
+  },
+  {
+   "m": "Peugeot 2008 1.2 PureTech EAT8 STT GT",
+   "an": 2022,
+   "km": 87800,
+   "cp": 130,
+   "f": "benzina",
+   "cl": null,
+   "p": 15990,
+   "z": "Oradea",
+   "src": "autovit",
+   "u": "https://www.autovit.ro/autoturisme/anunt/peugeot-2008-ver-1-2-puretech-eat8-stt-gt-ID7HR9fl.html",
+   "warn": "Motor cu curea de distributie in baie de ulei (PureTech sau 1.0 EcoBoost) - cere dovada schimbarii ei.",
+   "d": "2026-12-05",
+   "ic": "2026-12-06",
+   "lc": "2026-12-06",
+   "avc": "2026-12-06"
   },
   {
    "m": "Suzuki Vitara 1.4 Boosterjet MHEV Passion",
@@ -18666,7 +18860,7 @@
    "lc": "2026-12-01",
    "avc": "2026-12-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "MG HS",
@@ -18928,7 +19122,7 @@
    "lc": "2026-12-01",
    "avc": "2026-12-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Mazda CX-30 e-SKYACTIV G122 MHEV Plus",
@@ -19276,7 +19470,7 @@
    "lc": "2026-12-01",
    "avc": "2026-12-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 3008 1.2 PureTech 130 EAT8 Active Pack",
@@ -19379,6 +19573,23 @@
    "ic": "2026-12-01",
    "lc": "2026-12-01",
    "avc": "2026-12-01"
+  },
+  {
+   "m": "Skoda Karoq 1.5 TSI Selection",
+   "an": 2023,
+   "km": 19000,
+   "cp": 150,
+   "f": "benzina",
+   "cl": "Negru",
+   "p": 16500,
+   "z": "Sfantu Gheorghe",
+   "src": "autovit",
+   "u": "https://www.autovit.ro/autoturisme/anunt/skoda-karoq-ver-1-5-tsi-selection-ID7HR6Es.html",
+   "warn": null,
+   "d": "2026-12-05",
+   "ic": "2026-12-06",
+   "lc": "2026-12-06",
+   "avc": "2026-12-06"
   },
   {
    "m": "Ford Puma",
@@ -19540,7 +19751,9 @@
    "d": "2026-11-05",
    "ic": "2026-12-01",
    "lc": "2026-12-01",
-   "avc": "2026-12-01"
+   "avc": "2026-12-01",
+   "mort": true,
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Peugeot 3008 1.2 PureTech S&S EAT8 Allure",
@@ -19752,7 +19965,7 @@
    "lc": "2026-12-01",
    "avc": "2026-12-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Suzuki S-Cross 1.4 Boosterjet Mild Hybrid Cool Connect",
@@ -19812,6 +20025,29 @@
    "hb": "2026-12-04"
   },
   {
+   "m": "Ford Kuga",
+   "an": 2021,
+   "km": 73500,
+   "cp": 225,
+   "f": "hibrid plug-in",
+   "cl": "Albastru",
+   "p": 16900,
+   "z": "Brasov",
+   "src": "autovit",
+   "u": "https://www.autovit.ro/autoturisme/anunt/ford-kuga-ID7HR9ee.html",
+   "warn": null,
+   "d": "2026-12-05",
+   "ic": "2026-12-06",
+   "lc": "2026-12-06",
+   "avc": "2026-12-06",
+   "tip": "PHEV",
+   "cv": "automata",
+   "bat": 14.4,
+   "aut": 56,
+   "abs": "bat,aut",
+   "hb": "2026-12-06"
+  },
+  {
    "m": "Hyundai KONA Advantage",
    "an": 2023,
    "km": 75800,
@@ -19833,7 +20069,7 @@
    "bat": 39.2,
    "aut": 289,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Nissan Qashqai 1.3 DIG-T MHEV Xtronic N-Connecta",
@@ -19869,7 +20105,7 @@
    "lc": "2026-12-01",
    "avc": "2026-12-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster TCe 90 Essential",
@@ -20059,7 +20295,7 @@
    "lc": "2026-12-01",
    "avc": "2026-12-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Ford Kuga 2.5 Duratec FHEV AWD Titanium",
@@ -20214,6 +20450,23 @@
    "avc": "2026-12-01"
   },
   {
+   "m": "MG HS 1.5T-GDI Aut. Luxury",
+   "an": 2024,
+   "km": 50800,
+   "cp": 162,
+   "f": "benzina",
+   "cl": "Maro",
+   "p": 16999,
+   "z": "Satu Mare",
+   "src": "autovit",
+   "u": "https://www.autovit.ro/autoturisme/anunt/mg-hs-ver-1-5t-gdi-aut-luxury-ID7HR9hi.html",
+   "warn": null,
+   "d": "2026-12-05",
+   "ic": "2026-12-06",
+   "lc": "2026-12-06",
+   "avc": "2026-12-06"
+  },
+  {
    "m": "MG ZS",
    "an": 2024,
    "km": 14900,
@@ -20228,7 +20481,9 @@
    "d": "2026-11-20",
    "ic": "2026-12-01",
    "lc": "2026-12-01",
-   "avc": "2026-12-01"
+   "avc": "2026-12-01",
+   "mort": true,
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Skoda Kamiq 1.5 TSI DSG Style",
@@ -20281,7 +20536,7 @@
    "lc": "2026-12-01",
    "avc": "2026-12-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Volkswagen T-Cross 1.0 TSI DSG Life",
@@ -20472,7 +20727,7 @@
    "d": "2026-09-29",
    "gj": false,
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Sandero Stepway ECO-G 120 Extreme",
@@ -20574,7 +20829,7 @@
    "aut": 56,
    "abs": "aut",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Kia Sportage 1.6 DSL MHEV 7DCT HP 4x4 Style",
@@ -20859,7 +21114,7 @@
    "lc": "2026-12-01",
    "avc": "2026-12-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Renault Captur",
@@ -20967,7 +21222,9 @@
    "d": "2026-11-05",
    "ic": "2026-12-01",
    "lc": "2026-12-01",
-   "avc": "2026-12-01"
+   "avc": "2026-12-01",
+   "mort": true,
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Mazda CX-30 e-SKYACTIV G122 MHEV",
@@ -20984,7 +21241,9 @@
    "d": "2026-11-05",
    "ic": "2026-12-01",
    "lc": "2026-12-01",
-   "avc": "2026-12-01"
+   "avc": "2026-12-01",
+   "mort": true,
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Dacia Duster",
@@ -21003,7 +21262,7 @@
    "lc": "2026-12-01",
    "avc": "2026-12-01",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Hyundai Tucson",
@@ -21074,6 +21333,43 @@
    "avc": "2026-12-05"
   },
   {
+   "m": "Renault Arkana E-Tech RS Line",
+   "an": 2021,
+   "km": 39903,
+   "cp": 145,
+   "f": "hibrid",
+   "cl": null,
+   "p": 17500,
+   "z": "Bragadiru",
+   "src": "autovit",
+   "u": "https://www.autovit.ro/autoturisme/anunt/renault-arkana-ver-e-tech-rs-line-ID7HR9kk.html",
+   "warn": null,
+   "d": "2026-12-05",
+   "ic": "2026-12-06",
+   "lc": "2026-12-06",
+   "avc": "2026-12-06",
+   "tip": "HIB",
+   "cv": "automata",
+   "hb": "2026-12-06"
+  },
+  {
+   "m": "Jeep Renegade 1.3 Turbo 4x2 DDCT6 80th Anniversary",
+   "an": 2021,
+   "km": 36500,
+   "cp": 150,
+   "f": "benzina",
+   "cl": "Alb",
+   "p": 17500,
+   "z": "Bucuresti",
+   "src": "autovit",
+   "u": "https://www.autovit.ro/autoturisme/anunt/jeep-renegade-ver-1-3-turbo-4x2-ddct6-80th-anniversary-ID7HR380.html",
+   "warn": null,
+   "d": "2026-11-14",
+   "ic": "2026-12-06",
+   "lc": "2026-12-06",
+   "avc": "2026-12-06"
+  },
+  {
    "m": "Dacia Duster TCe 150 4WD Sondermodell Extreme",
    "an": 2022,
    "km": 50273,
@@ -21102,7 +21398,7 @@
    "d": "2026-10-22",
    "avc": "2026-10-23",
    "mort": true,
-   "mort_din": "2026-12-05"
+   "mort_din": "2026-12-06"
   },
   {
    "m": "Hyundai Tucson",
