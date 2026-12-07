@@ -46,22 +46,22 @@
  {
   "cartier": "Trei Stejari",
   "nv": 5,
-  "nc": 15,
+  "nc": 14,
   "pret": 89000,
   "ppm": 1955,
-  "chirie": 370,
-  "ani": 20,
+  "chirie": 375,
+  "ani": 19.8,
   "linkVanzare": "https://www.storia.ro/ro/rezultate/vanzare/apartament/sibiu/sibiu/trei-stejari",
   "linkChirie": "https://www.storia.ro/ro/rezultate/inchiriere/apartament/sibiu/sibiu/trei-stejari"
  },
  {
   "cartier": "Hipodrom III",
   "nv": 19,
-  "nc": 32,
+  "nc": 31,
   "pret": 95000,
   "ppm": 2060,
-  "chirie": 355,
-  "ani": 22.3,
+  "chirie": 359,
+  "ani": 22.1,
   "linkVanzare": "https://www.storia.ro/ro/rezultate/vanzare/apartament/sibiu/sibiu/hipodrom-iii",
   "linkChirie": "https://www.storia.ro/ro/rezultate/inchiriere/apartament/sibiu/sibiu/hipodrom-iii"
  },
@@ -77,6 +77,17 @@
   "linkChirie": "https://www.storia.ro/ro/rezultate/inchiriere/apartament/sibiu/sibiu/centrul-istoric"
  },
  {
+  "cartier": "Tineretului",
+  "nv": 6,
+  "nc": 4,
+  "pret": 140000,
+  "ppm": 2829,
+  "chirie": 485,
+  "ani": 24.1,
+  "linkVanzare": "https://www.storia.ro/ro/rezultate/vanzare/apartament/sibiu/sibiu/tineretului",
+  "linkChirie": "https://www.storia.ro/ro/rezultate/inchiriere/apartament/sibiu/sibiu/tineretului"
+ },
+ {
   "cartier": "Hipodrom I",
   "nv": 19,
   "nc": 7,
@@ -86,17 +97,6 @@
   "ani": 24.7,
   "linkVanzare": "https://www.storia.ro/ro/rezultate/vanzare/apartament/sibiu/sibiu/hipodrom-i",
   "linkChirie": "https://www.storia.ro/ro/rezultate/inchiriere/apartament/sibiu/sibiu/hipodrom-i"
- },
- {
-  "cartier": "Tineretului",
-  "nv": 6,
-  "nc": 6,
-  "pret": 140000,
-  "ppm": 2829,
-  "chirie": 470,
-  "ani": 24.8,
-  "linkVanzare": "https://www.storia.ro/ro/rezultate/vanzare/apartament/sibiu/sibiu/tineretului",
-  "linkChirie": "https://www.storia.ro/ro/rezultate/inchiriere/apartament/sibiu/sibiu/tineretului"
  },
  {
   "cartier": "Vasile Aaron",
