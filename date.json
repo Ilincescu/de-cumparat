@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-06 06:58",
+ "actualizat": "2026-12-07 06:58",
  "buget_total": 250000,
  "note": "Editeaza fisierul asta ca sa adaugi/stergi anunturi. Campuri: k = casa|ap, p = pret EUR, t = titlu, z = zona, r = camere, a = mp utili (null daca nu se stie), g = curte/teren (null daca nu se stie), c = proprie|comuna|null, af = true daca e in afara orasului Sibiu, src = storia|olx|facebook|publi24, u = link, d = data la care anuntul a fost vazut ultima oara. Criterii fixe: casa cu curte proprie si minim 50 mp utili; apartament de 2 camere, fara mansarda, fara apartamente de la dezvoltator (ansambluri noi, la alb, Magnolia/Residence si similare).",
  "observatii_casa": [
@@ -7481,21 +7481,6 @@
    "c": null,
    "src": "publi24",
    "u": "https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/case-vile/anunt/casa-de-vinzare-pe-strada-podului-100-sibiu/f94003f48f897i641h143ff49i8770d1.html",
-   "warn": "Din publi24; detalii neverificate in descriere.",
-   "d": "2026-10-17"
-  },
-  {
-   "k": "casa",
-   "p": 175000,
-   "t": "Casa și teren de vânzare în Turnișor",
-   "z": "Turnisor",
-   "r": 3,
-   "a": null,
-   "g": null,
-   "gm": null,
-   "c": null,
-   "src": "publi24",
-   "u": "https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/case-vile/anunt/casa-si-teren-de-vanzare-in-turnisor/8g49h8i6614g7427dhh0g2d9fg8ded21.html",
    "warn": "Din publi24; detalii neverificate in descriere.",
    "d": "2026-10-17"
   },
@@ -16263,7 +16248,7 @@
   },
   {
    "k": "ap",
-   "p": 68500,
+   "p": 68000,
    "t": "Apartament 2 camere semidecomandat etaj 4",
    "z": "Hipodrom III, Sibiu",
    "r": 2,
@@ -16274,7 +16259,7 @@
    "src": "storia",
    "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-semidecomandat-etaj-4-IDJojf",
    "warn": "Declarata de renovat in fisa tehnica.",
-   "d": "2026-11-30"
+   "d": "2026-12-07"
   },
   {
    "k": "casa",
