@@ -32,3 +32,19 @@
 **Ce a picat:**
 - Nimic din update.js.
 - imobiliare.ro si Facebook n-au fost citite (raman "DE RELUAT" in arhiva.js si lipsa_browser in ultima-rulare.json).
+
+## Completare de pe laptop (reluare, 7 dec, 08:00-09:13)
+
+Iesire prin Digi (Sibiu), fara VPN. Pasii din browser refacuti toti, apoi `node tools/update.js` complet de doua ori.
+
+**Din browser:**
+- imobiliare.ro chirii: 637 de carduri din 22 de pagini, 2 fara pret; 593 intrate in chirii-externe (295 cu cartier).
+- imobiliare.ro case: 732 de carduri din 25 de pagini, 276 sub 250.000 €; 135 trec filtrele, 0 noi. Dupa 23 + 26 de cereri, deschiderea anunturilor a dat 403 de la prima pereche: 0 descrieri, au ramas textele de pe card.
+- OLX case: 18, toate deschise; 17 in oras, 5 trec filtrele, 0 noi.
+- OLX chirii: 105 (pagini 1-21), 69 intrate in chirii-externe.
+- Facebook case (cu cont): 30 de carduri, 20 cu descriere; 11 in oras, 3 trec filtrele, 0 noi.
+- Facebook chirii: sarit - apelul din browser a stat 30 de minute fara raspuns.
+
+**Ce a picat:** prima rulare update.js (09:03) a avut `scan.js storia` esuat; rerulat separat a mers (1.474 de anunturi), apoi update.js complet a doua oara fara erori (09:13). Liste: case 452, apartamente 573, masini 1.276, biciclete 25.
+
+**Top apartamente schimbat:** a intrat apartamentul de 40 mp din 1985, 63.500 € - https://www.storia.ro/ro/oferta/apartament-de-vanzare-IDJqVC ; a iesit cel din Terezian, str. Rusciorului (78.000 €). Am vazut toate cele 9 poze: living si dormitor separate cu usa, bucatarie inchisa, baie renovata, fara pete de umezeala, fara scara interioara sau dezumidificatoare. Curat. Topul de case e neschimbat.
