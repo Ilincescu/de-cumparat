@@ -11743,7 +11743,9 @@
    "avc": "2026-12-01",
    "gj": false,
    "lc": "2026-12-01",
-   "ic": "2026-12-01"
+   "ic": "2026-12-01",
+   "mort": true,
+   "mort_din": "2026-12-07"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost MHEV Titanium",
@@ -13806,9 +13808,10 @@
    "u": "https://www.autovit.ro/autoturisme/anunt/ford-puma-ID7HQGhb.html",
    "warn": "Motor cu curea de distributie in baie de ulei (PureTech sau 1.0 EcoBoost) - cere dovada schimbarii ei.",
    "d": "2026-09-28",
-   "avc": "2026-11-23",
+   "avc": "2026-12-07",
    "gj": false,
-   "lc": "2026-11-23"
+   "lc": "2026-12-07",
+   "ic": "2026-12-07"
   },
   {
    "m": "Ford Puma 1.0 EcoBoost MHEV Titanium",
@@ -21625,6 +21628,17 @@
    "ic": "2026-12-01",
    "lc": "2026-12-01",
    "avc": "2026-12-01"
+  },
+  {
+   "m": "Jeep Compass",
+   "an": 2008,
+   "km": null,
+   "p": 838,
+   "z": "Sibiu (licitatie ANAF)",
+   "src": "anaf",
+   "u": "https://elicitatii.anaf.ro/publicitate/produs/12600029797000000049787-autoturism-marca-jeep-model-compass-2007-2011",
+   "warn": "Licitatie ANAF: pornire 4480 lei, licitatia din 2027-01-06. Fara km in anunt; se cumpara cum e, fara garantie.",
+   "d": "2026-12-07"
   }
  ]
 }

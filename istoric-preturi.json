@@ -3629,6 +3629,10 @@
     {
      "d": "2026-11-09",
      "p": 49300
+    },
+    {
+     "d": "2026-12-07",
+     "p": 48000
     }
    ]
   },
@@ -19435,6 +19439,10 @@
     {
      "d": "2026-10-04",
      "p": 49000
+    },
+    {
+     "d": "2026-12-07",
+     "p": 47000
     }
    ]
   },
@@ -49141,6 +49149,36 @@
     {
      "d": "2026-12-07",
      "p": 4431
+    }
+   ]
+  },
+  "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-4-camere-276282984": {
+   "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-4-camere-276282984",
+   "t": "Casa individuala in Sibiu | Lazaret, Lupeni | video",
+   "preturi": [
+    {
+     "d": "2026-12-07",
+     "p": 195000
+    }
+   ]
+  },
+  "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-276283038": {
+   "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-276283038",
+   "t": "Casa individuala mobilata cu 4 camere 2 bai si garaj in Gusterita",
+   "preturi": [
+    {
+     "d": "2026-12-07",
+     "p": 223700
+    }
+   ]
+  },
+  "ID7HQZFT": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/hyundai-kona-ID7HQZFT.html",
+   "t": "Hyundai KONA",
+   "preturi": [
+    {
+     "d": "2026-12-07",
+     "p": 11800
     }
    ]
   }
