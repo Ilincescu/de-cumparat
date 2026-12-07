@@ -39,14 +39,19 @@ function cautari() {
   // 27 noiembrie: Google cere captcha după 6–8 căutări pe rulare, din 63. Ca rulările să se completeze
   // una pe alta, și nu să citească mereu aceleași dusuri spre Bangkok, merg întâi cheile necitite, apoi
   // cele citite cel mai demult (după zboruri-asia.json); la egalitate, ordinea pe traseu de mai sus.
-  const ultima = {};
+  // 7 decembrie: OTP-HAN-2027-03-06 a picat („Oops”) în 3 rulări la rând și, fiind prima în coadă, a
+  // blocat fiecare rulare. O cheie picată în cel puțin 2 rulări de la ultima citire reușită merge la coadă.
+  const ultima = {}, picate = {};
   try {
     const ist = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'zboruri-asia.json'), 'utf8'));
-    for (const r of ist.rulari || []) for (const [k, v] of Object.entries(r.sensuri || {}))
-      if (!v.fail && v.pret != null && (!ultima[k] || ultima[k] < r.data)) ultima[k] = r.data;
+    for (const r of ist.rulari || []) for (const [k, v] of Object.entries(r.sensuri || {})) {
+      if (!v.fail && v.pret != null) { if (!ultima[k] || ultima[k] < r.data) ultima[k] = r.data; picate[k] = 0; }
+      else if (v.fail) picate[k] = (picate[k] || 0) + 1;
+    }
   } catch {}
   const ord = L.map((x, i) => [x, i]);
-  ord.sort((a, b) => (ultima[a[0].join('-')] || '').localeCompare(ultima[b[0].join('-')] || '') || a[1] - b[1]);
+  const rau = x => ((picate[x.join('-')] || 0) >= 2 ? 1 : 0);
+  ord.sort((a, b) => rau(a[0]) - rau(b[0]) || (ultima[a[0].join('-')] || '').localeCompare(ultima[b[0].join('-')] || '') || a[1] - b[1]);
   return ord.map(x => x[0]).filter(([f, t, z]) => !only.length || only.includes(`${f}-${t}-${z}`));
 }
 

@@ -45,9 +45,14 @@ care nu mai e adevărată în loc să adaugi una care o contrazice.
 
 ## Rularea din 5 decembrie 2026
 
-- 12 min: 4 citite (SGN→OTP 728–938 €), 6 picate cu „Oops”/rezultate necitibile, apoi captcha la a 11-a.
-  „Oops” la rând vine înaintea captcha-ului. Reparat: pauză de 60 s după o căutare picată, oprire după 3 la rând.
-- Durata: 26–31 de zile (REGULI.md, 4 dec), deși config-ul are min 25; la combinare se aplică 26.
+- 4 citite, 6 „Oops”, captcha la a 11-a. Acum: pauză de 60 s după o picată, oprire după 3 la rând.
+  Durata 26–31 de zile (REGULI.md, 4 dec), deși config-ul are min 25.
+
+## Rularea din 7 decembrie 2026
+
+- 3 min, nimic citit: OTP→HAN 6 mar „Oops” (a treia rulare la rând), captcha la a doua căutare.
+- Reparat: o cheie picată în ≥2 rulări de la ultima citire reușită merge la coada listei, nu în față.
+  Combinațiile din 3 dec ies din fereastră pe 8 dec: rularea din 9 dec trebuie să le recitească.
 
 ## Reper, 22 noiembrie 2026 (de persoană, din București)
 

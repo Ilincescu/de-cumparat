@@ -1186,6 +1186,60 @@
     },
     "BKK-SGN": null
    }
+  },
+  {
+   "data": "2026-12-07",
+   "sursa": "Playwright (tools/zboruri-asia.js), Google Flights, hl=en, curr=EUR, gl=RO, 1 adult, economy; fara SERPAPI_KEY",
+   "sensuri": {
+    "OTP-HAN-2027-03-06": {
+     "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20HAN%20from%20OTP%20on%202027-03-06&hl=en&curr=EUR&gl=RO",
+     "fail": "Google Flights: „Oops, something went wrong” (2 încercări)",
+     "incercari": 2
+    },
+    "SGN-OTP-2027-03-28": {
+     "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20to%20OTP%20from%20SGN%20on%202027-03-28&hl=en&curr=EUR&gl=RO",
+     "fail": "captcha Google (pagina „unusual traffic”)",
+     "incercari": 1
+    }
+   },
+   "nota": "Nicio cautare citita: OTP->HAN 6 mar 'Oops' (a treia rulare la rand), captcha la a doua, 07:42-07:45 UTC. Combinatiile sunt cele din 3 dec, inca in fereastra de 4 zile.",
+   "cea_mai_buna_combinatie": {
+    "BKK-KUL": null,
+    "BKK-SIN": null,
+    "DPS-SIN": {
+     "pret": 1044,
+     "dus": "OTP-DPS-2027-02-27",
+     "dus_citit": "2026-12-03",
+     "intors": "SIN-OTP-2027-03-30",
+     "intors_citit": "2026-12-03",
+     "zile": 31
+    },
+    "SIN-BKK": {
+     "pret": 1118,
+     "dus": "OTP-SIN-2027-03-01",
+     "dus_citit": "2026-12-03",
+     "intors": "BKK-OTP-2027-03-30",
+     "intors_citit": "2026-12-03",
+     "zile": 29
+    },
+    "KUL-BKK": {
+     "pret": 1014,
+     "dus": "OTP-KUL-2027-03-01",
+     "dus_citit": "2026-12-03",
+     "intors": "BKK-OTP-2027-03-30",
+     "intors_citit": "2026-12-03",
+     "zile": 29
+    },
+    "HAN-BKK": {
+     "pret": 1228,
+     "dus": "OTP-HAN-2027-02-27",
+     "dus_citit": "2026-12-03",
+     "intors": "BKK-OTP-2027-03-30",
+     "intors_citit": "2026-12-03",
+     "zile": 31
+    },
+    "BKK-SGN": null
+   }
   }
  ]
 }
