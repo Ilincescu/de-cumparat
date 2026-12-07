@@ -1,5 +1,5 @@
 {
- "generat": "2026-12-07 04:58",
+ "generat": "2026-12-07 07:54",
  "de_la": "2026-12-06",
  "pana_la": "2026-12-07",
  "case_noi": 0,
@@ -46,6 +46,34 @@
    "scor": 19.03974118598581
   },
   {
+   "alte": [],
+   "pret": 54000,
+   "mpu": 36,
+   "zona": "Lazaret, Sibiu",
+   "creat": "2024-08-22",
+   "chirie": 350,
+   "chirie_din": "oras",
+   "chirie_n": 61,
+   "chirie_mp": [
+    31,
+    41
+   ],
+   "ani": 20.9,
+   "net": 2680,
+   "luni_goale": 2,
+   "cost_total": 55944,
+   "fara_comision": false,
+   "riscuri": [
+    "zona din anunț Lazaret, pinul Storia Strand I",
+    "nu scrie de centrală proprie"
+   ],
+   "la_casa": false,
+   "nou": false,
+   "titlu": "Apartament 2 camere zona Lazaret",
+   "url": "https://www.storia.ro/ro/oferta/apartament-2-camere-zona-lazaret-IDBcBD",
+   "scor": 20.87462686567164
+  },
+  {
    "alte": [
     {
      "pret": 78000,
@@ -78,34 +106,6 @@
    "titlu": "Apartament 2 camere de vanzare - 46 MPU - Parter - Terezian Sibiu",
    "url": "https://www.storia.ro/ro/oferta/apartament-2-camere-de-vanzare-46-mpu-parter-terezian-sibiu-IDHGRd",
    "scor": 21.41176470588235
-  },
-  {
-   "alte": [],
-   "pret": 54000,
-   "mpu": 36,
-   "zona": "Lazaret, Sibiu",
-   "creat": "2024-08-22",
-   "chirie": 340,
-   "chirie_din": "oras",
-   "chirie_n": 66,
-   "chirie_mp": [
-    31,
-    41
-   ],
-   "ani": 21.6,
-   "net": 2588,
-   "luni_goale": 2,
-   "cost_total": 55944,
-   "fara_comision": false,
-   "riscuri": [
-    "zona din anunț Lazaret, pinul Storia Strand I",
-    "nu scrie de centrală proprie"
-   ],
-   "la_casa": false,
-   "nou": false,
-   "titlu": "Apartament 2 camere zona Lazaret",
-   "url": "https://www.storia.ro/ro/oferta/apartament-2-camere-zona-lazaret-IDBcBD",
-   "scor": 21.616692426584233
   }
  ],
  "surse": [

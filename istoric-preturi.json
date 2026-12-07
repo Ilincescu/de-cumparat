@@ -55,7 +55,7 @@
      "p": 158000
     },
     {
-     "d": "2026-09-25",
+     "d": "2026-09-28",
      "p": 165000
     }
    ]
@@ -507,7 +507,7 @@
      "p": 199990
     },
     {
-     "d": "2026-09-25",
+     "d": "2026-09-28",
      "p": 185000
     }
    ]
@@ -1815,7 +1815,7 @@
      "p": 75000
     },
     {
-     "d": "2026-09-25",
+     "d": "2026-09-28",
      "p": 92000
     }
    ]
@@ -3021,7 +3021,7 @@
      "p": 77000
     },
     {
-     "d": "2026-09-25",
+     "d": "2026-09-28",
      "p": 110000
     }
    ]
@@ -3033,10 +3033,6 @@
     {
      "d": "2026-09-13",
      "p": 68000
-    },
-    {
-     "d": "2026-09-25",
-     "p": 55000
     },
     {
      "d": "2026-09-28",
@@ -3217,7 +3213,7 @@
      "p": 85900
     },
     {
-     "d": "2026-09-25",
+     "d": "2026-09-28",
      "p": 81990
     },
     {
@@ -4481,7 +4477,7 @@
      "p": 89000
     },
     {
-     "d": "2026-09-25",
+     "d": "2026-10-04",
      "p": 84999
     }
    ]
@@ -49065,6 +49061,86 @@
     {
      "d": "2026-12-06",
      "p": 17500
+    }
+   ]
+  },
+  "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-OLX_ID7HR9Ae.html": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-OLX_ID7HR9Ae.html",
+   "t": "Dacia Sandero Stepway",
+   "preturi": [
+    {
+     "d": "2026-12-07",
+     "p": 9980
+    }
+   ]
+  },
+  "ID7HR9hz": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/renault-express-ID7HR9hz.html",
+   "t": "Renault Express",
+   "preturi": [
+    {
+     "d": "2026-12-07",
+     "p": 10000
+    }
+   ]
+  },
+  "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-OLX_ID7HR9q2.html": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-OLX_ID7HR9q2.html",
+   "t": "Dacia Sandero Stepway",
+   "preturi": [
+    {
+     "d": "2026-12-07",
+     "p": 11850
+    }
+   ]
+  },
+  "ID7HR9nF": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/nissan-juke-ver-dig-t-n-design-ID7HR9nF.html",
+   "t": "Nissan Juke DIG-T N-Design",
+   "preturi": [
+    {
+     "d": "2026-12-07",
+     "p": 13700
+    }
+   ]
+  },
+  "ID7HR9tD": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/peugeot-2008-ver-1-2-l-puretech-stt-eat8-gt-line-ID7HR9tD.html",
+   "t": "Peugeot 2008 1.2 L PureTech STT EAT8 GT Line",
+   "preturi": [
+    {
+     "d": "2026-12-07",
+     "p": 15000
+    }
+   ]
+  },
+  "ID7HR9zm": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/ford-kuga-ver-1-5-ecoblue-aut-st-line-ID7HR9zm.html",
+   "t": "Ford Kuga 1.5 EcoBlue Aut. ST-LINE",
+   "preturi": [
+    {
+     "d": "2026-12-07",
+     "p": 16800
+    }
+   ]
+  },
+  "ID7HR9xj": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/ford-kuga-ver-1-5-ecoblue-fwd-titanium-ID7HR9xj.html",
+   "t": "Ford Kuga 1.5 EcoBlue FWD Titanium",
+   "preturi": [
+    {
+     "d": "2026-12-07",
+     "p": 17200
+    }
+   ]
+  },
+  "https://elicitatii.anaf.ro/publicitate/produs/12600035848000000049694-autoturism-marca-audi-a4-model-limousine-b8": {
+   "u": "https://elicitatii.anaf.ro/publicitate/produs/12600035848000000049694-autoturism-marca-audi-a4-model-limousine-b8",
+   "t": "Audi A4 Limousine",
+   "preturi": [
+    {
+     "d": "2026-12-07",
+     "p": 4431
     }
    ]
   }
