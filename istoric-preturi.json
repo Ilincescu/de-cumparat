@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-07",
+ "actualizat": "2026-12-08",
  "note": "Istoric de preturi. Cheia e ID-ul de la capatul linkului. Fiecare intrare are linkul, titlul si lista de preturi observate, cu data. Se scrie o valoare noua doar cand pretul se schimba.",
  "anunturi": {
   "IDIFiL": {
@@ -55,7 +55,7 @@
      "p": 158000
     },
     {
-     "d": "2026-09-28",
+     "d": "2026-09-25",
      "p": 165000
     }
    ]
@@ -455,6 +455,10 @@
     {
      "d": "2026-11-18",
      "p": 75000
+    },
+    {
+     "d": "2026-12-07",
+     "p": 73000
     }
    ]
   },
@@ -507,7 +511,7 @@
      "p": 199990
     },
     {
-     "d": "2026-09-28",
+     "d": "2026-09-25",
      "p": 185000
     }
    ]
@@ -573,6 +577,10 @@
     {
      "d": "2026-11-18",
      "p": 119900
+    },
+    {
+     "d": "2026-12-08",
+     "p": 122000
     }
    ]
   },
@@ -1815,7 +1823,7 @@
      "p": 75000
     },
     {
-     "d": "2026-09-28",
+     "d": "2026-09-25",
      "p": 92000
     }
    ]
@@ -2079,6 +2087,10 @@
     {
      "d": "2026-09-25",
      "p": 71900
+    },
+    {
+     "d": "2026-12-08",
+     "p": 68000
     }
    ]
   },
@@ -2523,6 +2535,10 @@
     {
      "d": "2026-09-25",
      "p": 105000
+    },
+    {
+     "d": "2026-12-08",
+     "p": 104990
     }
    ]
   },
@@ -3021,7 +3037,7 @@
      "p": 77000
     },
     {
-     "d": "2026-09-28",
+     "d": "2026-09-25",
      "p": 110000
     }
    ]
@@ -3033,6 +3049,10 @@
     {
      "d": "2026-09-13",
      "p": 68000
+    },
+    {
+     "d": "2026-09-25",
+     "p": 55000
     },
     {
      "d": "2026-09-28",
@@ -3213,7 +3233,7 @@
      "p": 85900
     },
     {
-     "d": "2026-09-28",
+     "d": "2026-09-25",
      "p": 81990
     },
     {
@@ -4481,7 +4501,7 @@
      "p": 89000
     },
     {
-     "d": "2026-10-04",
+     "d": "2026-09-25",
      "p": 84999
     }
    ]
@@ -5261,6 +5281,10 @@
     {
      "d": "2026-11-17",
      "p": 75000
+    },
+    {
+     "d": "2026-12-08",
+     "p": 74000
     }
    ]
   },
@@ -12235,6 +12259,10 @@
     {
      "d": "2026-10-29",
      "p": 37499
+    },
+    {
+     "d": "2026-12-08",
+     "p": 37500
     }
    ]
   },
@@ -16215,6 +16243,10 @@
     {
      "d": "2026-11-18",
      "p": 69000
+    },
+    {
+     "d": "2026-12-08",
+     "p": 68900
     }
    ]
   },
@@ -18375,6 +18407,10 @@
     {
      "d": "2026-10-04",
      "p": 88500
+    },
+    {
+     "d": "2026-12-08",
+     "p": 87000
     }
    ]
   },
@@ -20155,6 +20191,10 @@
     {
      "d": "2026-10-04",
      "p": 105000
+    },
+    {
+     "d": "2026-12-08",
+     "p": 99900
     }
    ]
   },
@@ -24325,6 +24365,10 @@
     {
      "d": "2026-10-29",
      "p": 84999
+    },
+    {
+     "d": "2026-12-08",
+     "p": 84998
     }
    ]
   },
@@ -24869,6 +24913,10 @@
     {
      "d": "2026-11-17",
      "p": 64000
+    },
+    {
+     "d": "2026-12-08",
+     "p": 63500
     }
    ]
   },
@@ -33885,6 +33933,10 @@
     {
      "d": "2026-10-29",
      "p": 199000
+    },
+    {
+     "d": "2026-12-08",
+     "p": 179000
     }
    ]
   },
@@ -33919,6 +33971,10 @@
     {
      "d": "2026-10-31",
      "p": 234900
+    },
+    {
+     "d": "2026-12-08",
+     "p": 223700
     }
    ]
   },
@@ -36563,6 +36619,10 @@
     {
      "d": "2026-11-09",
      "p": 89950
+    },
+    {
+     "d": "2026-12-08",
+     "p": 92950
     }
    ]
   },
@@ -36591,6 +36651,10 @@
     {
      "d": "2026-11-24",
      "p": 49000
+    },
+    {
+     "d": "2026-12-08",
+     "p": 47999
     }
    ]
   },
@@ -37011,6 +37075,10 @@
     {
      "d": "2026-11-10",
      "p": 95000
+    },
+    {
+     "d": "2026-12-08",
+     "p": 85000
     }
    ]
   },
@@ -37639,6 +37707,10 @@
     {
      "d": "2026-11-10",
      "p": 68000
+    },
+    {
+     "d": "2026-12-08",
+     "p": 67990
     }
    ]
   },
@@ -40211,6 +40283,10 @@
     {
      "d": "2026-11-18",
      "p": 69000
+    },
+    {
+     "d": "2026-12-08",
+     "p": 68900
     }
    ]
   },
@@ -40265,6 +40341,10 @@
     {
      "d": "2026-11-17",
      "p": 68000
+    },
+    {
+     "d": "2026-12-08",
+     "p": 67990
     }
    ]
   },
@@ -43945,6 +44025,10 @@
     {
      "d": "2026-11-26",
      "p": 80000
+    },
+    {
+     "d": "2026-12-07",
+     "p": 77900
     }
    ]
   },
@@ -44753,6 +44837,10 @@
     {
      "d": "2026-11-28",
      "p": 102000
+    },
+    {
+     "d": "2026-12-08",
+     "p": 101990
     }
    ]
   },
@@ -46915,6 +47003,10 @@
     {
      "d": "2026-12-02",
      "p": 79000
+    },
+    {
+     "d": "2026-12-08",
+     "p": 80999
     }
    ]
   },
@@ -47225,6 +47317,10 @@
     {
      "d": "2026-12-02",
      "p": 105000
+    },
+    {
+     "d": "2026-12-08",
+     "p": 104990
     }
    ]
   },
@@ -47385,6 +47481,10 @@
     {
      "d": "2026-12-02",
      "p": 105000
+    },
+    {
+     "d": "2026-12-08",
+     "p": 99900
     }
    ]
   },
@@ -47445,6 +47545,10 @@
     {
      "d": "2026-12-02",
      "p": 73000
+    },
+    {
+     "d": "2026-12-08",
+     "p": 72000
     }
    ]
   },
@@ -47555,6 +47659,10 @@
     {
      "d": "2026-12-02",
      "p": 77000
+    },
+    {
+     "d": "2026-12-08",
+     "p": 75000
     }
    ]
   },
@@ -48589,6 +48697,10 @@
     {
      "d": "2026-12-04",
      "p": 102000
+    },
+    {
+     "d": "2026-12-08",
+     "p": 101990
     }
    ]
   },
@@ -49179,6 +49291,186 @@
     {
      "d": "2026-12-07",
      "p": 11800
+    }
+   ]
+  },
+  "IDJpKM": {
+   "u": "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-cu-5-camere-pe-strada-bujorului-selimbar-IDJpKM",
+   "t": "Casa individuala de vanzare cu 5 camere pe strada Bujorului Selimbar",
+   "preturi": [
+    {
+     "d": "2026-12-08",
+     "p": 223900
+    }
+   ]
+  },
+  "IDGdqX": {
+   "u": "https://www.storia.ro/ro/oferta/duplex-cu-4-camere-89mp-teren-260mp-langa-padure-IDGdqX",
+   "t": "Duplex cu 4 camere 89mp + teren 260mp | langa Padure |",
+   "preturi": [
+    {
+     "d": "2026-12-08",
+     "p": 184900
+    }
+   ]
+  },
+  "IDJsIi": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-cu-balcon-zona-rahova-aleea-sevis-IDJsIi",
+   "t": "Apartament 2 camere cu balcon zona Rahova- Aleea Sevis",
+   "preturi": [
+    {
+     "d": "2026-12-08",
+     "p": 73900
+    }
+   ]
+  },
+  "IDJsDu": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-de-vanzare-balcon-sibiu-terezian-IDJsDu",
+   "t": "Apartament de vanzare balcon Sibiu Terezian",
+   "preturi": [
+    {
+     "d": "2026-12-08",
+     "p": 98000
+    }
+   ]
+  },
+  "IDJsAK": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-ultracentral-piaa-mare-pivni-IDJsAK",
+   "t": "Apartament 2 camere ultracentral – Piața Mare + pivniță",
+   "preturi": [
+    {
+     "d": "2026-12-08",
+     "p": 97000
+    }
+   ]
+  },
+  "IDJsvf": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-modern-2-camere-cu-2-balcoane-zona-turnisor-IDJsvf",
+   "t": "Apartament modern 2 camere cu 2 balcoane zona Turnisor",
+   "preturi": [
+    {
+     "d": "2026-12-08",
+     "p": 81900
+    }
+   ]
+  },
+  "IDJswP": {
+   "u": "https://www.storia.ro/ro/oferta/ap-mobilat-nou-2-camere-balcon-parcare-vasile-aaron-et-2-IDJswP",
+   "t": "Ap.MOBILAT NOU 2 camere+ balcon/ parcare Vasile Aaron Et.2",
+   "preturi": [
+    {
+     "d": "2026-12-08",
+     "p": 99800
+    }
+   ]
+  },
+  "IDJsr2": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-zona-mihai-viteazu-IDJsr2",
+   "t": "Apartament 2 camere zona Mihai Viteazu",
+   "preturi": [
+    {
+     "d": "2026-12-08",
+     "p": 80000
+    }
+   ]
+  },
+  "IDJsp7": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-cu-2-camere-si-balcon-in-zona-rahovei-ciresica-IDJsp7",
+   "t": "Apartament cu 2 camere si balcon in zona Rahovei\\/Ciresica",
+   "preturi": [
+    {
+     "d": "2026-12-08",
+     "p": 69980
+    }
+   ]
+  },
+  "IDJsfI": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-mansarda-terezian-mobilat-si-utilat-IDJsfI",
+   "t": "Apartament 2 camere mansarda, Terezian, mobilat si utilat",
+   "preturi": [
+    {
+     "d": "2026-12-08",
+     "p": 52000
+    }
+   ]
+  },
+  "IDJsf8": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-decomandate-balcon-zona-rahovei-din-sibiu-IDJsf8",
+   "t": "Apartament 2 camere decomandate balcon zona Rahovei din Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-08",
+     "p": 101000
+    }
+   ]
+  },
+  "IDJsa5": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-de-vnzare-sibiu-cedonia-38-mp-IDJsa5",
+   "t": "Apartament 2 camere de vânzare | Sibiu, Cedonia | 38 mp",
+   "preturi": [
+    {
+     "d": "2026-12-08",
+     "p": 76000
+    }
+   ]
+  },
+  "IDJs98": {
+   "u": "https://www.storia.ro/ro/oferta/garsoniera-zona-compa-IDJs98",
+   "t": "Garsoniera zona Compa",
+   "preturi": [
+    {
+     "d": "2026-12-08",
+     "p": 30000
+    }
+   ]
+  },
+  "IDJs4U": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-zona-rahovei-mobilat-utilat-IDJs4U",
+   "t": "Apartament 2 camere, zona Rahovei, mobilat, utilat",
+   "preturi": [
+    {
+     "d": "2026-12-08",
+     "p": 101000
+    }
+   ]
+  },
+  "IDJs3m": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-la-cheie-mobilat-utilat-zona-rahovei-IDJs3m",
+   "t": "Apartament la cheie, mobilat, utilat, zona Rahovei",
+   "preturi": [
+    {
+     "d": "2026-12-08",
+     "p": 101000
+    }
+   ]
+  },
+  "IDJs22": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-cu-2-camere-i-balcon-n-hipodrom-i-IDJs22",
+   "t": "Apartament cu 2 camere și balcon în Hipodrom I",
+   "preturi": [
+    {
+     "d": "2026-12-08",
+     "p": 92500
+    }
+   ]
+  },
+  "IDJs1i": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-de-vanzare-2-camere-balcon-decomandat-renovat-rahovei-sibiu-IDJs1i",
+   "t": "Apartament de vanzare 2 camere balcon decomandat renovat Rahovei Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-08",
+     "p": 101000
+    }
+   ]
+  },
+  "https://elicitatii.anaf.ro/publicitate/produs/12600029797000000049787-autoturism-marca-jeep-model-compass-2007-2011": {
+   "u": "https://elicitatii.anaf.ro/publicitate/produs/12600029797000000049787-autoturism-marca-jeep-model-compass-2007-2011",
+   "t": "Jeep Compass",
+   "preturi": [
+    {
+     "d": "2026-12-07",
+     "p": 838
     }
    ]
   }
