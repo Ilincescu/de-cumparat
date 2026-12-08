@@ -35,3 +35,15 @@
 **Ce a picat:**
 - Nimic din update.js.
 - imobiliare.ro si Facebook n-au fost citite (raman "DE RELUAT" in arhiva.js si lipsa_browser in ultima-rulare.json).
+
+## Completare de pe laptop (08:52)
+
+Iesire prin Digi (nu VPN-ul Visma). Toti pasii din browser a)-f) au mers; `update.js --doar-browser` fara erori, push facut. `lipsa_browser` e acum gol.
+
+- **imobiliare.ro case:** 25 de pagini, 730 de case, 273 sub 250.000 €. 133 trec filtrele, **0 noi**. Deschiderea anunturilor a dat 403 de la prima cerere (dupa 22 + 25 de pagini), deci 0 descrieri; au ramas cardurile.
+- **imobiliare.ro chirii:** 22 de pagini, 634 de chirii (2 fara pret), 592 intrate in chirii-externe.
+- **Facebook case:** 30 de carduri, 18 descrieri citite cu contul. 10 in oras, 3 trec filtrele, **0 noi**.
+- **Facebook chirii:** 100 de anunturi pastrate (98 cu descriere), 22 intrate in chirii-externe. Pasul n-a mai fost facut ieri.
+- **OLX** refacut si pe laptop: 18 case (0 noi), 107 chirii.
+
+**Top:** aceleasi case si aceleasi apartamente ca dimineata, deci nimic nou de verificat in poze. Se schimba doar ordinea la apartamente: cel din **Lazaret, 36 mp, 54.000 €** urca pe locul 1, fiindca chiria estimata e acum mediana din Lazaret (400 €/luna, din 6 chirii) in loc de mediana orasului (340 €). Recuperare in 17,8 ani in loc de 21,6. Urmeaza Tiglari 49.990 € si Tiglari 63.500 €.
