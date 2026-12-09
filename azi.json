@@ -1,5 +1,5 @@
 {
- "generat": "2026-12-09 10:23",
+ "generat": "2026-12-09 18:04",
  "de_la": "2026-12-08",
  "pana_la": "2026-12-09",
  "case_noi": 1,
@@ -131,6 +131,21 @@
   }
  ],
  "nu_am_cautat": [],
+ "case_demisol": [
+  "https://www.storia.ro/ro/oferta/cas-individuala-aproape-de-parcul-sub-ariniteren-291-mp-comision-0-IDJrjM",
+  "https://www.storia.ro/ro/oferta/cas-individual-zona-centralateren-291-mp-comision-0-IDJmCl",
+  "https://www.storia.ro/ro/oferta/cas-individual-aproape-de-parcul-sub-ariniteren-291-mp-comision-0-IDJc6a",
+  "https://www.olx.ro/d/oferta/casa-4-camere-individuala-cu-etaj-tiglari-IDiU322.html?search_reason=search%7Corganic",
+  "https://www.storia.ro/ro/oferta/cas-individual-p-1-137-mp-utili-4-camere-acces-auto-zona-lac-IDHZPP",
+  "https://www.storia.ro/ro/oferta/cas-individual-cu-3-camere-curte-n-sibiu-zona-lupeni-IDIyH3",
+  "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-cu-teren-237-mp-garaj-in-zona-lupeni-sibiu-IDJiCe",
+  "https://www.storia.ro/ro/oferta/casa-de-vanzare-in-sibiu-zona-lupeni-IDJ2LV",
+  "https://www.storia.ro/ro/oferta/casa-individuala-pivnita-450mp-teren-zona-lazaret-IDITFS",
+  "https://www.storia.ro/ro/oferta/cas-4-camere-de-vnzare-sibiu-turnior-140-mp-IDIbVt",
+  "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-in-sibiu-teren-428-mp-IDHW2K",
+  "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-cu-gradina-acces-auto-si-garaj-terezian-IDG2Dy",
+  "https://www.azura-estate.ro/casa-vila-3-camere-de-vanzare-tiglari-sibiu-cp3236391/"
+ ],
  "case": [
   {
    "pret": 145000,
@@ -147,7 +162,7 @@
    "alte": [],
    "titlu": "Casa la pret de apartament in Gusterita – oportunitate rara!",
    "url": "https://www.storia.ro/ro/oferta/casa-la-pret-de-apartament-in-gusterita-oportunitate-rara-IDFYSP",
-   "scor": 84
+   "scor": 86
   },
   {
    "pret": 180000,
@@ -165,23 +180,36 @@
    "alte": [],
    "titlu": "Casă 2 camere de vânzare | Sibiu, Terezian | 90 mp",
    "url": "https://www.storia.ro/ro/oferta/cas-2-camere-de-vnzare-sibiu-terezian-90-mp-IDBsmy",
-   "scor": 80
+   "scor": 82
   },
   {
-   "pret": 170000,
-   "mpu": 80,
-   "curte": 264,
+   "pret": 223700,
+   "mpu": 110,
+   "curte": 248,
    "curte_sigura": false,
-   "teren": 320,
+   "teren": 325,
    "demisol": false,
-   "zona": "Lazaret",
-   "creat": "2026-10-17",
-   "sursa": "imobiliare",
-   "repostat": false,
-   "alte": [],
-   "titlu": "Casa individuala de Vanzare in Sibiu, 80 mp utili, teren de 320 mp",
-   "url": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-3-camere-275493759",
-   "scor": 59
+   "zona": "Gusterita, Sibiu",
+   "an": "2010",
+   "stare": "ready_to_use",
+   "creat": "2026-10-28",
+   "sursa": "storia",
+   "repostat": true,
+   "alte": [
+    {
+     "pret": 223700,
+     "url": "https://www.storia.ro/ro/oferta/casa-cu-4-camere-teren-325-mp-si-garaj-sibiu-gusterita-IDIRWD",
+     "creat": "2026-10-13"
+    },
+    {
+     "pret": 223700,
+     "url": "https://www.storia.ro/ro/oferta/casa-individuala-noua-110-mp-utili-garaj-si-gradina-gusterita-IDIRWm",
+     "creat": "2026-10-13"
+    }
+   ],
+   "titlu": "Casa individuala in Sibiu, 110 mpu, teren 325 mp, 4 camere, garaj",
+   "url": "https://www.storia.ro/ro/oferta/casa-individuala-in-sibiu-110-mpu-teren-325-mp-4-camere-garaj-IDJ2iU",
+   "scor": 67
   }
  ],
  "masini": [
@@ -197,17 +225,6 @@
    "nou": false
   },
   {
-   "pret": 14900,
-   "model": "Dacia Sandero Stepway ECO-G 100 MT6 Extreme+",
-   "an": 2025,
-   "km": 13000,
-   "zona": "Selimbar",
-   "warn": null,
-   "url": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-ver-eco-g-100-mt6-extremeplus-ID7HR6kf.html",
-   "scor": 93,
-   "nou": false
-  },
-  {
    "pret": 16100,
    "model": "Volkswagen T-Cross",
    "an": 2026,
@@ -216,6 +233,17 @@
    "warn": null,
    "url": "https://www.autovit.ro/autoturisme/anunt/volkswagen-t-cross-ID7HR06A.html",
    "scor": 88,
+   "nou": false
+  },
+  {
+   "pret": 16900,
+   "model": "Dacia Sandero Stepway ECO-G 120 Extreme",
+   "an": 2026,
+   "km": 5,
+   "zona": "Sfantu Gheorghe",
+   "warn": null,
+   "url": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-ver-eco-g-120-extreme-ID7HR8GP.html",
+   "scor": 87,
    "nou": false
   }
  ]

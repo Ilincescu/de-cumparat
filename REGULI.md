@@ -196,8 +196,10 @@ fără două corpuri, bucătăria accesibilă din interior. Buget 250.000 € pe
 **Singur în clădire și în curte** (2026-11-22): fără apartament la casă, fără etajul
 sau parterul unei vile, chiar cu intrare separată și curte „delimitată” — „la prețul
 ăsta vreau să fiu singur în curte”. Regula e în `tools/cladire-comuna.js`.
-**Demisolul e de evitat** (frig, lumină puțină, risc de mucegai — 2026-11-22): casa
-cu demisol intră în top doar sub 150.000 €.
+**Demisolul e de evitat** (frig, lumină puțină, risc de mucegai — 2026-11-22). Din
+2026-12-09 („scoate demisol”) casa cu demisol nu mai intră deloc în top, la niciun preț.
+**Plafonul casei e 230.000 €** (2026-12-09, înainte 200.000). Casa cu mansardă e ok;
+nu vrea doar apartament la mansardă (filtrul de la apartamente rămâne).
 
 **Mâncare, la excursii și restaurante** (2026-11-24): **Raluca e vegetariană**, iar Mihai mănâncă orice („ține minte asta”). La orice restaurant sau cazare propus scriu ce opțiuni vegetariene are sau că n-am găsit meniul; nu presupun. Vezi `weekend-nasi.html`.
 

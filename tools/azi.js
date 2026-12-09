@@ -54,7 +54,14 @@ const VERDE = /gr[aă]din[aă]|curte verde|spa[tț]iu verde|pomi fructiferi|iarb
 // demisol. Pragul: din cele 41 de case care au trecut de filtre intre 25 sep si
 // 21 nov (mediana 180.000), doar 8 au fost la 150.000 sau mai putin.
 const DEMISOL = /(?<!(f[aă]r[aă]|nu\s+are)\s+)demisol|\bD\s*\+\s*P\b/i;
-const PRET_DEMISOL = 150000;
+// Mihai, 2026-12-09: "scoate demisol" - nicio casa cu demisol in top, la niciun pret.
+// Mansarda la casa e ok; nu vrea doar apartament la mansarda (filtrul de la apartamente).
+const PRET_DEMISOL = 0;
+// Urlurile caselor cu demisol, ca pagina sa le scoata si din topul ei, care se
+// calculeaza in browser din date.json (acolo nu e descrierea).
+const CASE_DEMISOL = new Set();
+// Mihai, 2026-12-09: plafonul casei urca de la 200.000 la 230.000.
+const BUGET_CASA = 230000;
 
 // Curea de distributie in baie de ulei: regula e in curea-ulei.js, comuna cu scan.js.
 const { CUREA_IN_ULEI } = require('./curea-ulei');
@@ -112,7 +119,7 @@ function filtreazaCasa(x) {
   if (SERVITUTE.test(t)) return 'acces prin curtea altuia';
   if (IGRASIE.test(t)) return 'igrasie';
   // 250.000 e pentru casa SI apartament; ~50.000 raman pentru apartament.
-  if (!x.pret || x.pret > 200000) return 'peste buget';
+  if (!x.pret || x.pret > BUGET_CASA) return 'peste buget';
   // Sub 20.000 nu e o casa intreaga: cota, avans sau chirie (ca PRET_MINIM din surse-case.js)
   if (x.pret < 20000) return 'pret nerealist pentru o casa';
   if (!x.mpu || x.mpu < 50) return 'sub 50 mp utili';
@@ -133,7 +140,7 @@ function punctajCasa(x) {
   else if (x.mpu <= 130) p += 14;
   else p += 4;                                   // peste 130 mp = incalzit si zugravit degeaba
   if (x.stare === 'ready_to_use') p += 12;
-  p += Math.round((200000 - x.pret) / 200000 * 25);
+  p += Math.round((BUGET_CASA - x.pret) / BUGET_CASA * 25);
   if (VERDE.test((x.titlu || '') + ' ' + (x.descriere || ''))) p += 10;
   return p;
 }
@@ -531,6 +538,7 @@ function alege(lista, index) {
     // Si demisolul e al casei: ajunge sa-l scrie un singur agent. Pretul e al
     // celui mai ieftin anunt, ca in clasament.
     const demisol = g.anunturi.some(a => DEMISOL.test((a.titlu || '') + ' ' + (a.descriere || '')));
+    if (demisol) g.anunturi.forEach(a => CASE_DEMISOL.add(a.url));
     if (demisol && g.sef.pret > PRET_DEMISOL) { picate.push({ x: g.sef, motiv: `demisol, peste ${PRET_DEMISOL} €` }); return; }
     grupuri.push({
       x: g.sef,
@@ -728,6 +736,7 @@ if (scrie) {
     surse: surse(),
     // Mihai, 2026-12-01: ce n-am reusit sa caut. Pagina il arata cu rosu.
     nu_am_cautat: nuAmCautat(),
+    case_demisol: [...CASE_DEMISOL],
     case: topCase.map(({ x, p, alte, demisol }) => {
       const c = curteLibera(x);
       return {

@@ -921,9 +921,9 @@
     else if(car){ s.min=3000; s.max=17500; s.step=250; state.maxp=17500;
       // scanerul si topul zilnic iau doar sub 100.000 km, deci asta e si implicitul
       state.maxkm=100000; el("maxkm").value=100000; el("maxkmVal").textContent=nr(100000)+" km"; }
-    // Cei 250.000 acopera casa SI apartamentul de inchiriat; cel mai ieftin
-    // apartament de 2 camere locuibil e ~50.000, deci casa porneste de la 200.000.
-    else if(state.k==="casa"){ s.min=50000; s.max=IMO.buget_total; s.step=5000; state.maxp=200000; }
+    // Cei 250.000 acopera casa SI apartamentul de inchiriat. Mihai, 2026-12-09:
+    // casa porneste de la 230.000 (inainte 200.000).
+    else if(state.k==="casa"){ s.min=50000; s.max=IMO.buget_total; s.step=5000; state.maxp=230000; }
     // Apartamentul ia ce ramane din buget dupa casa: ~50.000. Cursorul merge
     // pana la 100.000; la 250.000 aratam 243 de apartamente pe care nu le vrea.
     else { s.min=30000; s.max=100000; s.step=1000; state.maxp=IMO.buget_total-200000; }
@@ -1175,11 +1175,13 @@
     // La fel pentru case: primele 3 dupa filtrele de sus, cu scorul din tools/azi.js
     // (curte 150-450 mp, 70-100 mp utili, pret mai mic).
     if(state.k==="casa"){
-      lista=visible().filter(function(o){return !o.resp;}).map(function(o){
+      // Mihai, 2026-12-09: fara demisol (lista vine din tools/azi.js, care citeste descrierile)
+      var DEM={}; (AZI.case_demisol||[]).forEach(function(u){DEM[u]=1;});
+      lista=visible().filter(function(o){return !o.resp&&!DEM[o.u];}).map(function(o){
         var c=curteL(o), sc=0;
         sc+= c>=150&&c<=450?30 : c>450?18 : 12;
         sc+= o.a>=70&&o.a<=100?25 : o.a&&o.a<=130?14 : 4;
-        sc+= Math.round((200000-o.p)/200000*25);
+        sc+= Math.round((230000-o.p)/230000*25);
         return {sc:sc,pret:o.p,url:o.u,zona:o.z,mpu:o.a||"?",curte:curteL(o)||"?",curte_sigura:true,curte_min:!o.gm&&!!o.gmd,creat:o.d||"",o:o};
       }).sort(function(a,b){return b.sc-a.sc;}).slice(0,3);
       rezerva=false;
@@ -1239,7 +1241,7 @@
           +esc(c.zona)+'</a><span class="det">'+c.mpu+' mp utili · curte '
           +(c.curte_min?"≥":c.curte_sigura?"":"~")+c.curte+' mp · postat '+esc(c.creat)
           +(c.stare==="ready_to_use"?' · dat ca gata de locuit':'')+'</span>');
-        if(c.demisol) h.push('<span class="alte">Are demisol: e în top doar pentru că prețul e sub 150.000 €.</span>');
+        if(c.demisol) h.push('<span class="alte">Are demisol.</span>');
         if(c.o) h.push(infoCasa(c.o));
         if(c.alte&&c.alte.length){
           var max=c.alte[c.alte.length-1].pret;
