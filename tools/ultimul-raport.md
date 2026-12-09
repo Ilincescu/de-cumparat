@@ -40,3 +40,23 @@
 - OLX chirii, prima citire: 0 pagini; reluata cu succes (vezi sus).
 - Nimic din update.js.
 - imobiliare.ro si Facebook n-au fost citite (raman "DE RELUAT" in arhiva.js si lipsa_browser in ultima-rulare.json).
+
+## Completare de pe laptop (2026-12-09, dimineata)
+
+IP Digi, fara VPN. Toate cele sase citiri din browser au mers; `update.js --doar-browser` a publicat fara erori.
+
+**imobiliare.ro case:** 732 de case pe 25 de pagini, 273 pana in 250.000 €, toate cu pret. 140 nu erau in lista; 2 deschise pentru descriere, apoi 403 (dupa 22 de pagini de chirii + 25 de pagini de case + 2 deschideri).
+- a intrat o singura casa noua: casa cu 6 camere din Piata Cluj, 217 mp utili, 239.000 € - peste banda de 70-100 mp, nu e in top - https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-piata-cluj-6-camere-276292761
+- casele noi ieftine din oras (74.900-85.000 €: Sud-Est 42 mp, Calea Dumbravii 42 mp, Periferie, Ultracentral 55 mp, Turnisor 80 mp) n-au trecut filtrele de la citire si nu apar in lista.
+
+**imobiliare.ro chirii 2 camere:** 622, 2 fara pret (un loc de parcare si unul cu pretul in lei).
+
+**OLX case:** 18 anunturi OLX (restul cardurilor sunt copii Storia), toate cu descriere. Nimic nou in lista.
+
+**OLX chirii 2 camere:** 109 (fata de 107 ieri), 24 fara suprafata scrisa.
+
+**Facebook case:** 30 de carduri, 30 de descrieri citite cu contul. Nicio casa noua n-a intrat in lista; multe sunt in comune (Cristian, Talmaciu, Daia, Selimbar, Slimnic, Seica Mare) sau la gri.
+
+**Facebook chirii:** 102 pastrate din 1.069 de carduri, 76 cu descriere.
+
+**Top:** neschimbat. Case: Gusterita (145.000 €), Terezian (180.000 €), Strada Varului (125.000 €). Apartamente: Lazaret 54.000 € si Tiglari 49.990 € si-au schimbat locul intre ele, Lacul lui Binder 65.000 € ramane pe 3. Niciun anunt nou in top, deci n-a fost nevoie de verificare de poze.
