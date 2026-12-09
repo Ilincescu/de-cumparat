@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-08",
+ "actualizat": "2026-12-09",
  "note": "Istoric de preturi. Cheia e ID-ul de la capatul linkului. Fiecare intrare are linkul, titlul si lista de preturi observate, cu data. Se scrie o valoare noua doar cand pretul se schimba.",
  "anunturi": {
   "IDIFiL": {
@@ -55,7 +55,7 @@
      "p": 158000
     },
     {
-     "d": "2026-09-28",
+     "d": "2026-09-25",
      "p": 165000
     }
    ]
@@ -511,7 +511,7 @@
      "p": 199990
     },
     {
-     "d": "2026-09-28",
+     "d": "2026-09-25",
      "p": 185000
     }
    ]
@@ -581,6 +581,10 @@
     {
      "d": "2026-12-08",
      "p": 122000
+    },
+    {
+     "d": "2026-12-09",
+     "p": 109000
     }
    ]
   },
@@ -1823,7 +1827,7 @@
      "p": 75000
     },
     {
-     "d": "2026-09-28",
+     "d": "2026-09-25",
      "p": 92000
     }
    ]
@@ -3037,7 +3041,7 @@
      "p": 77000
     },
     {
-     "d": "2026-09-28",
+     "d": "2026-09-25",
      "p": 110000
     }
    ]
@@ -3049,6 +3053,10 @@
     {
      "d": "2026-09-13",
      "p": 68000
+    },
+    {
+     "d": "2026-09-25",
+     "p": 55000
     },
     {
      "d": "2026-09-28",
@@ -3229,7 +3237,7 @@
      "p": 85900
     },
     {
-     "d": "2026-09-28",
+     "d": "2026-09-25",
      "p": 81990
     },
     {
@@ -4497,7 +4505,7 @@
      "p": 89000
     },
     {
-     "d": "2026-10-04",
+     "d": "2026-09-25",
      "p": 84999
     }
    ]
@@ -4849,6 +4857,10 @@
     {
      "d": "2026-09-28",
      "p": 105000
+    },
+    {
+     "d": "2026-12-09",
+     "p": 99750
     }
    ]
   },
@@ -7089,6 +7101,10 @@
     {
      "d": "2026-10-04",
      "p": 71500
+    },
+    {
+     "d": "2026-12-09",
+     "p": 69000
     }
    ]
   },
@@ -15073,6 +15089,10 @@
     {
      "d": "2026-11-09",
      "p": 99500
+    },
+    {
+     "d": "2026-12-09",
+     "p": 94500
     }
    ]
   },
@@ -15309,6 +15329,10 @@
     {
      "d": "2026-10-04",
      "p": 37000
+    },
+    {
+     "d": "2026-12-09",
+     "p": 38000
     }
    ]
   },
@@ -16273,6 +16297,10 @@
     {
      "d": "2026-10-04",
      "p": 44900
+    },
+    {
+     "d": "2026-12-09",
+     "p": 40000
     }
    ]
   },
@@ -16399,6 +16427,10 @@
     {
      "d": "2026-12-04",
      "p": 88500
+    },
+    {
+     "d": "2026-12-09",
+     "p": 86500
     }
    ]
   },
@@ -31101,6 +31133,10 @@
     {
      "d": "2026-11-13",
      "p": 94999
+    },
+    {
+     "d": "2026-12-09",
+     "p": 91990
     }
    ]
   },
@@ -34073,6 +34109,10 @@
     {
      "d": "2026-10-29",
      "p": 89500
+    },
+    {
+     "d": "2026-12-09",
+     "p": 86000
     }
    ]
   },
@@ -39271,6 +39311,10 @@
     {
      "d": "2026-11-13",
      "p": 89500
+    },
+    {
+     "d": "2026-12-09",
+     "p": 86000
     }
    ]
   },
@@ -40241,6 +40285,10 @@
     {
      "d": "2026-11-17",
      "p": 89500
+    },
+    {
+     "d": "2026-12-09",
+     "p": 85990
     }
    ]
   },
@@ -43619,6 +43667,10 @@
     {
      "d": "2026-11-24",
      "p": 58000
+    },
+    {
+     "d": "2026-12-09",
+     "p": 57800
     }
    ]
   },
@@ -47193,6 +47245,10 @@
     {
      "d": "2026-12-02",
      "p": 94999
+    },
+    {
+     "d": "2026-12-09",
+     "p": 91990
     }
    ]
   },
@@ -47531,6 +47587,10 @@
     {
      "d": "2026-12-02",
      "p": 99000
+    },
+    {
+     "d": "2026-12-09",
+     "p": 101000
     }
    ]
   },
@@ -47743,6 +47803,10 @@
     {
      "d": "2026-12-02",
      "p": 98999
+    },
+    {
+     "d": "2026-12-09",
+     "p": 101000
     }
    ]
   },
@@ -48683,6 +48747,10 @@
     {
      "d": "2026-12-04",
      "p": 103000
+    },
+    {
+     "d": "2026-12-09",
+     "p": 104900
     }
    ]
   },
@@ -49327,6 +49395,10 @@
     {
      "d": "2026-12-08",
      "p": 98000
+    },
+    {
+     "d": "2026-12-09",
+     "p": 93900
     }
    ]
   },
@@ -49417,6 +49489,10 @@
     {
      "d": "2026-12-08",
      "p": 30000
+    },
+    {
+     "d": "2026-12-09",
+     "p": 31000
     }
    ]
   },
@@ -49727,6 +49803,316 @@
     {
      "d": "2026-12-08",
      "p": 41000
+    }
+   ]
+  },
+  "IDJtw7": {
+   "u": "https://www.storia.ro/ro/oferta/casa-cu-4-camere-si-garaj-de-vanzare-in-zona-lazaret-din-sibiu-IDJtw7",
+   "t": "Casa cu 4 camere si garaj de vanzare in zona Lazaret din Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-09",
+     "p": 209900
+    }
+   ]
+  },
+  "IDJtss": {
+   "u": "https://www.storia.ro/ro/oferta/casa-singur-in-curte-5-dormitoare-3-bai-zona-piata-cluj-IDJtss",
+   "t": "Casa singur in curte 5 dormitoare 3 bai zona Piata Cluj",
+   "preturi": [
+    {
+     "d": "2026-12-09",
+     "p": 239000
+    }
+   ]
+  },
+  "IDJtnH": {
+   "u": "https://www.storia.ro/ro/oferta/casa-tip-duplex-de-vanzare-la-curte-comuna-pivnita-in-piata-cluj-sibiu-IDJtnH",
+   "t": "Casa tip duplex de vanzare la curte comuna pivnita in Piata Cluj Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-09",
+     "p": 75990
+    }
+   ]
+  },
+  "IDJtnC": {
+   "u": "https://www.storia.ro/ro/oferta/casa-individuala-4-camere-cu-pompa-de-caldura-si-panouri-fotovoltaice-IDJtnC",
+   "t": "Casa individuala 4 camere cu pompa de caldura si panouri fotovoltaice",
+   "preturi": [
+    {
+     "d": "2026-12-09",
+     "p": 244990
+    }
+   ]
+  },
+  "IDJtys": {
+   "u": "https://www.storia.ro/ro/oferta/elimbr-nicolae-brana-2-camere-balcon-vedere-spre-munti-parcare-IDJtys",
+   "t": "ȘELIMBĂR, Nicolae Brana | 2 camere, balcon, vedere spre munti, parcare",
+   "preturi": [
+    {
+     "d": "2026-12-09",
+     "p": 98000
+    }
+   ]
+  },
+  "IDJtt7": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-parter-zona-piata-cluj-IDJtt7",
+   "t": "Apartament 2 camere parter zona Piata Cluj",
+   "preturi": [
+    {
+     "d": "2026-12-09",
+     "p": 87000
+    }
+   ]
+  },
+  "IDJtrl": {
+   "u": "https://www.storia.ro/ro/oferta/garsonier-la-cas-zona-central-str-9-mai-sibiu-IDJtrl",
+   "t": "Garsonieră la casă zona Centrală/Str. 9 MAI/Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-09",
+     "p": 40000
+    }
+   ]
+  },
+  "IDJtrg": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-de-vanzare-2-camere-decomandate-in-zona-strand-i-IDJtrg",
+   "t": "Apartament de vanzare 2 camere decomandate in zona Strand I",
+   "preturi": [
+    {
+     "d": "2026-12-09",
+     "p": 99900
+    }
+   ]
+  },
+  "IDJtqi": {
+   "u": "https://www.storia.ro/ro/oferta/comision-0-apartament-decomandat-4-camere-90-mpu-vasile-aaron-sibiu-IDJtqi",
+   "t": "COMISION 0 - Apartament decomandat 4 camere 90 mpu Vasile Aaron Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-09",
+     "p": 87490
+    }
+   ]
+  },
+  "IDJtqg": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-decomandat-pretabil-regim-hotelier-zona-doamna-stanca-IDJtqg",
+   "t": "Apartament decomandat pretabil regim hotelier zona Doamna Stanca",
+   "preturi": [
+    {
+     "d": "2026-12-09",
+     "p": 89000
+    }
+   ]
+  },
+  "IDJtqf": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-decomandat-43-mpu-2-camere-zona-doamna-stanca-din-sibiu-IDJtqf",
+   "t": "Apartament decomandat 43 mpu 2 camere zona Doamna Stanca din Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-09",
+     "p": 99500
+    }
+   ]
+  },
+  "IDJtpR": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-de-vanzare-cu-2-camere-si-parcare-doamna-stanca-IDJtpR",
+   "t": "Apartament de vanzare cu 2 camere si parcare Doamna Stanca",
+   "preturi": [
+    {
+     "d": "2026-12-09",
+     "p": 87999
+    }
+   ]
+  },
+  "IDJtpD": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-de-vanzare-la-casa-2-camere-zona-orasul-de-jos-sibiu-IDJtpD",
+   "t": "Apartament de vanzare la casa 2 camere zona Orasul de Jos Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-09",
+     "p": 89990
+    }
+   ]
+  },
+  "IDJtoP": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-de-vanzare-2-camere-decomandate-pivnita-zona-ocnei-IDJtoP",
+   "t": "Apartament de vanzare 2 camere decomandate pivnita zona Ocnei",
+   "preturi": [
+    {
+     "d": "2026-12-09",
+     "p": 94900
+    }
+   ]
+  },
+  "IDJtoN": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-decomandat-de-vanzare-55-mpu-2-camere-pod-38-mp-in-selimbar-IDJtoN",
+   "t": "Apartament decomandat de vanzare 55 mpu 2 camere pod 38 mp in Selimbar",
+   "preturi": [
+    {
+     "d": "2026-12-09",
+     "p": 89900
+    }
+   ]
+  },
+  "IDJtoe": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-cu-3-camere-spatioase-de-vanzare-in-selimbar-100-mp-utili-IDJtoe",
+   "t": "Apartament cu 3 camere spatioase de vanzare in Selimbar - 100 mp utili",
+   "preturi": [
+    {
+     "d": "2026-12-09",
+     "p": 85000
+    }
+   ]
+  },
+  "IDJto4": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-de-vanzare-la-casa-2-camere-58-utili-in-orasul-de-jos-sibiu-IDJto4",
+   "t": "Apartament de vanzare la casa 2 camere 58 utili in Orasul de Jos Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-09",
+     "p": 109000
+    }
+   ]
+  },
+  "IDJtnJ": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-intabulat-3-camere-65-mp-cu-balcon-zona-linistita-IDJtnJ",
+   "t": "Apartament intabulat 3 camere 65 mp cu balcon zona linistita",
+   "preturi": [
+    {
+     "d": "2026-12-09",
+     "p": 86990
+    }
+   ]
+  },
+  "IDJtnB": {
+   "u": "https://www.storia.ro/ro/oferta/garsoniera-de-vanzare-47-mpu-logie-loc-de-parcare-zona-brana-selimbar-IDJtnB",
+   "t": "Garsoniera de vanzare 47 mpu logie loc de parcare zona Brana Selimbar",
+   "preturi": [
+    {
+     "d": "2026-12-09",
+     "p": 105000
+    }
+   ]
+  },
+  "IDJtnw": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-de-vanzare-3-camere-balcon-mobilat-totul-nou-mihai-viteazul-IDJtnw",
+   "t": "Apartament de vanzare 3 camere balcon mobilat totul nou Mihai Viteazul",
+   "preturi": [
+    {
+     "d": "2026-12-09",
+     "p": 108000
+    }
+   ]
+  },
+  "IDJtml": {
+   "u": "https://www.storia.ro/ro/oferta/garsonier-la-vnzare-i-zona-centrala-i-str-9-mai-sibiu-IDJtml",
+   "t": "Garsonieră la vânzare I zona Centrala I Str. 9 Mai Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-09",
+     "p": 40000
+    }
+   ]
+  },
+  "IDJtlF": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-decomandat-renovat-hipodrom-1-rahovei-IDJtlF",
+   "t": "Apartament 2 camere decomandat, renovat, Hipodrom 1, Rahovei",
+   "preturi": [
+    {
+     "d": "2026-12-09",
+     "p": 101000
+    }
+   ]
+  },
+  "IDJtl4": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-decomandat-de-vanzare-2-camere-pivnita-mihai-viteazul-sibiu-IDJtl4",
+   "t": "Apartament decomandat de vanzare 2 camere pivnita Mihai Viteazul Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-09",
+     "p": 103000
+    }
+   ]
+  },
+  "IDJtjd": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-de-vanzare-sibiu-selimbar-IDJtjd",
+   "t": "Apartament 2 camere de vanzare Sibiu Selimbar",
+   "preturi": [
+    {
+     "d": "2026-12-09",
+     "p": 98000
+    }
+   ]
+  },
+  "IDJtgh": {
+   "u": "https://www.storia.ro/ro/oferta/garsonier-decomandat-etaj-3-balcon-pivni-zona-lazaret-IDJtgh",
+   "t": "GARSONIERĂ DECOMANDATĂ | ETAJ 3 | BALCON | PIVNIȚĂ | ZONA LAZARET",
+   "preturi": [
+    {
+     "d": "2026-12-09",
+     "p": 55000
+    }
+   ]
+  },
+  "IDJt71": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-cu-2-camere-decomandat-49mp-utili-balcon-str-rahovei-IDJt71",
+   "t": "Apartament cu 2 camere, decomandat, 49mp utili + balcon - str. Rahovei",
+   "preturi": [
+    {
+     "d": "2026-12-09",
+     "p": 101000
+    }
+   ]
+  },
+  "IDJt1n": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-39-mp-utili-bucatarie-inchisa-pe-nicolae-iorga-IDJt1n",
+   "t": "Apartament 2 camere 39 mp utili bucatarie inchisa pe Nicolae Iorga",
+   "preturi": [
+    {
+     "d": "2026-12-09",
+     "p": 79000
+    }
+   ]
+  },
+  "IDJsZy": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-de-vanzare-3-camere-la-mansarda-lacul-binder-tiglari-sibiu-IDJsZy",
+   "t": "Apartament de vanzare 3 camere la mansarda Lacul Binder Tiglari Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-09",
+     "p": 67000
+    }
+   ]
+  },
+  "IDJsW8": {
+   "u": "https://www.storia.ro/ro/oferta/ap-2-camere-n-zona-central-mobilat-i-utilat-ideal-investitie-IDJsW8",
+   "t": "Ap 2 camere în zona Centrală – mobilat și utilat, ideal investitie",
+   "preturi": [
+    {
+     "d": "2026-12-09",
+     "p": 99000
+    }
+   ]
+  },
+  "IDJsUw": {
+   "u": "https://www.storia.ro/ro/oferta/mansarda-pe-un-singur-nivel-cedonia-IDJsUw",
+   "t": "mansarda pe un singur nivel cedonia",
+   "preturi": [
+    {
+     "d": "2026-12-09",
+     "p": 49000
+    }
+   ]
+  },
+  "IDJsTt": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-decomandat-de-vanzare-3-camere-82-mp-balcon-broscarie-sibiu-IDJsTt",
+   "t": "Apartament decomandat de vanzare 3 camere 82 mp balcon Broscarie Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-09",
+     "p": 76990
     }
    ]
   }
