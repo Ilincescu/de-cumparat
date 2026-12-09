@@ -1,5 +1,5 @@
 {
- "generat": "2026-12-09 08:28",
+ "generat": "2026-12-09 10:23",
  "de_la": "2026-12-08",
  "pana_la": "2026-12-09",
  "case_noi": 1,
@@ -168,22 +168,20 @@
    "scor": 80
   },
   {
-   "pret": 125000,
-   "mpu": 63,
-   "curte": 232,
-   "curte_sigura": true,
-   "teren": 232,
+   "pret": 170000,
+   "mpu": 80,
+   "curte": 264,
+   "curte_sigura": false,
+   "teren": 320,
    "demisol": false,
-   "zona": "Tiglari, Sibiu",
-   "an": "1965",
-   "stare": "to_renovation",
-   "creat": "2026-12-02",
-   "sursa": "storia",
-   "repostat": true,
+   "zona": "Lazaret",
+   "creat": "2026-10-17",
+   "sursa": "imobiliare",
+   "repostat": false,
    "alte": [],
-   "titlu": "Comision 0% Casa Individuala cu Curte si Gradina 232 mp - str. Varului",
-   "url": "https://www.storia.ro/ro/oferta/comision-0-casa-individuala-cu-curte-si-gradina-232-mp-str-varului-IDJpWv",
-   "scor": 63
+   "titlu": "Casa individuala de Vanzare in Sibiu, 80 mp utili, teren de 320 mp",
+   "url": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-3-camere-275493759",
+   "scor": 59
   }
  ],
  "masini": [
