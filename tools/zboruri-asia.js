@@ -51,7 +51,12 @@ function cautari() {
   } catch {}
   const ord = L.map((x, i) => [x, i]);
   const rau = x => ((picate[x.join('-')] || 0) >= 2 ? 1 : 0);
-  ord.sort((a, b) => rau(a[0]) - rau(b[0]) || (ultima[a[0].join('-')] || '').localeCompare(ultima[b[0].join('-')] || '') || a[1] - b[1]);
+  // 9 decembrie: cu 1–8 căutări pe rulare, „întâi necititele” lua Ho Chi Minh (cel mai scump traseu) și
+  // lăsa să expire citirile traseului cel mai ieftin. Acum: întâi tot ce e necitit sau mai vechi de 3 zile,
+  // în ordinea traseelor din config (cel mai interesant primul), apoi restul.
+  const prag = new Date(Date.now() - 3 * 864e5).toISOString().slice(0, 10);
+  const proaspat = x => ((ultima[x.join('-')] || '') >= prag ? 1 : 0);
+  ord.sort((a, b) => rau(a[0]) - rau(b[0]) || proaspat(a[0]) - proaspat(b[0]) || a[1] - b[1]);
   return ord.map(x => x[0]).filter(([f, t, z]) => !only.length || only.includes(`${f}-${t}-${z}`));
 }
 
