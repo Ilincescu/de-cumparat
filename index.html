@@ -303,10 +303,10 @@
   <button role="tab" data-k="bike" aria-selected="false">Bicicletă</button>
 </div>
 
-<button id="filtreBtn" type="button">Filtre <span id="filtreN">▾</span></button>
+<button id="filtreBtn" type="button">Filtre <span id="filtreN">▴</span></button>
 <div class="layout">
 <aside class="side">
-<div class="filters coll" id="filtre">
+<div class="filters" id="filtre">
   <details class="fg" open><summary>Preț și mărime</summary>
     <div class="row">
       <label for="maxp">Preț max</label>
@@ -452,7 +452,7 @@
   var state={k:"casa",maxp:250000,minmp:50,mingm:100,maxkm:200000,minan:2020,zone:"_oras",
              own:true,nod2:true,nogj:true,nowarn:true,mysize:true,onlyfav:false,hideseen:true,pick:{casa:null,ap:null,masina:null,bike:null},models:{},hide:{},fuel:{},color:{}};
   function el(id){return document.getElementById(id)}
-  // Pe telefon filtrele se strang intr-un buton; pe ecran lat stau mereu in stanga.
+  // Pe telefon filtrele pornesc deschise (Mihai, 2026-12-09: stranse nu le vedea) si se pot strange din buton; pe ecran lat stau mereu in stanga.
   el("filtreBtn").addEventListener("click",function(){
     var f=el("filtre"); f.classList.toggle("coll");
     el("filtreN").textContent=f.classList.contains("coll")?"▾":"▴";
