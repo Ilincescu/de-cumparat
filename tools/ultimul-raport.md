@@ -20,7 +20,7 @@ Prima rulare cu regulile noi de ieri (9 dec): plafonul casei 230.000 € si nici
 **Storia, 9 -> 10 dec:** 30 de anunturi noi, 48 disparute, 7 preturi schimbate (snapshot 1.462).
 - case noi: Terezian/Marmelada, str. Parului, 5 camere, 119 mp, teren 479 mp, 210.000 € (https://www.storia.ro/ro/oferta/casa-de-vanzare-5-camere-teren-479-mp-str-parului-cartier-terezian-IDJtMR) - n-a intrat in top; o vila la Tropinii Noi (in afara orasului); o casa noua la intrarea in Sura Mare (250.000 €); un duplex in Piata Cibin (245.000 €). Casa din Gusterita de pe Celibidache apare acum si ca anunt OLX preluat pe Storia (IDJcXI, 229.500 €).
 - disparute: printre ele casa din Gusterita de 129.000 € vizitata de Mihai (IDJguC, era deja respinsa) si casa de 5 camere din Terezian de 230.000 €.
-- Casa de pe Celibidache 4 (Gusterita, cea discutata ieri): fara schimbare de pret, 223.600 € la I-Imob, 223.700 € la proprietar pe OLX.
+- Casa din Gusterita discutata ieri (P+M, 4 camere): fara schimbare de pret, 223.600 € la I-Imob, 223.700 € la proprietar pe OLX.
 
 **Respinse azi: 1.**
 - **Lazaret, "proprietate cu 2 constructii si teren 568 mp", 200.000 €** (IDJubt, DECENT Real Estate) - urcase pe locul 1 la case. Descrierea spune ca sunt doua corpuri de cladire din 1970 (S+P 95,6 mp la sol si P 40 mp), ambele de demolat (proprietarul are acord de demolare), corpul 1 cu subsol: e teren de constructie, nu casa. Adaugata in tools/respinse.json, apoi `node tools/azi.js --scrie`.
@@ -29,7 +29,7 @@ Prima rulare cu regulile noi de ieri (9 dec): plafonul casei 230.000 € si nici
 **Top case dupa respingere:**
 1. Gusterita, 2 camere, 77 mp, 145.000 € - https://www.storia.ro/ro/oferta/casa-la-pret-de-apartament-in-gusterita-oportunitate-rara-IDFYSP (13 poze, aceleasi)
 2. Terezian/Marmelada, 2 camere, 90 mp, 180.000 € - https://www.storia.ro/ro/oferta/cas-2-camere-de-vnzare-sibiu-terezian-90-mp-IDBsmy (5 poze, aceleasi)
-3. Gusterita, str. Sergiu Celibidache 4, P+M, 110-124 mp, 223.700 € - https://www.storia.ro/ro/oferta/casa-individuala-in-sibiu-110-mpu-teren-325-mp-4-camere-garaj-IDJ2iU (8 poze, vazute pe 9 dec: renovata, gradina verde in spate, scara interioara spre mansarda, fara igrasie vizibila). E aceeasi casa ca IDIrXe (223.600 €) si ca anuntul de proprietar de pe OLX (223.700 €, fara comision).
+3. Gusterita, P+M, 110-124 mp, 223.700 € - https://www.storia.ro/ro/oferta/casa-individuala-in-sibiu-110-mpu-teren-325-mp-4-camere-garaj-IDJ2iU (8 poze, vazute pe 9 dec: renovata, gradina verde in spate, scara interioara spre mansarda, fara igrasie vizibila). E aceeasi casa ca IDIrXe (223.600 €) si ca anuntul de proprietar de pe OLX (223.700 €, fara comision).
 
 **Top apartamente:** neschimbat - Tiglari 30 mp 49.990 € (IDJejJ), Lazaret 36 mp 54.000 € (IDBcBD), Lacul lui Binder 40 mp 65.000 € (IDIp0J). Toate active, aceleasi poze.
 
