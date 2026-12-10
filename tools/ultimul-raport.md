@@ -38,3 +38,14 @@ Prima rulare cu regulile noi de ieri (9 dec): plafonul casei 230.000 € si nici
 **Ce a picat:**
 - Nimic din update.js.
 - imobiliare.ro si Facebook n-au fost citite (raman "DE RELUAT" in arhiva.js si lipsa_browser in ultima-rulare.json).
+
+## Completare de pe laptop (2026-12-10, 08:19)
+
+Iesire prin Digi (VPN oprit). `node tools/update.js --doar-browser`: nimic esuat, lipsa_browser goala.
+
+- **imobiliare.ro case:** 25 de pagini, 732 de anunturi, 271 pana in 250.000 €. Dupa filtre raman 132, toate deja in lista: 0 case noi. Descrieri deschise: 2 (casa din Turnisor de 85.000 € si casa din Bavaria Stadt de 193.900 €), apoi 403 la a treia cerere.
+- **imobiliare.ro chirii 2 camere:** 21 de pagini, 624 de anunturi, 3 fara pret. 580 intra in calculul chiriei.
+- **Facebook case:** 1.351 de carduri; dupa derulare lunga apar case din toata tara, deci am pastrat 50 (titlu de casa, primele carduri sau Sibiu/cartier in titlu), toate cu descriere. Dupa filtre raman 2, deja in lista: 0 noi.
+- **Facebook chirii:** 28 de anunturi cu descriere, 8 intra in calculul chiriei.
+- **OLX:** 17 case (0 noi) si 112 chirii de 2 camere (73 intra in calculul chiriei).
+- **Top:** neschimbat fata de dimineata la case si apartamente, deci n-a fost nevoie de verificat poze noi.
