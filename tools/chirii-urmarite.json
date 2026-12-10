@@ -81,7 +81,8 @@
     64,
     44,
     42,
-    57
+    57,
+    62
    ],
    "vazut_ultima": "2026-12-10",
    "disparut": null
@@ -913,7 +914,8 @@
     89,
     72,
     70,
-    83
+    83,
+    87
    ],
    "vazut_ultima": "2026-12-10",
    "disparut": null
@@ -2353,7 +2355,8 @@
     37,
     40,
     38,
-    39
+    39,
+    40
    ],
    "vazut_ultima": "2026-12-10",
    "disparut": null
@@ -2991,7 +2994,8 @@
     99,
     79,
     76,
-    91
+    91,
+    97
    ],
    "vazut_ultima": "2026-12-10",
    "disparut": null
@@ -3092,7 +3096,8 @@
     49,
     34,
     32,
-    44
+    44,
+    48
    ],
    "vazut_ultima": "2026-12-10",
    "disparut": null
@@ -3257,7 +3262,8 @@
     99,
     79,
     76,
-    91
+    91,
+    97
    ],
    "vazut_ultima": "2026-12-10",
    "disparut": null
@@ -3393,7 +3399,8 @@
     99,
     79,
     76,
-    91
+    91,
+    97
    ],
    "vazut_ultima": "2026-12-10",
    "disparut": null
@@ -3447,7 +3454,8 @@
     94,
     75,
     73,
-    87
+    87,
+    92
    ],
    "vazut_ultima": "2026-12-10",
    "disparut": null
@@ -3488,7 +3496,8 @@
     49,
     34,
     32,
-    44
+    44,
+    48
    ],
    "vazut_ultima": "2026-12-10",
    "disparut": null
@@ -3671,7 +3680,8 @@
     49,
     34,
     32,
-    44
+    44,
+    48
    ],
    "vazut_ultima": "2026-12-10",
    "disparut": null
@@ -3828,7 +3838,8 @@
    "preturi": [
     5,
     3,
-    4
+    4,
+    5
    ],
    "vazut_ultima": "2026-12-10",
    "disparut": null
@@ -3843,7 +3854,8 @@
    "preturi": [
     3,
     1,
-    13
+    13,
+    18
    ],
    "vazut_ultima": "2026-12-10",
    "disparut": null
@@ -3895,7 +3907,8 @@
    "postat": "2026-12-09",
    "vazut_prima": "2026-12-10",
    "preturi": [
-    65
+    65,
+    68
    ],
    "vazut_ultima": "2026-12-10",
    "disparut": null
@@ -3921,7 +3934,8 @@
    "postat": "2026-12-09",
    "vazut_prima": "2026-12-10",
    "preturi": [
-    44
+    44,
+    48
    ],
    "vazut_ultima": "2026-12-10",
    "disparut": null
@@ -3948,6 +3962,19 @@
    "vazut_prima": "2026-12-10",
    "preturi": [
     430
+   ],
+   "vazut_ultima": "2026-12-10",
+   "disparut": null
+  },
+  "IDlaEIQ": {
+   "u": "https://www.olx.ro/d/oferta/proprietar-ofer-spre-inchiriere-ap-2-camere-cu-terasa-cu-panorama-asupra-orasului-si-m-fagaras-tilisca-c-poplacii-IDlaEIQ.html",
+   "t": "Proprietar ofer spre închiriere Ap 2 camere cu terasa cu panorama asupra orasului si M Fagaras. Tilisca/C Poplacii",
+   "mp": 64,
+   "zona": "Gara",
+   "postat": "2026-12-10",
+   "vazut_prima": "2026-12-10",
+   "preturi": [
+    350
    ],
    "vazut_ultima": "2026-12-10",
    "disparut": null

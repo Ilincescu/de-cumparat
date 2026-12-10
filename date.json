@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-10 07:00",
+ "actualizat": "2026-12-10 08:18",
  "buget_total": 250000,
  "note": "Editeaza fisierul asta ca sa adaugi/stergi anunturi. Campuri: k = casa|ap, p = pret EUR, t = titlu, z = zona, r = camere, a = mp utili (null daca nu se stie), g = curte/teren (null daca nu se stie), c = proprie|comuna|null, af = true daca e in afara orasului Sibiu, src = storia|olx|facebook|publi24, u = link, d = data la care anuntul a fost vazut ultima oara. Criterii fixe: casa cu curte proprie si minim 50 mp utili; apartament de 2 camere, fara mansarda, fara apartamente de la dezvoltator (ansambluri noi, la alb, Magnolia/Residence si similare).",
  "observatii_casa": [
@@ -17525,6 +17525,7 @@
    "u": "https://www.storia.ro/ro/oferta/proprietate-cu-2-constructii-si-teren-568-mp-lazaret-sibiu-IDJubt",
    "warn": null,
    "d": "2026-12-10",
+   "resp": true,
    "ct": 207200,
    "pmp": 1524,
    "pm": 1759,
