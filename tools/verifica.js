@@ -60,9 +60,22 @@ async function fisa(id) {
   // Pagina HTML a anuntului da 403 (CloudFront) si de pe Digi din 2026-10-28;
   // JSON-ul /_next/data, pe care il foloseste si scan.js, raspunde.
   const slug = url.split('/oferta/')[1];
-  const b = JSON.parse(fs.readFileSync(path.join(__dirname, 'storia-build.json'), 'utf8')).buildId;
-  const r = await fetch(`https://www.storia.ro/_next/data/${b}/ro/oferta/${slug}.json?id=${slug}`, { headers: UA });
-  if (!r.ok) return { eroare: `fisa JSON Storia status ${r.status} (buildId expirat? ruleaza node tools/scan.js storia)` };
+  const buildFile = path.join(__dirname, 'storia-build.json');
+  const b = JSON.parse(fs.readFileSync(buildFile, 'utf8')).buildId;
+  const cere = id => fetch(`https://www.storia.ro/_next/data/${id}/ro/oferta/${slug}.json?id=${slug}`, { headers: UA });
+  let r = await cere(b);
+  // buildId-ul se schimba la fiecare deploy Storia, si de mai multe ori pe zi
+  // (2026-12-10: expirat la cateva ore dupa scanarea de dimineata). Il iau din
+  // pagina de cautare, ca scan.js, in loc sa opresc poarta.
+  if (r.status === 404) {
+    const html = await (await fetch('https://www.storia.ro/ro/rezultate/vanzare/apartament/sibiu/sibiu', { headers: UA })).text();
+    const nou = (html.match(/"buildId":"([^"]+)"/) || [])[1];
+    if (nou && nou !== b) {
+      fs.writeFileSync(buildFile, JSON.stringify({ buildId: nou, actualizat: new Date().toISOString().slice(0, 10) }) + '\n');
+      r = await cere(nou);
+    }
+  }
+  if (!r.ok) return { eroare: `fisa JSON Storia status ${r.status}` };
   const ad = ((await r.json()).pageProps || {}).ad || {};
   const ch = {};
   (ad.characteristics || []).forEach(c => { ch[c.key] = c.localizedValue || c.value; });
