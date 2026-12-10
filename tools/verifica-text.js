@@ -15,7 +15,7 @@ const fs = require('fs');
 const path = require('path');
 
 const RADACINA = path.join(__dirname, '..');
-const PAGINI = ['berzelor.html', 'comparatie.html', 'index.html', 'poze.html'];
+const PAGINI = ['berzelor.html', 'comparatie.html', 'index.html', 'poze.html', 'casa-gusterita.html'];
 
 // Fiecare tipar are afirmatia pe care o ascunde si ce ar trebui sa am ca s-o sustin.
 const TIPARE = [
