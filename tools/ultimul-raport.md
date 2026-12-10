@@ -1,62 +1,40 @@
-# Raport 9 dec 2026
+# Raport 10 dec 2026
 
 **Rulare din cloud** (sarcina programata, fara laptop). Au lipsit **imobiliare.ro** (403 din cloud) si **Facebook Marketplace** (cere login din cloud), adica pasii b), c), e) si f), case si chirii. Verificarea VPN cu ipinfo.io a fost sarita: iesirea e prin Google Cloud.
 
-**Surse citite:** Storia (case, apartamente, chirii; buildId nou luat cu GET), Autovit (plus dorintele si hibride.js), publi24, lajumate/homezz, agentiile, licitatiile si ANAF fara browser; OLX case si OLX chirii cu Playwright (script Node). Linkurile moarte au fost verificate. `update.js` a mers cap-coada fara erori, inclusiv push-ul.
+Prima rulare cu regulile noi de ieri (9 dec): plafonul casei 230.000 € si nicio casa cu demisol in top.
+
+**Surse citite:** Storia (case, apartamente, chirii; buildId nou luat cu GET), Autovit (plus dorintele si hibride.js), publi24, lajumate/homezz, agentiile, licitatiile si ANAF fara browser; OLX case si OLX chirii cu Playwright (script Node, rulate pe rand, nu in paralel ca ieri). Linkurile moarte au fost verificate. `update.js` a mers cap-coada fara erori, inclusiv push-ul.
 
 **Din browser:**
-- OLX case: 18 anunturi OLX, toate deschise. 17 in oras, 5 trec filtrele, 0 noi.
-- OLX chirii: **prima citire a dat 0 pagini** (rulata in paralel cu OLX case, inainte de update.js), deci update.js a avut 0 chirii OLX. Am reluat-o dupa: 109 anunturi (107 deschise), 70 intrate in chirii-externe. Apoi am rulat din nou `chirii-externe.js`, `urmarire-chirii.js` si `azi.js --scrie`. Topul n-a variat intre cele doua rulari.
+- OLX case: 17 anunturi OLX, toate deschise. 16 in oras, 5 trec filtrele, 0 noi.
+- OLX chirii: 111 (110 deschise), 73 intrate in chirii-externe.
 
-**Liste:** case 452 -> 451, apartamente 564 -> 569, masini 1.302 -> 1.315, biciclete 25.
-- publica.js: 10 anunturi moarte scoase, 145 noi; curata.js a scos apoi 131 (date.json 1.151 -> 1.020).
-- Linkuri: date.json 655 vii, 10 moarte, 351 incerte (lasate in lista); masini.json 660 vii, 639 moarte, 16 incerte.
-- Surse fara browser: publi24 37 trec filtrele, lajumate 26, agentii 8, toate 0 noi; licitatii si ANAF 0 case.
-- Dorinte: Ford SUV verde 21 de anunturi (cel mai ieftin 19.850 €), MG EHS plug-in 25 (cel mai ieftin 14.790 €).
-- Oferte rare la masini: Peugeot 2008 1.2 PureTech Allure, **8.540 €** (34% sub mediana); Peugeot 2008 1.5 BlueHDI, 10.600 € (21% sub); Kia Sportage, 11.950 € (28% sub).
+**Liste:** case 452 -> 450, apartamente 569 -> 560, masini 1.315 -> 1.342, biciclete 25.
+- publica.js: 22 de anunturi moarte scoase, 141 noi; curata.js a scos apoi 130 (date.json 1.140 -> 1.010).
+- Linkuri: date.json 645 vii, 22 moarte, 354 incerte (lasate in lista); masini.json 672 vii, 654 moarte, 16 incerte.
+- Surse fara browser: publi24 36 trec filtrele, lajumate 25, agentii 8, toate 0 noi; licitatii si ANAF 0 case.
+- Dorinte: Ford SUV verde 22 de anunturi (cel mai ieftin 19.850 €), MG EHS plug-in 26 (cel mai ieftin 14.790 €).
+- Oferte rare la masini: Peugeot 2008 1.2 PureTech, 8.540 € (34% sub mediana); Peugeot 2008 1.5 BlueHDI, 10.600 €; Kia Sportage, 11.950 €.
 
-**Storia, 8 -> 9 dec:** 50 de anunturi noi, 30 disparute, 17 preturi schimbate (snapshot 1.482).
-- case noi, toate peste criterii sau cu probleme: casa cu 4 camere si garaj in Lazaret (209.900 €), casa "singur in curte" cu 5 dormitoare in zona Piata Cluj (239.000 €), casa cu pompa de caldura in Hipodrom II (244.990 €), un duplex la curte comuna in Piata Cluj (75.990 €) si anuntul de la MAAC din Lupeni (227.050 €) pus si pe Storia.
-- preturi: garsoniera de 23 mp din Lazaret, 44.900 -> 40.000 €; cabana de la Paltinis 122.000 -> 109.000 € (nu e in oras).
+**Storia, 9 -> 10 dec:** 30 de anunturi noi, 48 disparute, 7 preturi schimbate (snapshot 1.462).
+- case noi: Terezian/Marmelada, str. Parului, 5 camere, 119 mp, teren 479 mp, 210.000 € (https://www.storia.ro/ro/oferta/casa-de-vanzare-5-camere-teren-479-mp-str-parului-cartier-terezian-IDJtMR) - n-a intrat in top; o vila la Tropinii Noi (in afara orasului); o casa noua la intrarea in Sura Mare (250.000 €); un duplex in Piata Cibin (245.000 €). Casa din Gusterita de pe Celibidache apare acum si ca anunt OLX preluat pe Storia (IDJcXI, 229.500 €).
+- disparute: printre ele casa din Gusterita de 129.000 € vizitata de Mihai (IDJguC, era deja respinsa) si casa de 5 camere din Terezian de 230.000 €.
+- Casa de pe Celibidache 4 (Gusterita, cea discutata ieri): fara schimbare de pret, 223.600 € la I-Imob, 223.700 € la proprietar pe OLX.
 
-**Respinse azi: 0.**
+**Respinse azi: 1.**
+- **Lazaret, "proprietate cu 2 constructii si teren 568 mp", 200.000 €** (IDJubt, DECENT Real Estate) - urcase pe locul 1 la case. Descrierea spune ca sunt doua corpuri de cladire din 1970 (S+P 95,6 mp la sol si P 40 mp), ambele de demolat (proprietarul are acord de demolare), corpul 1 cu subsol: e teren de constructie, nu casa. Adaugata in tools/respinse.json, apoi `node tools/azi.js --scrie`.
+- Observatie (fara modificare de cod): descrierea are diacriticele ca entitati HTML (`dou&#259; corpuri`, `cl&#259;diri`), asa ca filtrele pe "doua corpuri" si "subsol" din azi.js n-au prins-o. Acelasi lucru apare si la alte anunturi GRN/DECENT; merita decodate entitatile inainte de filtre.
 
-**Top apartamente, schimbare:** pe locul 3 a intrat **apartamentul cu 2 camere de 40 mp de la Lacul lui Binder (Tiglari), parter, bloc din 1977, 65.000 €** (IDIp0J; acelasi apartament e si la MAAC, IDB86s, 65.500 €). Apartamentul de 40 mp din Tiglari de 63.500 € (IDJqVC) a iesit din top, desi e tot activ, cu 9 poze.
-- **Poze IDIp0J: 8 din 8, plus cele 7 de la IDB86s, vazute.** Living cu canapea si dormitor separat (doua camere de locuit), bucatarie inchisa cu centrala pe perete, hol cu masina de spalat, baie. Fara igrasie vizibila, fara scara interioara, fara subsol. In anuntul mai nou de la MAAC baia apare renovata (faianta noua, dus). Curat, ramane in top.
-- https://www.storia.ro/ro/oferta/apartament-2-camere-zona-lacul-lui-binder-IDIp0J
+**Top case dupa respingere:**
+1. Gusterita, 2 camere, 77 mp, 145.000 € - https://www.storia.ro/ro/oferta/casa-la-pret-de-apartament-in-gusterita-oportunitate-rara-IDFYSP (13 poze, aceleasi)
+2. Terezian/Marmelada, 2 camere, 90 mp, 180.000 € - https://www.storia.ro/ro/oferta/cas-2-camere-de-vnzare-sibiu-terezian-90-mp-IDBsmy (5 poze, aceleasi)
+3. Gusterita, str. Sergiu Celibidache 4, P+M, 110-124 mp, 223.700 € - https://www.storia.ro/ro/oferta/casa-individuala-in-sibiu-110-mpu-teren-325-mp-4-camere-garaj-IDJ2iU (8 poze, vazute pe 9 dec: renovata, gradina verde in spate, scara interioara spre mansarda, fara igrasie vizibila). E aceeasi casa ca IDIrXe (223.600 €) si ca anuntul de proprietar de pe OLX (223.700 €, fara comision).
 
-**Top case:** aceleasi 3 case, alta ordine: Gusterita (145.000 €) pe 1, Terezian/Marmelada (180.000 €) pe 2, Tiglari, Strada Varului (125.000 €, ~63 mp locuibili) pe 3.
+**Top apartamente:** neschimbat - Tiglari 30 mp 49.990 € (IDJejJ), Lazaret 36 mp 54.000 € (IDBcBD), Lacul lui Binder 40 mp 65.000 € (IDIp0J). Toate active, aceleasi poze.
 
-**Poze din top:** toate celelalte anunturi din top sunt active, cu acelasi pret si acelasi numar de poze ca la ultima verificare (citit din __NEXT_DATA__).
-- casa cu 2 camere din Gusterita, 77 mp, 145.000 € - 13 poze - https://www.storia.ro/ro/oferta/casa-la-pret-de-apartament-in-gusterita-oportunitate-rara-IDFYSP
-- casa cu 2 camere din Terezian (zona Marmelada), 90 mp, 180.000 € - 5 poze - https://www.storia.ro/ro/oferta/cas-2-camere-de-vnzare-sibiu-terezian-90-mp-IDBsmy
-- casa din Tiglari, Strada Varului, 125.000 €, comision 0 - 16 poze - https://www.storia.ro/ro/oferta/comision-0-casa-individuala-cu-curte-si-gradina-232-mp-str-varului-IDJpWv
-- apartamentul din Tiglari, 30 mp, 49.990 € - 8 poze - https://www.storia.ro/ro/oferta/apartament-de-vanzare-cu-2-camere-in-zona-tiglari-sibiu-IDJejJ
-- apartamentul din Lazaret, 36 mp, 54.000 € - 8 poze - https://www.storia.ro/ro/oferta/apartament-2-camere-zona-lazaret-IDBcBD
-
-**Masini, top:** pe locul 1 e tot Toyota C-HR 2026 la 5.257 € (Iasi, preluat de pe OLX) - pret nerealist, aproape sigur teapa, de ignorat. Apoi Sandero Stepway ECO-G 100 Extreme+ 2025, 13.000 km, Selimbar, 14.900 €; VW T-Cross 2026, Corunca, 16.100 €.
+**Masini, top:** pe locul 1 e tot Toyota C-HR 2026 la 5.257 € (preluat de pe OLX, pret nerealist, de ignorat). Sandero-ul de 14.900 € din Selimbar nu mai e (anunt sters). Urmeaza VW T-Cross 2026, Corunca, 16.100 €; Sandero Stepway ECO-G 120 Extreme 2026, Sfantu Gheorghe, 16.900 €.
 
 **Ce a picat:**
-- OLX chirii, prima citire: 0 pagini; reluata cu succes (vezi sus).
 - Nimic din update.js.
 - imobiliare.ro si Facebook n-au fost citite (raman "DE RELUAT" in arhiva.js si lipsa_browser in ultima-rulare.json).
-
-## Completare de pe laptop (2026-12-09, dimineata)
-
-IP Digi, fara VPN. Toate cele sase citiri din browser au mers; `update.js --doar-browser` a publicat fara erori.
-
-**imobiliare.ro case:** 732 de case pe 25 de pagini, 273 pana in 250.000 €, toate cu pret. 140 nu erau in lista; 2 deschise pentru descriere, apoi 403 (dupa 22 de pagini de chirii + 25 de pagini de case + 2 deschideri).
-- a intrat o singura casa noua: casa cu 6 camere din Piata Cluj, 217 mp utili, 239.000 € - peste banda de 70-100 mp, nu e in top - https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-piata-cluj-6-camere-276292761
-- casele noi ieftine din oras (74.900-85.000 €: Sud-Est 42 mp, Calea Dumbravii 42 mp, Periferie, Ultracentral 55 mp, Turnisor 80 mp) n-au trecut filtrele de la citire si nu apar in lista.
-
-**imobiliare.ro chirii 2 camere:** 622, 2 fara pret (un loc de parcare si unul cu pretul in lei).
-
-**OLX case:** 18 anunturi OLX (restul cardurilor sunt copii Storia), toate cu descriere. Nimic nou in lista.
-
-**OLX chirii 2 camere:** 109 (fata de 107 ieri), 24 fara suprafata scrisa.
-
-**Facebook case:** 30 de carduri, 30 de descrieri citite cu contul. Nicio casa noua n-a intrat in lista; multe sunt in comune (Cristian, Talmaciu, Daia, Selimbar, Slimnic, Seica Mare) sau la gri.
-
-**Facebook chirii:** 102 pastrate din 1.069 de carduri, 76 cu descriere.
-
-**Top:** neschimbat. Case: Gusterita (145.000 €), Terezian (180.000 €), Strada Varului (125.000 €). Apartamente: Lazaret 54.000 € si Tiglari 49.990 € si-au schimbat locul intre ele, Lacul lui Binder 65.000 € ramane pe 3. Niciun anunt nou in top, deci n-a fost nevoie de verificare de poze.
