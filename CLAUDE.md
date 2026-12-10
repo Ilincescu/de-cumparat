@@ -33,6 +33,7 @@ excursii si alte lucruri de cumparat. Totul in romana.
 - **Raspuns scurt, verdictul primul.**
 - **Ce am cautat si nu am gasit scriu "-", nu inventez.**
 - OLX da 403 la cereri directe (curl): se citeste cu Playwright.
+- Din containerul cloud sunt blocate eMAG (captcha 511 / 410), imobiliare.ro si Kayak (403), iar Facebook cere login. Pentru ele nu inventez date: spun ca sunt blocat si cer rularea de pe laptopul lui Mihai (`tools/update-zilnic.ps1` completeaza ce nu merge din cloud; `node tools/update.js --doar-browser` sare ce a citit deja cloud-ul azi).
 
 ## Cum adaug o cercetare noua
 
@@ -48,3 +49,4 @@ excursii si alte lucruri de cumparat. Totul in romana.
 | Subiect | Fisier | Stare |
 |---|---|---|
 | Mini PC pentru televizor 4K si server 24/7 (OLX) | `docs/mini-pc-tv-server.md` | cautat 2026-11-22, nimic cumparat |
+| Mini PC N150/N100, 16 GB / 512 GB, in stoc pe eMAG | `docs/mini-pc-emag.md` | blocat de captcha din cloud, 0 rezultate; de rulat de pe laptop |
