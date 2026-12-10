@@ -1,0 +1,50 @@
+# de-cumparat: harta repo-ului (pentru Mihai si pentru Claude)
+
+Repo-ul si pagina publicata (https://ilincescu.github.io/de-cumparat/, GitHub Pages din `main`)
+tin cautarile si cumparaturile lui Mihai: case si apartamente in Sibiu, masini, biciclete,
+excursii si alte lucruri de cumparat. Totul in romana.
+
+## Citeste mai intai
+
+1. **`REGULI.md`**: regulile proiectului, fiecare nascuta dintr-o greseala prinsa de Mihai.
+   Contin si criteriile de cautare (sectiunea "Ce cauta Mihai"). Nu le reface din memorie.
+2. Acest fisier, pentru unde se afla ce.
+
+## Unde e ce
+
+| Ce | Unde |
+|---|---|
+| Regulile, criteriile, hotararile lui Mihai cu data | `REGULI.md` |
+| Pagina principala, paginile tematice | `index.html`, `casa-tiglari.html`, `berzelor.html`, `top-masini.html`, `weekend-nasi.html`, `primavara-2027.html`, `praga.html`, `black-friday.html`, `comparatie.html`, `istoric.html`, `poze.html` |
+| Date publicate pe site | `date.json`, `masini.json`, `azi.json`, `dorinte.json`, `favorite.json`, `biciclete.json`, `arhiva.json`, `istoric-*.json` |
+| Scripturi (scanare, publicare, verificare) | `tools/` |
+| Instantanee de date brute, cu data in nume | `tools/snapshots/` |
+| Ce a respins deja Mihai | `tools/respinse.json` |
+| Docs pe subiecte (cumparaturi non-imobiliare etc.) | `docs/` |
+| Skill-uri locale | `.claude/skills/` |
+
+## Cum se lucreaza (pe scurt, detaliile sunt in REGULI.md)
+
+- **Dovada inainte de afirmatie.** Pentru case: `node tools/verifica.js <ID>` inainte sa scriu ceva.
+- **Update zilnic:** `node tools/update.js` (scaneaza, publica in `date.json`, face commit si push).
+- **Livrare:** nimic nu e gata pana nu se vede publicat. Recitesc pagina publicata si arat valoarea noua.
+- **Linkuri:** fiecare rand de tabel are linkul direct la anunt/produs, niciodata o pagina de cautare
+  sau de categorie. Daca nu am link direct scriu "fara link direct".
+- **Raspuns scurt, verdictul primul.**
+- **Ce am cautat si nu am gasit scriu "-", nu inventez.**
+- OLX da 403 la cereri directe (curl): se citeste cu Playwright.
+
+## Cum adaug o cercetare noua
+
+1. Documentul ei in `docs/<subiect>.md`: cerinta lui Mihai, data cautarii, criteriile, ce s-a cautat,
+   tabelul cu rezultate (cu linkuri directe), ce a ramas pe dinafara si de ce, starea ("nu s-a cumparat nimic").
+2. Datele brute in `tools/snapshots/<subiect>-<data>.json`.
+3. Daca scriptul se refoloseste, in `tools/<subiect>/` cu un comentariu care spune din ce problema s-a nascut
+   (regula "aceeasi secventa a treia oara devine tool").
+4. O linie in tabelul "Docs" de mai jos.
+
+## Docs
+
+| Subiect | Fisier | Stare |
+|---|---|---|
+| Mini PC pentru televizor 4K si server 24/7 (OLX) | `docs/mini-pc-tv-server.md` | cautat 2026-11-22, nimic cumparat |
