@@ -62,6 +62,8 @@ const PRET_DEMISOL = 0;
 const CASE_DEMISOL = new Set();
 // Mihai, 2026-12-09: plafonul casei urca de la 200.000 la 230.000.
 const BUGET_CASA = 230000;
+// Reper pentru pretul pe metru: peste 2.600 €/mp nu mai primeste puncte (mediana pe oras ~1.800).
+const PRET_MP_REPER = 2600;
 
 // Curea de distributie in baie de ulei: regula e in curea-ulei.js, comuna cu scan.js.
 const { CUREA_IN_ULEI } = require('./curea-ulei');
@@ -136,11 +138,14 @@ function punctajCasa(x) {
   if (c.mp >= 150 && c.mp <= 450) p += 30;      // gradina, dar nu de intretinut cu tractorul
   else if (c.mp > 450) p += 18;
   else p += 12;
-  if (x.mpu >= 70 && x.mpu <= 100) p += 25;     // banda lui
-  else if (x.mpu <= 130) p += 14;
-  else p += 4;                                   // peste 130 mp = incalzit si zugravit degeaba
+  // Mihai, 2026-12-10: casele de 110-160 mp nu mai sunt depunctate ("are multi
+  // metri utili si pretul pe metru e mai ieftin"); conteaza pretul pe metru.
+  if (x.mpu >= 70 && x.mpu <= 160) p += 25;
+  else if (x.mpu < 70) p += 14;
+  else p += 10;                                  // peste 160 mp = mult de incalzit
   if (x.stare === 'ready_to_use') p += 12;
-  p += Math.round((BUGET_CASA - x.pret) / BUGET_CASA * 25);
+  p += Math.max(0, Math.round((PRET_MP_REPER - x.pret / x.mpu) / PRET_MP_REPER * 30));
+  p += Math.round((BUGET_CASA - x.pret) / BUGET_CASA * 8);
   if (VERDE.test((x.titlu || '') + ' ' + (x.descriere || ''))) p += 10;
   return p;
 }

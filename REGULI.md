@@ -200,6 +200,9 @@ sau parterul unei vile, chiar cu intrare separată și curte „delimitată” �
 2026-12-09 („scoate demisol”) casa cu demisol nu mai intră deloc în top, la niciun preț.
 **Plafonul casei e 230.000 €** (2026-12-09, înainte 200.000). Casa cu mansardă e ok;
 nu vrea doar apartament la mansardă (filtrul de la apartamente rămâne).
+**Punctajul caselor** (2026-12-10): casele de 70–160 mp primesc punctaj întreg (înainte doar
+70–100); prețul contează pe metru (reper 2.600 €/mp), nu doar ca sumă. Topul de case de pe
+pagină e același cu cel din raport (`azi.json`), filtrat doar după preț și zonă.
 
 **Mâncare, la excursii și restaurante** (2026-11-24): **Raluca e vegetariană**, iar Mihai mănâncă orice („ține minte asta”). La orice restaurant sau cazare propus scriu ce opțiuni vegetariene are sau că n-am găsit meniul; nu presupun. Vezi `weekend-nasi.html`.
 

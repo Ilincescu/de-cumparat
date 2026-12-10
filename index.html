@@ -1134,7 +1134,7 @@
     if(cl>=150&&cl<=450) pro.push('curte '+ge+nr(cl)+' mp (cauți 150–450 mp)');
     else if(cl>450) pro.push('curte mare, '+ge+nr(cl)+' mp');
     else if(cl>=100) pro.push('curte '+ge+nr(cl)+' mp, peste minimul de 100');
-    if(o.a>=70&&o.a<=100) pro.push(o.a+' mp utili (cauți 70–100 mp)');
+    if(o.a>=70&&o.a<=160) pro.push(o.a+' mp utili (cauți 70–160 mp)');
     if(o.c==="proprie") pro.push('curte proprie, după anunț');
     if(dif!==null&&dif<=-10) pro.push((-dif)+'% sub mediana €/mp');
     if(!cl) con.push('curtea liberă nu e scrisă');
@@ -1173,8 +1173,25 @@
       rezerva=false;
     }
     // La fel pentru case: primele 3 dupa filtrele de sus, cu scorul din tools/azi.js
-    // (curte 150-450 mp, 70-100 mp utili, pret mai mic).
-    if(state.k==="casa"){
+    // (curte 150-450 mp, 70-160 mp utili, pret mic pe metru).
+    // Mihai, 2026-12-10: topul de case de pe pagina e acelasi cu cel din raport
+    // (tools/azi.js stie curtea si demisolul din descrieri; date.json nu le are pe
+    // toate - casa de pe Celibidache aparea fara curte si cadea la coada). Filtrele de
+    // sus (pret, zona) se aplica si aici; daca nu ramane nimic, calculez ca inainte.
+    var serverCase=null;
+    if(state.k==="casa"&&AZI.case&&AZI.case.length){
+      serverCase=AZI.case.filter(function(c){
+        if(c.pret>state.maxp) return false;
+        if(state.zone&&state.zone!=="_oras"&&c.zona&&c.zona.indexOf(state.zone)<0) return false;
+        return true;
+      });
+      if(serverCase.length){
+        var byU={}; items().forEach(function(o){byU[o.u]=o;});
+        serverCase.forEach(function(c){ if(!c.o&&byU[c.url]) c.o=byU[c.url]; });
+        lista=serverCase; rezerva=AZI.din_rezerva;
+      }
+    }
+    if(state.k==="casa"&&!(serverCase&&serverCase.length)){
       // Mihai, 2026-12-09: fara demisol (lista vine din tools/azi.js, care citeste descrierile)
       var DEM={}; (AZI.case_demisol||[]).forEach(function(u){DEM[u]=1;});
       lista=visible().filter(function(o){return !o.resp&&!DEM[o.u];}).map(function(o){
@@ -1204,7 +1221,7 @@
     if(!lista.length){
       h.push('<p class="gol">'+((masini||state.k==="casa")?'Nimic care să bifeze filtrele de mai jos.':'Nimic nou care să bifeze criteriile.')+'</p>');
     }else{
-      if(state.k==="casa") h.push('<p class="nota">Primele 3 după filtrele de mai jos (preț, mp, curte, zonă): curte 150–450 mp, 70–100 mp utili, mai ieftin.</p>');
+      if(state.k==="casa") h.push('<p class="nota">Primele 3 din raportul de dimineață (aceleași filtre: până la 230.000 €, curte proprie verde de minim 100 mp, fără demisol): curte 150–450 mp, 70–160 mp utili, preț mic pe metru.</p>');
       if(masini) h.push('<p class="nota">Primele 3 după filtrele de mai jos, în ordinea raportului calitate-preț: cât sub prețul obișnuit pentru același model, vârstă, km și dotare, cu bonus pentru mărcile care țin mai mult.</p>');
       if(rezerva) h.push('<p class="nota">'+(masini
         ? (lista.some(function(c){return c.nou})
