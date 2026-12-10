@@ -17,10 +17,8 @@ care nu mai e adevărată în loc să adaugi una care o contrazice.
 - **Phnom Penh:** Google nu recunoaște codurile PNH și KTI; caută după numele orașului.
 - **Prețul sugerat de Google în antet** (ex. „de la 358 €” din Cluj) poate avea două escale sau
   escală în Golf. Nu e un rezultat valid până nu verifici escalele.
-- **Din Sibiu și Târgu Mureș** nu există zbor spre Bangkok cu o singură escală. Din Cluj și
-  Timișoara dusul e mai scump decât din București (595–640 € față de 505 €).
+- **Din Sibiu și Târgu Mureș** nu e zbor spre Bangkok cu o escală; din Cluj/Timișoara e 595–640 € (OTP: 505 €).
 - **Întoarcerile din aprilie** au fost cu 150–350 € mai scumpe decât cele din martie.
-
 - **Escală și durată totală, 24 noiembrie:** KUL→OTP pe 30 martie, cel mai ieftin zbor (377 €) are
   escală de 16 h 25 min la Istanbul și 28 h 40 min în total; același zbor de dimineață cu escală de
   4 h 5 min costă 404 € (16 h 25 min în total), iar unul de seară 432 € (14 h 25 min). Citește pentru
@@ -32,17 +30,27 @@ care nu mai e adevărată în loc să adaugi una care o contrazice.
 
 ## Rulările din 25, 27 și 29 noiembrie 2026 (tools/zboruri-asia.js, fără SERPAPI_KEY)
 
-- Captcha după 8, 6 și 4 căutări: limita e ~7 pagini încărcate pe rulare, reîncercările incluse. Nu se
+- Captcha după 8, 6 și 4 căutări (dar 38 pe 3 dec: limita variază, nu e fixă). Nu se
   reîncearcă în aceeași oră. Cel mult 2 încercări pe căutare (29 nov; „Oops” cu 3 a ars jumătate).
-- Ordinea: întâi cheile necitite, apoi cele citite cel mai demult (din zboruri-asia.json); `DRY=1` o arată.
+- Ordinea (9 dec): întâi cheile necitite sau mai vechi de 3 zile, în ordinea traseelor din config, apoi
+  restul; cheile picate în ≥2 rulări la coadă. `DRY=1` arată ordinea.
 - La combinare: ultima citire a fiecărui sens din ultimele 4 zile, cu data citirii scrisă pe rând.
 
-## Rularea din 1 decembrie 2026
+## Rulările din 1 și 3 decembrie 2026
 
-- 6 min 23 s: 8 căutări din prima (84–106 rezultate), captcha la a 9-a (SIN→OTP, 27 mar). Cu 2 încercări
-  pe căutare și fără „Oops” s-au citit dublu față de 29 nov. KUL→OTP: 377 € pe 7, 28, 30 mar; 738 € pe 3 apr.
-- Două trasee combinate: BKK→KUL 882 € (27 feb – 30 mar), BKK→SIN 956 €. Dusurile spre Bangkok din 27 nov
-  ies din fereastra de 4 zile pe 3 dec: atunci scriptul le ia primele (cele mai vechi), cum trebuie.
+- 1 dec: 8 citite, captcha la a 9-a. 3 dec: 38 citite în 26 min, captcha la a 39-a. Combinate: BKK→KUL 882 €,
+  BKK→SIN 956 € (1 dec); KUL→BKK 1.014 €, DPS→SIN 1.044 €, SIN→BKK 1.118 €, HAN→BKK 1.228 € (3 dec).
+- După 4 zile un sens iese din fereastră; traseul rămâne pe rândul vechi, cu datele citirii, până se recitește.
+
+## Rulările din 5 și 7 decembrie 2026
+
+- 5 dec: 4 citite, 6 „Oops”, captcha. 7 dec: nimic. Reparat: pauză de 60 s după o picată, oprire după 3 la
+  rând. Durata 26–31 de zile (REGULI.md, 4 dec), deși config-ul are min 25. Fereastra combinării: 4 zile.
+
+## Rularea din 9 decembrie 2026
+
+- 1 min: 1 citită (SGN→OTP 30 mar, 1.085 €), captcha la a doua. Nicio combinație în fereastra de 4 zile.
+  Cu bugetul de captcha de acum, doar SerpApi ar acoperi toate cele 63 de căutări.
 
 ## Reper, 22 noiembrie 2026 (de persoană, din București)
 

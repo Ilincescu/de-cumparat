@@ -196,8 +196,13 @@ fără două corpuri, bucătăria accesibilă din interior. Buget 250.000 € pe
 **Singur în clădire și în curte** (2026-11-22): fără apartament la casă, fără etajul
 sau parterul unei vile, chiar cu intrare separată și curte „delimitată” — „la prețul
 ăsta vreau să fiu singur în curte”. Regula e în `tools/cladire-comuna.js`.
-**Demisolul e de evitat** (frig, lumină puțină, risc de mucegai — 2026-11-22): casa
-cu demisol intră în top doar sub 150.000 €.
+**Demisolul e de evitat** (frig, lumină puțină, risc de mucegai — 2026-11-22). Din
+2026-12-09 („scoate demisol”) casa cu demisol nu mai intră deloc în top, la niciun preț.
+**Plafonul casei e 230.000 €** (2026-12-09, înainte 200.000). Casa cu mansardă e ok;
+nu vrea doar apartament la mansardă (filtrul de la apartamente rămâne).
+**Punctajul caselor** (2026-12-10): casele de 70–160 mp primesc punctaj întreg (înainte doar
+70–100); prețul contează pe metru (reper 2.600 €/mp), nu doar ca sumă. Topul de case de pe
+pagină e același cu cel din raport (`azi.json`), filtrat doar după preț și zonă.
 
 **Mâncare, la excursii și restaurante** (2026-11-24): **Raluca e vegetariană**, iar Mihai mănâncă orice („ține minte asta”). La orice restaurant sau cazare propus scriu ce opțiuni vegetariene are sau că n-am găsit meniul; nu presupun. Vezi `weekend-nasi.html`.
 
@@ -217,3 +222,5 @@ Ce a hotărât Mihai pe 2026-11-22. Pagina și sarcina de prețuri la două zile
 
 - **Cum se citește un rând de zbor (2026-11-24).** Plecarea și întoarcerea sunt din și la București (OTP), dacă nu scrie altceva pe rând (Budapesta, Cluj). Fiecare rând arată, pentru ambele sensuri, escala și durata totală („escală de 16 h 25 min, 28 h 40 min în total”), nu doar escala când e lungă: Mihai s-a uitat la 16 h 25 min în total, a citit „escală de 16 h” și nu s-a regăsit. Când escala celui mai ieftin zbor trece de 6 ore și există același zbor cu escală de cel mult 6 ore, rândul arată și acel preț. Un număr fără „în total” sau „escală” lângă el nu intră pe pagină.
 - **Lista de dorințe, greu accesibile (2026-11-24).** Fiji, Raja Ampat, Bora Bora și Noua Caledonie nu intră în clasamentul Asiei, ci într-o secțiune separată („Pe lista de dorințe, greu de ajuns”), cu estimare aproximativă. Sunt o excepție de la „doar Asia”, cerută de Mihai. Cifrele de acolo sunt estimări din agregatoare, nu citiri din Google Flights, până când sunt înlocuite cu citiri.
+- **Orice zbor se caută pentru o lună (4 săptămâni), nu mai puțin (2026-12-04).** Dusul și întoarcerea sunt la 26–31 de zile distanță (de exemplu 20 februarie → 20 martie, nu 20 februarie → 14 martie). Asta ține și pentru zborurile spre locuri unde ai sta doar 10–12 nopți (Raja Ampat): se citesc datele întregii excursii, iar zborurile interne se așază în interiorul lunii. Înainte să pornesc o căutare, verific că perechea de date are 26–31 de zile.
+- **Raja Ampat, Sabah și traseul pe martie (2026-12-09).** Raja Ampat se face 6–7 nopți, nu o lună. Tawau cu Semporna și Kota Kinabalu, câte o săptămână. Între Raja Ampat și Tawau Mihai vrea să stea la Kuala Lumpur, nu la Bali. Excursia poate fi oricând în martie 2027, nu doar din februarie. Pentru snorkeling la Semporna martie–octombrie e perioada bună, deci Sabah vine în a doua jumătate a lunii. Eid al-Fitr cade în jur de 9–10 martie 2027: nu se planifică zboruri interne în Indonezia și Malaysia între 5 și 14 martie fără să se verifice prețul pe data exactă. Mihai vrea linkuri Google Flights la fiecare zbor găsit. Kayak cere verificarea „sunteți om” sesiunilor din cloud: prețurile de acolo se iau din browserul lui. Singapore ca hub nu a fost citit (Google a blocat sesiunea).

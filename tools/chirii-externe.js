@@ -160,7 +160,8 @@ function dinBrowser(fisier, sursa, citeste) {
   };
   const browser = {
     olx: dinBrowser('olx-chirii.json', 'olx', x => rand('olx', x.u, x.t, euro(x.p), numar(x.mp), x.z || '')),
-    imobiliare: dinBrowser('imobiliare-chirii.json', 'imobiliare', x => rand('imobiliare', x.u, x.t, euro(x.p), numar(x.mp) || mpDin(x.t + ' ' + x.desc), x.desc || '')),
+    // p e numar din 2026-11-18 (prompt-zilnic.txt, e): euro() cere "€" si le arunca pe toate (0 chirii imobiliare 18 nov - 2 dec)
+    imobiliare: dinBrowser('imobiliare-chirii.json', 'imobiliare', x => rand('imobiliare', x.u, x.t, typeof x.p === 'number' ? x.p : euro(x.p),numar(x.mp) || mpDin(x.t + ' ' + x.desc), x.desc || '')),
     // Pe Facebook pretul scris "RON" la anunturile proprii e de fapt in euro (prompt-zilnic.txt, c)
     facebook: dinBrowser('facebook-chirii.json', 'facebook', x => rand('facebook', x.u, x.t, euro(x.p) || numar(x.p), mpDin(x.t + ' ' + x.desc), x.desc || '')),
   };

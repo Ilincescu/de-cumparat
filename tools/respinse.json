@@ -193,6 +193,28 @@
    "ce": "Gusterita, casa 3 camere, 80 mp utili, teren 525 mp, MAAC CP3542030",
    "pret": 129000,
    "motiv": "vizitata de Mihai si Raluca: doua cladiri pe proprietate, iar zona si vecinii nu le-au placut (Mihai, 2026-12-01)"
+  },
+  {
+   "id": "IDJpWv",
+   "ce": "Tiglari, Strada Varului, casa 2 camere, 75 mp \"utili\" din care garaj 11,4 mp si holuri/veranda 12,7 mp, curte 232 mp, comision 0",
+   "pret": 125000,
+   "motiv": "~50 mp locuibili reali dupa releveu (camere 18,4+16,2, bucatarie 11,4, baie+WC 4,5); garajul si holurile/veranda inchisa sunt trecute la utili; de renovat complet (Mihai, 2026-12-09)"
+  },
+  {
+   "id": "IDHM4l",
+   "ce": "Lupeni, casa 3 camere, 85 mp utili, teren 275 mp, din 1970, garaj si pivnita, MAAC CP3197030 (Black Friday)",
+   "pret": 227050,
+   "zona": "Lupeni",
+   "mpu": 85,
+   "motiv": "igrasie in poze: pivnita cu tencuiala cazuta si saruri albe pe caramida (pozele 11 si 16); curtea e aproape toata betonata; interior de renovat (2026-12-09)"
+  },
+  {
+   "id": "IDJubt",
+   "ce": "Lazaret, proprietate cu 2 cladiri din 1970 (S+P 95,6 mp la sol + P 40 mp), teren 568 mp, DECENT Real Estate",
+   "pret": 200000,
+   "zona": "Lazaret",
+   "mpu": 136,
+   "motiv": "doua corpuri de cladire, ambele de demolat (proprietarul are acord de demolare), corpul 1 cu subsol - e teren de constructie, nu casa (2026-12-10)"
   }
  ],
  "apartamente": [
@@ -279,6 +301,12 @@
    "ce": "Apartament 2 camere mobilat, Turnisor, 63.500 EUR, imobiliare.ro",
    "pret": 63500,
    "motiv": "mansarda, se vede din poze (Mihai, 2026-12-01)"
+  },
+  {
+   "id": "IDJf5M",
+   "ce": "Apartament 2 camere, 43 mp, etaj 1/3, bloc din 1968, Terezian (langa Parcul Terezian)",
+   "pret": 79900,
+   "motiv": "mucegai in poze: puncte negre in partea de jos a tocului usii de la debara in care sta masina de spalat (poza 8); pe peretele din sufragerie, langa fotoliu, e si o pata inchisa (poza 4), care pare murdarie, de intrebat (2026-12-03)"
   }
  ],
  "masini": [

@@ -303,10 +303,10 @@
   <button role="tab" data-k="bike" aria-selected="false">Bicicletă</button>
 </div>
 
-<button id="filtreBtn" type="button">Filtre <span id="filtreN">▾</span></button>
+<button id="filtreBtn" type="button">Filtre <span id="filtreN">▴</span></button>
 <div class="layout">
 <aside class="side">
-<div class="filters coll" id="filtre">
+<div class="filters" id="filtre">
   <details class="fg" open><summary>Preț și mărime</summary>
     <div class="row">
       <label for="maxp">Preț max</label>
@@ -452,7 +452,7 @@
   var state={k:"casa",maxp:250000,minmp:50,mingm:100,maxkm:200000,minan:2020,zone:"_oras",
              own:true,nod2:true,nogj:true,nowarn:true,mysize:true,onlyfav:false,hideseen:true,pick:{casa:null,ap:null,masina:null,bike:null},models:{},hide:{},fuel:{},color:{}};
   function el(id){return document.getElementById(id)}
-  // Pe telefon filtrele se strang intr-un buton; pe ecran lat stau mereu in stanga.
+  // Pe telefon filtrele pornesc deschise (Mihai, 2026-12-09: stranse nu le vedea) si se pot strange din buton; pe ecran lat stau mereu in stanga.
   el("filtreBtn").addEventListener("click",function(){
     var f=el("filtre"); f.classList.toggle("coll");
     el("filtreN").textContent=f.classList.contains("coll")?"▾":"▴";
@@ -921,9 +921,9 @@
     else if(car){ s.min=3000; s.max=17500; s.step=250; state.maxp=17500;
       // scanerul si topul zilnic iau doar sub 100.000 km, deci asta e si implicitul
       state.maxkm=100000; el("maxkm").value=100000; el("maxkmVal").textContent=nr(100000)+" km"; }
-    // Cei 250.000 acopera casa SI apartamentul de inchiriat; cel mai ieftin
-    // apartament de 2 camere locuibil e ~50.000, deci casa porneste de la 200.000.
-    else if(state.k==="casa"){ s.min=50000; s.max=IMO.buget_total; s.step=5000; state.maxp=200000; }
+    // Cei 250.000 acopera casa SI apartamentul de inchiriat. Mihai, 2026-12-09:
+    // casa porneste de la 230.000 (inainte 200.000).
+    else if(state.k==="casa"){ s.min=50000; s.max=IMO.buget_total; s.step=5000; state.maxp=230000; }
     // Apartamentul ia ce ramane din buget dupa casa: ~50.000. Cursorul merge
     // pana la 100.000; la 250.000 aratam 243 de apartamente pe care nu le vrea.
     else { s.min=30000; s.max=100000; s.step=1000; state.maxp=IMO.buget_total-200000; }
@@ -1134,7 +1134,7 @@
     if(cl>=150&&cl<=450) pro.push('curte '+ge+nr(cl)+' mp (cauți 150–450 mp)');
     else if(cl>450) pro.push('curte mare, '+ge+nr(cl)+' mp');
     else if(cl>=100) pro.push('curte '+ge+nr(cl)+' mp, peste minimul de 100');
-    if(o.a>=70&&o.a<=100) pro.push(o.a+' mp utili (cauți 70–100 mp)');
+    if(o.a>=70&&o.a<=160) pro.push(o.a+' mp utili (cauți 70–160 mp)');
     if(o.c==="proprie") pro.push('curte proprie, după anunț');
     if(dif!==null&&dif<=-10) pro.push((-dif)+'% sub mediana €/mp');
     if(!cl) con.push('curtea liberă nu e scrisă');
@@ -1173,13 +1173,32 @@
       rezerva=false;
     }
     // La fel pentru case: primele 3 dupa filtrele de sus, cu scorul din tools/azi.js
-    // (curte 150-450 mp, 70-100 mp utili, pret mai mic).
-    if(state.k==="casa"){
-      lista=visible().filter(function(o){return !o.resp;}).map(function(o){
+    // (curte 150-450 mp, 70-160 mp utili, pret mic pe metru).
+    // Mihai, 2026-12-10: topul de case de pe pagina e acelasi cu cel din raport
+    // (tools/azi.js stie curtea si demisolul din descrieri; date.json nu le are pe
+    // toate - casa de pe Celibidache aparea fara curte si cadea la coada). Filtrele de
+    // sus (pret, zona) se aplica si aici; daca nu ramane nimic, calculez ca inainte.
+    var serverCase=null;
+    if(state.k==="casa"&&AZI.case&&AZI.case.length){
+      serverCase=AZI.case.filter(function(c){
+        if(c.pret>state.maxp) return false;
+        if(state.zone&&state.zone!=="_oras"&&c.zona&&c.zona.indexOf(state.zone)<0) return false;
+        return true;
+      });
+      if(serverCase.length){
+        var byU={}; items().forEach(function(o){byU[o.u]=o;});
+        serverCase.forEach(function(c){ if(!c.o&&byU[c.url]) c.o=byU[c.url]; });
+        lista=serverCase; rezerva=AZI.din_rezerva;
+      }
+    }
+    if(state.k==="casa"&&!(serverCase&&serverCase.length)){
+      // Mihai, 2026-12-09: fara demisol (lista vine din tools/azi.js, care citeste descrierile)
+      var DEM={}; (AZI.case_demisol||[]).forEach(function(u){DEM[u]=1;});
+      lista=visible().filter(function(o){return !o.resp&&!DEM[o.u];}).map(function(o){
         var c=curteL(o), sc=0;
         sc+= c>=150&&c<=450?30 : c>450?18 : 12;
         sc+= o.a>=70&&o.a<=100?25 : o.a&&o.a<=130?14 : 4;
-        sc+= Math.round((200000-o.p)/200000*25);
+        sc+= Math.round((230000-o.p)/230000*25);
         return {sc:sc,pret:o.p,url:o.u,zona:o.z,mpu:o.a||"?",curte:curteL(o)||"?",curte_sigura:true,curte_min:!o.gm&&!!o.gmd,creat:o.d||"",o:o};
       }).sort(function(a,b){return b.sc-a.sc;}).slice(0,3);
       rezerva=false;
@@ -1202,7 +1221,7 @@
     if(!lista.length){
       h.push('<p class="gol">'+((masini||state.k==="casa")?'Nimic care să bifeze filtrele de mai jos.':'Nimic nou care să bifeze criteriile.')+'</p>');
     }else{
-      if(state.k==="casa") h.push('<p class="nota">Primele 3 după filtrele de mai jos (preț, mp, curte, zonă): curte 150–450 mp, 70–100 mp utili, mai ieftin.</p>');
+      if(state.k==="casa") h.push('<p class="nota">Primele 3 din raportul de dimineață (aceleași filtre: până la 230.000 €, curte proprie verde de minim 100 mp, fără demisol): curte 150–450 mp, 70–160 mp utili, preț mic pe metru.</p>');
       if(masini) h.push('<p class="nota">Primele 3 după filtrele de mai jos, în ordinea raportului calitate-preț: cât sub prețul obișnuit pentru același model, vârstă, km și dotare, cu bonus pentru mărcile care țin mai mult.</p>');
       if(rezerva) h.push('<p class="nota">'+(masini
         ? (lista.some(function(c){return c.nou})
@@ -1239,7 +1258,7 @@
           +esc(c.zona)+'</a><span class="det">'+c.mpu+' mp utili · curte '
           +(c.curte_min?"≥":c.curte_sigura?"":"~")+c.curte+' mp · postat '+esc(c.creat)
           +(c.stare==="ready_to_use"?' · dat ca gata de locuit':'')+'</span>');
-        if(c.demisol) h.push('<span class="alte">Are demisol: e în top doar pentru că prețul e sub 150.000 €.</span>');
+        if(c.demisol) h.push('<span class="alte">Are demisol.</span>');
         if(c.o) h.push(infoCasa(c.o));
         if(c.alte&&c.alte.length){
           var max=c.alte[c.alte.length-1].pret;

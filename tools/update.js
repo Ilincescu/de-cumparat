@@ -81,6 +81,18 @@ function numara() {
 (async () => {
   const inainte = numara();
 
+  // Fara niciun fisier de browser de azi, --doar-browser n-are ce publica, iar
+  // chirii-externe.js ar reface snapshot-ul de chirii fara chiriile OLX aduse de
+  // cloud (2026-12-07: Playwright blocat, 69 de chirii OLX scoase din clasament).
+  if (DOAR_BROWSER && DIN_BROWSER.every(f => {
+    const c = path.join(RADACINA, 'tools', 'externe', f);
+    return !fs.existsSync(c) || fs.statSync(c).mtime.toISOString().slice(0, 10) !== AZI;
+  })) {
+    console.log('--doar-browser: niciun fisier din browser de azi, nu public nimic.');
+    scrieStare();
+    return;
+  }
+
   if (!DOAR_BROWSER) {
     // Optional: cand Storia da 403 (dupa multe cereri), restul surselor tot se publica.
     ruleaza('node', ['tools/scan.js', 'storia'], true);

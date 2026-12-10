@@ -39,14 +39,24 @@ function cautari() {
   // 27 noiembrie: Google cere captcha după 6–8 căutări pe rulare, din 63. Ca rulările să se completeze
   // una pe alta, și nu să citească mereu aceleași dusuri spre Bangkok, merg întâi cheile necitite, apoi
   // cele citite cel mai demult (după zboruri-asia.json); la egalitate, ordinea pe traseu de mai sus.
-  const ultima = {};
+  // 7 decembrie: OTP-HAN-2027-03-06 a picat („Oops”) în 3 rulări la rând și, fiind prima în coadă, a
+  // blocat fiecare rulare. O cheie picată în cel puțin 2 rulări de la ultima citire reușită merge la coadă.
+  const ultima = {}, picate = {};
   try {
     const ist = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'zboruri-asia.json'), 'utf8'));
-    for (const r of ist.rulari || []) for (const [k, v] of Object.entries(r.sensuri || {}))
-      if (!v.fail && v.pret != null && (!ultima[k] || ultima[k] < r.data)) ultima[k] = r.data;
+    for (const r of ist.rulari || []) for (const [k, v] of Object.entries(r.sensuri || {})) {
+      if (!v.fail && v.pret != null) { if (!ultima[k] || ultima[k] < r.data) ultima[k] = r.data; picate[k] = 0; }
+      else if (v.fail) picate[k] = (picate[k] || 0) + 1;
+    }
   } catch {}
   const ord = L.map((x, i) => [x, i]);
-  ord.sort((a, b) => (ultima[a[0].join('-')] || '').localeCompare(ultima[b[0].join('-')] || '') || a[1] - b[1]);
+  const rau = x => ((picate[x.join('-')] || 0) >= 2 ? 1 : 0);
+  // 9 decembrie: cu 1–8 căutări pe rulare, „întâi necititele” lua Ho Chi Minh (cel mai scump traseu) și
+  // lăsa să expire citirile traseului cel mai ieftin. Acum: întâi tot ce e necitit sau mai vechi de 3 zile,
+  // în ordinea traseelor din config (cel mai interesant primul), apoi restul.
+  const prag = new Date(Date.now() - 3 * 864e5).toISOString().slice(0, 10);
+  const proaspat = x => ((ultima[x.join('-')] || '') >= prag ? 1 : 0);
+  ord.sort((a, b) => rau(a[0]) - rau(b[0]) || proaspat(a[0]) - proaspat(b[0]) || a[1] - b[1]);
   return ord.map(x => x[0]).filter(([f, t, z]) => !only.length || only.includes(`${f}-${t}-${z}`));
 }
 
@@ -111,6 +121,7 @@ async function citeste(page, url) {
   if (process.env.DRY) { console.log(L.map(x => x.join('-')).join('\n')); return; } // DRY=1: doar ordinea
   const b = await chromium.launch();
   const t0 = Date.now();
+  let picateLaRand = 0;
   for (const [f, t, z] of L) {
     const key = `${f}-${t}-${z}`;
     if (rez[key] && !rez[key].fail) continue;
@@ -137,7 +148,11 @@ async function citeste(page, url) {
     rez[key] = e;
     fs.writeFileSync(out, JSON.stringify(rez, null, 1));
     console.log(key, e.fail || `${e.pret} € ${e.companii} prin ${e.escala} (${e.rezultate_citite} rez., ${e.incercari} înc.)`);
-    await new Promise(res => setTimeout(res, 4000 + Math.random() * 4000));
+    // 5 decembrie: 6 „Oops” au venit înaintea captcha-ului. După o căutare picată, pauză lungă;
+    // după 3 picate la rând, oprire (restul rămâne necitit, deci primul la rularea următoare).
+    picateLaRand = e.fail ? picateLaRand + 1 : 0;
+    if (picateLaRand >= 3) { console.log('3 căutări picate la rând — opresc'); break; }
+    await new Promise(res => setTimeout(res, e.fail ? 60000 : 4000 + Math.random() * 4000));
   }
   console.log('durata', Math.round((Date.now() - t0) / 60000), 'min');
   await b.close();

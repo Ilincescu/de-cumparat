@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-01",
+ "actualizat": "2026-12-10",
  "grupuri": [
   {
    "id": "ford-verde",
@@ -8,17 +8,6 @@
    "reper": null,
    "total": 22,
    "anunturi": [
-    {
-     "m": "Ford Kuga 1.5 Ecoboost A8 FWD Titanium",
-     "an": 2025,
-     "km": 13500,
-     "cp": 186,
-     "f": "Benzina",
-     "p": 19500,
-     "z": "Paulesti",
-     "u": "https://www.autovit.ro/autoturisme/anunt/ford-kuga-ver-1-5-ecoboost-a8-fwd-titanium-ID7HQFD2.html",
-     "d": "2026-11-03"
-    },
     {
      "m": "Ford Kuga",
      "an": 2024,
@@ -50,7 +39,18 @@
      "p": 21000,
      "z": "Bucuresti",
      "u": "https://www.autovit.ro/autoturisme/anunt/ford-kuga-ID7HR0aN.html",
-     "d": "2026-11-03"
+     "d": "2026-12-03"
+    },
+    {
+     "m": "Ford Kuga",
+     "an": 2025,
+     "km": 87000,
+     "cp": 183,
+     "f": "Hibrid",
+     "p": 24500,
+     "z": "Bucuresti",
+     "u": "https://www.autovit.ro/autoturisme/anunt/ford-kuga-ID7HQV1T.html",
+     "d": "2026-11-19"
     },
     {
      "m": "Ford Kuga 2.5 Duratec FHEV 4x4 ACTIVE X",
@@ -77,8 +77,19 @@
     "p": 14500,
     "nota": "50-60 km pe electric, motor 1.5 benzina"
    },
-   "total": 15,
+   "total": 26,
    "anunturi": [
+    {
+     "m": "MG EHS 1.5T-GDI Comfort",
+     "an": 2021,
+     "km": 202651,
+     "cp": 258,
+     "f": "Hibrid Plug-In",
+     "p": 14790,
+     "z": "Baia Mare",
+     "u": "https://www.autovit.ro/autoturisme/anunt/mg-ehs-ver-1-5t-gdi-comfort-ID7HPyFs.html",
+     "d": "2026-12-04"
+    },
     {
      "m": "MG EHS 1.5T-GDI Luxury",
      "an": 2022,
@@ -103,36 +114,25 @@
     },
     {
      "m": "MG EHS Luxury",
+     "an": 2022,
+     "km": 99000,
+     "cp": 258,
+     "f": "Hibrid Plug-In",
+     "p": 16650,
+     "z": "Oradea",
+     "u": "https://www.autovit.ro/autoturisme/anunt/mg-ehs-ver-luxury-ID7HP4BV.html",
+     "d": "2026-11-21"
+    },
+    {
+     "m": "MG EHS Luxury",
      "an": 2021,
      "km": 136551,
      "cp": 258,
      "f": "Hibrid Plug-In",
-     "p": 16499,
+     "p": 16799,
      "z": "Bragadiru",
      "u": "https://www.autovit.ro/autoturisme/anunt/mg-ehs-ver-luxury-ID7HR3hF.html",
      "d": "2026-11-14"
-    },
-    {
-     "m": "MG EHS 1.5T-GDI Luxury",
-     "an": 2021,
-     "km": 66117,
-     "cp": 258,
-     "f": "Hibrid Plug-In",
-     "p": 17122,
-     "z": "Satu Mare",
-     "u": "https://www.autovit.ro/autoturisme/anunt/mg-ehs-ver-1-5t-gdi-luxury-ID7HR4rg.html",
-     "d": "2026-11-18"
-    },
-    {
-     "m": "MG HS",
-     "an": 2021,
-     "km": 90000,
-     "cp": 258,
-     "f": "Hibrid Plug-In",
-     "p": 17300,
-     "z": "Constanta",
-     "u": "https://www.autovit.ro/autoturisme/anunt/mg-hs-ID7HR3AR.html",
-     "d": "2026-11-16"
     }
    ]
   }

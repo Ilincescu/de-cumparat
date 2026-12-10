@@ -218,7 +218,7 @@ async function fisaTehnica(slug) {
     ch,
     creat: (a.createdAt || '').slice(0, 10),
     modificat: (a.modifiedAt || '').slice(0, 10),
-    imagini: (a.images || []).map(i => i.medium || i.large).filter(Boolean),
+    imagini: (a.images || []).map(i => i.medium || i.large || i.url).filter(Boolean),
     descriere: (a.description || '').replace(/<br\s*\/?>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(),
   };
 }
