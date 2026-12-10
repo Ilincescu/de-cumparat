@@ -50,3 +50,4 @@ excursii si alte lucruri de cumparat. Totul in romana.
 |---|---|---|
 | Mini PC pentru televizor 4K si server 24/7 (OLX) | `docs/mini-pc-tv-server.md` | cautat 2026-11-22, nimic cumparat |
 | Mini PC N150/N100, 16 GB / 512 GB, in stoc pe eMAG | `docs/mini-pc-emag.md` | blocat de captcha din cloud, 0 rezultate; de rulat de pe laptop |
+| Zboruri Indonezia–Sabah (SOQ/UPG/CGK/DPS/MDC spre KUL/BKI/TWU), primavara 2027 | `docs/zboruri-indonezia-sabah.md` | citit 2026-12-04, nimic cumparat; SOQ-Sabah fara rezultate, SOQ-KUL fara preturi |
