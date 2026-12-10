@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-09",
+ "actualizat": "2026-12-10",
  "note": "Istoric de preturi. Cheia e ID-ul de la capatul linkului. Fiecare intrare are linkul, titlul si lista de preturi observate, cu data. Se scrie o valoare noua doar cand pretul se schimba.",
  "anunturi": {
   "IDIFiL": {
@@ -55,7 +55,7 @@
      "p": 158000
     },
     {
-     "d": "2026-09-28",
+     "d": "2026-09-25",
      "p": 165000
     }
    ]
@@ -511,7 +511,7 @@
      "p": 199990
     },
     {
-     "d": "2026-09-28",
+     "d": "2026-09-25",
      "p": 185000
     }
    ]
@@ -1827,7 +1827,7 @@
      "p": 75000
     },
     {
-     "d": "2026-09-28",
+     "d": "2026-09-25",
      "p": 92000
     }
    ]
@@ -3041,7 +3041,7 @@
      "p": 77000
     },
     {
-     "d": "2026-09-28",
+     "d": "2026-09-25",
      "p": 110000
     }
    ]
@@ -3053,6 +3053,10 @@
     {
      "d": "2026-09-13",
      "p": 68000
+    },
+    {
+     "d": "2026-09-25",
+     "p": 55000
     },
     {
      "d": "2026-09-28",
@@ -3233,7 +3237,7 @@
      "p": 85900
     },
     {
-     "d": "2026-09-28",
+     "d": "2026-09-25",
      "p": 81990
     },
     {
@@ -4501,7 +4505,7 @@
      "p": 89000
     },
     {
-     "d": "2026-10-04",
+     "d": "2026-09-25",
      "p": 84999
     }
    ]
@@ -8497,6 +8501,10 @@
     {
      "d": "2026-09-23",
      "p": 86990
+    },
+    {
+     "d": "2026-12-10",
+     "p": 83000
     }
    ]
   },
@@ -19885,6 +19893,10 @@
     {
      "d": "2026-11-26",
      "p": 89900
+    },
+    {
+     "d": "2026-12-10",
+     "p": 89000
     }
    ]
   },
@@ -21943,6 +21955,10 @@
     {
      "d": "2026-10-22",
      "p": 95000
+    },
+    {
+     "d": "2026-12-10",
+     "p": 79990
     }
    ]
   },
@@ -36809,6 +36825,10 @@
     {
      "d": "2026-11-09",
      "p": 109900
+    },
+    {
+     "d": "2026-12-10",
+     "p": 104900
     }
    ]
   },
@@ -41441,6 +41461,10 @@
     {
      "d": "2026-11-18",
      "p": 19800
+    },
+    {
+     "d": "2026-12-10",
+     "p": 19500
     }
    ]
   },
@@ -44915,6 +44939,10 @@
     {
      "d": "2026-11-28",
      "p": 68990
+    },
+    {
+     "d": "2026-12-10",
+     "p": 67990
     }
    ]
   },
@@ -47201,6 +47229,10 @@
     {
      "d": "2026-12-02",
      "p": 109900
+    },
+    {
+     "d": "2026-12-10",
+     "p": 104900
     }
    ]
   },
@@ -50239,6 +50271,286 @@
     {
      "d": "2026-12-09",
      "p": 17490
+    }
+   ]
+  },
+  "IDJufj": {
+   "u": "https://www.storia.ro/ro/oferta/vila-individuala-cu-2156-mp-teren-tropinii-noi-sibiu-comision-0-IDJufj",
+   "t": "Vila individuala cu 2156 mp teren Tropinii Noi,Sibiu comision 0",
+   "preturi": [
+    {
+     "d": "2026-12-10",
+     "p": 225000
+    }
+   ]
+  },
+  "IDJubt": {
+   "u": "https://www.storia.ro/ro/oferta/proprietate-cu-2-constructii-si-teren-568-mp-lazaret-sibiu-IDJubt",
+   "t": "Proprietate cu 2 constructii si teren 568 mp - LAZARET, Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-10",
+     "p": 200000
+    }
+   ]
+  },
+  "IDJtMR": {
+   "u": "https://www.storia.ro/ro/oferta/casa-de-vanzare-5-camere-teren-479-mp-str-parului-cartier-terezian-IDJtMR",
+   "t": "Casa de vanzare 5 camere, teren 479 mp, str. Parului-Cartier Terezian!",
+   "preturi": [
+    {
+     "d": "2026-12-10",
+     "p": 210000
+    }
+   ]
+  },
+  "IDJtEq": {
+   "u": "https://www.storia.ro/ro/oferta/casa-noua-intabulata-finisata-la-cheie-intrare-sura-mare-comision-0-IDJtEq",
+   "t": "Casa noua Intabulata, Finisata la Cheie, intrare Sura Mare Comision 0%",
+   "preturi": [
+    {
+     "d": "2026-12-10",
+     "p": 250000
+    }
+   ]
+  },
+  "IDDZ4S": {
+   "u": "https://www.storia.ro/ro/oferta/casa-tip-duplex-3-camere-curte-proprie-piata-cibin-IDDZ4S",
+   "t": "Casa tip Duplex 3 camere | Curte proprie | Piata Cibin",
+   "preturi": [
+    {
+     "d": "2026-12-10",
+     "p": 245000
+    }
+   ]
+  },
+  "IDJugb": {
+   "u": "https://www.storia.ro/ro/oferta/garsoniera-zona-compa-sibiu-IDJugb",
+   "t": "garsoniera, zona Compa,Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-10",
+     "p": 33000
+    }
+   ]
+  },
+  "IDJufF": {
+   "u": "https://www.storia.ro/ro/oferta/garsoniera-cartier-tiglari-sibiu-comision-0-IDJufF",
+   "t": "garsoniera cartier Tiglari,Sibiu, comision 0",
+   "preturi": [
+    {
+     "d": "2026-12-10",
+     "p": 23500
+    }
+   ]
+  },
+  "IDJufp": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-decomandat-renovat-integral-strada-rahovei-IDJufp",
+   "t": "Apartament 2 camere decomandat, renovat integral – Strada Rahovei",
+   "preturi": [
+    {
+     "d": "2026-12-10",
+     "p": 101000
+    }
+   ]
+  },
+  "IDJuev": {
+   "u": "https://www.storia.ro/ro/oferta/garsonier-de-vnzare-etaj-1-balcon-zona-vasile-milea-IDJuev",
+   "t": "Garsonieră de vânzare, Etaj 1 + Balcon – Zona Vasile Milea",
+   "preturi": [
+    {
+     "d": "2026-12-10",
+     "p": 62500
+    }
+   ]
+  },
+  "IDJubT": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-zona-cedonia-sibiu-IDJubT",
+   "t": "Apartament 2 camere, zona Cedonia – Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-10",
+     "p": 76000
+    }
+   ]
+  },
+  "IDJu9n": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-mihai-viteazu-IDJu9n",
+   "t": "Apartament 2 camere Mihai Viteazu",
+   "preturi": [
+    {
+     "d": "2026-12-10",
+     "p": 72000
+    }
+   ]
+  },
+  "IDJu9m": {
+   "u": "https://www.storia.ro/ro/oferta/garsoniera-etaj-1-zona-vasile-milea-IDJu9m",
+   "t": "Garsoniera etaj 1- zona Vasile Milea",
+   "preturi": [
+    {
+     "d": "2026-12-10",
+     "p": 62500
+    }
+   ]
+  },
+  "IDJu76": {
+   "u": "https://www.storia.ro/ro/oferta/garsoniera-de-vanzare-decomandata-29-mp-zona-centrul-istoric-sibiu-IDJu76",
+   "t": "Garsoniera de vanzare decomandata 29 mp zona Centrul Istoric Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-10",
+     "p": 65000
+    }
+   ]
+  },
+  "IDJu6h": {
+   "u": "https://www.storia.ro/ro/oferta/garsonier-de-vnzare-sibiu-mihai-viteazu-decomandat-IDJu6h",
+   "t": "Garsonieră de vânzare | Sibiu | Mihai Viteazu | decomandată",
+   "preturi": [
+    {
+     "d": "2026-12-10",
+     "p": 67999
+    }
+   ]
+  },
+  "IDJu4S": {
+   "u": "https://www.storia.ro/ro/oferta/comision-0-apartament-2-camere-de-vanzare-decomandat-46-mp-valea-aurie-IDJu4S",
+   "t": "Comision 0 Apartament 2 camere de vanzare decomandat 46 mp Valea Aurie",
+   "preturi": [
+    {
+     "d": "2026-12-10",
+     "p": 105000
+    }
+   ]
+  },
+  "IDJu0L": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-nou-la-cheie-2-camere-etaj-intermediar-1-selimbar-sibiu-IDJu0L",
+   "t": "Apartament nou la cheie 2 camere etaj intermediar 1 Selimbar Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-10",
+     "p": 109250
+    }
+   ]
+  },
+  "IDJtXJ": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-de-vnzare-cartierul-arhitecilor-comision-0-IDJtXJ",
+   "t": "Apartament 2 camere de vânzare – Cartierul Arhitecților. COMISION 0 %",
+   "preturi": [
+    {
+     "d": "2026-12-10",
+     "p": 86000
+    }
+   ]
+  },
+  "IDJtVJ": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-renovat-cu-balcon-etaj-intermediar-in-zona-rahovei-sibiu-IDJtVJ",
+   "t": "Apartament renovat cu balcon etaj intermediar in zona Rahovei Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-10",
+     "p": 90000
+    }
+   ]
+  },
+  "IDJtVA": {
+   "u": "https://www.storia.ro/ro/oferta/ap-clasic-3-camere-2-bai-vasile-aaron-et-intermediar-IDJtVA",
+   "t": "Ap. CLASIC 3 camere 2 bai Vasile AARON Et.Intermediar",
+   "preturi": [
+    {
+     "d": "2026-12-10",
+     "p": 108800
+    }
+   ]
+  },
+  "IDJtUr": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-39-mp-utili-decomandat-mobilat-utilat-balcon-8-mp-IDJtUr",
+   "t": "Apartament 2 camere 39 mp utili decomandat mobilat utilat balcon 8 mp",
+   "preturi": [
+    {
+     "d": "2026-12-10",
+     "p": 103000
+    }
+   ]
+  },
+  "IDJtSa": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-de-vnzare-calea-cisndiei-comision-0-IDJtSa",
+   "t": "Apartament 2 camere de vânzare – Calea Cisnădiei COMISION 0 %",
+   "preturi": [
+    {
+     "d": "2026-12-10",
+     "p": 92000
+    }
+   ]
+  },
+  "IDJtNA": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-de-vanzare-cu-balcon-in-zona-ciresica-din-sibiu-IDJtNA",
+   "t": "Apartament 2 camere de vanzare cu balcon in zona Ciresica din Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-10",
+     "p": 68000
+    }
+   ]
+  },
+  "IDJtIq": {
+   "u": "https://www.storia.ro/ro/oferta/garsoniera-de-vanzare-parter-sibiu-strand-IDJtIq",
+   "t": "Garsoniera de vanzare parter Sibiu Strand",
+   "preturi": [
+    {
+     "d": "2026-12-10",
+     "p": 60000
+    }
+   ]
+  },
+  "IDJtEF": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-zona-vasile-aron-IDJtEF",
+   "t": "Apartament 2 camere zona Vasile Aron",
+   "preturi": [
+    {
+     "d": "2026-12-10",
+     "p": 62000
+    }
+   ]
+  },
+  "IDJtAn": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-cu-2-camere-decomandat-49mp-utili-balcon-str-rahovei-IDJtAn",
+   "t": "Apartament cu 2 camere, decomandat, 49mp utili + balcon - str. Rahovei",
+   "preturi": [
+    {
+     "d": "2026-12-10",
+     "p": 101000
+    }
+   ]
+  },
+  "IDJdwm": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-la-etajul-1-de-3-camere-48-mp-renovat-complet-rahovei-sibiu-IDJdwm",
+   "t": "Apartament la etajul 1 de 3 camere 48 mp renovat complet Rahovei Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-10",
+     "p": 109000
+    }
+   ]
+  },
+  "IDJ8sw": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-la-etajul-1-de-3-camere-48-mp-renovat-complet-rahovei-sibiu-IDJ8sw",
+   "t": "Apartament la etajul 1 de 3 camere 48 mp renovat complet Rahovei Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-10",
+     "p": 109000
+    }
+   ]
+  },
+  "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-piata-cluj-6-camere-276292761": {
+   "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-piata-cluj-6-camere-276292761",
+   "t": "Casa singur in curte 5 dormitoare 3 bai zona Piata Cluj",
+   "preturi": [
+    {
+     "d": "2026-12-09",
+     "p": 239000
     }
    ]
   }
