@@ -35,6 +35,31 @@ excursii si alte lucruri de cumparat. Totul in romana.
 - OLX da 403 la cereri directe (curl): se citeste cu Playwright.
 - Din containerul cloud sunt blocate eMAG (captcha 511 / 410), imobiliare.ro si Kayak (403), iar Facebook cere login. Pentru ele nu inventez date: spun ca sunt blocat si cer rularea de pe laptopul lui Mihai (`tools/update-zilnic.ps1` completeaza ce nu merge din cloud; `node tools/update.js --doar-browser` sare ce a citit deja cloud-ul azi).
 
+## Cand Mihai imi spune ceva
+
+Se salveaza **inainte de pasul urmator**, in acelasi turn si in acelasi commit cu ce face.
+Pun cuvintele lui intre ghilimele, cu data, nu o parafraza. Fiecare lucru sta intr-un singur loc:
+cel din care il citeste scriptul sau sesiunea care trebuie sa-l aplice. O pagina nu o citeste
+niciun script, iar memoria nu o vad sesiunile din cloud.
+
+| Ce imi spune | Unde il salvez | Ce rulez dupa |
+|---|---|---|
+| Respinge o casa, un apartament, o masina („e veche”, „nu are gradina”) | `tools/respinse.json`: id, ce e, cuvintele lui si data; plus randul din `Hotarari` din fisa casei | `node tools/azi.js --scrie`, push, recitesc topul de pe site |
+| Schimba un criteriu („scoate demisol”, plafonul) | filtrul din `tools/azi.js`, plus o linie in `REGULI.md` la „Ce cauta Mihai” | `azi.js --scrie`, push |
+| Un fapt despre o casa (de la agent, de la vizionare, din acte) | fisa casei din `docs/case/` (vezi mai jos); nota scurta in `favorite.json` doar daca trebuie s-o vada si Raluca pe site | — |
+| Cum sa lucrez sau sa scriu (stilul mesajelor, ce sa nu mai fac) | `REGULI.md` la proiectul asta; daca tine de orice proiect, `~/.claude/CLAUDE.md` si o memorie | — |
+
+- Pe o pagina scriu „ai zis deja” doar langa o intrare care exista in `tools/respinse.json`.
+- Ce n-are voie in repo (repo-ul e public: nume si telefoane de agenti, date din acte ale altor oameni) sta in memoria proiectului.
+- Inainte sa inchid turnul rulez `node tools/verifica-text.js`. Iti arata orice casa scrisa ca respinsa care lipseste din `respinse.json`.
+
+## Fisa fiecarei case: `docs/case/`
+
+Tot ce am aflat despre o casa sta intr-un singur fisier, `docs/case/<cartier>-<strada sau descriere>.md`.
+Formatul e in `docs/case/README.md`. Fisa se scrie de la prima cercetare si i se adauga un rand in
+`Istoric` la fiecare lucru nou (anunt, pret, raspuns de la agent, vizionare, hotarare).
+Nu se sterge nimic din ea, nici dupa ce casa e respinsa. `docs/case/index.md` le leaga pe toate.
+
 ## Cum adaug o cercetare noua
 
 1. Documentul ei in `docs/<subiect>.md`: cerinta lui Mihai, data cautarii, criteriile, ce s-a cautat,

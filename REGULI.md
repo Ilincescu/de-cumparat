@@ -31,7 +31,7 @@ suficientă — trebuie construit ceva care s-o facă imposibilă.
 | Verdicte despre structură din poze | 3 | `tools/verifica.js` + afirmații interzise |
 | Clasament pe €/mp | 3 | regula de cost total |
 | Text de agenție repetat ca fapt | 4 | regula de citare a sursei; verificarea camerelor și a suprafeței în poze la top (prompt-zilnic.txt) |
-| I-am propus case pe care le respinsese | 4 | memoria `case-respinse-de-mihai`, verificată de `verifica.js`; `azi.js` respinge și pe proprietate (cartier + mp + preț), fiindcă aceeași casă revine cu alt ID; `verifica-text.js` semnalează o casă scrisă „ai zis deja” pe o pagină care lipsește din `tools/respinse.json` (Terezian IDBsmy a stat pe locul 2 în top, 2026-12-11) |
+| I-am propus case pe care le respinsese | 4 | lista din `tools/respinse.json` (memoria `case-respinse-de-mihai` doar trimite la ea), verificată de `verifica.js`; `azi.js` respinge și pe proprietate (cartier + mp + preț), fiindcă aceeași casă revine cu alt ID; `verifica-text.js` semnalează o casă scrisă „ai zis deja” pe o pagină care lipsește din `tools/respinse.json` (Terezian IDBsmy a stat pe locul 2 în top, 2026-12-11) |
 | Potrivire pe titlu, nu pe ID | 2 | regula de ID |
 | Am scos în evidență („⚡ ofertă rară”) un apartament pe care Mihai îl exclusese deja: mansardă, 2 niveluri, etaj 5 (2026-12-01) | 1 | `oferte-tari.js` aplică aceleași excluderi ca secțiunea 8; înainte de a scoate ceva în evidență, trec oferta prin regulile lui |
 
@@ -74,7 +74,7 @@ Calea Surii Mici ca descoperire nouă — era același anunț cu alt titlu. Și 
 tabelul de comparabile linkul casei însăși.
 
 **Verific lista de respinse înainte de orice tabel de alternative.** I-am repropus de
-două ori case pe care le refuzase. Lista e în memoria `case-respinse-de-mihai`.
+patru ori case pe care le refuzase. Lista e în `tools/respinse.json`, singurul loc din care o citește `azi.js`. Ce îmi spune Mihai se salvează după tabelul „Cand Mihai imi spune ceva” din `CLAUDE.md`.
 
 ## 3. Prețuri și estimări
 

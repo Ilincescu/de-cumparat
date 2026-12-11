@@ -92,12 +92,13 @@ function istoricPret(id) {
   return h[id] || null;
 }
 
+// Lista e tools/respinse.json, aceeasi din care azi.js scoate casele din top.
+// Pana pe 2026-12-11 citeam o memorie de pe laptop, oprita la 4 noiembrie si
+// absenta din cloud, asa ca respingerile mai noi nu apareau aici.
 function esteRespinsa(id) {
-  const c = 'C:/Users/mihai.ilincescu/.claude/projects/C--Visma/memory/case-respinse-de-mihai.md';
-  if (!fs.existsSync(c)) return null;
-  const t = fs.readFileSync(c, 'utf8');
-  const linie = t.split('\n').find(l => l.includes(id));
-  return linie ? linie.replace(/\|/g, ' ').replace(/\s+/g, ' ').trim() : null;
+  const r = JSON.parse(fs.readFileSync(path.join(__dirname, 'respinse.json'), 'utf8'));
+  const x = [].concat(r.case || [], r.apartamente || []).find(c => c.id === id);
+  return x ? `${x.ce} - ${x.motiv}` : null;
 }
 
 function duplicate(id, ch) {
