@@ -137,7 +137,9 @@ function motivePicareCasa(x) {
   if (!x.pret || x.pret > BUGET_CASA) m.push('peste buget');
   // Sub 20.000 nu e o casa intreaga: cota, avans sau chirie (ca PRET_MINIM din surse-case.js)
   if (x.pret < 20000) m.push('pret nerealist pentru o casa');
-  if (!x.mpu || x.mpu < 50) m.push('sub 50 mp utili');
+  // Fara mp in anunt nu e 'sub 50': pe pagina ar parea o casa mica (2026-12-11).
+  if (!x.mpu) m.push('anuntul nu scrie mp utili');
+  else if (x.mpu < 50) m.push('sub 50 mp utili');
   if (BETON.test(t)) m.push('curte pavata, nu verde');
   const c = curteLibera(x);
   if (c.mp != null && c.mp < 100) m.push(`curte ~${c.mp} mp, sub 100`);
@@ -617,7 +619,7 @@ const MOTIVE_FRUMOASE = [
   [/^cladire comuna.*/, 'clădire comună (apartament la casă sau etaj de vilă)'],
   [/^servitute$|^acces prin curtea altuia$/, 'acces prin curtea altuia'], [/^nefinisata$/, 'nefinisată'],
   [/^peste buget$/, 'peste 230.000 €'], [/^pret nerealist pentru o casa$/, 'preț sub 20.000 €, nu e o casă întreagă'],
-  [/^curte pavata, nu verde$/, 'anunțul scrie curte pavată'], [/^nu scrie terenul$/, 'anunțul nu scrie terenul'],
+  [/^curte pavata, nu verde$/, 'anunțul scrie curte pavată'], [/^nu scrie terenul$/, 'anunțul nu scrie terenul'], [/^anuntul nu scrie mp utili$/, 'anunțul nu scrie mp utili'],
   [/^igrasie$/, 'anunțul pomenește igrasie sau umezeală'],
 ];
 // "exclusa automat: curte comuna, nefinisata" sunt doua motive, nu unul.
