@@ -1,5 +1,5 @@
 {
- "generat": "2026-12-11 09:13",
+ "generat": "2026-12-11 10:30",
  "de_la": "2026-12-09",
  "pana_la": "2026-12-10",
  "case_noi": 0,
@@ -161,8 +161,17 @@
   "https://www.storia.ro/ro/oferta/cas-individuala-aproape-de-parcul-sub-ariniteren-291-mp-comision-0-IDJrjM",
   "https://www.storia.ro/ro/oferta/cas-individual-zona-centralateren-291-mp-comision-0-IDJmCl",
   "https://www.storia.ro/ro/oferta/cas-individual-aproape-de-parcul-sub-ariniteren-291-mp-comision-0-IDJc6a",
+  "https://www.storia.ro/ro/oferta/casa-indiviuala-5-camere-250-mp-teren-zona-gusterita-din-sibiu-IDIUei",
+  "https://www.storia.ro/ro/oferta/casa-individuala-cu-5-camere-de-vanzare-in-sibiu-IDJgGU",
+  "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-cu-gradina-acces-auto-si-garaj-terezian-IDJeyK",
+  "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-in-sibiu-teren-428-mp-IDHW2K",
+  "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-cu-gradina-acces-auto-si-garaj-terezian-IDG2Dy",
   "https://www.storia.ro/ro/oferta/casa-de-vanzare-in-sibiu-zona-lupeni-IDJ2LV",
+  "https://www.storia.ro/ro/oferta/cas-3-camere-decomandate-garaj-cartier-reia-IDIzJj",
   "https://www.storia.ro/ro/oferta/casa-individuala-pivnita-450mp-teren-zona-lazaret-IDITFS",
+  "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-3-camere-275767795",
+  "https://www.storia.ro/ro/oferta/casa-individuala-90-mp-utili-4-camere-si-teren-252-mp-in-sibiu-tiglari-IDIcpW",
+  "https://www.storia.ro/ro/oferta/casa-individuala-d-p-pod-teren-252-mp-baie-cu-geam-si-curte-in-sibiu-IDHW8J",
   "https://www.storia.ro/ro/oferta/cas-4-camere-de-vnzare-sibiu-turnior-140-mp-IDIbVt",
   "https://www.olx.ro/d/oferta/casa-4-camere-individuala-cu-etaj-tiglari-IDiU322.html?search_reason=search%7Corganic",
   "https://www.storia.ro/ro/oferta/cas-individual-p-1-137-mp-utili-4-camere-acces-auto-zona-lac-IDHZPP",
@@ -171,25 +180,123 @@
  "punctaje": {
   "din": 20,
   "case": {
-   "IDJ2iU": {
-    "s": 84,
+   "IDJfcc": {
+    "s": 85,
     "loc": 1,
     "top": 1,
     "m": []
    },
-   "IDIRWD": {
-    "s": 84,
+   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-mobilata-3-camere-274166061": {
+    "s": 85,
     "loc": 1,
     "top": 1,
     "m": [],
-    "aceeasi": "https://www.storia.ro/ro/oferta/casa-individuala-in-sibiu-110-mpu-teren-325-mp-4-camere-garaj-IDJ2iU"
+    "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
+   },
+   "IDIVSB": {
+    "s": 85,
+    "loc": 1,
+    "top": 1,
+    "m": [],
+    "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
+   },
+   "IDJpRA": {
+    "s": 85,
+    "loc": 1,
+    "top": 1,
+    "m": [],
+    "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
+   },
+   "IDIrXe": {
+    "s": 85,
+    "loc": 1,
+    "top": 1,
+    "m": [],
+    "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
+   },
+   "IDJhHW": {
+    "s": 85,
+    "loc": 1,
+    "top": 1,
+    "m": [],
+    "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
+   },
+   "IDJ2iU": {
+    "s": 85,
+    "loc": 1,
+    "top": 1,
+    "m": [],
+    "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
+   },
+   "IDIRWD": {
+    "s": 85,
+    "loc": 1,
+    "top": 1,
+    "m": [],
+    "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
    },
    "IDIRWm": {
-    "s": 84,
+    "s": 85,
     "loc": 1,
     "top": 1,
     "m": [],
-    "aceeasi": "https://www.storia.ro/ro/oferta/casa-individuala-in-sibiu-110-mpu-teren-325-mp-4-camere-garaj-IDJ2iU"
+    "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
+   },
+   "IDJht8": {
+    "s": 85,
+    "loc": 1,
+    "top": 1,
+    "m": [],
+    "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
+   },
+   "IDJhuK": {
+    "s": 85,
+    "loc": 1,
+    "top": 1,
+    "m": [],
+    "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
+   },
+   "IDJibH": {
+    "s": 85,
+    "loc": 1,
+    "top": 1,
+    "m": [],
+    "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
+   },
+   "IDJkQo": {
+    "s": 85,
+    "loc": 1,
+    "top": 1,
+    "m": [],
+    "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
+   },
+   "IDJcXI": {
+    "s": 85,
+    "loc": 1,
+    "top": 1,
+    "m": [],
+    "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
+   },
+   "IDJdeG": {
+    "s": 85,
+    "loc": 1,
+    "top": 1,
+    "m": [],
+    "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
+   },
+   "IDJk3x": {
+    "s": 85,
+    "loc": 1,
+    "top": 1,
+    "m": [],
+    "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
+   },
+   "IDIXgH": {
+    "s": 85,
+    "loc": 1,
+    "top": 1,
+    "m": [],
+    "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
    },
    "IDI2JG": {
     "s": 82,
@@ -204,87 +311,105 @@
     "m": [],
     "aceeasi": "https://www.storia.ro/ro/oferta/cas-4-camere-guteria-sibiu-146-mp-teren-326-mp-IDI2JG"
    },
-   "https://lajumate.ro/ad/casa-cu-4-camere-singur-in-curte-de-vanzare-in-sibiu-zona-17072349": {
+   "IDJgsz": {
     "s": 68,
     "loc": 3,
     "top": 3,
     "m": []
    },
-   "https://www.maac.ro/casa-vila-3-camere-de-vanzare-gusterita-sibiu-cp3005147/": {
-    "s": 67,
+   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-276219153": {
+    "s": 68,
+    "loc": 3,
+    "top": 3,
+    "m": [],
+    "aceeasi": "https://www.storia.ro/ro/oferta/casa-individuala-3-camere-anexa-deschidere-la-2-strazi-gusterita-IDJgsz"
+   },
+   "https://lajumate.ro/ad/casa-cu-4-camere-singur-in-curte-de-vanzare-in-sibiu-zona-17072349": {
+    "s": 68,
     "loc": 4,
     "top": null,
     "m": [
+     "punctaj cât locul 3, dar topul ia întâi casele postate de curând"
+    ]
+   },
+   "https://www.maac.ro/casa-vila-3-camere-de-vanzare-gusterita-sibiu-cp3005147/": {
+    "s": 67,
+    "loc": 5,
+    "top": null,
+    "m": [
+     "anunțul nu pomenește grădină sau iarbă (−10 puncte)",
+     "preț mai mare (−2 puncte)",
      "preț pe metru mai mare: 1.735 €/mp (−1 punct)"
     ]
    },
    "https://www.maac.ro/casa-vila-3-camere-de-vanzare-lazaret-sibiu-cp2911348/": {
     "s": 65,
-    "loc": 5,
+    "loc": 6,
     "top": null,
     "m": [
-     "preț pe metru mai mare: 1.818 €/mp (−2 puncte)",
-     "preț mai mare (−1 punct)"
+     "anunțul nu pomenește grădină sau iarbă (−10 puncte)",
+     "preț mai mare (−3 puncte)",
+     "preț pe metru mai mare: 1.818 €/mp (−2 puncte)"
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-mobilata-2-camere-276175940": {
     "s": 64,
-    "loc": 6,
+    "loc": 7,
     "top": null,
     "m": [
-     "preț pe metru mai mare: 2.000 €/mp (−4 puncte)"
+     "anunțul nu pomenește grădină sau iarbă (−10 puncte)",
+     "preț pe metru mai mare: 2.000 €/mp (−4 puncte)",
+     "preț mai mare (−2 puncte)"
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-3-camere-275493759": {
     "s": 62,
-    "loc": 7,
+    "loc": 8,
     "top": null,
     "m": [
-     "preț pe metru mai mare: 2.125 €/mp (−6 puncte)"
+     "anunțul nu pomenește grădină sau iarbă (−10 puncte)",
+     "preț pe metru mai mare: 2.125 €/mp (−6 puncte)",
+     "preț mai mare (−2 puncte)"
     ]
    },
    "IDIcCf": {
     "s": 61,
-    "loc": 8,
+    "loc": 9,
     "top": null,
     "m": [
      "240 mp utili, peste 160 (−15 puncte)",
-     "preț mai mare (−1 punct)"
+     "anunțul nu pomenește grădină sau iarbă (−10 puncte)",
+     "preț mai mare (−3 puncte)"
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-arhitectilor-calea-cisnadiei-3-camere-271267604": {
     "s": 60,
-    "loc": 9,
+    "loc": 10,
     "top": null,
     "m": [
-     "170 mp utili, peste 160 (−15 puncte)"
+     "170 mp utili, peste 160 (−15 puncte)",
+     "anunțul nu pomenește grădină sau iarbă (−10 puncte)",
+     "preț mai mare (−2 puncte)"
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-arhitectilor-calea-cisnadiei-3-camere-273002167": {
     "s": 60,
-    "loc": 10,
+    "loc": 11,
     "top": null,
     "m": [
-     "170 mp utili, peste 160 (−15 puncte)"
+     "170 mp utili, peste 160 (−15 puncte)",
+     "anunțul nu pomenește grădină sau iarbă (−10 puncte)",
+     "preț mai mare (−2 puncte)"
     ]
    },
    "IDFYSP": {
     "s": 56,
-    "loc": 11,
-    "top": null,
-    "m": [
-     "curte ~100 mp, sub 150 (−18 puncte)",
-     "66 mp utili, sub 70 (−11 puncte)",
-     "preț pe metru mai mare: 2.197 €/mp (−6 puncte)"
-    ]
-   },
-   "https://www.facebook.com/marketplace/item/1575919497655581/": {
-    "s": 56,
     "loc": 12,
     "top": null,
     "m": [
-     "190 mp utili, peste 160 (−15 puncte)",
-     "preț mai mare (−2 puncte)"
+     "66 mp utili, sub 70 (−11 puncte)",
+     "curte ~100 mp, sub 150 (−6 puncte)",
+     "preț pe metru mai mare: 2.197 €/mp (−6 puncte)"
     ]
    },
    "https://lajumate.ro/ad/casa-individuala-si-curte-de-480-mp-zona-piata-cluj-16888998": {
@@ -292,9 +417,9 @@
     "loc": 13,
     "top": null,
     "m": [
-     "curte ~480 mp, peste 450 (−12 puncte)",
-     "preț pe metru mai mare: 1.848 €/mp (−2 puncte)",
-     "preț mai mare (−1 punct)"
+     "anunțul nu pomenește grădină sau iarbă (−10 puncte)",
+     "preț mai mare (−3 puncte)",
+     "preț pe metru mai mare: 1.848 €/mp (−2 puncte)"
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-4-camere-276165171": {
@@ -302,9 +427,9 @@
     "loc": 14,
     "top": null,
     "m": [
-     "curte ~135 mp, sub 150 (−18 puncte)",
      "450 mp utili, peste 160 (−15 puncte)",
-     "preț mai mare (−1 punct)"
+     "anunțul nu pomenește grădină sau iarbă (−10 puncte)",
+     "curte ~135 mp, sub 150 (−6 puncte)"
     ]
    },
    "https://lajumate.ro/ad/casa-individuala-3-camere-pivnita-235-mp-teren-zona-veterani-16608999": {
@@ -312,7 +437,8 @@
     "loc": 15,
     "top": null,
     "m": [
-     "curte ~130 mp, sub 150 (−18 puncte)",
+     "anunțul nu pomenește grădină sau iarbă (−10 puncte)",
+     "curte ~130 mp, sub 150 (−6 puncte)",
      "preț pe metru mai mare: 1.989 €/mp (−4 puncte)"
     ]
    },
@@ -323,7 +449,7 @@
     "m": [
      "50 mp utili, sub 70 (−11 puncte)",
      "preț pe metru mai mare: 4.500 €/mp (−11 puncte)",
-     "preț mai mare (−2 puncte)"
+     "anunțul nu pomenește grădină sau iarbă (−10 puncte)"
     ]
    },
    "https://www.maac.ro/casa-vila-2-camere-de-vanzare-piata-cluj-sibiu-cp2650412/": {
@@ -333,7 +459,7 @@
     "m": [
      "50 mp utili, sub 70 (−11 puncte)",
      "preț pe metru mai mare: 4.500 €/mp (−11 puncte)",
-     "preț mai mare (−2 puncte)"
+     "anunțul nu pomenește grădină sau iarbă (−10 puncte)"
     ]
    },
    "IDFPwD": {
@@ -341,8 +467,8 @@
     "loc": 18,
     "top": null,
     "m": [
-     "curte ~112 mp, sub 150 (−18 puncte)",
      "55 mp utili, sub 70 (−11 puncte)",
+     "anunțul nu pomenește grădină sau iarbă (−10 puncte)",
      "preț pe metru mai mare: 2.345 €/mp (−8 puncte)"
     ]
    },
@@ -351,8 +477,8 @@
     "loc": 19,
     "top": null,
     "m": [
-     "curte ~112 mp, sub 150 (−18 puncte)",
      "55 mp utili, sub 70 (−11 puncte)",
+     "anunțul nu pomenește grădină sau iarbă (−10 puncte)",
      "preț pe metru mai mare: 2.345 €/mp (−8 puncte)"
     ]
    },
@@ -361,9 +487,9 @@
     "loc": 20,
     "top": null,
     "m": [
-     "curte ~107 mp, sub 150 (−18 puncte)",
      "60 mp utili, sub 70 (−11 puncte)",
-     "preț pe metru mai mare: 2.500 €/mp (−10 puncte)"
+     "preț pe metru mai mare: 2.500 €/mp (−10 puncte)",
+     "anunțul nu pomenește grădină sau iarbă (−10 puncte)"
     ]
    },
    "IDJufj": {
@@ -385,8 +511,7 @@
     "scoasa": true,
     "m": [
      "două corpuri, duplex sau garsonieră",
-     "clădire comună (apartament la casă sau etaj de vilă)",
-     "anunțul scrie curte pavată"
+     "clădire comună (apartament la casă sau etaj de vilă)"
     ]
    },
    "IDJtEq": {
@@ -394,8 +519,7 @@
     "scoasa": true,
     "m": [
      "în afara orașului",
-     "peste 230.000 €",
-     "anunțul scrie curte pavată"
+     "peste 230.000 €"
     ]
    },
    "IDJtw7": {
@@ -421,7 +545,7 @@
     "m": [
      "curte comună",
      "două corpuri, duplex sau garsonieră",
-     "curte ~17 mp, sub 100"
+     "curte ~61 mp, sub 100"
     ]
    },
    "IDJtnC": {
@@ -436,8 +560,7 @@
     "s": 61,
     "scoasa": true,
     "m": [
-     "e în lista ta de respinse (în alt anunț al aceleiași case)",
-     "anunțul scrie curte pavată (în alt anunț al aceleiași case)"
+     "e în lista ta de respinse (în alt anunț al aceleiași case)"
     ]
    },
    "IDJrjM": {
@@ -470,12 +593,11 @@
     ]
    },
    "IDJqN2": {
-    "s": 54,
+    "s": 60,
     "scoasa": true,
     "m": [
      "curte comună",
-     "două corpuri, duplex sau garsonieră",
-     "curte ~24 mp, sub 100"
+     "două corpuri, duplex sau garsonieră"
     ]
    },
    "IDJqvz": {
@@ -490,8 +612,7 @@
     "scoasa": true,
     "m": [
      "două corpuri, duplex sau garsonieră",
-     "în afara orașului",
-     "anunțul scrie curte pavată"
+     "în afara orașului"
     ]
    },
    "IDJqnA": {
@@ -510,13 +631,6 @@
      "e în lista ta de respinse"
     ]
    },
-   "IDJpRA": {
-    "s": 63,
-    "scoasa": true,
-    "m": [
-     "anunțul scrie curte pavată (în alt anunț al aceleiași case)"
-    ]
-   },
    "IDJpKM": {
     "s": 36,
     "scoasa": true,
@@ -533,12 +647,10 @@
     ]
    },
    "IDJpF3": {
-    "s": 46,
+    "s": 52,
     "scoasa": true,
     "m": [
-     "nefinisată",
-     "anunțul scrie curte pavată",
-     "curte ~72 mp, sub 100"
+     "nefinisată"
     ]
    },
    "IDJc4U": {
@@ -554,7 +666,7 @@
     "m": [
      "curte comună",
      "nefinisată",
-     "anunțul scrie curte pavată"
+     "curte ~48 mp, sub 100"
     ]
    },
    "IDJja6": {
@@ -571,13 +683,6 @@
     "m": [
      "două corpuri, duplex sau garsonieră",
      "curte ~63 mp, sub 100"
-    ]
-   },
-   "IDJfcc": {
-    "s": 85,
-    "scoasa": true,
-    "m": [
-     "anunțul scrie curte pavată (în alt anunț al aceleiași case)"
     ]
    },
    "IDJoaz": {
@@ -642,13 +747,6 @@
      "curte ~74 mp, sub 100"
     ]
    },
-   "IDJkQo": {
-    "s": 85,
-    "scoasa": true,
-    "m": [
-     "anunțul scrie curte pavată"
-    ]
-   },
    "IDJk3U": {
     "s": 43,
     "scoasa": true,
@@ -656,13 +754,6 @@
      "în afara orașului",
      "două corpuri, duplex sau garsonieră",
      "curte ~77 mp, sub 100"
-    ]
-   },
-   "IDJk3x": {
-    "s": 78,
-    "scoasa": true,
-    "m": [
-     "anunțul scrie curte pavată (în alt anunț al aceleiași case)"
     ]
    },
    "IDJk0p": {
@@ -713,13 +804,6 @@
      "e în lista ta de respinse"
     ]
    },
-   "IDJibH": {
-    "s": 85,
-    "scoasa": true,
-    "m": [
-     "anunțul scrie curte pavată"
-    ]
-   },
    "IDJiaO": {
     "s": 62,
     "scoasa": true,
@@ -736,34 +820,11 @@
      "acces prin curtea altuia"
     ]
    },
-   "IDJhHW": {
-    "s": 62,
-    "scoasa": true,
-    "m": [
-     "anunțul scrie curte pavată (în alt anunț al aceleiași case)"
-    ]
-   },
    "IDJhzQ": {
-    "s": 41,
+    "s": 59,
     "scoasa": true,
     "m": [
-     "acces prin curtea altuia",
-     "curte ~19 mp, sub 100"
-    ]
-   },
-   "IDJhuK": {
-    "s": 62,
-    "scoasa": true,
-    "m": [
-     "anunțul nu scrie mp utili (în alt anunț al aceleiași case)",
-     "anunțul nu scrie terenul (în alt anunț al aceleiași case)"
-    ]
-   },
-   "IDJht8": {
-    "s": 76,
-    "scoasa": true,
-    "m": [
-     "anunțul scrie curte pavată"
+     "acces prin curtea altuia"
     ]
    },
    "IDJh35": {
@@ -777,7 +838,7 @@
     "s": 84,
     "scoasa": true,
     "m": [
-     "anunțul scrie curte pavată (în alt anunț al aceleiași case)"
+     "are demisol"
     ]
    },
    "IDJgD4": {
@@ -786,13 +847,6 @@
     "m": [
      "două corpuri, duplex sau garsonieră",
      "curte ~92 mp, sub 100"
-    ]
-   },
-   "IDJgsz": {
-    "s": 68,
-    "scoasa": true,
-    "m": [
-     "anunțul scrie curte pavată"
     ]
    },
    "IDJgaM": {
@@ -807,8 +861,7 @@
     "s": 69,
     "scoasa": true,
     "m": [
-     "curte comună",
-     "anunțul scrie curte pavată"
+     "curte comună"
     ]
    },
    "IDJeJ6": {
@@ -823,7 +876,7 @@
     "scoasa": true,
     "m": [
      "două corpuri, duplex sau garsonieră",
-     "curte ~34 mp, sub 100"
+     "curte ~52 mp, sub 100"
     ]
    },
    "IDJeDp": {
@@ -831,22 +884,21 @@
     "scoasa": true,
     "m": [
      "în afara orașului",
-     "două corpuri, duplex sau garsonieră",
-     "anunțul scrie curte pavată"
+     "două corpuri, duplex sau garsonieră"
     ]
    },
    "IDJeyK": {
-    "s": 51,
+    "s": 69,
     "scoasa": true,
     "m": [
-     "curte ~16 mp, sub 100"
+     "are demisol"
     ]
    },
    "IDJeuZ": {
-    "s": 37,
+    "s": 55,
     "scoasa": true,
     "m": [
-     "curte ~17 mp, sub 100"
+     "două corpuri, duplex sau garsonieră (în alt anunț al aceleiași case)"
     ]
    },
    "IDJdQS": {
@@ -862,22 +914,7 @@
     "m": [
      "curte comună",
      "nefinisată",
-     "anunțul scrie curte pavată"
-    ]
-   },
-   "IDJdeG": {
-    "s": 85,
-    "scoasa": true,
-    "m": [
-     "anunțul scrie curte pavată"
-    ]
-   },
-   "IDJcXI": {
-    "s": 53,
-    "scoasa": true,
-    "m": [
-     "anunțul scrie curte pavată",
-     "curte ~33 mp, sub 100"
+     "curte ~64 mp, sub 100"
     ]
    },
    "IDJcO9": {
@@ -893,8 +930,7 @@
     "scoasa": true,
     "m": [
      "acces prin curtea altuia",
-     "două corpuri, duplex sau garsonieră",
-     "anunțul scrie curte pavată"
+     "două corpuri, duplex sau garsonieră"
     ]
    },
    "IDJcHh": {
@@ -1026,8 +1062,7 @@
     "s": 65,
     "scoasa": true,
     "m": [
-     "peste 230.000 €",
-     "anunțul scrie curte pavată"
+     "peste 230.000 €"
     ]
    },
    "IDIZ2R": {
@@ -1036,20 +1071,6 @@
     "m": [
      "nefinisată",
      "două corpuri, duplex sau garsonieră"
-    ]
-   },
-   "IDIXgH": {
-    "s": 63,
-    "scoasa": true,
-    "m": [
-     "peste 230.000 €"
-    ]
-   },
-   "IDIVSB": {
-    "s": 75,
-    "scoasa": true,
-    "m": [
-     "anunțul scrie curte pavată (în alt anunț al aceleiași case)"
     ]
    },
    "IDIV1U": {
@@ -1065,14 +1086,14 @@
     "s": 80,
     "scoasa": true,
     "m": [
-     "anunțul scrie curte pavată"
+     "are demisol"
     ]
    },
    "IDIUei": {
     "s": 70,
     "scoasa": true,
     "m": [
-     "anunțul scrie curte pavată"
+     "are demisol"
     ]
    },
    "IDITFS": {
@@ -1136,14 +1157,14 @@
     "s": 79,
     "scoasa": true,
     "m": [
-     "anunțul scrie curte pavată"
+     "e în lista ta de respinse (în alt anunț al aceleiași case)"
     ]
    },
    "IDIJVL": {
     "s": 79,
     "scoasa": true,
     "m": [
-     "anunțul scrie curte pavată"
+     "e în lista ta de respinse (în alt anunț al aceleiași case)"
     ]
    },
    "IDIII7": {
@@ -1157,7 +1178,6 @@
     "s": 64,
     "scoasa": true,
     "m": [
-     "anunțul scrie curte pavată",
      "curte ~40 mp, sub 100"
     ]
    },
@@ -1165,8 +1185,7 @@
     "s": 62,
     "scoasa": true,
     "m": [
-     "e în lista ta de respinse (în alt anunț al aceleiași case)",
-     "anunțul scrie curte pavată (în alt anunț al aceleiași case)"
+     "e în lista ta de respinse (în alt anunț al aceleiași case)"
     ]
    },
    "IDIEWv": {
@@ -1231,8 +1250,7 @@
     "s": 79,
     "scoasa": true,
     "m": [
-     "e în lista ta de respinse (în alt anunț al aceleiași case)",
-     "anunțul scrie curte pavată (în alt anunț al aceleiași case)"
+     "e în lista ta de respinse (în alt anunț al aceleiași case)"
     ]
    },
    "IDIxDs": {
@@ -1268,8 +1286,7 @@
     "s": 81,
     "scoasa": true,
     "m": [
-     "e în lista ta de respinse (în alt anunț al aceleiași case)",
-     "anunțul scrie curte pavată (în alt anunț al aceleiași case)"
+     "e în lista ta de respinse (în alt anunț al aceleiași case)"
     ]
    },
    "IDIwji": {
@@ -1277,13 +1294,6 @@
     "scoasa": true,
     "m": [
      "curte ~93 mp, sub 100"
-    ]
-   },
-   "IDIrXe": {
-    "s": 76,
-    "scoasa": true,
-    "m": [
-     "anunțul scrie curte pavată"
     ]
    },
    "IDIt2I": {
@@ -1336,7 +1346,7 @@
     "s": 76,
     "scoasa": true,
     "m": [
-     "anunțul scrie curte pavată"
+     "anunțul nu scrie terenul (în alt anunț al aceleiași case)"
     ]
    },
    "IDIhEU": {
@@ -1425,25 +1435,21 @@
     "scoasa": true,
     "m": [
      "nefinisată",
-     "două corpuri, duplex sau garsonieră",
-     "anunțul scrie curte pavată"
+     "două corpuri, duplex sau garsonieră"
     ]
    },
    "IDI75m": {
     "s": 67,
     "scoasa": true,
     "m": [
-     "curte ~17 mp, sub 100 (în alt anunț al aceleiași case)",
-     "două corpuri, duplex sau garsonieră (în alt anunț al aceleiași case)",
-     "anunțul scrie curte pavată (în alt anunț al aceleiași case)"
+     "două corpuri, duplex sau garsonieră (în alt anunț al aceleiași case)"
     ]
    },
    "IDI6Ld": {
     "s": 67,
     "scoasa": true,
     "m": [
-     "două corpuri, duplex sau garsonieră",
-     "anunțul scrie curte pavată"
+     "două corpuri, duplex sau garsonieră"
     ]
    },
    "IDI6F8": {
@@ -1466,7 +1472,7 @@
     "s": 76,
     "scoasa": true,
     "m": [
-     "anunțul scrie curte pavată"
+     "anunțul nu scrie terenul (în alt anunț al aceleiași case)"
     ]
    },
    "IDI5OI": {
@@ -1526,8 +1532,7 @@
     "scoasa": true,
     "m": [
      "în afara orașului",
-     "două corpuri, duplex sau garsonieră",
-     "anunțul scrie curte pavată"
+     "două corpuri, duplex sau garsonieră"
     ]
    },
    "IDHVgo": {
@@ -1542,7 +1547,7 @@
     "s": 71,
     "scoasa": true,
     "m": [
-     "curte ~16 mp, sub 100 (în alt anunț al aceleiași case)"
+     "are demisol"
     ]
    },
    "IDHUrq": {
@@ -1670,8 +1675,7 @@
     "scoasa": true,
     "m": [
      "curte comună",
-     "două corpuri, duplex sau garsonieră",
-     "anunțul scrie curte pavată"
+     "două corpuri, duplex sau garsonieră"
     ]
    },
    "IDHnNE": {
@@ -1840,8 +1844,7 @@
     "s": 76,
     "scoasa": true,
     "m": [
-     "două corpuri, duplex sau garsonieră",
-     "anunțul scrie curte pavată"
+     "două corpuri, duplex sau garsonieră"
     ]
    },
    "IDGgfJ": {
@@ -1886,7 +1889,7 @@
     "s": 81,
     "scoasa": true,
     "m": [
-     "curte ~16 mp, sub 100 (în alt anunț al aceleiași case)"
+     "are demisol"
     ]
    },
    "IDFVv0": {
@@ -1947,8 +1950,7 @@
     "scoasa": true,
     "m": [
      "curte comună",
-     "acces prin curtea altuia",
-     "anunțul scrie curte pavată"
+     "acces prin curtea altuia"
     ]
    },
    "IDFz5o": {
@@ -2001,8 +2003,7 @@
     "s": 59,
     "scoasa": true,
     "m": [
-     "în afara orașului",
-     "anunțul scrie curte pavată"
+     "în afara orașului"
     ]
    },
    "IDENEF": {
@@ -2010,8 +2011,7 @@
     "scoasa": true,
     "m": [
      "e în lista ta de respinse",
-     "curte comună",
-     "anunțul scrie curte pavată"
+     "curte comună"
     ]
    },
    "IDEqhl": {
@@ -2105,8 +2105,7 @@
     "scoasa": true,
     "m": [
      "în afara orașului",
-     "nefinisată",
-     "anunțul scrie curte pavată"
+     "nefinisată"
     ]
    },
    "IDD24f": {
@@ -2115,7 +2114,7 @@
     "m": [
      "în afara orașului",
      "nefinisată",
-     "anunțul scrie curte pavată"
+     "curte ~50 mp, sub 100"
     ]
    },
    "IDCPZh": {
@@ -2130,8 +2129,7 @@
     "scoasa": true,
     "m": [
      "curte comună",
-     "două corpuri, duplex sau garsonieră",
-     "anunțul scrie curte pavată"
+     "două corpuri, duplex sau garsonieră"
     ]
    },
    "IDCj1H": {
@@ -2161,24 +2159,21 @@
     "s": 52,
     "scoasa": true,
     "m": [
-     "nefinisată",
-     "anunțul scrie curte pavată"
+     "nefinisată"
     ]
    },
    "IDCbID": {
     "s": 74,
     "scoasa": true,
     "m": [
-     "curte comună",
-     "anunțul scrie curte pavată"
+     "curte comună"
     ]
    },
    "IDC7Lv": {
     "s": 69,
     "scoasa": true,
     "m": [
-     "în afara orașului",
-     "anunțul scrie curte pavată"
+     "în afara orașului"
     ]
    },
    "IDBsmy": {
@@ -2233,8 +2228,7 @@
     "s": 70,
     "scoasa": true,
     "m": [
-     "clădire comună (apartament la casă sau etaj de vilă)",
-     "anunțul scrie curte pavată"
+     "clădire comună (apartament la casă sau etaj de vilă)"
     ]
    },
    "IDApme": {
@@ -2325,7 +2319,6 @@
     "s": 46,
     "scoasa": true,
     "m": [
-     "anunțul scrie curte pavată",
      "anunțul nu scrie terenul"
     ]
    },
@@ -2709,7 +2702,6 @@
     "s": 72,
     "scoasa": true,
     "m": [
-     "anunțul scrie curte pavată (în alt anunț al aceleiași case)",
      "curte ~40 mp, sub 100 (în alt anunț al aceleiași case)"
     ]
    },
@@ -2878,14 +2870,6 @@
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-mobilata-4-camere-274775351": {
     "s": 27,
-    "scoasa": true,
-    "m": [
-     "anunțul nu scrie mp utili",
-     "anunțul nu scrie terenul"
-    ]
-   },
-   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-mobilata-3-camere-274166061": {
-    "s": 36,
     "scoasa": true,
     "m": [
      "anunțul nu scrie mp utili",
@@ -3561,13 +3545,6 @@
      "curte ~87 mp, sub 100"
     ]
    },
-   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-276219153": {
-    "s": 58,
-    "scoasa": true,
-    "m": [
-     "anunțul scrie curte pavată (în alt anunț al aceleiași case)"
-    ]
-   },
    "https://www.facebook.com/marketplace/item/1676938893881120/": {
     "s": 27,
     "scoasa": true,
@@ -3715,6 +3692,13 @@
      "anunțul nu scrie terenul"
     ]
    },
+   "https://www.facebook.com/marketplace/item/1575919497655581/": {
+    "s": 56,
+    "scoasa": true,
+    "m": [
+     "e în lista ta de respinse"
+    ]
+   },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-piata-cluj-4-camere-276263030": {
     "s": 44,
     "scoasa": true,
@@ -3785,18 +3769,48 @@
  "case": [
   {
    "pret": 223700,
-   "mpu": 110,
-   "curte": 248,
+   "mpu": 120,
+   "curte": 216,
    "curte_sigura": false,
-   "teren": 325,
+   "teren": 300,
    "demisol": false,
    "zona": "Gusterita, Sibiu",
    "an": "2010",
    "stare": "ready_to_use",
-   "creat": "2026-10-28",
+   "creat": "2026-11-16",
    "sursa": "storia",
    "repostat": true,
    "alte": [
+    {
+     "pret": 219000,
+     "url": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-mobilata-3-camere-274166061",
+     "creat": "2026-10-17"
+    },
+    {
+     "pret": 222900,
+     "url": "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-4-camere-117mpu-si-curte-libera-de-230mp-IDIVSB",
+     "creat": "2026-10-20"
+    },
+    {
+     "pret": 222900,
+     "url": "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-4-camere-117mpu-si-curte-libera-de-230mp-IDJpRA",
+     "creat": "2026-12-02"
+    },
+    {
+     "pret": 223600,
+     "url": "https://www.storia.ro/ro/oferta/casa-individuala-mobilata-cu-4-camere-2-bai-si-garaj-in-gusterita-IDIrXe",
+     "creat": "2026-09-07"
+    },
+    {
+     "pret": 223600,
+     "url": "https://www.storia.ro/ro/oferta/casa-individuala-cu-4-camere-300-mp-teren-110-mp-utili-gusterita-IDJhHW",
+     "creat": "2026-11-18"
+    },
+    {
+     "pret": 223700,
+     "url": "https://www.storia.ro/ro/oferta/casa-individuala-in-sibiu-110-mpu-teren-325-mp-4-camere-garaj-IDJ2iU",
+     "creat": "2026-10-28"
+    },
     {
      "pret": 223700,
      "url": "https://www.storia.ro/ro/oferta/casa-cu-4-camere-teren-325-mp-si-garaj-sibiu-gusterita-IDIRWD",
@@ -3806,11 +3820,51 @@
      "pret": 223700,
      "url": "https://www.storia.ro/ro/oferta/casa-individuala-noua-110-mp-utili-garaj-si-gradina-gusterita-IDIRWm",
      "creat": "2026-10-13"
+    },
+    {
+     "pret": 223700,
+     "url": "https://www.storia.ro/ro/oferta/cas-259-individual-259-renovat-259-4-camere-garaj-537i-curt-IDJht8",
+     "creat": "2026-11-18"
+    },
+    {
+     "pret": 223700,
+     "url": "https://www.storia.ro/ro/oferta/casa-individuala-cu-4-camere-300-mp-teren-110-mp-utili-gusterita-IDJhuK",
+     "creat": "2026-11-18"
+    },
+    {
+     "pret": 223700,
+     "url": "https://www.storia.ro/ro/oferta/casa-individuala-cu-4-camere-si-teren-300-mp-gusterita-sibiu-IDJibH",
+     "creat": "2026-11-19"
+    },
+    {
+     "pret": 223700,
+     "url": "https://www.storia.ro/ro/oferta/cas-individual-recent-renovat-guteria-4-camereteren-300-mp-IDJkQo",
+     "creat": "2026-11-24"
+    },
+    {
+     "pret": 229500,
+     "url": "https://www.storia.ro/ro/oferta/casa-de-vanzare-in-sibiu-proprietar-IDJcXI",
+     "creat": "2026-11-12"
+    },
+    {
+     "pret": 229900,
+     "url": "https://www.storia.ro/ro/oferta/cas-4-camere-de-vnzare-sibiu-guteria-120-mp-IDJdeG",
+     "creat": "2026-11-12"
+    },
+    {
+     "pret": 229900,
+     "url": "https://www.storia.ro/ro/oferta/casa-individuala-4-camere-teren-300-de-mp-zona-gusterita-sibiu-IDJk3x",
+     "creat": "2026-11-23"
+    },
+    {
+     "pret": 234900,
+     "url": "https://www.storia.ro/ro/oferta/casa-individuala-3-dormitoare-2-bai-in-sibiu-gusterita-IDIXgH",
+     "creat": "2026-10-21"
     }
    ],
-   "titlu": "Casa individuala in Sibiu, 110 mpu, teren 325 mp, 4 camere, garaj",
-   "url": "https://www.storia.ro/ro/oferta/casa-individuala-in-sibiu-110-mpu-teren-325-mp-4-camere-garaj-IDJ2iU",
-   "scor": 84
+   "titlu": "CASĂ DE VÂNZARE ÎN GUȘTERIȚA | 4 CAMERE | CURTE | GRĂDINĂ | GARAJ",
+   "url": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc",
+   "scor": 85
   },
   {
    "pret": 199000,
@@ -3837,19 +3891,27 @@
    "scor": 82
   },
   {
-   "pret": 180000,
-   "mpu": 112,
-   "curte": 155,
-   "curte_sigura": true,
-   "teren": null,
+   "pret": 129000,
+   "mpu": 80,
+   "curte": 484,
+   "curte_sigura": false,
+   "teren": 540,
    "demisol": false,
-   "zona": "Turnisor",
-   "creat": "2026-10-17",
-   "sursa": "lajumate",
-   "repostat": false,
-   "alte": [],
-   "titlu": "Casa cu 4 camere singur in curte de vanzare in Sibiu - zona",
-   "url": "https://lajumate.ro/ad/casa-cu-4-camere-singur-in-curte-de-vanzare-in-sibiu-zona-17072349",
+   "zona": "Gusterita, Sibiu",
+   "an": "1970",
+   "stare": "to_renovation",
+   "creat": "2026-11-17",
+   "sursa": "storia",
+   "repostat": true,
+   "alte": [
+    {
+     "pret": 129000,
+     "url": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-276219153",
+     "creat": "2026-11-18"
+    }
+   ],
+   "titlu": "Casa individuala 3 camere | anexa | deschidere la 2 strazi | Gusterita",
+   "url": "https://www.storia.ro/ro/oferta/casa-individuala-3-camere-anexa-deschidere-la-2-strazi-gusterita-IDJgsz",
    "scor": 68
   }
  ],

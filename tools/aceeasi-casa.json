@@ -1,0 +1,15 @@
+{
+ "nota": "Anunturi care sunt aceeasi casa, dovedit pe poze sau din acte, dar pe care gruparea automata nu le prinde (agentiile scriu alt cartier sau alt teren). tools/azi.js le uneste inainte de clasament, ca o casa sa nu stea de doua ori in top. Cheia e ID-ul de la capatul linkului de Storia sau linkul intreg pentru celelalte site-uri.",
+ "case": [
+  {
+   "ce": "Gusterita, strada Sergiu Celibidache 4, 110-124 mp, 222.900-229.900 €",
+   "dovada": "toate cele 243 de poze din 17 anunturi comparate pe 2026-12-11 (docs/case/gusterita-celibidache-4.md); agentiile scriu cartierul Gusterita, Sibiu sau Centrul Istoric si terenul 300, 325 sau 103 mp",
+   "anunturi": [
+    "IDJ2iU", "IDIRWD", "IDIRWm", "IDIVSB", "IDJdeG", "IDJk3x", "IDJht8", "IDJfcc", "IDIrXe",
+    "IDJhHW", "IDJhuK", "IDJibH", "IDJkQo", "IDJpRA", "IDJcXI", "IDJ16E",
+    "https://www.olx.ro/d/oferta/casa-de-vanzare-in-sibiu-proprietar-IDl6zzc.html",
+    "https://www.facebook.com/marketplace/item/1763324018094607/"
+   ]
+  }
+ ]
+}

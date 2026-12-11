@@ -49,8 +49,11 @@ const { CLADIRE_COMUNA } = require('./cladire-comuna');
 // Igrasia e blocker. Snapshotul are si excluderea din scan.js, dar doar din ziua
 // in care a fost scanat; aici prinde si snapshoturile mai vechi.
 const IGRASIE = /(?<!(f[aă]r[aă]|nu\s+(are|prezint[aă]|exist[aă])|lips[aă]|anti|zero)[\s\w&;-]{0,25})(igrasi|umezeal|mucegai|infiltra[tț]i)/i;
-// Curtea pavata e criteriu de respingere, nu de punctaj - a refuzat casa din
-// Petru Maior exact pentru asta. Prima varianta cerea cuvintele lipite,
+// Curtea pavata NU mai scoate casa din top (Mihai, 2026-12-11: "daca e doar o curte
+// pavata nu iese din top dar as prefera si cu pavata si cu gradina mica, cat de cat
+// cu iarba un pic"). Pana atunci era criteriu de respingere: a refuzat casa din
+// Petru Maior pentru asta (ramane respinsa prin respinse.json). Acum casa pierde doar
+// punctele de gradina, daca anuntul nu pomeneste si iarba. Prima varianta cerea cuvintele lipite,
 // "curte pavata", si scapa formularea agentiei: "curte individuala, amenajata
 // cu pavaj". Casa din Lupeni a ajuns asa pe locul 2, cu curtea betonata toata.
 const BETON = /(curte|gr[aă]din[aă]|teren)[^.!?]{0,60}(pavaj|pavat|betonat|dale de beton)|(pavaj|pavat|betonat)[^.!?]{0,40}(curte|gr[aă]din[aă])/i;
@@ -140,7 +143,6 @@ function motivePicareCasa(x) {
   // Fara mp in anunt nu e 'sub 50': pe pagina ar parea o casa mica (2026-12-11).
   if (!x.mpu) m.push('anuntul nu scrie mp utili');
   else if (x.mpu < 50) m.push('sub 50 mp utili');
-  if (BETON.test(t)) m.push('curte pavata, nu verde');
   const c = curteLibera(x);
   if (c.mp != null && c.mp < 100) m.push(`curte ~${c.mp} mp, sub 100`);
   if (c.mp == null) m.push('nu scrie terenul');
@@ -150,6 +152,8 @@ function motivePicareCasa(x) {
 function filtreazaCasa(x) {
   return motivePicareCasa(x)[0] || null;
 }
+// Motive care tin de un anunt, nu de casa: nu trec la celelalte anunturi ale ei.
+const DOAR_ANUNTUL = /^(peste buget|pret nerealist|anuntul nu scrie mp utili|nu scrie terenul)/;
 
 // Punctajul pe bucati, ca pagina sa poata spune unde pierde o casa fata de top.
 // e = ce scrie pe pagina cand casa pierde puncte la bucata aia.
@@ -170,7 +174,7 @@ function componenteCasa(x) {
     { p: Math.max(0, Math.round((PRET_MP_REPER - x.pret / x.mpu) / PRET_MP_REPER * 30)),
       e: `preț pe metru mai mare: ${pmp == null ? '?' : pmp.toLocaleString('ro-RO')} €/mp` },
     { p: Math.round((BUGET_CASA - x.pret) / BUGET_CASA * 8), e: 'preț mai mare' },
-    { p: VERDE.test(t) ? 10 : 0, e: 'anunțul nu pomenește grădină sau iarbă' },
+    { p: VERDE.test(t) ? 10 : 0, e: BETON.test(t) ? 'curte pavată, fără grădină sau iarbă în anunț' : 'anunțul nu pomenește grădină sau iarbă' },
   ];
 }
 
@@ -548,6 +552,12 @@ function indexeazaGrupuri(toate) {
     const ga = a && dupaUrl.get(a.url), gb = b && dupaUrl.get(b.url);
     uneste(ga, gb, dupaUrl);
   });
+  // Legaturile dovedite pe poze, din tools/aceeasi-casa.json. Casa de pe Celibidache
+  // a stat pe locurile 1, 2 si 9 (2026-12-11): agentiile ii dau trei cartiere si trei terenuri.
+  JSON.parse(fs.readFileSync(path.join(__dirname, 'aceeasi-casa.json'), 'utf8')).case.forEach(c => {
+    const xs = c.anunturi.map(id => dupaId.get(idAnunt(id))).filter(Boolean);
+    xs.slice(1).forEach(x => uneste(dupaUrl.get(xs[0].url), dupaUrl.get(x.url), dupaUrl));
+  });
   // Aceeasi descriere, cuvant cu cuvant, e aceeasi casa, chiar daca fisa anuntului
   // greseste cartierul sau terenul. Al doilea anunt TABOO al casei de pe Celibidache
   // (IDJpRA: zona "Sibiu", teren 117) a stat separat pe locul 9 (2026-12-11).
@@ -584,19 +594,29 @@ function alege(lista, index) {
     vazut.add(g.sef.url);
     // Curtea e a casei, nu a anuntului. BLITZ nu pomeneste pavajul, GRN scrie
     // "curte individuala, amenajata cu pavaj" - aceeasi casa din Lupeni. Daca
-    // un singur anunt al proprietatii cade pe un filtru tare, cade toata.
-    const caderi = g.anunturi.map(filtreazaCasa).filter(Boolean);
+    // un singur anunt al proprietatii cade pe un filtru tare, cade toata. Nu si cand
+    // anuntului ii lipseste doar o cifra sau alta agentie cere mai mult: casa de pe
+    // Celibidache, cu toate anunturile unite, cadea pe "nu scrie terenul" si "peste
+    // buget" din anunturile altora (2026-12-11).
+    const caderi = g.anunturi.map(a => motivePicareCasa(a).filter(m => !DOAR_ANUNTUL.test(m))[0]).filter(Boolean);
     if (caderi.length) { picate.push({ x: g.sef, motiv: caderi[0] + ' (din alt anunț al aceleiași case)' }); return; }
+    // Casa ia punctajul anuntului care o descrie cel mai bine, dintre cele care trec ele
+    // insele de filtre; la egalitate, al celui mai ieftin. Cel mai ieftin anunt al casei
+    // de pe Celibidache (TABOO, 222.900 €) nu scrie nici "gata de locuit", nici "gradina",
+    // si casa cadea de pe locul 1 pe 7 (2026-12-11). Celelalte preturi raman in "alte".
+    const sef = g.anunturi.filter(a => !filtreazaCasa(a)).map(a => ({ a, p: punctajCasa(a) }))
+      .reduce((s, c) => (c.p > s.p || (c.p === s.p && (c.a.pret || 1e9) < (s.a.pret || 1e9)) ? c : s),
+        { a: x, p: punctajCasa(x) }).a;
     // Si demisolul e al casei: ajunge sa-l scrie un singur agent. Pretul e al
     // celui mai ieftin anunt, ca in clasament.
     const demisol = g.anunturi.some(a => DEMISOL.test((a.titlu || '') + ' ' + (a.descriere || '')));
     if (demisol) g.anunturi.forEach(a => CASE_DEMISOL.add(a.url));
-    if (demisol && g.sef.pret > PRET_DEMISOL) { picate.push({ x: g.sef, motiv: `demisol, peste ${PRET_DEMISOL} €` }); return; }
+    if (demisol && sef.pret > PRET_DEMISOL) { picate.push({ x: sef, motiv: `demisol, peste ${PRET_DEMISOL} €` }); return; }
     grupuri.push({
-      x: g.sef,
+      x: sef,
       demisol,
-      p: punctajCasa(g.sef),
-      alte: g.anunturi.filter(a => a.url !== g.sef.url)
+      p: punctajCasa(sef),
+      alte: g.anunturi.filter(a => a.url !== sef.url)
         .map(a => ({ pret: a.pret, url: a.url, creat: a.creat }))
         .sort((a, b) => a.pret - b.pret),
     });
@@ -619,7 +639,7 @@ const MOTIVE_FRUMOASE = [
   [/^cladire comuna.*/, 'clădire comună (apartament la casă sau etaj de vilă)'],
   [/^servitute$|^acces prin curtea altuia$/, 'acces prin curtea altuia'], [/^nefinisata$/, 'nefinisată'],
   [/^peste buget$/, 'peste 230.000 €'], [/^pret nerealist pentru o casa$/, 'preț sub 20.000 €, nu e o casă întreagă'],
-  [/^curte pavata, nu verde$/, 'anunțul scrie curte pavată'], [/^nu scrie terenul$/, 'anunțul nu scrie terenul'], [/^anuntul nu scrie mp utili$/, 'anunțul nu scrie mp utili'],
+[/^nu scrie terenul$/, 'anunțul nu scrie terenul'], [/^anuntul nu scrie mp utili$/, 'anunțul nu scrie mp utili'],
   [/^igrasie$/, 'anunțul pomenește igrasie sau umezeală'],
 ];
 // "exclusa automat: curte comuna, nefinisata" sunt doua motive, nu unul.
@@ -707,6 +727,25 @@ toateCasele.forEach(x => {
   if (c.curte != null) x.curteCorectata = c.curte;
 });
 const index = indexeazaGrupuri(toateCasele);
+// TABOO isi repune anunturile pe Storia cu terenul egal cu mp utili. Casa din Terezian
+// de 219.000 € are 428 mp teren in doua anunturi si 96 (cat mp utili) in al treilea;
+// cu 96, curtea iesea 16 mp si toata casa era scoasa din top (2026-12-11). Anuntul cu
+// terenul egal cu mp utili ia terenul celorlalte anunturi ale aceleiasi case.
+// Cand anunturile aceleiasi case se contrazic, iau terenul scris de cele mai multe:
+// agentiile il copiaza din cartea funciara. La Celibidache, 10 anunturi scriu 300 mp,
+// 3 scriu 325 si TABOO 103; cu 103, casa cadea de pe locul 1 pe 7 (2026-12-11).
+new Set(index.values()).forEach(g => {
+  const cate = new Map();
+  g.anunturi.forEach(a => { if (a.teren && a.teren !== a.mpu) cate.set(a.teren, (cate.get(a.teren) || 0) + 1); });
+  const [primul, alDoilea] = [...cate].sort((a, b) => b[1] - a[1]);
+  const majoritar = primul && primul[1] >= 2 && (!alDoilea || primul[1] > alDoilea[1]) ? primul[0] : null;
+  const bun = majoritar || Math.max(0, ...cate.keys());
+  g.anunturi.forEach(a => {
+    if (!a.teren || !bun) return;
+    if (majoritar && a.teren !== majoritar) a.teren = majoritar;
+    else if (a.teren === a.mpu && a.teren < bun) a.teren = bun;
+  });
+});
 const caseNoi = toateCasele.filter(esteNou);
 let { trec, picate } = alege(caseNoi, index);
 let dinRezerva = false;
