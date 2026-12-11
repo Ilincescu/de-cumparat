@@ -100,3 +100,11 @@ Anunțul: [Autovit ID7HRa4C](https://www.autovit.ro/autoturisme/anunt/kia-sporta
 - **Verificări gratuite:** istoricul de la RAR după VIN ([rarom.ro](https://www.rarom.ro), kilometrajul înregistrat la RAR și la ITP, daune) și certificatul RAR AutoPass, obligatoriu la vânzare din 1 decembrie 2024 (din presă; confirmă pe rarom.ro).
 
 Întrebări pentru proprietar și verdictul sunt în conversația din 2026-12-11. Nimic cumpărat.
+
+Din poze (cele 10 poze ale anunțului din 8 decembrie, văzute 2026-12-11):
+- **Kilometrajul din poză e 89.199 km**, la bord, în mers (43 km/h, 17 °C). Anunțul scrie 89.010 km, deci poza arată cu ~190 km mai mult decât anunțul. Cele șase anunțuri șterse scriau 89.000 km.
+- **Fotografiile par de toamnă** (frunze galbene și verzi, 17 °C), deși anunțul e din 8 decembrie. Data pozelor nu e dovedită.
+- **Generația:** fața cu faruri LED și jantele negre sunt de Sportage QL facelift (2019–2021), nu NQ5. Confirmă că lungimea de 4.515 mm din secțiunea 3 e a altui model.
+- **Interior:** bord și scaune curate, cabina arată îngrijită, cutia automată cu manetă. Nu se vede uzura volanului, a manetei și a șinei scaunului șoferului în mod clar.
+- **Locul:** mașina e în fața unor hale, pe beton ud, nu în fața unei case. Nu spune dacă vânzătorul e persoană fizică sau comerciant.
+- Nu se vede în nicio poză VIN-ul sau numărul de înmatriculare citibil. Verdictele despre structură sau vopsea nu se dau din poze.
