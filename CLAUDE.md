@@ -20,7 +20,7 @@ excursii si alte lucruri de cumparat. Totul in romana.
 | Scripturi (scanare, publicare, verificare) | `tools/` |
 | Instantanee de date brute, cu data in nume | `tools/snapshots/` |
 | Ce a respins deja Mihai | `tools/respinse.json` |
-| Anunțuri care sunt aceeași casă, dovedit pe poze, dar pe care gruparea automată nu le prinde | `tools/aceeasi-casa.json` |
+| Anunțuri care sunt aceeași casă, dovedit pe poze, dar pe care gruparea automată nu le prinde; la `nu`, anunțurile altor case pe care gruparea le lipește greșit de ea | `tools/aceeasi-casa.json` |
 | Docs pe subiecte (cumparaturi non-imobiliare etc.) | `docs/` |
 | Skill-uri locale | `.claude/skills/` |
 

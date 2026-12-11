@@ -33,6 +33,7 @@ suficientă — trebuie construit ceva care s-o facă imposibilă.
 | Text de agenție repetat ca fapt | 4 | regula de citare a sursei; verificarea camerelor și a suprafeței în poze la top (prompt-zilnic.txt) |
 | I-am propus case pe care le respinsese | 4 | lista din `tools/respinse.json` (memoria `case-respinse-de-mihai` doar trimite la ea), verificată de `verifica.js`; `azi.js` respinge și pe proprietate (cartier + mp + preț), fiindcă aceeași casă revine cu alt ID; `verifica-text.js` semnalează o casă scrisă „ai zis deja” pe o pagină care lipsește din `tools/respinse.json` (Terezian IDBsmy a stat pe locul 2 în top, 2026-12-11) |
 | Potrivire pe titlu, nu pe ID | 2 | regula de ID |
+| Casa de pe Celibidache a luat prețul altei case: anunțul imobiliare.ro al casei din Terezian (219.000 €) scria teren 300 mp, cât curtea liberă, și era unit cu ea; când comisionul a intrat în punctaj, casa a primit prețul cel mai mic din grupul ei, adică 219.000 € (2026-12-11) | 1 | terenul de 428 mp pentru cele două anunțuri imobiliare.ro în `tools/corectii.json`; raportul `azi.js` scrie la fiecare casă din top din ce anunț vine prețul cu comision, ca un anunț străin să se vadă |
 | Am scos o casă din top pentru cifrele greșite ale altui anunț al ei: casa din Terezian de 219.000 € avea într-un anunț terenul 96 mp (cât mp utili), deci o curte de 16 mp; casa de pe Celibidache, cu toate anunțurile unite, cădea pe „nu scrie terenul” și „peste buget” din anunțurile altora (2026-12-11) | 1 | `tools/azi.js`: terenul casei e cel scris de cele mai multe anunțuri, lipsa unei cifre sau prețul altei agenții nu mai scot casa, iar casa ia punctajul anunțului care o descrie cel mai bine |
 | Casa de 129.000 € din Gușterița, vizitată și respinsă pe 2026-12-01, a revenit pe locul 3 cu alt anunț (I-Imob în loc de MAAC). Potrivirea pe proprietate (cartier + mp utili + preț) exista, dar 26 din 36 de case respinse n-aveau zona și mpu scrise, deci nu prindea nimic. Mihai, 2026-12-11: „ti-am mai tot zis si tot nu salvezi” | 1 | `tools/respinse.json`: zona și mpu completate la toate; `tools/azi.js` scrie „ATENTIE” la orice casă respinsă fără ele |
 | Aceeași casă de două ori în top și un duplex trecut drept casă: al doilea anunț TABOO al casei de pe Celibidache (cartier „Sibiu”, teren 117) a stat pe locul 9, iar duplexul din Gușterița de pe imobiliare.ro pe locul 5, deși linkul scria „duplex” (2026-12-11: „Sigur ai comparat bine pe acelea”) | 2 | `tools/azi.js` unește anunțurile cu aceeași descriere cuvânt cu cuvânt și același preț sau aceiași mp; regula de două corpuri citește și linkul și semnul de duplex pus de `tools/surse-case.js` |
@@ -207,6 +208,11 @@ nu vrea doar apartament la mansardă (filtrul de la apartamente rămâne).
 **Punctajul caselor** (2026-12-10): casele de 70–160 mp primesc punctaj întreg (înainte doar
 70–100); prețul contează pe metru (reper 2.600 €/mp), nu doar ca sumă. Topul de case de pe
 pagină e același cu cel din raport (`azi.json`), filtrat doar după preț și zonă.
+**Comisionul intră în prețul din punctaj** (2026-12-11: „pune comisionul în punctaj, sau
+calculează prețul ținând cont și de asta”). Prețul pe metru și prețul din punctaj sunt
+prețul plus 2% comision, fără comision când vinde proprietarul sau anunțul scrie „comision 0”.
+Casa ia cel mai mic preț cu comision dintre anunțurile ei. Plafonul de 230.000 € rămâne pe
+prețul din anunț. Regula e în `tools/azi.js` (`pretCuComision`).
 **Curtea pavată nu mai scoate casa din top** (2026-12-11: „daca e doar o curte pavata nu iese
 din top dar as prefera si cu pavata si cu gradina mica, cat de cat cu iarba un pic”). Casa
 cu curte pavată fără grădină sau iarbă în anunț pierde doar cele 10 puncte de grădină. Casa

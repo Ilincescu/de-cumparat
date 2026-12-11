@@ -1,5 +1,5 @@
 {
- "generat": "2026-12-11 11:24",
+ "generat": "2026-12-11 12:29",
  "de_la": "2026-12-09",
  "pana_la": "2026-12-10",
  "case_noi": 0,
@@ -185,13 +185,6 @@
     "top": 1,
     "m": []
    },
-   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-mobilata-3-camere-274166061": {
-    "s": 85,
-    "loc": 1,
-    "top": 1,
-    "m": [],
-    "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
-   },
    "IDIVSB": {
     "s": 85,
     "loc": 1,
@@ -322,7 +315,7 @@
     "top": null,
     "m": [
      "240 mp utili, peste 160 (−15 puncte)",
-     "preț mai mare (−1 punct)"
+     "preț cu comision mai mare (−1 punct)"
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-arhitectilor-calea-cisnadiei-3-camere-271267604": {
@@ -342,21 +335,22 @@
     ]
    },
    "IDFYSP": {
-    "s": 56,
+    "s": 55,
     "loc": 7,
     "top": null,
     "m": [
      "curte ~100 mp, sub 150 (−18 puncte)",
-     "66 mp utili, sub 70 (−11 puncte)"
+     "66 mp utili, sub 70 (−11 puncte)",
+     "preț pe metru, cu comision, mai mare: 2.241 €/mp (−1 punct)"
     ]
    },
    "https://lajumate.ro/ad/casa-individuala-si-curte-de-480-mp-zona-piata-cluj-16888998": {
-    "s": 53,
+    "s": 52,
     "loc": 8,
     "top": null,
     "m": [
      "curte ~480 mp, peste 450 (−12 puncte)",
-     "preț mai mare (−1 punct)"
+     "preț cu comision mai mare (−1 punct)"
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-4-camere-276165171": {
@@ -366,7 +360,7 @@
     "m": [
      "curte ~135 mp, sub 150 (−18 puncte)",
      "450 mp utili, peste 160 (−15 puncte)",
-     "preț mai mare (−1 punct)"
+     "preț cu comision mai mare (−1 punct)"
     ]
    },
    "https://lajumate.ro/ad/casa-individuala-3-camere-pivnita-235-mp-teren-zona-veterani-16608999": {
@@ -383,8 +377,8 @@
     "top": null,
     "m": [
      "50 mp utili, sub 70 (−11 puncte)",
-     "preț pe metru mai mare: 4.500 €/mp (−5 puncte)",
-     "preț mai mare (−2 puncte)"
+     "preț pe metru, cu comision, mai mare: 4.590 €/mp (−5 puncte)",
+     "preț cu comision mai mare (−2 puncte)"
     ]
    },
    "https://www.maac.ro/casa-vila-2-camere-de-vanzare-piata-cluj-sibiu-cp2650412/": {
@@ -393,28 +387,28 @@
     "top": null,
     "m": [
      "50 mp utili, sub 70 (−11 puncte)",
-     "preț pe metru mai mare: 4.500 €/mp (−5 puncte)",
-     "preț mai mare (−2 puncte)"
+     "preț pe metru, cu comision, mai mare: 4.590 €/mp (−5 puncte)",
+     "preț cu comision mai mare (−2 puncte)"
     ]
    },
    "IDFPwD": {
-    "s": 33,
+    "s": 31,
     "loc": 13,
     "top": null,
     "m": [
      "curte ~112 mp, sub 150 (−18 puncte)",
      "55 mp utili, sub 70 (−11 puncte)",
-     "preț pe metru mai mare: 2.345 €/mp (−2 puncte)"
+     "preț pe metru, cu comision, mai mare: 2.392 €/mp (−3 puncte)"
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-ultracentral-2-camere-276015430": {
-    "s": 33,
+    "s": 31,
     "loc": 14,
     "top": null,
     "m": [
      "curte ~112 mp, sub 150 (−18 puncte)",
      "55 mp utili, sub 70 (−11 puncte)",
-     "preț pe metru mai mare: 2.345 €/mp (−2 puncte)"
+     "preț pe metru, cu comision, mai mare: 2.392 €/mp (−3 puncte)"
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-piata-cluj-mobilata-2-camere-275973027": {
@@ -424,7 +418,7 @@
     "m": [
      "curte ~107 mp, sub 150 (−18 puncte)",
      "60 mp utili, sub 70 (−11 puncte)",
-     "preț pe metru mai mare: 2.500 €/mp (−4 puncte)"
+     "preț pe metru, cu comision, mai mare: 2.550 €/mp (−4 puncte)"
     ]
    },
    "IDJufj": {
@@ -442,7 +436,7 @@
     ]
    },
    "IDJtMR": {
-    "s": 88,
+    "s": 87,
     "scoasa": true,
     "m": [
      "două corpuri, duplex sau garsonieră",
@@ -484,7 +478,7 @@
     ]
    },
    "IDJtnC": {
-    "s": 36,
+    "s": 35,
     "scoasa": true,
     "m": [
      "peste 230.000 €",
@@ -552,7 +546,7 @@
     ]
    },
    "IDJqnA": {
-    "s": 59,
+    "s": 58,
     "scoasa": true,
     "m": [
      "în afara orașului",
@@ -575,7 +569,7 @@
     ]
    },
    "IDJpIq": {
-    "s": 46,
+    "s": 45,
     "scoasa": true,
     "m": [
      "în afara orașului",
@@ -597,7 +591,7 @@
     ]
    },
    "IDHzRa": {
-    "s": 54,
+    "s": 59,
     "scoasa": true,
     "m": [
      "curte comună",
@@ -622,7 +616,7 @@
     ]
    },
    "IDJoaz": {
-    "s": 72,
+    "s": 71,
     "scoasa": true,
     "m": [
      "în afara orașului",
@@ -631,7 +625,7 @@
     ]
    },
    "IDJnIZ": {
-    "s": 36,
+    "s": 45,
     "scoasa": true,
     "m": [
      "curte comună",
@@ -653,7 +647,7 @@
     ]
    },
    "IDJmJ7": {
-    "s": 53,
+    "s": 52,
     "scoasa": true,
     "m": [
      "două corpuri, duplex sau garsonieră",
@@ -684,7 +678,7 @@
     ]
    },
    "IDJk3U": {
-    "s": 43,
+    "s": 42,
     "scoasa": true,
     "m": [
      "în afara orașului",
@@ -693,14 +687,14 @@
     ]
    },
    "IDJk0p": {
-    "s": 69,
+    "s": 68,
     "scoasa": true,
     "m": [
      "clădire comună (apartament la casă sau etaj de vilă)"
     ]
    },
    "IDJjHq": {
-    "s": 49,
+    "s": 48,
     "scoasa": true,
     "m": [
      "două corpuri, duplex sau garsonieră",
@@ -709,7 +703,7 @@
     ]
    },
    "IDJjHD": {
-    "s": 65,
+    "s": 64,
     "scoasa": true,
     "m": [
      "în afara orașului",
@@ -734,14 +728,14 @@
     ]
    },
    "IDJiCe": {
-    "s": 50,
+    "s": 49,
     "scoasa": true,
     "m": [
      "e în lista ta de respinse"
     ]
    },
    "IDJiaO": {
-    "s": 62,
+    "s": 61,
     "scoasa": true,
     "m": [
      "în afara orașului",
@@ -749,7 +743,7 @@
     ]
    },
    "IDJhSl": {
-    "s": 49,
+    "s": 48,
     "scoasa": true,
     "m": [
      "curte comună",
@@ -757,7 +751,7 @@
     ]
    },
    "IDJhzQ": {
-    "s": 59,
+    "s": 58,
     "scoasa": true,
     "m": [
      "e în lista ta de respinse",
@@ -772,7 +766,7 @@
     ]
    },
    "IDJgGU": {
-    "s": 84,
+    "s": 83,
     "scoasa": true,
     "m": [
      "are demisol"
@@ -787,14 +781,14 @@
     ]
    },
    "IDJgsz": {
-    "s": 68,
+    "s": 67,
     "scoasa": true,
     "m": [
      "e în lista ta de respinse"
     ]
    },
    "IDJgaM": {
-    "s": 57,
+    "s": 62,
     "scoasa": true,
     "m": [
      "curte comună",
@@ -832,7 +826,7 @@
     ]
    },
    "IDJeyK": {
-    "s": 69,
+    "s": 68,
     "scoasa": true,
     "m": [
      "are demisol"
@@ -846,14 +840,14 @@
     ]
    },
    "IDJdQS": {
-    "s": 58,
+    "s": 57,
     "scoasa": true,
     "m": [
      "curte ~57 mp, sub 100 (în alt anunț al aceleiași case)"
     ]
    },
    "IDJdq6": {
-    "s": 51,
+    "s": 56,
     "scoasa": true,
     "m": [
      "curte comună",
@@ -862,7 +856,7 @@
     ]
    },
    "IDJcO9": {
-    "s": 42,
+    "s": 41,
     "scoasa": true,
     "m": [
      "două corpuri, duplex sau garsonieră",
@@ -878,7 +872,7 @@
     ]
    },
    "IDJcHh": {
-    "s": 59,
+    "s": 58,
     "scoasa": true,
     "m": [
      "în afara orașului",
@@ -886,14 +880,14 @@
     ]
    },
    "IDJcB2": {
-    "s": 67,
+    "s": 73,
     "scoasa": true,
     "m": [
      "curte ~42 mp, sub 100"
     ]
    },
    "IDJbA6": {
-    "s": 49,
+    "s": 54,
     "scoasa": true,
     "m": [
      "curte comună",
@@ -901,7 +895,7 @@
     ]
    },
    "IDJb2a": {
-    "s": 50,
+    "s": 49,
     "scoasa": true,
     "m": [
      "în afara orașului",
@@ -917,7 +911,7 @@
     ]
    },
    "IDJaOG": {
-    "s": 63,
+    "s": 62,
     "scoasa": true,
     "m": [
      "în afara orașului",
@@ -940,7 +934,7 @@
     ]
    },
    "IDJ5eI": {
-    "s": 59,
+    "s": 58,
     "scoasa": true,
     "m": [
      "nefinisată",
@@ -957,14 +951,14 @@
     ]
    },
    "IDJ2LV": {
-    "s": 70,
+    "s": 69,
     "scoasa": true,
     "m": [
      "e în lista ta de respinse"
     ]
    },
    "IDJ2FY": {
-    "s": 55,
+    "s": 54,
     "scoasa": true,
     "m": [
      "curte comună",
@@ -972,14 +966,14 @@
     ]
    },
    "IDJ2Ez": {
-    "s": 60,
+    "s": 59,
     "scoasa": true,
     "m": [
      "curte comună"
     ]
    },
    "IDJ2hG": {
-    "s": 65,
+    "s": 64,
     "scoasa": true,
     "m": [
      "în afara orașului",
@@ -1018,7 +1012,7 @@
     ]
    },
    "IDIV1U": {
-    "s": 58,
+    "s": 57,
     "scoasa": true,
     "m": [
      "curte comună",
@@ -1034,14 +1028,14 @@
     ]
    },
    "IDIUei": {
-    "s": 70,
+    "s": 69,
     "scoasa": true,
     "m": [
      "are demisol"
     ]
    },
    "IDITFS": {
-    "s": 60,
+    "s": 59,
     "scoasa": true,
     "m": [
      "are demisol"
@@ -1076,7 +1070,7 @@
     ]
    },
    "IDIPkY": {
-    "s": 79,
+    "s": 78,
     "scoasa": true,
     "m": [
      "în afara orașului"
@@ -1140,7 +1134,7 @@
     ]
    },
    "IDIGFC": {
-    "s": 72,
+    "s": 71,
     "scoasa": true,
     "m": [
      "în afara orașului",
@@ -1149,7 +1143,7 @@
     ]
    },
    "IDIFiL": {
-    "s": 68,
+    "s": 67,
     "scoasa": true,
     "m": [
      "curte comună",
@@ -1157,7 +1151,7 @@
     ]
    },
    "IDIFcw": {
-    "s": 46,
+    "s": 45,
     "scoasa": true,
     "m": [
      "în afara orașului",
@@ -1182,7 +1176,7 @@
     ]
    },
    "IDIzC5": {
-    "s": 82,
+    "s": 84,
     "scoasa": true,
     "m": [
      "curte comună",
@@ -1198,7 +1192,7 @@
     ]
    },
    "IDIxDs": {
-    "s": 62,
+    "s": 61,
     "scoasa": true,
     "m": [
      "e în lista ta de respinse"
@@ -1227,7 +1221,7 @@
     ]
    },
    "IDIwOL": {
-    "s": 81,
+    "s": 80,
     "scoasa": true,
     "m": [
      "e în lista ta de respinse (în alt anunț al aceleiași case)"
@@ -1256,7 +1250,7 @@
     ]
    },
    "IDIoGl": {
-    "s": 32,
+    "s": 31,
     "scoasa": true,
     "m": [
      "e în lista ta de respinse",
@@ -1272,7 +1266,7 @@
     ]
    },
    "IDIlSz": {
-    "s": 49,
+    "s": 54,
     "scoasa": true,
     "m": [
      "curte comună",
@@ -1288,7 +1282,7 @@
     ]
    },
    "IDIcpW": {
-    "s": 76,
+    "s": 75,
     "scoasa": true,
     "m": [
      "anunțul nu scrie terenul (în alt anunț al aceleiași case)"
@@ -1312,7 +1306,7 @@
     ]
    },
    "IDIh19": {
-    "s": 77,
+    "s": 76,
     "scoasa": true,
     "m": [
      "în afara orașului",
@@ -1361,7 +1355,7 @@
     ]
    },
    "IDIcSy": {
-    "s": 66,
+    "s": 65,
     "scoasa": true,
     "m": [
      "curte comună",
@@ -1399,7 +1393,7 @@
     ]
    },
    "IDI6F8": {
-    "s": 79,
+    "s": 82,
     "scoasa": true,
     "m": [
      "în afara orașului",
@@ -1415,7 +1409,7 @@
     ]
    },
    "IDHW8J": {
-    "s": 76,
+    "s": 75,
     "scoasa": true,
     "m": [
      "anunțul nu scrie terenul (în alt anunț al aceleiași case)"
@@ -1490,7 +1484,7 @@
     ]
    },
    "IDHW2K": {
-    "s": 71,
+    "s": 70,
     "scoasa": true,
     "m": [
      "are demisol"
@@ -1555,7 +1549,7 @@
     ]
    },
    "IDHHdi": {
-    "s": 50,
+    "s": 54,
     "scoasa": true,
     "m": [
      "nefinisată",
@@ -1585,7 +1579,7 @@
     ]
    },
    "IDHAdu": {
-    "s": 71,
+    "s": 70,
     "scoasa": true,
     "m": [
      "e în lista ta de respinse",
@@ -1600,7 +1594,7 @@
     ]
    },
    "IDGPS1": {
-    "s": 44,
+    "s": 43,
     "scoasa": true,
     "m": [
      "două corpuri, duplex sau garsonieră",
@@ -1694,7 +1688,7 @@
     ]
    },
    "IDGUcW": {
-    "s": 65,
+    "s": 64,
     "scoasa": true,
     "m": [
      "curte comună",
@@ -1733,7 +1727,7 @@
     ]
    },
    "IDGH7l": {
-    "s": 45,
+    "s": 44,
     "scoasa": true,
     "m": [
      "curte ~74 mp, sub 100"
@@ -1749,7 +1743,7 @@
     ]
    },
    "IDGutY": {
-    "s": 58,
+    "s": 57,
     "scoasa": true,
     "m": [
      "în afara orașului",
@@ -1785,7 +1779,7 @@
     ]
    },
    "IDGgCF": {
-    "s": 76,
+    "s": 75,
     "scoasa": true,
     "m": [
      "două corpuri, duplex sau garsonieră"
@@ -1807,7 +1801,7 @@
     ]
    },
    "IDGdqX": {
-    "s": 63,
+    "s": 62,
     "scoasa": true,
     "m": [
      "în afara orașului",
@@ -1822,7 +1816,7 @@
     ]
    },
    "IDG7t2": {
-    "s": 51,
+    "s": 50,
     "scoasa": true,
     "m": [
      "două corpuri, duplex sau garsonieră",
@@ -1830,7 +1824,7 @@
     ]
    },
    "IDG2Dy": {
-    "s": 81,
+    "s": 80,
     "scoasa": true,
     "m": [
      "are demisol"
@@ -1852,7 +1846,7 @@
     ]
    },
    "IDFseM": {
-    "s": 66,
+    "s": 67,
     "scoasa": true,
     "m": [
      "curte comună"
@@ -1867,7 +1861,7 @@
     ]
    },
    "IDFLM6": {
-    "s": 68,
+    "s": 66,
     "scoasa": true,
     "m": [
      "e în lista ta de respinse"
@@ -1882,14 +1876,14 @@
     ]
    },
    "IDFIRm": {
-    "s": 49,
+    "s": 48,
     "scoasa": true,
     "m": [
      "în afara orașului"
     ]
    },
    "IDFDW4": {
-    "s": 57,
+    "s": 56,
     "scoasa": true,
     "m": [
      "curte comună",
@@ -1913,7 +1907,7 @@
     ]
    },
    "IDFp8E": {
-    "s": 63,
+    "s": 62,
     "scoasa": true,
     "m": [
      "nefinisată",
@@ -1936,7 +1930,7 @@
     ]
    },
    "IDFiHR": {
-    "s": 67,
+    "s": 73,
     "scoasa": true,
     "m": [
      "curte ~42 mp, sub 100"
@@ -1958,14 +1952,14 @@
     ]
    },
    "IDEqhl": {
-    "s": 78,
+    "s": 77,
     "scoasa": true,
     "m": [
      "e în lista ta de respinse"
     ]
    },
    "IDEpLW": {
-    "s": 49,
+    "s": 48,
     "scoasa": true,
     "m": [
      "curte comună",
@@ -1980,7 +1974,7 @@
     ]
    },
    "IDE7Ue": {
-    "s": 43,
+    "s": 42,
     "scoasa": true,
     "m": [
      "două corpuri, duplex sau garsonieră",
@@ -2006,14 +2000,14 @@
     ]
    },
    "IDDYKC": {
-    "s": 61,
+    "s": 60,
     "scoasa": true,
     "m": [
      "curte comună"
     ]
    },
    "IDDPow": {
-    "s": 67,
+    "s": 66,
     "scoasa": true,
     "m": [
      "curte comună",
@@ -2021,7 +2015,7 @@
     ]
    },
    "IDDBIn": {
-    "s": 35,
+    "s": 34,
     "scoasa": true,
     "m": [
      "două corpuri, duplex sau garsonieră",
@@ -2036,7 +2030,7 @@
     ]
    },
    "IDDaIr": {
-    "s": 48,
+    "s": 47,
     "scoasa": true,
     "m": [
      "peste 230.000 €",
@@ -2052,7 +2046,7 @@
     ]
    },
    "IDD24f": {
-    "s": 66,
+    "s": 67,
     "scoasa": true,
     "m": [
      "în afara orașului",
@@ -2114,14 +2108,14 @@
     ]
    },
    "IDC7Lv": {
-    "s": 69,
+    "s": 68,
     "scoasa": true,
     "m": [
      "în afara orașului"
     ]
    },
    "IDBsmy": {
-    "s": 86,
+    "s": 85,
     "scoasa": true,
     "m": [
      "e în lista ta de respinse"
@@ -2136,7 +2130,7 @@
     ]
    },
    "IDB8EU": {
-    "s": 55,
+    "s": 54,
     "scoasa": true,
     "m": [
      "curte ~79 mp, sub 100"
@@ -2152,7 +2146,7 @@
     ]
    },
    "IDB1VE": {
-    "s": 57,
+    "s": 56,
     "scoasa": true,
     "m": [
      "în afara orașului",
@@ -2161,7 +2155,7 @@
     ]
    },
    "IDB1W9": {
-    "s": 56,
+    "s": 55,
     "scoasa": true,
     "m": [
      "în afara orașului",
@@ -2177,14 +2171,14 @@
     ]
    },
    "IDApme": {
-    "s": 73,
+    "s": 72,
     "scoasa": true,
     "m": [
      "curte comună"
     ]
    },
    "IDA40b": {
-    "s": 83,
+    "s": 82,
     "scoasa": true,
     "m": [
      "două corpuri, duplex sau garsonieră"
@@ -2261,7 +2255,7 @@
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-3-camere-275767795": {
-    "s": 46,
+    "s": 45,
     "scoasa": true,
     "m": [
      "anunțul nu scrie terenul"
@@ -2275,7 +2269,7 @@
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-arhitectilor-calea-cisnadiei-mobilata-4-camere-275247675": {
-    "s": 47,
+    "s": 46,
     "scoasa": true,
     "m": [
      "curte ~54 mp, sub 100"
@@ -2386,7 +2380,7 @@
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-ultracentral-3-camere-276015430": {
-    "s": 53,
+    "s": 51,
     "scoasa": true,
     "m": [
      "e în lista ta de respinse",
@@ -2600,7 +2594,7 @@
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-3-camere-275567677": {
-    "s": 67,
+    "s": 66,
     "scoasa": true,
     "m": [
      "două corpuri, duplex sau garsonieră"
@@ -2615,7 +2609,7 @@
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-3-camere-275994856": {
-    "s": 28,
+    "s": 27,
     "scoasa": true,
     "m": [
      "anunțul nu scrie mp utili",
@@ -2623,7 +2617,7 @@
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-piata-cluj-4-camere-275542880": {
-    "s": 28,
+    "s": 27,
     "scoasa": true,
     "m": [
      "anunțul nu scrie mp utili",
@@ -2631,7 +2625,7 @@
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-strand-4-camere-275736948": {
-    "s": 28,
+    "s": 27,
     "scoasa": true,
     "m": [
      "anunțul nu scrie mp utili",
@@ -2800,7 +2794,7 @@
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-est-mobilata-5-camere-272475635": {
-    "s": 27,
+    "s": 26,
     "scoasa": true,
     "m": [
      "anunțul nu scrie mp utili",
@@ -2808,7 +2802,7 @@
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-central-mobilata-4-camere-275296664": {
-    "s": 27,
+    "s": 26,
     "scoasa": true,
     "m": [
      "anunțul nu scrie mp utili",
@@ -2816,7 +2810,15 @@
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-mobilata-4-camere-274775351": {
-    "s": 27,
+    "s": 26,
+    "scoasa": true,
+    "m": [
+     "anunțul nu scrie mp utili",
+     "anunțul nu scrie terenul"
+    ]
+   },
+   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-mobilata-3-camere-274166061": {
+    "s": 36,
     "scoasa": true,
     "m": [
      "anunțul nu scrie mp utili",
@@ -2865,7 +2867,7 @@
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-veterani-5-camere-275917719": {
-    "s": 26,
+    "s": 25,
     "scoasa": true,
     "m": [
      "peste 230.000 €",
@@ -2874,7 +2876,7 @@
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-gusterita-3-camere-276086782": {
-    "s": 26,
+    "s": 25,
     "scoasa": true,
     "m": [
      "peste 230.000 €",
@@ -2951,7 +2953,7 @@
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-aeroport-4-camere-275962442": {
-    "s": 60,
+    "s": 59,
     "scoasa": true,
     "m": [
      "peste 230.000 €"
@@ -3065,7 +3067,7 @@
     ]
    },
    "https://lajumate.ro/ad/casa-cu-gradina-de-vanzare-si-curte-pivnita-zona-terezia-17072115": {
-    "s": 66,
+    "s": 65,
     "scoasa": true,
     "m": [
      "curte ~42 mp, sub 100"
@@ -3087,7 +3089,7 @@
     ]
    },
    "https://lajumate.ro/ad/casa-in-zona-centrala-16982999": {
-    "s": 67,
+    "s": 66,
     "scoasa": true,
     "m": [
      "e în lista ta de respinse"
@@ -3131,7 +3133,7 @@
     ]
    },
    "https://lajumate.ro/ad/de-vanzare-vila-noua-159-mp-utili-16197209": {
-    "s": 50,
+    "s": 48,
     "scoasa": true,
     "m": [
      "peste 230.000 €",
@@ -3139,7 +3141,7 @@
     ]
    },
    "https://lajumate.ro/ad/de-vanzare-vila-noua-cu-165-mp-utili-orientare-s-e-vedere-15769020": {
-    "s": 35,
+    "s": 34,
     "scoasa": true,
     "m": [
      "peste 230.000 €",
@@ -3147,7 +3149,7 @@
     ]
    },
    "https://lajumate.ro/ad/casa-individuala-4-camere-cu-pompa-de-caldura-si-panouri-fot-17072526": {
-    "s": 36,
+    "s": 35,
     "scoasa": true,
     "m": [
      "peste 230.000 €",
@@ -3170,7 +3172,7 @@
     ]
    },
    "https://www.azura-estate.ro/casa-vila-4-camere-de-vanzare-turnisor-sibiu-cp3246314/": {
-    "s": 47,
+    "s": 46,
     "scoasa": true,
     "m": [
      "două corpuri, duplex sau garsonieră",
@@ -3178,7 +3180,7 @@
     ]
    },
    "https://www.azura-estate.ro/casa-vila-3-camere-de-vanzare-tiglari-sibiu-cp3236391/": {
-    "s": 64,
+    "s": 63,
     "scoasa": true,
     "m": [
      "are demisol"
@@ -3257,7 +3259,7 @@
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-veterani-6-camere-276119010": {
-    "s": 39,
+    "s": 38,
     "scoasa": true,
     "m": [
      "peste 230.000 €",
@@ -3289,7 +3291,7 @@
     ]
    },
    "https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/case-vile/anunt/vand-casa-cu-teren-in-sibiu-zona-sesul-sibiului/1d43h03h155279e61253074456ed54hg.html": {
-    "s": 31,
+    "s": 30,
     "scoasa": true,
     "m": [
      "anunțul nu scrie mp utili",
@@ -3297,7 +3299,7 @@
     ]
    },
    "https://www.sibiuestate.ro/casa-vila-4-camere-de-vanzare-exterior-nord-sibiu-cp3506831/": {
-    "s": 46,
+    "s": 45,
     "scoasa": true,
     "m": [
      "anunțul nu scrie terenul"
@@ -3311,7 +3313,7 @@
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-gusterita-4-camere-276160436": {
-    "s": 41,
+    "s": 40,
     "scoasa": true,
     "m": [
      "două corpuri, duplex sau garsonieră",
@@ -3320,28 +3322,28 @@
     ]
    },
    "https://www.maac.ro/casa-vila-3-camere-de-vanzare-orasul-de-jos-sibiu-cp1885192/": {
-    "s": 55,
+    "s": 54,
     "scoasa": true,
     "m": [
      "curte ~79 mp, sub 100"
     ]
    },
    "https://www.maac.ro/casa-vila-4-camere-de-vanzare-terezian-sibiu-cp2643500/": {
-    "s": 66,
+    "s": 65,
     "scoasa": true,
     "m": [
      "e în lista ta de respinse"
     ]
    },
    "https://www.maac.ro/casa-vila-4-camere-de-vanzare-central-sibiu-cp2975676/": {
-    "s": 45,
+    "s": 44,
     "scoasa": true,
     "m": [
      "curte ~0 mp, sub 100"
     ]
    },
    "https://www.maac.ro/casa-vila-4-camere-de-vanzare-ultracentral-sibiu-cp2984595/": {
-    "s": 37,
+    "s": 36,
     "scoasa": true,
     "m": [
      "peste 230.000 €",
@@ -3349,7 +3351,7 @@
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-mobilata-2-camere-276175940": {
-    "s": 64,
+    "s": 63,
     "scoasa": true,
     "m": [
      "e în lista ta de respinse"
@@ -3377,14 +3379,14 @@
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-veterani-4-camere-276005810": {
-    "s": 59,
+    "s": 58,
     "scoasa": true,
     "m": [
      "peste 230.000 €"
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-ultracentral-mobilata-4-camere-275468515": {
-    "s": 37,
+    "s": 36,
     "scoasa": true,
     "m": [
      "două corpuri, duplex sau garsonieră",
@@ -3416,7 +3418,7 @@
     ]
    },
    "https://www.imobiliare.ro/oferta/duplex-de-vanzare-sibiu-aeroport-2-camere-276188644": {
-    "s": 57,
+    "s": 56,
     "scoasa": true,
     "m": [
      "două corpuri, duplex sau garsonieră",
@@ -3514,7 +3516,7 @@
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-276219153": {
-    "s": 58,
+    "s": 57,
     "scoasa": true,
     "m": [
      "e în lista ta de respinse"
@@ -3544,7 +3546,7 @@
     ]
    },
    "https://www.imobiliare.ro/oferta/duplex-de-vanzare-sibiu-strand-3-camere-276201284": {
-    "s": 42,
+    "s": 41,
     "scoasa": true,
     "m": [
      "două corpuri, duplex sau garsonieră",
@@ -3552,14 +3554,14 @@
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-276225743": {
-    "s": 43,
+    "s": 42,
     "scoasa": true,
     "m": [
      "curte ~33 mp, sub 100"
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-276224300": {
-    "s": 46,
+    "s": 45,
     "scoasa": true,
     "m": [
      "anunțul nu scrie terenul"
@@ -3582,7 +3584,7 @@
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-mobilata-3-camere-275560947": {
-    "s": 61,
+    "s": 60,
     "scoasa": true,
     "m": [
      "anunțul nu scrie terenul"
@@ -3610,7 +3612,7 @@
     ]
    },
    "https://www.facebook.com/marketplace/item/1436290586227602/": {
-    "s": 31,
+    "s": 30,
     "scoasa": true,
     "m": [
      "anunțul nu scrie mp utili",
@@ -3627,7 +3629,7 @@
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-gusterita-4-camere-276251684": {
-    "s": 43,
+    "s": 42,
     "scoasa": true,
     "m": [
      "anunțul nu scrie terenul"
@@ -3659,7 +3661,7 @@
     ]
    },
    "IDhu4tK": {
-    "s": 55,
+    "s": 54,
     "scoasa": true,
     "m": [
      "anunțul nu scrie terenul"
@@ -3697,7 +3699,7 @@
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-resita-mobilata-3-camere-276272237": {
-    "s": 50,
+    "s": 49,
     "scoasa": true,
     "m": [
      "e în lista ta de respinse",
@@ -3712,7 +3714,7 @@
     ]
    },
    "https://www.olx.ro/d/oferta/case-de-vanzare-sibiu-IDhu4tK.html?search_reason=search%7Corganic": {
-    "s": 55,
+    "s": 54,
     "scoasa": true,
     "m": [
      "anunțul nu scrie terenul"
@@ -3764,11 +3766,6 @@
    "sursa": "storia",
    "repostat": true,
    "alte": [
-    {
-     "pret": 219000,
-     "url": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-mobilata-3-camere-274166061",
-     "creat": "2026-10-17"
-    },
     {
      "pret": 222900,
      "url": "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-4-camere-117mpu-si-curte-libera-de-230mp-IDIVSB",

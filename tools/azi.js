@@ -171,7 +171,9 @@ const DOAR_ANUNTUL = /^(peste buget|pret nerealist|anuntul nu scrie mp utili|nu 
 function componenteCasa(x) {
   const c = curteLibera(x);
   const t = (x.titlu || '') + ' ' + (x.descriere || '');
-  const pmp = x.pret && x.mpu ? Math.round(x.pret / x.mpu) : null;
+  // Pretul cu comision, pe drumul cel mai ieftin dintre anunturile casei (vezi pretCuComision).
+  const pc = x.pretCumparare || (x.pret && pretCuComision(x));
+  const pmp = pc && x.mpu ? Math.round(pc / x.mpu) : null;
   return [
     // gradina, dar nu de intretinut cu tractorul
     { p: c.mp >= 150 && c.mp <= 450 ? 30 : c.mp > 450 ? 18 : 12,
@@ -182,9 +184,9 @@ function componenteCasa(x) {
     { p: x.mpu >= 70 && x.mpu <= 160 ? 25 : x.mpu < 70 ? 14 : 10,
       e: x.mpu < 70 ? `${x.mpu} mp utili, sub 70` : `${x.mpu} mp utili, peste 160` },
     { p: x.stare === 'ready_to_use' ? 12 : 0, e: 'nu e dată gata de locuit' },
-    { p: Math.max(0, Math.round((PRET_MP_REPER - x.pret / x.mpu) / PRET_MP_REPER * 30)),
-      e: `preț pe metru mai mare: ${pmp == null ? '?' : pmp.toLocaleString('ro-RO')} €/mp` },
-    { p: Math.round((BUGET_CASA - x.pret) / BUGET_CASA * 8), e: 'preț mai mare' },
+    { p: Math.max(0, Math.round((PRET_MP_REPER - pc / x.mpu) / PRET_MP_REPER * 30)),
+      e: `preț pe metru, cu comision, mai mare: ${pmp == null ? '?' : pmp.toLocaleString('ro-RO')} €/mp` },
+    { p: Math.round((BUGET_CASA - pc) / BUGET_CASA * 8), e: 'preț cu comision mai mare' },
     { p: VERDE.test(t) ? 10 : 0, e: BETON.test(t) ? 'curte pavată, fără grădină sau iarbă în anunț' : 'anunțul nu pomenește grădină sau iarbă' },
   ];
 }
@@ -344,8 +346,16 @@ const RISC = { luniGoale: 1, luniGoaleMic: 1, sub: 40, impozit: 0.08, intretiner
 // "0% pentru vanzator" nu ajuta cumparatorul. Regula e in achizitie.js (comuna cu
 // piata-case.js, care o aplica si la case).
 const { ACHIZITIE, FARA_COMISION } = require('./achizitie');
-const faraComision = x => !!x.privat || FARA_COMISION.test((x.titlu || '') + ' ' + (x.descriere || ''));
+// x.fc: anunturile din alte surse n-au aici textul intreg; "comision 0" l-a citit
+// surse-case.js la intrarea lor in date.json.
+const faraComision = x => !!x.privat || !!x.fc || FARA_COMISION.test((x.titlu || '') + ' ' + (x.descriere || ''));
 const costTotal = x => Math.round(x.pret * (1 + ACHIZITIE.notar + (faraComision(x) ? 0 : ACHIZITIE.comision)));
+// Mihai, 2026-12-11: "pune comisionul în punctaj, sau calculează prețul ținând cont și
+// de asta". Pretul din punctajul caselor e pretul plus comisionul de 2%, fara comision
+// cand vinde proprietarul sau anuntul scrie "comision 0". Casa ia cel mai mic pret cu
+// comision dintre anunturile ei (pretCumparare, pus dupa grupare). Notarul nu intra:
+// e acelasi ~1,6% la toate casele, deci nu schimba ordinea.
+const pretCuComision = x => Math.round(x.pret * (1 + (faraComision(x) ? 0 : ACHIZITIE.comision)));
 // Rs I / bulina rosie: legea 212/2022 modificata de 426/2023 interzice inchirierea
 // pana la consolidare (cotidianul.ro; textul legii neverificat) - deci blocker.
 const RISC_SEISMIC = /bulin[aă]\s+ro[sș]ie|clasa\s+(i|1)\s+de\s+risc|\brs\s*i\b|risc\s+seismic\s+(ridicat|clasa)|\bu[123]\b.*seismic/i;
@@ -565,9 +575,26 @@ function indexeazaGrupuri(toate) {
   });
   // Legaturile dovedite pe poze, din tools/aceeasi-casa.json. Casa de pe Celibidache
   // a stat pe locurile 1, 2 si 9 (2026-12-11): agentiile ii dau trei cartiere si trei terenuri.
-  JSON.parse(fs.readFileSync(path.join(__dirname, 'aceeasi-casa.json'), 'utf8')).case.forEach(c => {
+  // "nu" = anunturi care sunt alta casa, desi gruparea automata le lipeste de ea. Ies din
+  // grup inainte de unire: un "apartament la casa" din Terezian (249.000 €, 159 mp) se lega
+  // de casa de pe Celibidache doar prin teren 300 si 4 camere, iar filtrele lui scoteau
+  // casa din top (2026-12-11).
+  const aceeasi = JSON.parse(fs.readFileSync(path.join(__dirname, 'aceeasi-casa.json'), 'utf8')).case;
+  aceeasi.forEach(c => (c.nu || []).map(id => dupaId.get(idAnunt(id))).filter(Boolean).forEach(y => separa(y, dupaUrl)));
+  aceeasi.forEach(c => {
     const xs = c.anunturi.map(id => dupaId.get(idAnunt(id))).filter(Boolean);
     xs.slice(1).forEach(x => uneste(dupaUrl.get(xs[0].url), dupaUrl.get(x.url), dupaUrl));
+  });
+  // O casa dovedita pe poze nu trebuie sa ia de la gruparea automata un anunt care pica
+  // pe un filtru tare: o scoate din top pentru defectul altei case.
+  aceeasi.forEach(c => {
+    const ale = new Set(c.anunturi.map(idAnunt));
+    const x = c.anunturi.map(id => dupaId.get(idAnunt(id))).find(Boolean);
+    (x ? dupaUrl.get(x.url).anunturi : []).filter(a => !ale.has(idAnunt(a.url)))
+      .forEach(a => {
+        const m = motivePicareCasa(a).filter(e => !DOAR_ANUNTUL.test(e));
+        if (m.length) console.error(`ATENTIE: ${c.ce} a primit din gruparea automata ${a.url}, care pica pe "${m[0]}". Daca e alta casa, pune-l la "nu" in tools/aceeasi-casa.json.`);
+      });
   });
   // Aceeasi descriere, cuvant cu cuvant, e aceeasi casa, chiar daca fisa anuntului
   // greseste cartierul sau terenul. Al doilea anunt TABOO al casei de pe Celibidache
@@ -584,6 +611,14 @@ function indexeazaGrupuri(toate) {
     else if (primul.pret === x.pret || (primul.mpu && primul.mpu === x.mpu)) uneste(dupaUrl.get(primul.url), dupaUrl.get(x.url), dupaUrl);
   });
   return dupaUrl;
+}
+
+function separa(y, dupaUrl) {
+  const g = dupaUrl.get(y.url);
+  if (!g || g.anunturi.length < 2) return;
+  g.anunturi = g.anunturi.filter(a => a !== y);
+  g.sef = g.anunturi.reduce((s, x) => ((x.pret || 1e9) < (s.pret || 1e9) ? x : s));
+  dupaUrl.set(y.url, { anunturi: [y], motive: [], sef: y });
 }
 
 function uneste(ga, gb, dupaUrl) {
@@ -727,6 +762,7 @@ function caseExterne() {
       // d2 = duplex sau case insiruite, din textul intreg citit de surse-case.js. Fara el,
       // duplexul din Gusterita (imobiliare 275785753) a stat pe locul 5 (2026-12-11).
       teren: nr(/teren\s*(\d+)/i, o.g), exclus: o.d2 ? ['doua corpuri'] : null,
+      fc: !!o.fc,
     }));
 }
 const toateCasele = azi.filter(x => x.tip === 'casa').concat(caseExterne());
@@ -756,6 +792,10 @@ new Set(index.values()).forEach(g => {
     if (majoritar && a.teren !== majoritar) a.teren = majoritar;
     else if (a.teren === a.mpu && a.teren < bun) a.teren = bun;
   });
+  // Cat dai pe casa, cu tot cu comision, pe drumul cel mai ieftin dintre anunturile ei.
+  // Sub 20.000 € nu e pretul casei intregi (vezi "pret nerealist").
+  const preturi = g.anunturi.filter(a => a.pret >= 20000).map(pretCuComision);
+  if (preturi.length) g.anunturi.forEach(a => { a.pretCumparare = Math.min(...preturi); });
 });
 const caseNoi = toateCasele.filter(esteNou);
 let { trec, picate } = alege(caseNoi, index);
@@ -835,6 +875,12 @@ topCase.forEach(({ x, alte, demisol }, i) => {
   if (x.sursa) console.log(`   din ${x.sursa}; fără descriere întreagă, verifică în anunț`);
   console.log(`   postat ${x.creat}${x.stare === 'ready_to_use' ? ' · dat ca gata de locuit' : ''}${repus}`);
   console.log(`   ${x.url}`);
+  // De unde vine pretul cu comision din punctaj. Cand vine din alt anunt, se vede aici daca
+  // anuntul ala e alta casa unita gresit: anuntul imobiliare.ro al casei din Terezian ii dadea
+  // casei de pe Celibidache pretul lui de 219.000 € (2026-12-11).
+  const ieftin = (index.get(x.url) || { anunturi: [] }).anunturi.find(a => a.pret >= 20000 && pretCuComision(a) === x.pretCumparare);
+  console.log(`   preț cu comision în punctaj: ${(x.pretCumparare || 0).toLocaleString('ro-RO')} €`
+    + (ieftin && ieftin.url !== x.url ? `, din ${ieftin.url}` : ''));
   if (alte.length) {
     const max = alte[alte.length - 1].pret;
     console.log(`   aceeași casă la încă ${alte.length} ${alte.length === 1 ? 'agent' : 'agenți'}, până la ${max.toLocaleString('ro-RO')} €`

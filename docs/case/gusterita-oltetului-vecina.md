@@ -69,6 +69,7 @@
 ## Istoric
 | Data | Ce s-a întâmplat |
 |---|---|
+| 2026-12-11 | Mihai: „Eu cu cei de la mac am vb”: a vorbit deja cu MAAC despre casă. Comisionul intră acum în prețul din punctaj („pune comisionul în punctaj, sau calculează prețul ținând cont și de asta”). |
 | 2026-12-11 | Mihai: „Și 2 este comision de 2 %, poți găsi proprietarul sau alta agenție cu 0 ?” și „Contează la preț”. Toate cele 5 anunțuri găsite sunt de agenție: 4 de la MAAC și 1 de la Casa Invest, care nu scrie comisionul. Nu am găsit niciun anunț de la proprietar. Cu comisionul de 2% inclus, casa rămâne pe locul 2: costul total de 206.164 € (cu notarul) îi dă aceleași 82 de puncte. |
 | 2026-12-11 | Mihai: „Oare poți găsi locația pe harta ?”. Am comparat planul de amplasament cu harta OpenStreetMap și cu poza aeriană. Rezultat: unul din două loturi vecine de pe partea de vest a străzii Oltețului, chiar la sud de strada Anul 1848. |
 | 2026-12-11 | Mihai a întrebat: „deci cat are curtea din fata si cat este curtea / partea din spate ca metri ?”. Măsurat pe plan: casa e în fundul terenului, lângă pârâu; în față, spre stradă, ~185 mp; în spate ~29 mp; pe lângă casă ~20 mp. |

@@ -24,6 +24,18 @@
    "teren": 326,
    "curte": 232,
    "sursa": "ca la IDI2JG: releveul si planul de amplasament din 2022-06-08 (Mihai, 2026-12-11)"
+  },
+  {
+   "id": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-mobilata-3-camere-274166061",
+   "ce": "Terezian, casa cu gradina, acces auto si garaj, 219.000 EUR, imobiliare.ro",
+   "teren": 428,
+   "sursa": "fisa casei din Terezian (docs/case/terezian-219k.md): acelasi titlu ca anunturile TABOO, lajumate si Storia ale casei de 219.000 EUR, care scriu teren 428 mp, din care ~300 mp liberi. imobiliare.ro scrie teren 300 mp, adica curtea libera, iar cu 300 anuntul era unit gresit cu casa de pe Celibidache (teren 300, acelasi pret la 2%) si ii dadea pretul de 219.000 (2026-12-11)."
+  },
+  {
+   "id": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-mobilata-3-camere-275767225",
+   "ce": "Terezian, casa cu gradina, acces auto si garaj, 219.000 EUR, imobiliare.ro",
+   "teren": 428,
+   "sursa": "fisa casei din Terezian (docs/case/terezian-219k.md): acelasi titlu ca anunturile TABOO, lajumate si Storia ale casei de 219.000 EUR, care scriu teren 428 mp, din care ~300 mp liberi. imobiliare.ro scrie teren 300 mp, adica curtea libera, iar cu 300 anuntul era unit gresit cu casa de pe Celibidache (teren 300, acelasi pret la 2%) si ii dadea pretul de 219.000 (2026-12-11)."
   }
  ]
 }

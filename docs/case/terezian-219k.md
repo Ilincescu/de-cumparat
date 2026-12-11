@@ -2,7 +2,7 @@
 
 - **Stare:** de urmărit; scoasă din top doar pentru demisol: Luana Imobiliare scrie „Demisol + Parter + Pod”, cu bucătăria la demisol, iar TABOO scrie „Regim înălțime: D+P”. Fără demisol ar avea 81 de puncte (locul 3).
 - **Pagina pe site:** - (rând pe https://ilincescu.github.io/de-cumparat/casa-gusterita.html#alte-cartiere)
-- **Corecții pentru top:** -
+- **Corecții pentru top:** cele două anunțuri imobiliare.ro (274166061, 275767225): teren 428
 - **Actualizat:** 2026-12-11
 
 ## Pe scurt
@@ -69,6 +69,7 @@
 ## Istoric
 | Data | Ce s-a întâmplat |
 |---|---|
+| 2026-12-11 | Anunțul imobiliare.ro scria teren 300 mp (curtea liberă) și era unit greșit cu casa de pe Celibidache, căreia îi dădea prețul de 219.000 €. Am trecut în `tools/corectii.json` terenul de 428 mp, ca în celelalte anunțuri ale casei. |
 | 2026-12-11 | Mihai a întrebat unde e a doua bucătărie: „poti sa vezi de aici youtube.com/watch?v=tb4ToIgFtkE … sau din poze ? a doua bucatarie”. M-am uitat la tot clipul (3:41) și la cele 33 de poze (22 TABOO, 11 Luana). În casă e o singură bucătărie, la demisol. Cea improvizată e în anexa din curte (clipul la 0:48). Bucătăria de la demisol e mobilată în clip, dar goală în pozele Luana. Pivnița are pete și var căzut. |
 | 2026-12-11 | Mihai a întrebat: „cati metri utili casa cu 219.000 are la demisol, baia si bucataria doar ?”. Anunțurile nu dau mp pe nivel; la demisol sunt holul, bucătăria, camera tehnică și pivnița, baia e la parter. Estimare: ~28–30 mp utili la demisol. |
 | 2026-12-11 | Mihai a întrebat de ce nu apare în listă. Apărea, dar scoasă din top cu un motiv greșit: anunțul de pe Storia din 14 noiembrie scrie terenul 96 mp (cât mp utili), deci o curte de 16 mp. Am reparat asta în `tools/azi.js`. Acum e scoasă doar pentru demisol. Agentul i-a spus lui Mihai că e disponibilă și că prețul a scăzut. |

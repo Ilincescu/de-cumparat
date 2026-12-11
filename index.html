@@ -1265,7 +1265,7 @@
     if(!lista.length){
       h.push('<p class="gol">'+((masini||state.k==="casa")?'Nimic care să bifeze filtrele de mai jos.':'Nimic nou care să bifeze criteriile.')+'</p>');
     }else{
-      if(state.k==="casa") h.push('<p class="nota">Primele 3 din raportul de dimineață (aceleași filtre: până la 230.000 €, curte proprie verde de minim 100 mp, fără demisol): curte 150–450 mp, 70–160 mp utili, preț mic pe metru.</p>');
+      if(state.k==="casa") h.push('<p class="nota">Primele 3 din raportul de dimineață (aceleași filtre: până la 230.000 €, curte proprie verde de minim 100 mp, fără demisol): curte 150–450 mp, 70–160 mp utili, preț mic pe metru, cu comisionul agenției inclus.</p>');
       if(masini) h.push('<p class="nota">Primele 3 după filtrele de mai jos, în ordinea raportului calitate-preț: cât sub prețul obișnuit pentru același model, vârstă, km și dotare, cu bonus pentru mărcile care țin mai mult.</p>');
       if(rezerva) h.push('<p class="nota">'+(masini
         ? (lista.some(function(c){return c.nou})
