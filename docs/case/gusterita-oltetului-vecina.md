@@ -36,6 +36,7 @@
 | Parter, 74,09 mp utili: bucătărie 15,71, baie 9,68, cameră de zi 48,70 (cu scara în ea) | releveul din 2022-06-08 |
 | Etaj, 72,18 mp utili: cameră 27,02, cameră 16,20, cameră 14,56, hol cu scara 14,40; plus balcon de 6,58 mp | releveul din 2022-06-08 |
 | 146,27 mp utili în total (fără balcon), cât scrie anunțul MAAC | releveul, parter + etaj |
+| **Casa asta are actul care la Celibidache lipsește.** Releveul din 2022 e parte din documentația cadastrală, adică exact desenul pe care se construiește cartea funciară: cameră cu cameră, cu suprafața fiecăreia. La Celibidache singura cifră dintr-un act e aria utilă din certificatul energetic (103,64 mp), iar releveul lui n-a fost cerut. În plus, aici e etaj adevărat, nu mansardă, deci nu există fâșii sub pantă pe care un auditor să le scoată: cei 146,27 mp sunt toată podeaua (Mihai, 2026-12-11: „la cartea de pe oltetului e vreun act oficial cu numarul de mp utili?”) | releveul din 2022-06-08 |
 
 ## Ce e estimare
 | Ce | Cum am estimat |
