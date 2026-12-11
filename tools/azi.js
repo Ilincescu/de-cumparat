@@ -22,6 +22,11 @@ const { preaMica } = require('../lungimi.js');
 
 const respinse = JSON.parse(fs.readFileSync(path.join(__dirname, 'respinse.json'), 'utf8'));
 const ID_RESPINSE = new Set(respinse.case.map(x => x.id));
+// Fara zona si mpu, casa respinsa nu e recunoscuta cand revine cu alt anunt: casa de
+// 129.000 € din Gusterita, respinsa ca IDJguC pe 2026-12-01, a revenit ca IDJgsz pe
+// locul 3 (Mihai, 2026-12-11: "ti-am mai tot zis si tot nu salvezi").
+const RESPINSE_FARA_DATE = respinse.case.filter(c => !c.zona || !c.mpu);
+if (RESPINSE_FARA_DATE.length) console.error(`ATENTIE tools/respinse.json: ${RESPINSE_FARA_DATE.length} case fara zona sau mpu, nu le recunosc cand revin cu alt anunt: ${RESPINSE_FARA_DATE.map(c => c.id).join(', ')}`);
 // Ce stim din acte sau de la agent bate fisa anuntului. Casa de 77 mp din
 // Gusterita a stat pe locul 1 cu "curte 200 mp" si "77 mp utili" din fisa, desi
 // contractul si agentul dadeau ~100 mp de curte si mai putini mp utili (2026-12-11).
@@ -125,8 +130,14 @@ function motivePicareCasa(x) {
   // ca IDIVfX pe locul 1, fara casa din spate pomenita in text. Potrivesc si pe
   // proprietate: cartier + mp utili + pret in 15%.
   const z = fara(x.zona || '');
-  const r = respinse.case.find(c => c.zona && c.mpu && fara(c.zona) && z.includes(fara(c.zona))
-    && c.mpu === x.mpu && x.pret && Math.abs(x.pret - c.pret) <= c.pret * 0.15);
+  // Zona poate avea mai multe nume, cu "/" ("Marmelada / Terezian"): agentiile pun
+  // aceeasi casa in cartiere diferite. Dintre potriviri iau pretul cel mai apropiat:
+  // casa de 180.000 € din Terezian era legata de Petru Maior (210.000 €), nu de
+  // casa de pe Drumul Ocnei (180.000 €), care e ea (2026-12-11).
+  const r = respinse.case.filter(c => c.zona && c.mpu && c.mpu === x.mpu && x.pret
+    && Math.abs(x.pret - c.pret) <= c.pret * 0.15
+    && fara(c.zona).split('/').map(p => p.trim()).some(p => p && z.includes(p)))
+    .sort((a, b) => Math.abs(x.pret - a.pret) - Math.abs(x.pret - b.pret))[0];
   if (r && !m.length) m.push(`respinsa deja, aceeasi proprietate ca ${r.id}`);
   if (x.exclus && x.exclus.length) m.push('exclusa automat: ' + [].concat(x.exclus).join(', '));
   if (AFARA.test(t)) m.push('in afara orasului');

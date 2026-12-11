@@ -45,7 +45,7 @@ niciun script, iar memoria nu o vad sesiunile din cloud.
 
 | Ce imi spune | Unde il salvez | Ce rulez dupa |
 |---|---|---|
-| Respinge o casa, un apartament, o masina („e veche”, „nu are gradina”) | `tools/respinse.json`: id, ce e, cuvintele lui si data; plus randul din `Hotarari` din fisa casei | `node tools/azi.js --scrie`, push, recitesc topul de pe site |
+| Respinge o casa, un apartament, o masina („e veche”, „nu are gradina”) | `tools/respinse.json`: id, ce e, zona, mpu, cuvintele lui si data (fara zona si mpu casa nu e recunoscuta cand revine cu alt anunt); plus randul din `Hotarari` din fisa casei | `node tools/azi.js --scrie`, push, recitesc topul de pe site |
 | Schimba un criteriu („scoate demisol”, plafonul) | filtrul din `tools/azi.js`, plus o linie in `REGULI.md` la „Ce cauta Mihai” | `azi.js --scrie`, push |
 | Un fapt despre o casa (de la agent, de la vizionare, din acte) | fisa casei din `docs/case/` (vezi mai jos); nota scurta in `favorite.json` doar daca trebuie s-o vada si Raluca pe site | — |
 | Un numar care bate anuntul (mp utili, teren, curte libera din acte, de la agent, din releveu), chiar si o estimare a mea pe care Mihai o accepta | `tools/corectii.json` (cu sursa si data) si campul „Corectii pentru top” din fisa | `node tools/azi.js --scrie`, push, recitesc topul. In acelasi turn in care am aflat numarul, nu cand intreaba el |

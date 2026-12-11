@@ -5,36 +5,48 @@
    "id": "IDIx6O",
    "ce": "Calea Surii Mici, 75 mp, curte 227 mp, de renovat",
    "pret": 135000,
+   "zona": "Calea Surii Mici",
+   "mpu": 75,
    "motiv": "igrasie in poze: pivnita cu tencuiala cazuta din tavan si pete pe pereti (2026-10-30)"
   },
   {
    "id": "IDGY6n",
    "ce": "Gusterita, 3 camere, 98 mp, curte 251 mp, MAAC",
    "pret": 170000,
+   "zona": "Gusterita",
+   "mpu": 98,
    "motiv": "igrasie in poze: tencuiala cazuta si pete jos pe peretele de la scara de la intrare, tavan cojit in camera (2026-10-27)"
   },
   {
    "id": "IDIShx",
    "ce": "Lazaret, 2 camere, 84 mp, curte 276 mp",
    "pret": 87900,
+   "zona": "Lazaret",
+   "mpu": 84,
    "motiv": "igrasie in poze: pete mari de apa si tencuiala cazuta pe tavane, pete pe pereti (2026-10-27)"
   },
   {
    "id": "IDIhoz",
    "ce": "Turnisor, 4 camere, 475 mp teren",
    "pret": 129900,
+   "zona": "Turnisor",
+   "mpu": 120,
    "motiv": "pare varza, casa de renovat si mai mult"
   },
   {
    "id": "IDENEF",
    "ce": "Terezian, Str. Eschil, garaj",
    "pret": 145000,
+   "zona": "Terezian",
+   "mpu": 95,
    "motiv": "curte comuna - scrie in descriere"
   },
   {
    "id": "IDItjs",
    "ce": "Terezian, Petru Maior",
    "pret": 210000,
+   "zona": "Terezian",
+   "mpu": 90,
    "motiv": "curte pavata, nu verde"
   },
   {
@@ -57,6 +69,8 @@
    "id": "IDIBj0",
    "ce": "Turnisor, 2 camere, 50 mp, curte 140 mp",
    "pret": 98000,
+   "zona": "Turnisor",
+   "mpu": 50,
    "motiv": "mai e o casa in spate, scoasa si ea la vanzare - s-ar trece prin curte"
   },
   {
@@ -88,6 +102,7 @@
    "ce": "Turnisor, casa individuala cu pivnita si pod, teren 238 mp",
    "pret": 174900,
    "zona": "Turnisor",
+   "mpu": 60,
    "motiv": "igrasie in poze: pete de umezeala pe peretele si tavanul dormitorului (poza 5), tencuiala patata la baza fatadei (poza 1) (2026-11-13)"
   },
   {
@@ -95,6 +110,7 @@
    "ce": "Lazaret, casa individuala cu pivnita, teren 359 mp, MAAC",
    "pret": 199990,
    "zona": "Lazaret",
+   "mpu": 110,
    "motiv": "igrasie in poze: tencuiala cazuta si patata la baza peretelui langa usa baii (poza 10) (2026-11-13)"
   },
   {
@@ -102,6 +118,7 @@
    "ce": "Turnisor, casa individuala, 60 mp, teren 238 mp - aceeasi casa ca IDFsCl",
    "pret": 174900,
    "zona": "Turnisor",
+   "mpu": 60,
    "motiv": "aceeasi casa ca IDFsCl (aceleasi poze): mucegai pe peretele si tavanul dormitorului (poza 5); releveul pune bucataria si baia la subsol (2026-11-13)"
   },
   {
@@ -109,6 +126,7 @@
    "ce": "Milea, str. Paltinului, 52 mp, teren 329 mp",
    "pret": 169000,
    "zona": "Hipodrom II",
+   "mpu": 52,
    "motiv": "releveul are Corp A (mai multe corpuri pe teren), nicio poza din interior, tencuiala desprinsa la baza fatadei (2026-11-13)"
   },
   {
@@ -116,6 +134,7 @@
    "ce": "Centru, str. Filarmonicii, apartament la casa 96 mp, MAAC",
    "pret": 189900,
    "zona": "Centrul Istoric",
+   "mpu": 96,
    "motiv": "doua locuinte: parter si etaj, fiecare cu camera, bucatarie si baie, pentru regim hotelier; scara la etaj (2026-11-13)"
   },
   {
@@ -123,6 +142,7 @@
    "ce": "Turnisor, casa sasesca din 1970, 4 camere, 112 mp, teren 289 mp, TABOO",
    "pret": 180000,
    "zona": "Turnisor",
+   "mpu": 112,
    "motiv": "igrasie in poze: tencuiala cazuta si peticita pe fatada dinspre curte (poza 12), pete la baza zidurilor de la intrare (poza 11) (2026-11-17)"
   },
   {
@@ -130,6 +150,7 @@
    "ce": "Lupeni, str. Gh. Doja, casa din 1979, 4 camere, 110 mp (85 parter + demisol), teren 310 mp",
    "pret": 199000,
    "zona": "Lupeni",
+   "mpu": 120,
    "motiv": "igrasie in poze: vopsea umflata si cazuta pe perete sub geam, deasupra caloriferului, si fisuri mari in perete in dormitor (poza 13); fisuri in tavan in camera mare (poza 7, 19) (2026-11-18)"
   },
   {
@@ -137,12 +158,15 @@
    "ce": "Piata Cluj (Terezian), Str. Infratirii 8, casa 117 mp, teren 433 mp",
    "pret": 198000,
    "zona": "Terezian",
+   "mpu": 117,
    "motiv": "cladire impartita in poze: fatada la strada are doua usi, iar geamul din dreapta e al unui birou cu afise \"ASIGURARI CASE\" si \"AUTOTURISME IN RATE FIXE\" (poza 1); regula \"singur in cladire\" (prompt-zilnic.txt) spune ca doua intrari e la fel ca o cladire comuna. Planul de amplasament (poza 8) arata o singura casa C1 pe parcela; de intrebat daca biroul e al proprietarului (2026-11-23)"
   },
   {
    "id": "IDGXS9",
    "ce": "\"Casa moderna LOW-E\", 145 mp, MAAC, 159.000 EUR promo",
    "pret": 159000,
+   "zona": "Centrul Istoric",
+   "mpu": 145,
    "motiv": "nu e casa de vanzare: e un model construit la comanda \"oriunde in Romania sau Europa\", iar descrierea scrie \"TERENUL NU ESTE INCLUS\"; pozele sunt randari/exemple (2026-11-23)"
   },
   {
@@ -150,60 +174,79 @@
    "ce": "Casa individuala 4 camere, Terezian (Str. Campului), 112 mp util / 156 construit, teren 450 mp, MAAC cp2643500",
    "pret": 198000,
    "zona": "Terezian",
+   "mpu": 112,
    "motiv": "vazuta la fata locului de Mihai (2026-11-24): casa e impartita in doua de un zid intre fata si spate, in fata e un magazin de asigurari, nu exista gard intre magazin si curte, iar curtea arata complet altfel decat in poze. Anuntul zice \"casa individuala\" si nu pomeneste nimic; incalca regula \"singur in cladire si in curte\". Probabil cei 44 mp dintre 156 construit si 112 util sunt magazinul (ipoteza). Poate fi aceeasi casa ca IDHeWV, respinsa ieri tot pentru biroul de asigurari de la fatada (acelasi pret, 117 vs 112 mp, 433 vs 450 mp teren) - neconfirmat"
   },
   {
    "id": "IDHAdu",
    "ce": "Turnisor, casa individuala 3 camere, 64 mp utili, teren 300 mp, 1970",
    "pret": 108000,
+   "zona": "Turnisor",
+   "mpu": 64,
    "motiv": "accesul se face prin curtea altei case (servitute), iar gradina nu pare mare in poze (Mihai, 2026-12-01; il notase si pe 2026-09-18)"
   },
   {
    "id": "IDIia5",
    "ce": "Turnisor, aceeasi casa ca IDHAdu, republicata",
    "pret": 108000,
+   "zona": "Turnisor",
+   "mpu": 64,
    "motiv": "acelasi imobil ca IDHAdu, respins"
   },
   {
    "id": "IDIxDs",
    "ce": "Lupeni, casa individuala 4 camere, 122 mp utili, teren 237 mp, 1980, TABOO",
    "pret": 194990,
+   "zona": "Lupeni",
+   "mpu": 122,
    "motiv": "demisol locuit (bucatarie, camera, hol sub nivelul curtii) si pivnita cu tencuiala cazuta pe bolta, din poze; curte betonata si pavata, fara gradina verde (Mihai, 2026-12-01)"
   },
   {
    "id": "IDJiCe",
    "ce": "aceeasi casa ca IDIxDs (Lupeni, 122 mp, 1980), alt anunt cu pinul in Gusterita si terenul 122 in loc de 237",
    "pret": 194990,
+   "zona": "Lupeni",
+   "mpu": 122,
    "motiv": "aceeasi casa ca IDIxDs, respinsa de Mihai pe 2026-12-01"
   },
   {
    "id": "IDl8djS",
    "ce": "Gusterita, strada Podului, 3 camere, 72 mp, gradina 574 mp, OLX, proprietar",
    "pret": 115000,
+   "zona": "Gusterita",
+   "mpu": 72,
    "motiv": "anuntul scrie \"in curte mai locuieste o familie\", deci nu e singur in curte (regula din 2026-11-22). Citit din anunt pe 2026-12-01, pozele nevazute"
   },
   {
    "id": "https://lajumate.ro/ad/casa-in-zona-centrala-16982999",
    "ce": "Central, casa 2 camere, 82 mp, curte 200 mp (dupa agentie), lajumate/homezz, firma",
    "pret": 150000,
+   "zona": "Central",
+   "mpu": 82,
    "motiv": "anuntul nu are nicio poza (homezz: fara imagine), deci nu se poate verifica nimic: igrasie, scara interioara, curtea (Mihai, 2026-12-01)"
   },
   {
    "id": "IDCj1H",
    "ce": "Vasile Aaron, casa 2 camere, 50 mp utili, teren 120 mp, GRN Top Invest",
    "pret": 130000,
+   "zona": "Vasile Aaron",
+   "mpu": 50,
    "motiv": "curte libera doar 60 mp din cei 120 mp de teren (anuntul: \"teren liber 60 mp\"), sub 100; fisa Storia o da inșiruita; necesita renovare (Mihai, 2026-12-01)"
   },
   {
    "id": "IDJguC",
    "ce": "Gusterita, casa 3 camere, 80 mp utili, teren 525 mp, MAAC CP3542030",
    "pret": 129000,
+   "zona": "Gusterita",
+   "mpu": 80,
    "motiv": "vizitata de Mihai si Raluca: doua cladiri pe proprietate, iar zona si vecinii nu le-au placut (Mihai, 2026-12-01)"
   },
   {
    "id": "IDJpWv",
    "ce": "Tiglari, Strada Varului, casa 2 camere, 75 mp \"utili\" din care garaj 11,4 mp si holuri/veranda 12,7 mp, curte 232 mp, comision 0",
    "pret": 125000,
+   "zona": "Tiglari",
+   "mpu": 63,
    "motiv": "~50 mp locuibili reali dupa releveu (camere 18,4+16,2, bucatarie 11,4, baie+WC 4,5); garajul si holurile/veranda inchisa sunt trecute la utili; de renovat complet (Mihai, 2026-12-09)"
   },
   {
@@ -226,7 +269,7 @@
    "id": "IDBsmy",
    "ce": "Terezian / Marmelada, Drumul Ocnei, casa 2 camere, 90 mp, teren 450 mp, din 1980, sobe pe gaz, MAAC",
    "pret": 180000,
-   "zona": "Marmelada",
+   "zona": "Marmelada / Terezian",
    "mpu": 90,
    "motiv": "nu e gata de locuit, e veche tare (Mihai, 2026-12-11)"
   },
@@ -245,6 +288,22 @@
    "zona": "Tiglari",
    "mpu": 190,
    "motiv": "anunt vechi: \"si casa asta nu mai e de vanzare de 5 ani\" (Mihai, 2026-12-11)"
+  },
+  {
+   "id": "IDJgsz",
+   "ce": "Gusterita, aceeasi casa ca IDJguC republicata de I-Imob: 80 mp utili + anexa la gri (o camera si o baie), teren 540 mp, deschidere la 2 strazi, din 1970",
+   "pret": 129000,
+   "zona": "Gusterita",
+   "mpu": 80,
+   "motiv": "\"am fost si ti-am mai tot zis si tot nu salvezi ca am fost demult sa o vedem, si nu e atractiva pentru ca sunt 2 corpuri de claridi ce e mai in spate si nu sunt legate, si are o compartimentare mai ciudata\" (Mihai, 2026-12-11)"
+  },
+  {
+   "id": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-276219153",
+   "ce": "Gusterita, aceeasi casa ca IDJguC republicata de I-Imob: 80 mp utili + anexa la gri (o camera si o baie), teren 540 mp, deschidere la 2 strazi, din 1970",
+   "pret": 129000,
+   "zona": "Gusterita",
+   "mpu": 80,
+   "motiv": "\"am fost si ti-am mai tot zis si tot nu salvezi ca am fost demult sa o vedem, si nu e atractiva pentru ca sunt 2 corpuri de claridi ce e mai in spate si nu sunt legate, si are o compartimentare mai ciudata\" (Mihai, 2026-12-11)"
   }
  ],
  "apartamente": [

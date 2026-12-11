@@ -1,5 +1,5 @@
 {
- "generat": "2026-12-11 10:30",
+ "generat": "2026-12-11 10:44",
  "de_la": "2026-12-09",
  "pana_la": "2026-12-10",
  "case_noi": 0,
@@ -166,7 +166,6 @@
   "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-cu-gradina-acces-auto-si-garaj-terezian-IDJeyK",
   "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-in-sibiu-teren-428-mp-IDHW2K",
   "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-cu-gradina-acces-auto-si-garaj-terezian-IDG2Dy",
-  "https://www.storia.ro/ro/oferta/casa-de-vanzare-in-sibiu-zona-lupeni-IDJ2LV",
   "https://www.storia.ro/ro/oferta/cas-3-camere-decomandate-garaj-cartier-reia-IDIzJj",
   "https://www.storia.ro/ro/oferta/casa-individuala-pivnita-450mp-teren-zona-lazaret-IDITFS",
   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-3-camere-275767795",
@@ -178,7 +177,7 @@
   "https://www.azura-estate.ro/casa-vila-3-camere-de-vanzare-tiglari-sibiu-cp3236391/"
  ],
  "punctaje": {
-  "din": 20,
+  "din": 15,
   "case": {
    "IDJfcc": {
     "s": 85,
@@ -311,185 +310,121 @@
     "m": [],
     "aceeasi": "https://www.storia.ro/ro/oferta/cas-4-camere-guteria-sibiu-146-mp-teren-326-mp-IDI2JG"
    },
-   "IDJgsz": {
-    "s": 68,
+   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-3-camere-275493759": {
+    "s": 62,
     "loc": 3,
     "top": 3,
     "m": []
    },
-   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-276219153": {
-    "s": 68,
-    "loc": 3,
-    "top": 3,
-    "m": [],
-    "aceeasi": "https://www.storia.ro/ro/oferta/casa-individuala-3-camere-anexa-deschidere-la-2-strazi-gusterita-IDJgsz"
-   },
-   "https://lajumate.ro/ad/casa-cu-4-camere-singur-in-curte-de-vanzare-in-sibiu-zona-17072349": {
-    "s": 68,
+   "IDIcCf": {
+    "s": 61,
     "loc": 4,
     "top": null,
     "m": [
-     "punctaj cât locul 3, dar topul ia întâi casele postate de curând"
-    ]
-   },
-   "https://www.maac.ro/casa-vila-3-camere-de-vanzare-gusterita-sibiu-cp3005147/": {
-    "s": 67,
-    "loc": 5,
-    "top": null,
-    "m": [
-     "anunțul nu pomenește grădină sau iarbă (−10 puncte)",
-     "preț mai mare (−2 puncte)",
-     "preț pe metru mai mare: 1.735 €/mp (−1 punct)"
-    ]
-   },
-   "https://www.maac.ro/casa-vila-3-camere-de-vanzare-lazaret-sibiu-cp2911348/": {
-    "s": 65,
-    "loc": 6,
-    "top": null,
-    "m": [
-     "anunțul nu pomenește grădină sau iarbă (−10 puncte)",
-     "preț mai mare (−3 puncte)",
-     "preț pe metru mai mare: 1.818 €/mp (−2 puncte)"
-    ]
-   },
-   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-mobilata-2-camere-276175940": {
-    "s": 64,
-    "loc": 7,
-    "top": null,
-    "m": [
-     "anunțul nu pomenește grădină sau iarbă (−10 puncte)",
-     "preț pe metru mai mare: 2.000 €/mp (−4 puncte)",
-     "preț mai mare (−2 puncte)"
-    ]
-   },
-   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-3-camere-275493759": {
-    "s": 62,
-    "loc": 8,
-    "top": null,
-    "m": [
-     "anunțul nu pomenește grădină sau iarbă (−10 puncte)",
-     "preț pe metru mai mare: 2.125 €/mp (−6 puncte)",
-     "preț mai mare (−2 puncte)"
-    ]
-   },
-   "IDIcCf": {
-    "s": 61,
-    "loc": 9,
-    "top": null,
-    "m": [
      "240 mp utili, peste 160 (−15 puncte)",
-     "anunțul nu pomenește grădină sau iarbă (−10 puncte)",
-     "preț mai mare (−3 puncte)"
+     "preț mai mare (−1 punct)"
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-arhitectilor-calea-cisnadiei-3-camere-271267604": {
     "s": 60,
-    "loc": 10,
+    "loc": 5,
     "top": null,
     "m": [
-     "170 mp utili, peste 160 (−15 puncte)",
-     "anunțul nu pomenește grădină sau iarbă (−10 puncte)",
-     "preț mai mare (−2 puncte)"
+     "170 mp utili, peste 160 (−15 puncte)"
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-arhitectilor-calea-cisnadiei-3-camere-273002167": {
     "s": 60,
-    "loc": 11,
+    "loc": 6,
     "top": null,
     "m": [
-     "170 mp utili, peste 160 (−15 puncte)",
-     "anunțul nu pomenește grădină sau iarbă (−10 puncte)",
-     "preț mai mare (−2 puncte)"
+     "170 mp utili, peste 160 (−15 puncte)"
     ]
    },
    "IDFYSP": {
     "s": 56,
-    "loc": 12,
+    "loc": 7,
     "top": null,
     "m": [
-     "66 mp utili, sub 70 (−11 puncte)",
-     "curte ~100 mp, sub 150 (−6 puncte)",
-     "preț pe metru mai mare: 2.197 €/mp (−6 puncte)"
+     "curte ~100 mp, sub 150 (−18 puncte)",
+     "66 mp utili, sub 70 (−11 puncte)"
     ]
    },
    "https://lajumate.ro/ad/casa-individuala-si-curte-de-480-mp-zona-piata-cluj-16888998": {
     "s": 53,
-    "loc": 13,
+    "loc": 8,
     "top": null,
     "m": [
-     "anunțul nu pomenește grădină sau iarbă (−10 puncte)",
-     "preț mai mare (−3 puncte)",
-     "preț pe metru mai mare: 1.848 €/mp (−2 puncte)"
+     "curte ~480 mp, peste 450 (−12 puncte)",
+     "preț mai mare (−1 punct)"
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-4-camere-276165171": {
     "s": 48,
-    "loc": 14,
+    "loc": 9,
     "top": null,
     "m": [
+     "curte ~135 mp, sub 150 (−18 puncte)",
      "450 mp utili, peste 160 (−15 puncte)",
-     "anunțul nu pomenește grădină sau iarbă (−10 puncte)",
-     "curte ~135 mp, sub 150 (−6 puncte)"
+     "preț mai mare (−1 punct)"
     ]
    },
    "https://lajumate.ro/ad/casa-individuala-3-camere-pivnita-235-mp-teren-zona-veterani-16608999": {
     "s": 46,
-    "loc": 15,
+    "loc": 10,
     "top": null,
     "m": [
-     "anunțul nu pomenește grădină sau iarbă (−10 puncte)",
-     "curte ~130 mp, sub 150 (−6 puncte)",
-     "preț pe metru mai mare: 1.989 €/mp (−4 puncte)"
+     "curte ~130 mp, sub 150 (−18 puncte)"
     ]
    },
    "IDEpQI": {
     "s": 44,
-    "loc": 16,
+    "loc": 11,
     "top": null,
     "m": [
      "50 mp utili, sub 70 (−11 puncte)",
-     "preț pe metru mai mare: 4.500 €/mp (−11 puncte)",
-     "anunțul nu pomenește grădină sau iarbă (−10 puncte)"
+     "preț pe metru mai mare: 4.500 €/mp (−5 puncte)",
+     "preț mai mare (−2 puncte)"
     ]
    },
    "https://www.maac.ro/casa-vila-2-camere-de-vanzare-piata-cluj-sibiu-cp2650412/": {
     "s": 44,
-    "loc": 17,
+    "loc": 12,
     "top": null,
     "m": [
      "50 mp utili, sub 70 (−11 puncte)",
-     "preț pe metru mai mare: 4.500 €/mp (−11 puncte)",
-     "anunțul nu pomenește grădină sau iarbă (−10 puncte)"
+     "preț pe metru mai mare: 4.500 €/mp (−5 puncte)",
+     "preț mai mare (−2 puncte)"
     ]
    },
    "IDFPwD": {
     "s": 33,
-    "loc": 18,
+    "loc": 13,
     "top": null,
     "m": [
+     "curte ~112 mp, sub 150 (−18 puncte)",
      "55 mp utili, sub 70 (−11 puncte)",
-     "anunțul nu pomenește grădină sau iarbă (−10 puncte)",
-     "preț pe metru mai mare: 2.345 €/mp (−8 puncte)"
+     "preț pe metru mai mare: 2.345 €/mp (−2 puncte)"
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-ultracentral-2-camere-276015430": {
     "s": 33,
-    "loc": 19,
+    "loc": 14,
     "top": null,
     "m": [
+     "curte ~112 mp, sub 150 (−18 puncte)",
      "55 mp utili, sub 70 (−11 puncte)",
-     "anunțul nu pomenește grădină sau iarbă (−10 puncte)",
-     "preț pe metru mai mare: 2.345 €/mp (−8 puncte)"
+     "preț pe metru mai mare: 2.345 €/mp (−2 puncte)"
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-piata-cluj-mobilata-2-camere-275973027": {
     "s": 30,
-    "loc": 20,
+    "loc": 15,
     "top": null,
     "m": [
+     "curte ~107 mp, sub 150 (−18 puncte)",
      "60 mp utili, sub 70 (−11 puncte)",
-     "preț pe metru mai mare: 2.500 €/mp (−10 puncte)",
-     "anunțul nu pomenește grădină sau iarbă (−10 puncte)"
+     "preț pe metru mai mare: 2.500 €/mp (−4 puncte)"
     ]
    },
    "IDJufj": {
@@ -560,7 +495,7 @@
     "s": 61,
     "scoasa": true,
     "m": [
-     "e în lista ta de respinse (în alt anunț al aceleiași case)"
+     "e în lista ta de respinse"
     ]
    },
    "IDJrjM": {
@@ -589,6 +524,7 @@
     "s": 50,
     "scoasa": true,
     "m": [
+     "e în lista ta de respinse",
      "două corpuri, duplex sau garsonieră"
     ]
    },
@@ -824,6 +760,7 @@
     "s": 59,
     "scoasa": true,
     "m": [
+     "e în lista ta de respinse",
      "acces prin curtea altuia"
     ]
    },
@@ -847,6 +784,13 @@
     "m": [
      "două corpuri, duplex sau garsonieră",
      "curte ~92 mp, sub 100"
+    ]
+   },
+   "IDJgsz": {
+    "s": 68,
+    "scoasa": true,
+    "m": [
+     "e în lista ta de respinse"
     ]
    },
    "IDJgaM": {
@@ -1016,7 +960,7 @@
     "s": 70,
     "scoasa": true,
     "m": [
-     "are demisol"
+     "e în lista ta de respinse"
     ]
    },
    "IDJ2FY": {
@@ -1315,6 +1259,7 @@
     "s": 32,
     "scoasa": true,
     "m": [
+     "e în lista ta de respinse",
      "curte ~53 mp, sub 100"
     ]
    },
@@ -1410,6 +1355,7 @@
     "s": 66,
     "scoasa": true,
     "m": [
+     "e în lista ta de respinse",
      "nefinisată",
      "două corpuri, duplex sau garsonieră"
     ]
@@ -1705,9 +1651,7 @@
     "s": 80,
     "scoasa": true,
     "m": [
-     "e în lista ta de respinse (în alt anunț al aceleiași case)",
-     "curte comună (în alt anunț al aceleiași case)",
-     "două corpuri, duplex sau garsonieră (în alt anunț al aceleiași case)"
+     "e în lista ta de respinse"
     ]
    },
    "IDHefu": {
@@ -1926,8 +1870,7 @@
     "s": 68,
     "scoasa": true,
     "m": [
-     "nefinisată (în alt anunț al aceleiași case)",
-     "două corpuri, duplex sau garsonieră (în alt anunț al aceleiași case)"
+     "e în lista ta de respinse"
     ]
    },
    "IDFKQb": {
@@ -2151,6 +2094,7 @@
     "s": 41,
     "scoasa": true,
     "m": [
+     "e în lista ta de respinse",
      "două corpuri, duplex sau garsonieră",
      "curte ~65 mp, sub 100"
     ]
@@ -2202,6 +2146,7 @@
     "s": 66,
     "scoasa": true,
     "m": [
+     "e în lista ta de respinse",
      "nefinisată",
      "două corpuri, duplex sau garsonieră"
     ]
@@ -2355,6 +2300,7 @@
     "s": 41,
     "scoasa": true,
     "m": [
+     "e în lista ta de respinse",
      "anunțul nu scrie terenul"
     ]
    },
@@ -2443,6 +2389,7 @@
     "s": 53,
     "scoasa": true,
     "m": [
+     "e în lista ta de respinse",
      "anunțul nu scrie terenul"
     ]
    },
@@ -3154,6 +3101,13 @@
      "curte ~0 mp, sub 100"
     ]
    },
+   "https://lajumate.ro/ad/casa-cu-4-camere-singur-in-curte-de-vanzare-in-sibiu-zona-17072349": {
+    "s": 68,
+    "scoasa": true,
+    "m": [
+     "e în lista ta de respinse"
+    ]
+   },
    "https://lajumate.ro/ad/casa-4-camere-105mpu-2-bai-curte-libera-54mp-cartierul-arhit-17072394": {
     "s": 47,
     "scoasa": true,
@@ -3242,6 +3196,13 @@
     "scoasa": true,
     "m": [
      "două corpuri, duplex sau garsonieră"
+    ]
+   },
+   "https://www.maac.ro/casa-vila-3-camere-de-vanzare-gusterita-sibiu-cp3005147/": {
+    "s": 67,
+    "scoasa": true,
+    "m": [
+     "e în lista ta de respinse"
     ]
    },
    "https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/case-vile/anunt/casa-individuala-cu-4-camere-230mp-curte-libera-de-vanzare-gusterita/33fi6d3573887128e20f1g12e5897dg5.html": {
@@ -3369,7 +3330,7 @@
     "s": 66,
     "scoasa": true,
     "m": [
-     "e în lista ta de respinse (în alt anunț al aceleiași case)"
+     "e în lista ta de respinse"
     ]
    },
    "https://www.maac.ro/casa-vila-4-camere-de-vanzare-central-sibiu-cp2975676/": {
@@ -3385,6 +3346,13 @@
     "m": [
      "peste 230.000 €",
      "anunțul nu scrie terenul"
+    ]
+   },
+   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-mobilata-2-camere-276175940": {
+    "s": 64,
+    "scoasa": true,
+    "m": [
+     "e în lista ta de respinse"
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-mobilata-4-camere-276166025": {
@@ -3545,6 +3513,13 @@
      "curte ~87 mp, sub 100"
     ]
    },
+   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-276219153": {
+    "s": 58,
+    "scoasa": true,
+    "m": [
+     "e în lista ta de respinse"
+    ]
+   },
    "https://www.facebook.com/marketplace/item/1676938893881120/": {
     "s": 27,
     "scoasa": true,
@@ -3618,6 +3593,13 @@
     "scoasa": true,
     "m": [
      "anunțul nu scrie terenul"
+    ]
+   },
+   "https://www.maac.ro/casa-vila-3-camere-de-vanzare-lazaret-sibiu-cp2911348/": {
+    "s": 65,
+    "scoasa": true,
+    "m": [
+     "e în lista ta de respinse"
     ]
    },
    "IDl8djS": {
@@ -3718,6 +3700,7 @@
     "s": 50,
     "scoasa": true,
     "m": [
+     "e în lista ta de respinse",
      "anunțul nu scrie terenul"
     ]
    },
@@ -3891,28 +3874,20 @@
    "scor": 82
   },
   {
-   "pret": 129000,
+   "pret": 170000,
    "mpu": 80,
-   "curte": 484,
+   "curte": 264,
    "curte_sigura": false,
-   "teren": 540,
+   "teren": 320,
    "demisol": false,
-   "zona": "Gusterita, Sibiu",
-   "an": "1970",
-   "stare": "to_renovation",
-   "creat": "2026-11-17",
-   "sursa": "storia",
-   "repostat": true,
-   "alte": [
-    {
-     "pret": 129000,
-     "url": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-276219153",
-     "creat": "2026-11-18"
-    }
-   ],
-   "titlu": "Casa individuala 3 camere | anexa | deschidere la 2 strazi | Gusterita",
-   "url": "https://www.storia.ro/ro/oferta/casa-individuala-3-camere-anexa-deschidere-la-2-strazi-gusterita-IDJgsz",
-   "scor": 68
+   "zona": "Lazaret",
+   "creat": "2026-10-17",
+   "sursa": "imobiliare",
+   "repostat": false,
+   "alte": [],
+   "titlu": "Casa individuala de Vanzare in Sibiu, 80 mp utili, teren de 320 mp",
+   "url": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-3-camere-275493759",
+   "scor": 62
   }
  ],
  "masini": [
