@@ -1,5 +1,5 @@
 {
- "generat": "2026-12-11 17:26",
+ "generat": "2026-12-11 21:32",
  "de_la": "2026-12-09",
  "pana_la": "2026-12-10",
  "case_noi": 0,
@@ -3889,17 +3889,6 @@
  ],
  "masini": [
   {
-   "pret": 5257,
-   "model": "Toyota C-HR",
-   "an": 2026,
-   "km": 4630,
-   "zona": "Iasi",
-   "warn": null,
-   "url": "https://www.autovit.ro/autoturisme/anunt/toyota-c-hr-OLX_ID7HR9QR.html",
-   "scor": 102,
-   "nou": false
-  },
-  {
    "pret": 14500,
    "model": "MG ZS 1.5 GSL 5MT Excite",
    "an": 2024,
@@ -3919,6 +3908,17 @@
    "warn": null,
    "url": "https://www.autovit.ro/autoturisme/anunt/mg-zs-ver-1-0-t-gdi-6at-exclusive-ID7HR2Vs.html",
    "scor": 66,
+   "nou": false
+  },
+  {
+   "pret": 13600,
+   "model": "MG ZS",
+   "an": 2023,
+   "km": 15500,
+   "zona": "Dobroesti",
+   "warn": null,
+   "url": "https://www.autovit.ro/autoturisme/anunt/mg-zs-OLX_ID7HR7P4.html",
+   "scor": 63,
    "nou": false
   }
  ]

@@ -777,6 +777,10 @@ toateCasele.forEach(x => {
   if (c.mpu) x.mpu = c.mpu;
   if (c.teren) x.teren = c.teren;
   if (c.curte != null) x.curteCorectata = c.curte;
+  // c.fc: comisionul aflat de la agent prin viu grai, nescris in anunt, deci
+  // FARA_COMISION n-are ce prinde in text (Mihai, 2026-12-11, Celibidache 4:
+  // "este 0 comision la sergiu celibidache la aceea casa asa a zis").
+  if (c.fc != null) x.fc = c.fc;
 });
 const index = indexeazaGrupuri(toateCasele);
 // TABOO isi repune anunturile pe Storia cu terenul egal cu mp utili. Casa din Terezian
