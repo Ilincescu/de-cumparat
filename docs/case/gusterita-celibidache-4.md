@@ -88,6 +88,7 @@
 ## Ce a spus agentul sau vânzătorul
 | Data | Ce a spus |
 |---|---|
+| 2026-12-11 | Agentul i-a trimis lui Mihai a doua oară același plan, acum cu tabelul de suprafețe. Mihai: „mi-a mai trimis odata acel plan”. Planul nu are înălțimi, deci lipsește tot releveul cu înălțimi. Mihai nu știa că a fost chiriaș în casă: „ce nu stiam era ca a fost un chiarias acolo”. |
 | 2026-12-11 | Din ce a înțeles Mihai: proprietarul vinde pentru că s-a mutat la Făgăraș. Agentul spune că a fost închiriată și că chiriașii nu trimiteau indexul. Mihai: „cum de a fost inchiriata ... deci e mutat demult ?”. Tot Mihai: nu e nimeni în casă de vreo 8 luni. Nu știm de când a fost închiriată. |
 | 2026-12-11 | A trimis planul cu tabelul de suprafețe (117,2 mp utili) și capturi cu facturile de gaz și curent din 2026: „La facturi trebuie specificat ca chiriasii nu trimiteau citirile nici la gaz nici la curent. De aceea pot fii diferente mari intre luni consecutive”. Despre tuburile de plastic acoperite din fața casei și burlanele prelungite, după cum a povestit Mihai: „toata strada, toti toata casele din zona si-au conectat scurgerile direct la canalizeaza principala dar din cate a inteles nu e chiar legal dar toti au facut asa, dar el nu a vrut sa le puna si a facut acele prelungiri in afara, dar ele sunt conectate la canalizarea principala, dar el vroia legal”. La înălțimi și la extrasul de carte funciară n-a răspuns. |
 | 2026-12-09 | Garajul nu e intabulat. Vânzătorul urmează să răspundă: dacă s-a făcut hidroizolația, facturile la gaz de anul trecut, dacă e construită în 2009. |
@@ -106,7 +107,7 @@
 - Garajul: intabulat înainte de antecontract sau prețul fără el.
 - Releveul cu înălțimile: mansarda și tavanul de la parter. Planul primit pe 2026-12-11 nu are nicio înălțime.
 - Ce sunt gurile de plastic de lângă perete și de ce sunt burlanele prelungite: agentul spune că vânzătorul n-a vrut să lege burlanele în canalizare, cum au făcut vecinii. Apa merge acum pe teren, iar tuburile acoperite sunt racordurile spre canalizare (Mihai, 2026-12-11). Rămâne de aflat: canalizarea străzii e una singură sau separată? (la Apă Canal Sibiu, biroul de avize tehnice)
-- Chiriașii: de când a fost închiriată și ce au făcut în casă (birou?). Că e goală acum se știe, nu se mai întreabă.
+- Chiriașii: agentul spune că a fost închiriată, dar proprietarii s-au mutat acum câteva luni (Mihai: „propietarii o vand ca sau mutat de cateva luni”), iar casa e goală de vreo 8. Cine a stat în ea, de când până când și ce au făcut în casă (birou?). Că e goală acum se știe, nu se mai întreabă.
 - Certificatul energetic: clasa casei și consumul pe mp, ca să se vadă dacă gazul de ~4.265 lei pe an e mult pentru casa asta.
 - Pe facturile de curent adresa e „nr. 4, apt. 2”: casa e intabulată ca apartament? Terenul e doar al ei sau în cotă cu vecinul? Se vede în extrasul de carte funciară.
 - Terenul: 300 sau 325 mp.
