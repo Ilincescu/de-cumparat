@@ -2,6 +2,7 @@
 
 - **Stare:** de urmărit; pică la cel puțin 2 reguli: peste 160 mp și cu subsol. Probabil și la a treia: mai multe clădiri pe teren.
 - **Pagina pe site:** - (rând pe https://ilincescu.github.io/de-cumparat/casa-gusterita.html#alte-cartiere)
+- **Corecții pentru top:** -
 - **Actualizat:** 2026-12-11
 
 ## Pe scurt

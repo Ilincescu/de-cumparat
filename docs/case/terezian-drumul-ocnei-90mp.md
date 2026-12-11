@@ -2,6 +2,7 @@
 
 - **Stare:** respinsă 2026-12-11
 - **Pagina pe site:** -
+- **Corecții pentru top:** -
 - **Actualizat:** 2026-12-11
 
 ## Pe scurt

@@ -22,6 +22,7 @@ Secțiunile sunt mereu aceleași și în aceeași ordine. O secțiune fără nim
 
 - **Stare:** de urmărit | vizionată <data> | respinsă <data> | ofertă făcută <data> | cumpărată
 - **Pagina pe site:** <link> sau -
+- **Corecții pentru top:** <ID>: mpu <n>, teren <n>, curte <n> sau -
 - **Actualizat:** AAAA-LL-ZZ
 
 ## Pe scurt
@@ -52,3 +53,7 @@ Cuvintele lui, între ghilimele. Dacă le-a respins, aceeași intrare e și în 
 | Data | Ce s-a întâmplat |
 Cel mai nou primul.
 ```
+
+## Corecții pentru top
+
+Când aflu mp utili, teren sau curte liberă altfel decât în anunț (din acte, de la agent, din releveu sau dintr-o estimare acceptată de Mihai), le scriu în câmpul „Corecții pentru top” și în `tools/corectii.json`, cu sursa și data. Rulez `node tools/azi.js --scrie` în același turn, nu doar în răspuns. `node tools/case/index.js` semnalează o fișă ale cărei corecții lipsesc din `corectii.json`.

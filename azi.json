@@ -1,5 +1,5 @@
 {
- "generat": "2026-12-11 07:27",
+ "generat": "2026-12-11 08:23",
  "de_la": "2026-12-09",
  "pana_la": "2026-12-10",
  "case_noi": 0,
@@ -172,23 +172,6 @@
  ],
  "case": [
   {
-   "pret": 145000,
-   "mpu": 77,
-   "curte": 200,
-   "curte_sigura": true,
-   "teren": 200,
-   "demisol": false,
-   "zona": "Gusterita, Sibiu",
-   "stare": "ready_to_use",
-   "creat": "2026-01-08",
-   "sursa": "storia",
-   "repostat": true,
-   "alte": [],
-   "titlu": "Casa la pret de apartament in Gusterita – oportunitate rara!",
-   "url": "https://www.storia.ro/ro/oferta/casa-la-pret-de-apartament-in-gusterita-oportunitate-rara-IDFYSP",
-   "scor": 88
-  },
-  {
    "pret": 223700,
    "mpu": 110,
    "curte": 248,
@@ -240,6 +223,22 @@
    "titlu": "Casă 4 camere | Gușterița, Sibiu | 146 mp, teren 326 mp",
    "url": "https://www.storia.ro/ro/oferta/cas-4-camere-guteria-sibiu-146-mp-teren-326-mp-IDI2JG",
    "scor": 82
+  },
+  {
+   "pret": 180000,
+   "mpu": 112,
+   "curte": 155,
+   "curte_sigura": true,
+   "teren": null,
+   "demisol": false,
+   "zona": "Turnisor",
+   "creat": "2026-10-17",
+   "sursa": "lajumate",
+   "repostat": false,
+   "alte": [],
+   "titlu": "Casa cu 4 camere singur in curte de vanzare in Sibiu - zona",
+   "url": "https://lajumate.ro/ad/casa-cu-4-camere-singur-in-curte-de-vanzare-in-sibiu-zona-17072349",
+   "scor": 68
   }
  ],
  "masini": [
@@ -255,25 +254,25 @@
    "nou": false
   },
   {
-   "pret": 16100,
-   "model": "Volkswagen T-Cross",
-   "an": 2026,
-   "km": 1,
-   "zona": "Corunca",
+   "pret": 14500,
+   "model": "MG ZS 1.5 GSL 5MT Excite",
+   "an": 2024,
+   "km": 26000,
+   "zona": "Sfantu Gheorghe",
    "warn": null,
-   "url": "https://www.autovit.ro/autoturisme/anunt/volkswagen-t-cross-ID7HR06A.html",
-   "scor": 88,
+   "url": "https://www.autovit.ro/autoturisme/anunt/mg-zs-ver-1-5-gsl-5mt-excite-ID7HR7Rx.html",
+   "scor": 66,
    "nou": false
   },
   {
-   "pret": 16900,
-   "model": "Dacia Sandero Stepway ECO-G 120 Extreme",
-   "an": 2026,
-   "km": 5,
-   "zona": "Sfantu Gheorghe",
+   "pret": 16500,
+   "model": "MG ZS 1.0 T-GDi 6AT Exclusive",
+   "an": 2024,
+   "km": 15272,
+   "zona": "Constanta",
    "warn": null,
-   "url": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-ver-eco-g-120-extreme-ID7HR8GP.html",
-   "scor": 87,
+   "url": "https://www.autovit.ro/autoturisme/anunt/mg-zs-ver-1-0-t-gdi-6at-exclusive-ID7HR2Vs.html",
+   "scor": 66,
    "nou": false
   }
  ]

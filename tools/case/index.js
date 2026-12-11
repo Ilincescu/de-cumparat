@@ -62,4 +62,22 @@ note.forEach(([u, v]) => {
 });
 
 fs.writeFileSync(path.join(DOSAR, 'index.md'), r.join('\n') + '\n');
+
+// Cifrele aflate din acte sau de la agent trebuie sa ajunga si in top. Casa de
+// 77 mp a stat pe locul 1 cu cifrele din anunt, desi fisa ei le corectase (2026-12-11).
+const corectii = new Map(citeste('tools/corectii.json').case.map(c => [c.id, c]));
+let lipsa = 0;
+fise.forEach(x => {
+  const camp = (x.text.match(/\*\*Corecții pentru top:\*\*\s*(.+)/) || [])[1] || '-';
+  for (const m of camp.matchAll(/(ID[A-Za-z0-9]+):\s*([^;]+)/g)) {
+    const c = corectii.get(m[1]);
+    for (const [, k, v] of m[2].matchAll(/(mpu|teren|curte)\s+(\d+)/g)) {
+      if (!c || Number(c[k]) !== Number(v)) {
+        lipsa++;
+        console.log(`!!! ${x.f}: ${m[1]} ${k} ${v} lipseste din tools/corectii.json (acolo: ${c ? c[k] : 'nimic'}). Adaug-o si ruleaza node tools/azi.js --scrie`);
+      }
+    }
+  }
+});
+if (lipsa) process.exitCode = 1;
 console.log(`docs/case/index.md: ${fise.length} fișe, ${respinse.length} respinse fără fișă, ${note.length} cu note fără fișă`);

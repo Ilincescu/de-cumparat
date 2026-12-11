@@ -179,6 +179,9 @@ async function poze(id, ad) {
 
   const resp = esteRespinsa(id);
   if (resp) console.log('\n!!! RESPINSA DEJA DE MIHAI:', resp);
+  // Fisa de mai sus e a agentiei; ce am aflat din acte sau de la agent o bate.
+  const cor = JSON.parse(fs.readFileSync(path.join(__dirname, 'corectii.json'), 'utf8')).case.find(c => c.id === id);
+  if (cor) console.log('\n!!! CORECTAT (tools/corectii.json):', ['mpu', 'teren', 'curte'].filter(k => cor[k] != null).map(k => `${k} ${cor[k]}`).join(', '), '-', cor.sursa);
 
   const ist = istoricPret(id);
   if (ist && ist.preturi.length > 1) {

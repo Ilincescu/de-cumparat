@@ -2,6 +2,7 @@
 
 - **Stare:** de urmărit; picată la filtre: o agenție scrie demisol, iar casa cu demisol nu intră în top
 - **Pagina pe site:** - (rând pe https://ilincescu.github.io/de-cumparat/casa-gusterita.html#alte-cartiere)
+- **Corecții pentru top:** -
 - **Actualizat:** 2026-12-11
 
 ## Pe scurt

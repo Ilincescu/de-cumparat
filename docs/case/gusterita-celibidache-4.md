@@ -2,6 +2,7 @@
 
 - **Stare:** vizionată 2026-12-09, favorita
 - **Pagina pe site:** https://ilincescu.github.io/de-cumparat/casa-gusterita.html
+- **Corecții pentru top:** -
 - **Actualizat:** 2026-12-11
 
 ## Pe scurt

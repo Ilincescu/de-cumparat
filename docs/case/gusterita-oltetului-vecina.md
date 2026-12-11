@@ -2,6 +2,7 @@
 
 - **Stare:** de urmărit; pe locul 3 în topul de case din 2026-12-11
 - **Pagina pe site:** - (rând pe https://ilincescu.github.io/de-cumparat/casa-gusterita.html#alternative)
+- **Corecții pentru top:** -
 - **Actualizat:** 2026-12-11
 
 ## Pe scurt

@@ -1,7 +1,8 @@
 # Gușterița, strada Ceaikovski 29, 77 mp (după agenție), 145.000 €
 
-- **Stare:** de urmărit; pe locul 1 în topul de case din 2026-12-11. Dacă e respinsă, de confirmat cu Mihai.
+- **Stare:** de urmărit; ieșită din top pe 2026-12-11, după ce s-au corectat curtea și mp utili. Dacă e respinsă, de confirmat cu Mihai.
 - **Pagina pe site:** - (rând în tabelul de pe https://ilincescu.github.io/de-cumparat/casa-gusterita.html)
+- **Corecții pentru top:** IDFYSP: mpu 66, teren 183, curte 100
 - **Actualizat:** 2026-12-11
 
 ## Pe scurt
@@ -43,6 +44,7 @@
 |---|---|
 | - | Pe pagina casei din Gușterița scrie „Ai zis deja că nu are grădină și e prost compartimentată”. Cuvintele lui nu se mai găsesc nicăieri, deci e de confirmat. |
 | 2026-12-11 | „nu cred ca e chiar 77 de metri utili 5 m doar ptr zid cam putin” |
+| 2026-12-11 | „da, corectează datele casei de 77 mp” |
 
 ## Întrebări deschise
 - Releveul vechi, cameră cu cameră: din ce se adună cei 77 mp? Intră și pivnița?
@@ -52,7 +54,8 @@
 ## Istoric
 | Data | Ce s-a întâmplat |
 |---|---|
-| 2026-12-11 | Citit contractul din 2011: 82,80 mp construiți, subsol cu pivniță, teren de 183 mp. Casa e pe locul 1 în top. |
+| 2026-12-11 | Corectat în top la cererea lui Mihai („da, corectează datele casei de 77 mp”): 66 mp utili, teren 183 mp, curte 100 mp, în `tools/corectii.json`. Iese din top (scor 56 în loc de 88). |
+| 2026-12-11 | Citit contractul din 2011: 82,80 mp construiți, subsol cu pivniță, teren de 183 mp. Casa era pe locul 1 în top, cu cifrele din anunț. |
 | 2026-12-03 | Agentul a dat suprafețele: 183 / 83 / 77, plus curtea liberă de ~100 mp. |
 | 2026-12-02 | Vorbit cu agentul. Notă în `favorite.json`. |
 | 2026-01-08 | Anunțul apare pe Storia. |

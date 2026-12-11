@@ -22,6 +22,10 @@ const { preaMica } = require('../lungimi.js');
 
 const respinse = JSON.parse(fs.readFileSync(path.join(__dirname, 'respinse.json'), 'utf8'));
 const ID_RESPINSE = new Set(respinse.case.map(x => x.id));
+// Ce stim din acte sau de la agent bate fisa anuntului. Casa de 77 mp din
+// Gusterita a stat pe locul 1 cu "curte 200 mp" si "77 mp utili" din fisa, desi
+// contractul si agentul dadeau ~100 mp de curte si mai putini mp utili (2026-12-11).
+const CORECTII = new Map(JSON.parse(fs.readFileSync(path.join(__dirname, 'corectii.json'), 'utf8')).case.map(c => [c.id, c]));
 const ID_AP_RESPINSE = new Set((respinse.apartamente || []).map(x => x.id));
 const MASINI_RESPINSE = new RegExp(
   respinse.masini.map(x => x.model).concat(respinse.modele_prea_mici)
@@ -36,7 +40,9 @@ const AFARA = /r[aă][sș]inari|al[tț][aâ]na|tili[sș]ca|p[aă]ltini[sș]|[sș
 const COMUNA = /curt[eiă][^.!?]{0,40}comun|comun[ăa][^.!?]{0,40}curt|cot[aă][\s-]+parte|indiviz[aă]|\bcot[aă]\s+(de\s+)?\d+\s*\/\s*\d+|p[aă]r[tț]i\s+comune|[iî]n\s+indiviziune/i;
 // "Compartimentata in doua apartamente a cate 2 camere" e acelasi lucru cu
 // doua corpuri, scris altfel - asa a trecut casa din Moara de Scoarta.
-const CORPURI = /2 corpuri|dou[aă] corpuri|duplex|triplex|cvadruplex|garsonier|[iî]n[sș]iruit|dou[aă]\s+apartamente|2\s+apartamente|multifamilial|dou[aă]\s+locuin[tț]e|2\s+locuin[tț]e|dou[aă]\s+unit[aă][tț]i/i;
+// "140 mp utili (2 case - una principala...)" a trecut pe locul 3 (Lazaret, IDI0rp, 2026-12-11),
+// iar "quadruplex" scapa langa "cvadruplex".
+const CORPURI = /2 corpuri|dou[aă] corpuri|duplex|triplex|cvadruplex|quadruplex|garsonier|[iî]n[sș]iruit|dou[aă]\s+apartamente|2\s+apartamente|multifamilial|dou[aă]\s+locuin[tț]e|2\s+locuin[tț]e|dou[aă]\s+unit[aă][tț]i|\b(2|dou[aă])\s+case\b/i;
 const { SERVITUTE } = require('./servitute');
 // Apartament la casa, etaj sau parter de vila: regula e in cladire-comuna.js
 const { CLADIRE_COMUNA } = require('./cladire-comuna');
@@ -87,6 +93,7 @@ const AMPRENTA = new RegExp(`amprent[aă](?:\\s*la\\s*sol)?\\s*(?:de|:|,)?\\s*${
 const TEREN_TEXT = new RegExp(`suprafa[tț][aă]\\s*(?:de\\s*)?teren\\s*(?:de|:|,)?\\s*${NR}`, 'i');
 
 function curteLibera(x) {
+  if (x.curteCorectata != null) return { mp: x.curteCorectata, sigur: true };
   const t = (x.titlu || '') + ' ' + (x.descriere || '');
   const g = t.match(GRADINA);
   if (g) return { mp: Number(g[1]), sigur: true };
@@ -600,6 +607,13 @@ function caseExterne() {
     }));
 }
 const toateCasele = azi.filter(x => x.tip === 'casa').concat(caseExterne());
+toateCasele.forEach(x => {
+  const c = CORECTII.get(idAnunt(x.url));
+  if (!c) return;
+  if (c.mpu) x.mpu = c.mpu;
+  if (c.teren) x.teren = c.teren;
+  if (c.curte != null) x.curteCorectata = c.curte;
+});
 const index = indexeazaGrupuri(toateCasele);
 const caseNoi = toateCasele.filter(esteNou);
 let { trec, picate } = alege(caseNoi, index);

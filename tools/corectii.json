@@ -1,0 +1,13 @@
+{
+ "nota": "Ce stim despre o casa din acte, de la agent sau din masuratori si bate fisa anuntului. tools/azi.js le aplica inainte de filtre si punctaj, tools/verifica.js le arata. Fiecare corectie are sursa si data. Campuri: mpu (mp utili), teren, curte (curtea libera, in mp).",
+ "case": [
+  {
+   "id": "IDFYSP",
+   "ce": "Gusterita, strada Ceaikovski 29, GDN Imobiliare, 145.000 EUR",
+   "mpu": 66,
+   "teren": 183,
+   "curte": 100,
+   "sursa": "contractul din 2011: teren 183 mp in total, construit 82,80 mp, subsol cu pivnita si parter; agentul pe 2026-12-03: curte libera ~100 mp, iar cei 77 mp utili sunt de pe un releveu vechi. Mp utili la parter estimati la 64-70 (82,8 mp minus zidurile), aici 66. Corectat la cererea lui Mihai, 2026-12-11; docs/case/gusterita-ceaikovski-29.md"
+  }
+ ]
+}
