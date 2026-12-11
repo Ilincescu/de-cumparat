@@ -93,7 +93,7 @@
 | La ~102 mp în picioare și 1.902 €/mp (mediana Gușteriței) ies ~193.000 € | calcul de negociere, nu evaluare |
 | **Mediana Gușteriței, recalculată pe 2026-12-11: 1.911 €/mp utili**, din 56 de case din instantaneul din 2026-12-10, interval 708–3.301 €/mp (două din cele 56 sunt de fapt din Cisnădioara, dar nu mișcă mediana) | calcul din `tools/snapshots/gusterita-anunturi-2026-12-10.json` |
 | **Atenție la bază când se compară cu mediana:** mediana e făcută din metrii **din anunțuri**, umflați la toată lumea, nu din certificate. Dacă pui cei 104 mp din certificatul casei ăsteia lângă metrii din anunțurile celorlalți, îți iese artificial că e scumpă. Pe aceeași bază ca restul pieței (117 mp, tabelul agentului), 1.911 × 117 = 223.600 €, adică exact prețul cerut: casa e la mediana cartierului, nu peste | calcul, 2026-12-11 |
-| Prețul pe mp, după bază: **2.151 €/mp** la 104 (certificat, cifra folosită în top), **1.909 €/mp** la 117 (tabelul agentului), **1.477 €/mp** la 151,4 (aria construită desfășurată din certificat) | calcul din 223.700 €, 2026-12-11 |
+| Prețul pe mp, după bază: **2.151 €/mp** la 104 (certificat, cifra folosită în top), **1.909 €/mp** la 117,2 (tabelul agentului), **1.477 €/mp** la 151,4 (aria construită desfășurată din certificat) | calcul din 223.700 €, 2026-12-11 |
 | Certificatul dă utilă/desfășurată = 103,64 / 151,4 = **68%**, mult sub cei 75–85% obișnuiți. Asta întărește bănuiala că auditorul a scos fâșiile de sub panta mansardei, dar tot nu o dovedește | calcul, 2026-12-11 |
 | Din lei nu se poate trece în kWh: o factură de gaz are în ea și distribuția, transportul și TVA, iar sumele sunt estimate. Mihai, 2026-12-11: „pare destul de mult nu este asa de calduroasa”. Consumul real în kWh se vede în aplicația furnizorului, la „Consum”, iar clasa casei o dă certificatul energetic | Mihai, 2026-12-11; facturile de mai sus |
 | Facturile de gaz și curent sunt pe estimări, nu pe citiri, deci lunile se pot muta între ele; totalul pe an e mai sigur. Factura negativă din septembrie pare o regularizare după o citire reală | spusa agentului și sumele; perioada și felul citirii se văd doar în PDF-ul fiecărei facturi |
@@ -132,6 +132,7 @@
 - Cei 108 mp „teren pentru construcții”: sunt doar casa, sau casa și garajul? Extrasul nu spune.
 - De ce are baia de la parter tavan fals de birou: ce e deasupra lui?
 - Planurile nu se potrivesc: 116,2 mp în cel primit de Mihai, 112,6 mp în cel de la Atum. Care e releveul din acte?
+- **Niciun act nu dă o suprafață oficială a casei.** Extrasul de carte funciară înșiră camerele, dar nu scrie niciun metru pătrat (Mihai, 2026-12-11: „certificatul energetic zice 104 mp nu cf-ul ?” — da, 103,64 e din certificat, nu din CF). Cele patru cifre care circulă vin din surse diferite și niciuna nu e „cea din acte”: 103,64 (certificat energetic, 2020), 117,2 (tabelul agentului), 116,2 (planul trimis lui Mihai), 112,6 (planul din anunțul Atum). Singurul care ar închide discuția e releveul din documentația cadastrală, necerut încă.
 - Ce s-a renovat în 2020 (Atum) și ce în 2025.
 - Anunțul OLX „PROPRIETAR” e chiar al proprietarului? Numele contului se poate compara cu cel din extrasul de carte funciară.
 
