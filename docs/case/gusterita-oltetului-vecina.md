@@ -8,7 +8,7 @@
 ## Pe scurt
 - E mai mare decât Celibidache 4 și mai ieftină cu ~25.000 €.
 - Din acte (releveu și plan de amplasament din 2022): teren de 326 mp, casa de 94 mp la sol, deci 232 mp de curte liberă. 146 mp utili: 74 mp la parter, 72 mp la etaj.
-- Terenul e o fâșie îngustă, de 9,6 m lățime la un capăt și 7,5 m la celălalt, lungă de ~38 m. Casa stă la un capăt, iar curtea e mai ales fâșia de la celălalt capăt. Singura poză de afară arată pietriș și un șopron, care nu apare în plan.
+- Terenul e o fâșie îngustă, de 9,6 m lățime la un capăt și 7,5 m la celălalt, lungă de ~38 m. Casa stă în fundul terenului, lângă pârâu. Curtea din față, spre stradă, are ~185 mp; în spate rămân ~29 mp. Singura poză de afară arată pietriș și un șopron, care nu apare în plan.
 - O singură baie, la parter; cele trei camere sunt la etaj.
 
 ## Anunțuri
@@ -36,7 +36,10 @@
 | Ce | Cum am estimat |
 |---|---|
 | 232 mp curte liberă | 326 mp teren − 94 mp construiți la sol, din planul de amplasament. Scade cu șopronul, care nu e în plan |
-| ~185–195 mp din curte sunt fâșia de la capătul opus casei, de ~22–24 m × ~8 m | măsurat pe planul la scara 1:500: casa ocupă ~15 m din cei ~38 m de lungime |
+| Curtea din față, spre stradă: ~185 mp, de ~22,5 m × 7,5–8,8 m. Din ea, ~9 mp sunt o fâșie de ~1,2 m lipită de casă, desenată separat în plan (probabil terasa) | măsurat pe planul de amplasament: ~9,2 pixeli pe metru, verificat pe laturile de 37,40 și 39,14 m. Casa începe la ~3 m de capătul dinspre pârâu și se termină la ~15,5 m; lățimea terenului scade liniar de la 9,63 la 7,52 m. Eroare de ~±0,5 m pe lungime, adică ~±5 mp |
+| În spate, spre pârâu: ~29 mp, de ~3 m × 9,5 m | la fel |
+| Pe lângă casă: ~20 mp în total, două benzi care împreună au ~1,7 m lățime | terenul are ~9,1 m lățime în dreptul casei, iar casa are 7,4–7,5 m |
+| Strada e la capătul opus casei | în plan, la capătul de lângă casă e un canal cu săgeată de curgere, iar la celălalt capăt sunt drumurile. Pe harta OpenStreetMap, pârâul curge între strada Celibidache și loturile de pe partea de vest a străzii Oltețului, iar strada e pe partea cealaltă. Nu știu numărul casei, deci nu știu exact care lot e |
 
 ## Ce a spus agentul sau vânzătorul
 | Data | Ce a spus |
@@ -57,6 +60,7 @@
 ## Istoric
 | Data | Ce s-a întâmplat |
 |---|---|
+| 2026-12-11 | Mihai a întrebat: „deci cat are curtea din fata si cat este curtea / partea din spate ca metri ?”. Măsurat pe plan: casa e în fundul terenului, lângă pârâu; în față, spre stradă, ~185 mp; în spate ~29 mp; pe lângă casă ~20 mp. |
 | 2026-12-11 | Mihai a trimis releveul și planul de amplasament din 2022 („asta e legata de casa de 199”) și a întrebat „cat are curtea”. Din acte: teren 326 mp, casa 94 mp la sol, deci 232 mp curte liberă; 146,27 mp utili; o singură baie, la parter. Cifrele sunt trecute în `tools/corectii.json`. |
 | 2026-12-11 | Intră pe locul 3 în top, după ce a fost scoasă casa din Terezian de 90 mp. |
 | 2026-12-10 | Găsit al doilea anunț (Casa Invest) și potrivit după poze. |
