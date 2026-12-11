@@ -1,5 +1,5 @@
 {
-  "actualizat": "2026-12-02",
+  "actualizat": "2026-12-11",
   "note": "Lista comuna de favorite si comentarii, vizibila pe toate dispozitivele si la amandoi. Se editeaza direct de pe GitHub. Forma: sub 'anunturi', cheia e linkul exact al anuntului asa cum apare in date.json / masini.json / biciclete.json; 'fav' e lista celor care l-au pus la favorite; 'note' sunt comentariile, fiecare cu autorul lui. Numele afisate vin din 'persoane'.",
   "persoane": {
     "mihai": "Mihai",
@@ -198,6 +198,16 @@
           "cine": "mihai",
           "d": "2026-12-02",
           "text": "Strada Piotr Ilici Ceaikovski nr. 29, Gusterita. Vorbit cu agentul (GDN Imobiliare, Adriana Popa): este disponibila, comision 2% nenegociabil, vor plata cash (fara credit). In spatele casei este un depozit (de aflat al cui este si daca e acces separat prin curte). Acoperisul a fost refacut acum ~5 ani. Mp utili apar in acte. Din videoul de prezentare (https://www.tiktok.com/@gdn.alfa.estates/video/7625649987858255126): din bucatarie se intra in baie si camara, apoi sunt 2 camere."
+        }
+      ]
+    },
+    "https://www.storia.ro/ro/oferta/cas-4-camere-guteria-sibiu-146-mp-teren-326-mp-IDI2JG": {
+      "fav": [],
+      "note": [
+        {
+          "cine": "claude",
+          "text": "Locul probabil, din planul de amplasament si harta: pe partea de vest a strazii Oltetului, intre parau si strada, chiar la sud de intersectia cu strada Anul 1848 (https://www.openstreetmap.org/?mlat=45.81073&mlon=24.17441#map=19/45.81073/24.17441). Nu e confirmat. MAAC cere 2% comision (3.980 EUR); nu am gasit anunt de la proprietar.",
+          "d": "2026-12-11"
         }
       ]
     }

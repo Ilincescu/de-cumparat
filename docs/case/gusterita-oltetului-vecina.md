@@ -6,7 +6,8 @@
 - **Actualizat:** 2026-12-11
 
 ## Pe scurt
-- E mai mare decât Celibidache 4 și mai ieftină cu ~25.000 €.
+- E mai mare decât Celibidache 4 și mai ieftină cu 24.700 € la prețul din anunț. MAAC cere 2% comision (3.980 €), iar Celibidache se poate cumpăra direct de la proprietar (are anunț pe OLX), deci diferența reală e ~20.700 €.
+- Locul probabil: pe partea de vest a străzii Oltețului, între pârâu și stradă, chiar la sud de intersecția cu strada Anul 1848 ([harta](https://www.openstreetmap.org/?mlat=45.81073&mlon=24.17441#map=19/45.81073/24.17441)). Nu e confirmat.
 - Din acte (releveu și plan de amplasament din 2022): teren de 326 mp, casa de 94 mp la sol, deci 232 mp de curte liberă. 146 mp utili: 74 mp la parter, 72 mp la etaj.
 - Terenul e o fâșie îngustă, de 9,6 m lățime la un capăt și 7,5 m la celălalt, lungă de ~38 m. Casa stă în fundul terenului, lângă pârâu. Curtea din față, spre stradă, are ~185 mp; în spate rămân ~29 mp. Singura poză de afară arată pietriș și un șopron, care nu apare în plan.
 - O singură baie, la parter; cele trei camere sunt la etaj.
@@ -16,8 +17,10 @@
 |---|---|---|---|
 | [Storia](https://www.storia.ro/ro/oferta/cas-4-camere-guteria-sibiu-146-mp-teren-326-mp-IDI2JG) | 199.000 € | MAAC Imobiliare | 2026-12-10; nescăzut din 2026-07-29 |
 | [Storia](https://www.storia.ro/ro/oferta/casa-de-vnzare-construcie-2012-guteria-IDFhBe) | 199.000 € | Imob Casa Invest | 2026-12-10; din 2025-10-15 |
-| maac.ro, CP3266320 (fără link direct salvat) | - | MAAC Imobiliare | 2026-12-10 |
-| imobiliare.ro, 2 anunțuri | - | - | necitite: site-ul blochează |
+| [maac.ro, CP3266320](https://www.maac.ro/casa-vila-4-camere-de-vanzare-gusterita-sibiu-cp3266320/) | 199.000 € | MAAC Imobiliare | 2026-12-10 |
+| [imobiliare.ro](https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-275807197) | 199.000 € | MAAC Imobiliare (același titlu) | 2026-12-10; din 2026-10-17 |
+| [imobiliare.ro](https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-276263060) | 199.000 € | MAAC Imobiliare (același titlu) | 2026-12-10; din 2026-12-01 |
+| Anunț de la proprietar | - | - | negăsit pe 2026-12-11: nici în anunțurile strânse până pe 2026-12-10 de pe OLX, Publi24, Lajumate și Facebook, nici prin căutare pe internet |
 
 ## Ce știm sigur
 | Ce | Sursa |
@@ -25,6 +28,8 @@
 | Cele două anunțuri sunt aceeași casă | aceeași bucătărie (poza 2 la MAAC, poza 11 la Casa Invest) și același șopron din OSB (poza 9 / poza 14) |
 | MAAC: 146 mp, teren de 326 mp, din 2000 | fișa Storia |
 | Casa Invest: 147 mp, teren de 170 mp, din 2012, iar curtea din față e pavată | fișa și pozele Storia |
+| Casa Invest mai scrie: strada Podului; casa e locuită de o singură persoană și e prea mare pentru ea; se poate face și schimb cu o casă mică în Lazaret. Comisionul nu-l scrie | textul anunțului Storia |
+| MAAC cere 2% comision, adică 3.980 € la 199.000 € | Mihai, 2026-12-11 |
 | Teren măsurat 326 mp; actul vechi scrie 313 mp. E împrejmuit cu gard de beton | planul de amplasament din 2022-06-08 |
 | Pe teren e o singură construcție, casa, cu 94 mp la sol (12,6–12,7 m × 7,4–7,5 m). Șopronul din poze nu apare în plan | planul de amplasament din 2022-06-08 |
 | Terenul are 9,63 m lățime la un capăt și 7,52 m la celălalt; laturile lungi au 37,40 m și 39,14 m | planul de amplasament din 2022-06-08 |
@@ -39,7 +44,8 @@
 | Curtea din față, spre stradă: ~185 mp, de ~22,5 m × 7,5–8,8 m. Din ea, ~9 mp sunt o fâșie de ~1,2 m lipită de casă, desenată separat în plan (probabil terasa) | măsurat pe planul de amplasament: ~9,2 pixeli pe metru, verificat pe laturile de 37,40 și 39,14 m. Casa începe la ~3 m de capătul dinspre pârâu și se termină la ~15,5 m; lățimea terenului scade liniar de la 9,63 la 7,52 m. Eroare de ~±0,5 m pe lungime, adică ~±5 mp |
 | În spate, spre pârâu: ~29 mp, de ~3 m × 9,5 m | la fel |
 | Pe lângă casă: ~20 mp în total, două benzi care împreună au ~1,7 m lățime | terenul are ~9,1 m lățime în dreptul casei, iar casa are 7,4–7,5 m |
-| Strada e la capătul opus casei | în plan, la capătul de lângă casă e un canal cu săgeată de curgere, iar la celălalt capăt sunt drumurile. Pe harta OpenStreetMap, pârâul curge între strada Celibidache și loturile de pe partea de vest a străzii Oltețului, iar strada e pe partea cealaltă. Nu știu numărul casei, deci nu știu exact care lot e |
+| Strada e la capătul opus casei | în plan, la capătul de lângă casă e un canal cu săgeată de curgere, iar la celălalt capăt sunt drumurile. Pe harta OpenStreetMap, pârâul curge între strada Celibidache și loturile de pe partea de vest a străzii Oltețului, iar strada e pe partea cealaltă |
+| Lotul e probabil pe partea de vest a străzii Oltețului, chiar la sud de intersecția cu strada Anul 1848, la ~45,8107 N, 24,1744 E ([harta](https://www.openstreetmap.org/?mlat=45.81073&mlon=24.17441#map=19/45.81073/24.17441)). Două loturi vecine se potrivesc la fel de bine; nu știu care din ele | 1) pinul anunțului MAAC de pe Storia e chiar în fața lor (Storia îl dă cu aproximație de 100 m). 2) Drumurile din colțul din dreapta al planului se potrivesc: sus, un drum care pleacă în diagonală (strada Anul 1848); jos, un drum care se curbează (ramura străzii Oltețului spre sud-est). 3) Pe poza aeriană, între pârâu și stradă sunt ~35 m, iar lotul are 37–39 m. 4) Pe ambele loturi, clădirea e în capătul dinspre pârâu, are ~12,5 m și începe la ~3 m de pârâu, ca în plan; pe unul din ele, curtea dinspre stradă e pavată și are mașini parcate. Pinul anunțului Casa Invest e la ~1,7 km, pe autostrada A1, deci nu ajută |
 
 ## Ce a spus agentul sau vânzătorul
 | Data | Ce a spus |
@@ -56,10 +62,15 @@
 - Cât din curte e verde?
 - Șopronul din OSB e în acte sau trebuie dărâmat?
 - Anul construcției: 2000 sau 2012?
+- Ce număr are casa? Confirmă care din cele două loturi e.
+- Cât comision cere Casa Invest de la cumpărător? Anunțul lor nu scrie.
+- Ai semnat ceva la MAAC când ai văzut casa (o fișă de vizionare)? Dacă da, vezi ce scrie despre comision dacă cumperi direct.
 
 ## Istoric
 | Data | Ce s-a întâmplat |
 |---|---|
+| 2026-12-11 | Mihai: „Și 2 este comision de 2 %, poți găsi proprietarul sau alta agenție cu 0 ?” și „Contează la preț”. Toate cele 5 anunțuri găsite sunt de agenție: 4 de la MAAC și 1 de la Casa Invest, care nu scrie comisionul. Nu am găsit niciun anunț de la proprietar. Cu comisionul de 2% inclus, casa rămâne pe locul 2: costul total de 206.164 € (cu notarul) îi dă aceleași 82 de puncte. |
+| 2026-12-11 | Mihai: „Oare poți găsi locația pe harta ?”. Am comparat planul de amplasament cu harta OpenStreetMap și cu poza aeriană. Rezultat: unul din două loturi vecine de pe partea de vest a străzii Oltețului, chiar la sud de strada Anul 1848. |
 | 2026-12-11 | Mihai a întrebat: „deci cat are curtea din fata si cat este curtea / partea din spate ca metri ?”. Măsurat pe plan: casa e în fundul terenului, lângă pârâu; în față, spre stradă, ~185 mp; în spate ~29 mp; pe lângă casă ~20 mp. |
 | 2026-12-11 | Mihai a trimis releveul și planul de amplasament din 2022 („asta e legata de casa de 199”) și a întrebat „cat are curtea”. Din acte: teren 326 mp, casa 94 mp la sol, deci 232 mp curte liberă; 146,27 mp utili; o singură baie, la parter. Cifrele sunt trecute în `tools/corectii.json`. |
 | 2026-12-11 | Intră pe locul 3 în top, după ce a fost scoasă casa din Terezian de 90 mp. |
