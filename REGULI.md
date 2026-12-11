@@ -219,6 +219,14 @@ prețul din anunț. Regula e în `tools/azi.js` (`pretCuComision`).
 din top dar as prefera si cu pavata si cu gradina mica, cat de cat cu iarba un pic”). Casa
 cu curte pavată fără grădină sau iarbă în anunț pierde doar cele 10 puncte de grădină. Casa
 din Petru Maior rămâne respinsă prin `tools/respinse.json`.
+**La egalitate de punctaj nu rup egalitatea cu un criteriu: pun alături ce are fiecare casă**
+(2026-12-11, când casa de 223.700 € și cea de 199.000 € au ieșit amândouă cu 82 de puncte și
+i-am propus s-o rup după preț: „vreau mai degraba cand sunt la egalitate sa compar sa vad, ce
+avantaje are una si alta. Din ce vad. Casa din gusterita are multi mai mult spatiu”).
+Răspunsul la „de ce e una înaintea celeilalte” la punctaj egal e o comparație: pe fiecare
+bucată din punctaj cifrele, apoi ce are una și n-are cealaltă (spațiu, curte, stare, preț,
+ce nu se știe), cu sursă. `azi.js` nu are departajare la egalitate, deci ordinea dintre
+două case cu același punctaj nu înseamnă nimic și nu o prezint ca pe o alegere.
 
 **Mașina trebuie să fie cam cât un Duster** (2026-12-11): lungime de cel puțin ~4,30 m
 (Duster 4,341 m; Vitara 4,175 m e prea mică). Topul de 3 din „În dimineața asta” și
