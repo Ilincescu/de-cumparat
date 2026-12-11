@@ -86,3 +86,17 @@ Fără lungime (trec filtrul, neverificate): Opel Combo, Citroën Berlingo, VW C
 ## 5. Neverificat
 
 - `masini.json`, câmpul `observatii`, spune să eviți Peugeot 2008 1.2 și 1.5 din cauza curelei în baie de ulei. Nu am verificat dacă se aplică și motorului 1.5 BlueHDi.
+
+## 6. Kia Sportage din Lugoj, 11.950 € (investigat 2026-12-11)
+
+Anunțul: [Autovit ID7HRa4C](https://www.autovit.ro/autoturisme/anunt/kia-sportage-ID7HRa4C.html), publicat 8 decembrie. Citit de pe pagină: 1.6 CRDi 136 CP, automată, diesel, 89.010 km, 2021, gri, „Dynamic”, persoană fizică („Ion”, vânzător pe Autovit din 2025), „unic proprietar”, „import UE”, fără VIN și fără istoric în anunț.
+
+- **Aceeași mașină reapare de 7 ori.** Șapte anunțuri Kia Sportage 2021, diesel, 136 CP, 89.000–89.010 km: Arad 12.500 € (13 oct, 19 oct, 22 oct, 28 oct, 3 nov), Lugoj 12.350 € (5 nov), Lugoj 11.950 € (8 dec). Șase sunt șterse (Autovit răspunde 410, verificat 2026-12-11). Kilometrajul nu s-a mișcat în două luni. Nu e dovedit că e aceeași mașină: e un tipar de verificat cu vânzătorul.
+- **Prețul:** 28% sub mediana a 5 anunțuri asemănătoare (16.500 €); celelalte Sportage diesel 2020+ sub 100.000 km din listă costă 14.520–17.390 €.
+- **„Dynamic” nu e o versiune Kia din România** (Urban, Style, Business Line, GT Line, din [automarket.ro](https://www.automarket.ro/stiri/preturi-kia-sportage-in-romania-start-de-la-26000-de-euro-106741.html), pentru modelul nou); nu am găsit „Dynamic” în nicio sursă. Neverificat dacă e o versiune de import.
+- **Generația:** o mașină din 2021 cu 89.000 km e probabil Sportage QL facelift (2018–2021), nu NQ5. Lungimea de 4.515 mm din secțiunea 3 e a NQ5; pentru QL nu am verificat-o (neverificat).
+- **Probleme semnalate pentru 1.6 CRDi 136 CP QL facelift** (surse slabe, de verificat la probă): tremurat al cutiei 7DCT cu ambreiaj uscat la pornire și în rampă ([araclo.com](https://www.araclo.com/vehicles/kia-sportage/ql-makyajli/1-6-crdi/kronik-sorunlar)); înfundare a valvei EGR; rechemare 2018–2020 pentru prefiltrul pompei de vid și ulei. Nu am găsit nimic documentat despre DPF sau AdBlue.
+- **Drumul:** Sibiu–Lugoj ~218–223 km, ~2 h 20 min într-un sens ([rome2rio](https://www.rome2rio.com/s/Sibiu/Lugoj)), deci ~440 km dus-întors.
+- **Verificări gratuite:** istoricul de la RAR după VIN ([rarom.ro](https://www.rarom.ro), kilometrajul înregistrat la RAR și la ITP, daune) și certificatul RAR AutoPass, obligatoriu la vânzare din 1 decembrie 2024 (din presă; confirmă pe rarom.ro).
+
+Întrebări pentru proprietar și verdictul sunt în conversația din 2026-12-11. Nimic cumpărat.
