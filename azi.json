@@ -1,5 +1,5 @@
 {
- "generat": "2026-12-11 10:44",
+ "generat": "2026-12-11 11:24",
  "de_la": "2026-12-09",
  "pana_la": "2026-12-10",
  "case_noi": 0,
@@ -3852,8 +3852,8 @@
   {
    "pret": 199000,
    "mpu": 146,
-   "curte": 224,
-   "curte_sigura": false,
+   "curte": 232,
+   "curte_sigura": true,
    "teren": 326,
    "demisol": false,
    "zona": "Gusterita, Sibiu",

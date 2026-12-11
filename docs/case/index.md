@@ -7,7 +7,7 @@ Refăcut cu `node tools/case/index.js` pe 2026-12-11. Formatul fișelor: [README
 | Casa | Stare | Actualizat |
 |---|---|---|
 | [Gușterița, strada Ceaikovski 29, 77 mp (după agenție), 145.000 €](gusterita-ceaikovski-29.md) | de urmărit; ieșită din top pe 2026-12-11, după ce s-au corectat curtea și mp utili. Dacă e respinsă, de confirmat cu Mihai. | 2026-12-11 |
-| [Gușterița, strada Oltețului, vecina casei de pe Celibidache, 146 mp, 199.000 €](gusterita-oltetului-vecina.md) | de urmărit; pe locul 3 în topul de case din 2026-12-11 | 2026-12-11 |
+| [Gușterița, strada Oltețului, vecina casei de pe Celibidache, 146 mp, 199.000 €](gusterita-oltetului-vecina.md) | de urmărit; pe locul 2 în topul de case din 2026-12-11 | 2026-12-11 |
 | [Gușterița, strada Sergiu Celibidache 4, 116 mp, 223.700 €](gusterita-celibidache-4.md) | vizionată 2026-12-09, favorita | 2026-12-11 |
 | [Terezian / Marmelada, Drumul Ocnei, 90 mp, 180.000 €](terezian-drumul-ocnei-90mp.md) | respinsă 2026-12-11 | 2026-12-11 |
 | [Terezian, casă cu grădină, acces auto și garaj, 96 mp, 219.000 €](terezian-219k.md) | de urmărit; scoasă din top doar pentru demisol: Luana Imobiliare scrie „Demisol + Parter + Pod”, cu bucătăria la demisol, iar TABOO scrie „Regim înălțime: D+P”. Fără demisol ar avea 81 de puncte (locul 3). | 2026-12-11 |

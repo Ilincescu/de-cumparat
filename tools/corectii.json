@@ -8,6 +8,22 @@
    "teren": 183,
    "curte": 100,
    "sursa": "contractul din 2011: teren 183 mp in total, construit 82,80 mp, subsol cu pivnita si parter; agentul pe 2026-12-03: curte libera ~100 mp, iar cei 77 mp utili sunt de pe un releveu vechi. Mp utili la parter estimati la 64-70 (82,8 mp minus zidurile), aici 66. Corectat la cererea lui Mihai, 2026-12-11; docs/case/gusterita-ceaikovski-29.md"
+  },
+  {
+   "id": "IDI2JG",
+   "ce": "Gusterita, strada Oltetului, MAAC CP3266320, 199.000 EUR",
+   "mpu": 146,
+   "teren": 326,
+   "curte": 232,
+   "sursa": "releveul si planul de amplasament din 2022-06-08, trimise de agent prin Mihai pe 2026-12-11: teren masurat 326 mp (313 in actul vechi), o singura constructie, casa de 94 mp la sol; 74,09 mp utili la parter + 72,18 la etaj = 146,27. Curtea libera = 326 - 94. docs/case/gusterita-oltetului-vecina.md"
+  },
+  {
+   "id": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-275807197",
+   "ce": "aceeasi casa ca IDI2JG, anuntul MAAC de pe imobiliare.ro",
+   "mpu": 146,
+   "teren": 326,
+   "curte": 232,
+   "sursa": "ca la IDI2JG: releveul si planul de amplasament din 2022-06-08 (Mihai, 2026-12-11)"
   }
  ]
 }
