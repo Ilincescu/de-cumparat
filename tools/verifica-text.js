@@ -48,6 +48,13 @@ const TIPARE = [
     cer: 'pretul trebuie sa fi stat destul cat sa fie testat' },
 ];
 
+// O respingere scrisa doar pe pagina nu ajunge in top: azi.js citeste doar
+// tools/respinse.json. Asa a stat pe locul 2 casa din Terezian (IDBsmy), desi
+// casa-gusterita.html scria langa ea "Ai zis deja ca e prea veche" (2026-12-11).
+const respinse = JSON.parse(fs.readFileSync(path.join(__dirname, 'respinse.json'), 'utf8'));
+const ID_RESPINSE = new Set([].concat(respinse.case || [], respinse.apartamente || []).map(x => x.id));
+const RESPINGERE = /ai zis deja|respins[aă]? de tine|ai respins/i;
+
 let total = 0;
 for (const fisier of PAGINI) {
   const cale = path.join(RADACINA, fisier);
@@ -59,6 +66,12 @@ for (const fisier of PAGINI) {
       const m = linie.match(t.re);
       if (m) gasite.push({ nr: i + 1, text: m[0], ce: t.ce, cer: t.cer, linie: linie.trim().slice(0, 110) });
     });
+    if (RESPINGERE.test(linie)) {
+      for (const m of linie.matchAll(/-(ID[A-Za-z0-9]{4,})["#?]/g)) {
+        if (!ID_RESPINSE.has(m[1])) gasite.push({ nr: i + 1, text: m[1], ce: 'o casa respinsa de Mihai, care lipseste din tools/respinse.json',
+          cer: 'adaug-o in tools/respinse.json (cu cuvintele lui si data), altfel azi.js o pune in top', linie: linie.trim().slice(0, 110) });
+      }
+    }
   });
   if (!gasite.length) continue;
   console.log(`\n=== ${fisier} ===`);
