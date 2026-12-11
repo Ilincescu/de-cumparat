@@ -99,7 +99,38 @@ Anunțul: [Autovit ID7HRa4C](https://www.autovit.ro/autoturisme/anunt/kia-sporta
 - **Drumul:** Sibiu–Lugoj ~218–223 km, ~2 h 20 min într-un sens ([rome2rio](https://www.rome2rio.com/s/Sibiu/Lugoj)), deci ~440 km dus-întors.
 - **Verificări gratuite:** istoricul de la RAR după VIN ([rarom.ro](https://www.rarom.ro), kilometrajul înregistrat la RAR și la ITP, daune) și certificatul RAR AutoPass, obligatoriu la vânzare din 1 decembrie 2024 (din presă; confirmă pe rarom.ro).
 
-Întrebări pentru proprietar și verdictul sunt în conversația din 2026-12-11. Nimic cumpărat.
+**Verdict (2026-12-11):** nu merită drumul (~440 km dus-întors) până nu răspunde vânzătorul la VIN, proveniență și motivul vânzării. Dacă răspunsurile ies bine, merită: prețul e cu ~4.550 € sub mediana de 16.500 €. Nimic cumpărat.
+
+**Întrebări pregătite pentru proprietar** (cele 10, în ordinea importanței; mesajul trimis e mai jos):
+1. Seria de șasiu (VIN). Fără ea nu se poate cere istoricul de la RAR și nu se poate compara cu cea de pe mașină.
+2. De ce vinde și de când are mașina? Mașina din Arad cu 89.000 km e aceeași? De ce anunțul a fost repostat și prețul a coborât?
+3. Din ce țară e importată, când a fost înmatriculată prima dată? Are carte de service și facturi de la service autorizat Kia, istoric de ITP sau TÜV din țara de origine?
+4. Certificatul RAR Auto-Pass.
+5. Accidente, vopsea, piese înlocuite; lucrări la ambreiaj, EGR, AdBlue, filtrul de particule.
+6. Rechemarea pentru prefiltrul pompei de vid și de ulei (2018–2020), verificată după VIN la un dealer Kia.
+7. E înmatriculată în România pe numele lui sau încă pe numere străine?
+8. Video sau apel video: pornire la rece, bord, mers în rampă.
+9. Acceptă un service independent ales de cumpărător înainte de plată?
+10. Prețul e negociabil? Fără avans înainte de vizionare și acte.
+
+**Cum se verifică istoricul (2026-12-11):**
+- Pagina RAR Auto-Pass: `apps.rarom.ro` (captura lui Mihai: „Solicită un certificat RAR Auto-Pass și află informații despre istoricul unui autovehicul”, fără cont, buton „Obține un certificat RAR Auto-Pass”, contact `suport.autopass@rarom.ro`, termeni în subsolul paginii). Nu am parcurs fluxul: nu știu ce date cere, cât costă și ce conține raportul (neverificat).
+- Ce spun articolele din 2019–2020 (de confirmat): după VIN și email, raportul arată operațiunile de la RAR, kilometrajul de la RAR și ITP și istoricul de daune; fără istoric primești certificat de informații negative. Raportul nu are nimic dinainte de înmatricularea în România, deci la un import se cere separat istoricul din țara de origine (raport comercial după VIN).
+- Kilometrajul din ITP trebuie să crească în timp; un kilometraj mai mic la o înregistrare mai nouă înseamnă kilometraj dat înapoi.
+- Idee a lui Mihai (2026-12-11, „nu pot verifica cu mașina mea?”): se încearcă întâi pe VIN-ul mașinii lui, ca să se vadă ce cere, cât costă și ce arată raportul. De făcut de el, pe telefon.
+- Din comunicatul RAR din 11 noiembrie 2025: la o mașină second hand se cer cartea de identitate a vehiculului (CIV) și, la import, certificatul de autenticitate. Comunicatul vorbește despre operatori economici, deci nu e sigur că se aplică la o persoană fizică.
+
+**Mesajul trimis vânzătorului (2026-12-11, trimis de Mihai pe Autovit):**
+
+```text
+Buna ziua, ma intereseaza anuntul dumneavoastra. Pot sa primesc seria de sasiu (VIN), ca sa-i verific istoricul la RAR? E inmatriculata in Romania si de cand o aveti? Din ce tara e adusa si cand a fost inmatriculata prima data? Are carte de service si facturi, a avut accidente si de ce o vindeti? Sunt din Sibiu si as veni sa o vad si s-o duc la un service la alegerea mea, sunteti de acord?
+```
+
+**Ce a hotărât Mihai despre mesaj și verificări (2026-12-11):**
+- Fără poza talonului în mesaj (grijă pentru datele personale ale vânzătorului): s-a scos. Talonul se vede la fața locului.
+- Fără întrebare despre diferența de kilometraj dintre poză și anunț: „diferența mare de km nu merită asta” (89.199 km pe bord față de 89.010 km în anunț, 190 km din 89.000 = 0,2%).
+- Mai degrabă întrebările „dacă e înmatriculată în România” și „de când o are”.
+- Nu mai scrie numele mașinii și prețul în mesaj: vânzătorul știe despre ce anunț e vorba.
 
 Din poze (cele 10 poze ale anunțului din 8 decembrie, văzute 2026-12-11):
 - **Kilometrajul din poză e 89.199 km**, la bord, în mers (43 km/h, 17 °C). Anunțul scrie 89.010 km, deci poza arată cu ~190 km mai mult decât anunțul. Cele șase anunțuri șterse scriau 89.000 km.
@@ -108,3 +139,15 @@ Din poze (cele 10 poze ale anunțului din 8 decembrie, văzute 2026-12-11):
 - **Interior:** bord și scaune curate, cabina arată îngrijită, cutia automată cu manetă. Nu se vede uzura volanului, a manetei și a șinei scaunului șoferului în mod clar.
 - **Locul:** mașina e în fața unor hale, pe beton ud, nu în fața unei case. Nu spune dacă vânzătorul e persoană fizică sau comerciant.
 - Nu se vede în nicio poză VIN-ul sau numărul de înmatriculare citibil. Verdictele despre structură sau vopsea nu se dau din poze.
+
+## 7. Stare la 2026-12-11 și ce urmează (pentru sesiunea următoare)
+
+- **Făcut:** criteriul „cam cât un Duster” (lungime minim 4,30 m) e în topul de 3 de pe `index.html`, în `top-masini.html`, în `tools/azi.js` și la semnul ⚡ (`tools/oferte-tari.js`); lungimile sunt în `lungimi.js`. Publicat pe `main`.
+- **Rămas:** `azi.json` (topul din raportul zilnic) se reface abia la următoarea rulare a `node tools/azi.js --scrie`; nu l-am rulat în sesiunea asta.
+- **Kia Sportage Lugoj:** mesajul de la secțiunea 6 e trimis. Se așteaptă răspunsul vânzătorului. Nu s-a vorbit cu el până acum.
+- **De făcut de Mihai:** încearcă RAR Auto-Pass cu VIN-ul mașinii lui și spune ce cere și ce arată.
+- **De făcut când răspunde:** dacă dă VIN-ul, se cere istoricul și se compară kilometrajul din ITP cu cel din anunț (89.010 km). Dacă evită VIN-ul sau răspunde vag, nu se merge. Se alege un service independent în Lugoj pentru verificare înainte de cumpărare (neales încă).
+- **Alternativă la îndemână:** Peugeot 2008 1.5 BlueHDi, 10.600 €, Bârlad; nu e confirmat că mai e disponibilă.
+- **De verificat (neverificat până acum):** lungimile din `lungimi.js` vin din rezumatele căutării web, nu din paginile deschise; lungimea Sportage QL facelift (generația din anunț) nu e verificată; observația din `masini.json` despre cureaua în baie de ulei la Peugeot 2008 1.5; cum e flux-ul RAR Auto-Pass.
+- **Semnul ⚡ pe Peugeot 1.5 BlueHDi:** se pierde la următoarea rulare a `tools/oferte-tari.js --scrie`, fiindcă anunțul din 4 decembrie e mai vechi de 7 zile, nu din cauza lungimii.
+

@@ -228,12 +228,13 @@ bucată din punctaj cifrele, apoi ce are una și n-are cealaltă (spațiu, curte
 ce nu se știe), cu sursă. `azi.js` nu are departajare la egalitate, deci ordinea dintre
 două case cu același punctaj nu înseamnă nimic și nu o prezint ca pe o alegere.
 
-**Mașina trebuie să fie cam cât un Duster** (2026-12-11): lungime de cel puțin ~4,30 m
+**Mașina trebuie să fie cam cât un Duster** (2026-12-11, „nu îmi place Suzuki Vitara că e prea mică”; „aș vrea să fie cam cât un Duster ca dimensiuni”): lungime de cel puțin ~4,30 m
 (Duster 4,341 m; Vitara 4,175 m e prea mică). Topul de 3 din „În dimineața asta” și
 `top-masini.html` nu arată modelele mai scurte, iar ⚡ nu se pune pe ele. Lungimile, cu sursă și dată, sunt în
 `docs/masini-modele.md`. Peste 20% sub piață nu intră în top (suspect: momeală sau avarie);
 semnul ⚡ cere cel puțin 20% sub mediana anunțurilor asemănătoare, deci cele două praguri
 nu sunt la fel. Înainte să propun o mașină, o trec prin aceste reguli.
+**La un anunț de mașină cer întâi VIN-ul și proveniența, apoi merg** (2026-12-11, Sportage din Lugoj): „dacă e înmatriculată în România” și „de când o are”; o diferență mică de kilometraj între poză și anunț nu se ridică („diferența mare de km nu merită asta”). Detalii în `docs/masini-modele.md`, secțiunea 6.
 
 **Ce primesc ca regulă sau feedback se salvează în aceeași sesiune** (2026-12-11, „și
 regulile și feedbackul ce îți dau”): regula în acest fișier, cu data și greșeala din care
