@@ -25,12 +25,20 @@ date.anunturi.forEach(o => {
   const c = corectii.get(idAnunt(o.u));
   if (!c) return;
   const ce = [];
-  if (c.mpu && o.a !== c.mpu) { ce.push(`${c.mpu} mp utili (anunțul: ${o.a ?? '-'})`); o.a = c.mpu; }
-  if (c.curte != null && o.gm !== c.curte) { ce.push(`curte liberă ~${c.curte} mp (anunțul: ${o.gm ?? '-'})`); o.gm = c.curte; o.g = `curte libera ~${c.curte} mp`; }
+  // O corectie se poate schimba a doua oara (casa de pe Celibidache: mpu 117 din tabelul
+  // agentului, apoi 104 din certificatul energetic, apoi curtea din extrasul de carte
+  // funciara, 2026-12-11). Cifra din anunt se citeste din textul scris prima data, iar
+  // textul se rescrie cu toate corectiile de acum; la a doua rulare iese identic.
+  const vechi = String(o.warn || '');
+  const dinText = re => (vechi.match(re) || [])[1];
+  const anuntA = dinText(/mp utili \(anunțul: ([^)]+)\)/);
+  const anuntG = dinText(/curte liberă ~\d+ mp \(anunțul: ([^)]+)\)/);
+  if (c.mpu && (o.a !== c.mpu || anuntA !== undefined)) { ce.push(`${c.mpu} mp utili (anunțul: ${anuntA ?? o.a ?? '-'})`); o.a = c.mpu; }
+  if (c.curte != null && (o.gm !== c.curte || anuntG !== undefined)) { ce.push(`curte liberă ~${c.curte} mp (anunțul: ${anuntG ?? o.gm ?? '-'})`); o.gm = c.curte; o.g = `curte libera ~${c.curte} mp`; }
   if (c.teren) ce.push(`teren ${c.teren} mp`);
   const warn = `Corectat din acte și de la agent: ${ce.length ? ce.join(', ') : 'vezi tools/corectii.json'}.`;
-  if (ce.length > (c.teren ? 1 : 0) || !String(o.warn || '').startsWith('Corectat')) {
-    o.warn = String(o.warn || '').startsWith('Corectat') ? o.warn : warn;
+  if ((ce.length > (c.teren ? 1 : 0) || !vechi.startsWith('Corectat')) && o.warn !== warn) {
+    o.warn = warn;
     n++;
     console.log(idAnunt(o.u), '-', o.warn);
   }

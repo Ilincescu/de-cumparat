@@ -40,98 +40,130 @@
   {
    "id": "IDJfcc",
    "ce": "Gusterita, strada Sergiu Celibidache 4, IPRESTIGE, 223.700 EUR",
-   "mpu": 117,
-   "sursa": "planul cu tabelul de suprafete trimis de agent prin Mihai pe 2026-12-11: 117,2 mp utili, parter 58,7 (cu camara de 1,0) si mansarda 58,5; balconul de 1,6 in plus. Anuntul scrie 120. Mansarda e socotita toata podeaua, de la perete la perete, fara prag de inaltime. docs/case/gusterita-celibidache-4.md"
+   "mpu": 104,
+   "teren": 300,
+   "curte": 192,
+   "sursa": "certificatul energetic inregistrat la auditor pe 2020-04-28, trimis de agent prin Mihai pe 2026-12-11: aria utila 103,64 mp (aria construita desfasurata 151,4 mp). Tabelul de suprafete al agentului da 117,2 mp, cu camerele de la perete la perete; folosim cifra mai mica, din certificat. docs/case/gusterita-celibidache-4.md Teren 300 mp si curte libera 192 mp (300 minus 108 mp teren pentru constructii) din extrasul de carte funciara generat pe 2026-09-08, trimis de agent pe 2026-12-11; garajul nu e trecut in carte, deci curtea reala poate fi mai mica."
   },
   {
    "id": "IDIVSB",
    "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul TABOO",
-   "mpu": 117,
-   "sursa": "ca la IDJfcc: tabelul de suprafete trimis de agent (Mihai, 2026-12-11)"
+   "mpu": 104,
+   "teren": 300,
+   "curte": 192,
+   "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11)."
   },
   {
    "id": "IDJpRA",
    "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul TABOO, al doilea anunt",
-   "mpu": 117,
-   "sursa": "ca la IDJfcc: tabelul de suprafete trimis de agent (Mihai, 2026-12-11)"
+   "mpu": 104,
+   "teren": 300,
+   "curte": 192,
+   "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11)."
   },
   {
    "id": "IDIrXe",
    "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul I-Imob",
-   "mpu": 117,
-   "sursa": "ca la IDJfcc: tabelul de suprafete trimis de agent (Mihai, 2026-12-11)"
+   "mpu": 104,
+   "teren": 300,
+   "curte": 192,
+   "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11)."
   },
   {
    "id": "IDJhHW",
    "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul Caburgan",
-   "mpu": 117,
-   "sursa": "ca la IDJfcc: tabelul de suprafete trimis de agent (Mihai, 2026-12-11)"
+   "mpu": 104,
+   "teren": 300,
+   "curte": 192,
+   "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11)."
   },
   {
    "id": "IDJhuK",
    "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul Virtual Imobiliare",
-   "mpu": 117,
-   "sursa": "ca la IDJfcc: tabelul de suprafete trimis de agent (Mihai, 2026-12-11)"
+   "mpu": 104,
+   "teren": 300,
+   "curte": 192,
+   "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11)."
   },
   {
    "id": "IDJht8",
    "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul GRN Top Invest",
-   "mpu": 117,
-   "sursa": "ca la IDJfcc: tabelul de suprafete trimis de agent (Mihai, 2026-12-11)"
+   "mpu": 104,
+   "teren": 300,
+   "curte": 192,
+   "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11)."
   },
   {
    "id": "IDJ2iU",
    "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul HBS Expert",
-   "mpu": 117,
-   "sursa": "ca la IDJfcc: tabelul de suprafete trimis de agent (Mihai, 2026-12-11)"
+   "mpu": 104,
+   "teren": 300,
+   "curte": 192,
+   "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11)."
   },
   {
    "id": "IDIRWm",
    "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul New Concept Living",
-   "mpu": 117,
-   "sursa": "ca la IDJfcc: tabelul de suprafete trimis de agent (Mihai, 2026-12-11)"
+   "mpu": 104,
+   "teren": 300,
+   "curte": 192,
+   "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11)."
   },
   {
    "id": "IDIRWD",
    "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul Welhome",
-   "mpu": 117,
-   "sursa": "ca la IDJfcc: tabelul de suprafete trimis de agent (Mihai, 2026-12-11)"
+   "mpu": 104,
+   "teren": 300,
+   "curte": 192,
+   "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11)."
   },
   {
    "id": "IDJkQo",
    "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul Azura Estate",
-   "mpu": 117,
-   "sursa": "ca la IDJfcc: tabelul de suprafete trimis de agent (Mihai, 2026-12-11)"
+   "mpu": 104,
+   "teren": 300,
+   "curte": 192,
+   "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11)."
   },
   {
    "id": "IDJibH",
    "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul Living Vision",
-   "mpu": 117,
-   "sursa": "ca la IDJfcc: tabelul de suprafete trimis de agent (Mihai, 2026-12-11)"
+   "mpu": 104,
+   "teren": 300,
+   "curte": 192,
+   "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11)."
   },
   {
    "id": "IDJk3x",
    "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul Atum Imobiliare",
-   "mpu": 117,
-   "sursa": "ca la IDJfcc: tabelul de suprafete trimis de agent (Mihai, 2026-12-11)"
+   "mpu": 104,
+   "teren": 300,
+   "curte": 192,
+   "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11)."
   },
   {
    "id": "IDJdeG",
    "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul MAAC Imobiliare",
-   "mpu": 117,
-   "sursa": "ca la IDJfcc: tabelul de suprafete trimis de agent (Mihai, 2026-12-11)"
+   "mpu": 104,
+   "teren": 300,
+   "curte": 192,
+   "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11)."
   },
   {
    "id": "IDJcXI",
    "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul preluat de pe OLX",
-   "mpu": 117,
-   "sursa": "ca la IDJfcc: tabelul de suprafete trimis de agent (Mihai, 2026-12-11)"
+   "mpu": 104,
+   "teren": 300,
+   "curte": 192,
+   "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11)."
   },
   {
    "id": "https://www.olx.ro/d/oferta/casa-de-vanzare-in-sibiu-proprietar-IDl6zzc.html",
    "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul OLX, cont de persoana fizica",
-   "mpu": 117,
-   "sursa": "ca la IDJfcc: tabelul de suprafete trimis de agent (Mihai, 2026-12-11)"
+   "mpu": 104,
+   "teren": 300,
+   "curte": 192,
+   "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11)."
   }
  ]
 }
