@@ -73,6 +73,11 @@ Mihai, 2026-12-11: „vreau mai degraba cand sunt la egalitate sa compar sa vad,
 - Baia de la mansardă, lângă dormitoare, plus WC la parter; aici e o singură baie, la parter.
 - Extrasul de carte funciară primit: teren 300 mp, fără sarcini.
 
+**Când alegi una sau alta:**
+- Celibidache 4: dacă vrei curte folosibilă, garaj, baie lângă dormitoare și o casă gata de mutat, deja vizionată.
+- Oltețului: dacă spațiul din casă și prețul contează mai mult: cu ~40% mai mult loc și ~24.400 € mai puțin.
+- Înainte de Oltețului: vizionare, extras de carte funciară, numărul casei și cât din curte e verde (în poze se văd pietriș și un șopron).
+
 **Nu se știe încă:**
 - Oltețului: adresa și lotul, 326 sau 313 mp în carte, șopronul, cât e verde, anul (2000 sau 2012), comisionul Casa Invest, dacă Mihai a vizionat-o.
 - Celibidache: înălțimile de la mansardă, canalizarea străzii pentru burlane, garajul în acte, cine a stat în casă.
@@ -89,6 +94,7 @@ Mihai, 2026-12-11: „vreau mai degraba cand sunt la egalitate sa compar sa vad,
 ## Istoric
 | Data | Ce s-a întâmplat |
 |---|---|
+| 2026-12-11 | Mihai: „poti compara cea de pe primul loc, ce are fiecare sau de ce sa aleg una sau alta ?” și „sa salvezi asta undeva”. Comparația cu Celibidache 4 e în secțiunea de mai sus, cu „Când alegi una sau alta”. |
 | 2026-12-11 | Mihai: „Eu cu cei de la mac am vb”: a vorbit deja cu MAAC despre casă. Comisionul intră acum în prețul din punctaj („pune comisionul în punctaj, sau calculează prețul ținând cont și de asta”). |
 | 2026-12-11 | Mihai: „Și 2 este comision de 2 %, poți găsi proprietarul sau alta agenție cu 0 ?” și „Contează la preț”. Toate cele 5 anunțuri găsite sunt de agenție: 4 de la MAAC și 1 de la Casa Invest, care nu scrie comisionul. Nu am găsit niciun anunț de la proprietar. Cu comisionul de 2% inclus, casa rămâne pe locul 2: costul total de 206.164 € (cu notarul) îi dă aceleași 82 de puncte. |
 | 2026-12-11 | Mihai: „Oare poți găsi locația pe harta ?”. Am comparat planul de amplasament cu harta OpenStreetMap și cu poza aeriană. Rezultat: unul din două loturi vecine de pe partea de vest a străzii Oltețului, chiar la sud de strada Anul 1848. |
