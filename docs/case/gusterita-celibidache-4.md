@@ -113,6 +113,7 @@
 ## Hotărârile lui Mihai
 | Data | Cuvintele lui |
 |---|---|
+| 2026-12-11 | „dar ei nu cer bani pe garaj, sau crezi ca cer ?”. Nu cer separat, dar îl vând: 8 din cele 14 anunțuri din instantaneu îl pomenesc, 6 îl au în titlu. **Totuși e o pârghie slabă de preț** și nu se mai folosește ca argument principal: construcția e un șopron (nisip pe jos, rogojini de stuf și OSB pe schelet de lemn), deci valorează puțin, iar un vânzător care refuză să-l intabuleze nu lasă bani pentru el. Argumentele tari rămân cele 3 luni pe piață cu preț în scădere, casa goală de 8 luni și hidroizolația nelămurită. |
 | 2026-12-11 | „garajul nu il intabuleaza ti-am mai tot zis salveaza asta undeva”. **Garajul nu va fi intabulat.** Nu se mai cere, nu se mai pune ca variantă („intabulat înainte de antecontract sau prețul fără el”) și nicio ofertă nu se condiționează de el. Singura urmare pentru preț: se cumpără o casă cu un garaj care nu e în acte, și atât. |
 | 2026-12-11 | „garajul nu e intabulat ti-am mai zis de multe ori, salveaza”. Nu se mai întreabă „dacă e intabulat”: se spune ca fapt, iar extrasul se cere ca să se vadă ce e trecut pe teren și construcții. |
 | 2026-12-11 | „Agentul cu care vorbesc nu prea îmi place pot să contactez direct proprietarul ? Să ai dau o ofertă în mână ?” |
