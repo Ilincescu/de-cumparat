@@ -1,0 +1,88 @@
+# Mașini: ce am aflat despre modele (istoric)
+
+Un singur loc pentru ce am investigat despre mașini. Fiecare constatare are dată și sursă.
+Când investighez altceva despre un model (curea, motor, probleme cunoscute), adaug un rând sau o secțiune aici, în aceeași sesiune.
+
+## 1. Cerința lui Mihai: cam cât un Duster (2026-12-11)
+
+- Vitara a ieșit de trei ori în top 3 și Mihai a spus că e prea mică: „aș vrea să fie cam cât un Duster ca dimensiuni”.
+- Prag: **lungime de cel puțin 4.300 mm** (Duster 4.341 mm). Modelele mai scurte nu intră în topul de 3 de pe `index.html`, în `top-masini.html` și în `tools/azi.js`. Semnul ⚡ (`tools/oferte-tari.js`) are încă lista veche `SUB_4_25`.
+- Lungimile sunt în `lungimi.js` (minimul găsit pentru generația din 2020–2024). Un model care nu e în listă trece.
+- Starea: lungimile vin din rezumatele căutării web, nu din paginile deschise, deci **neverificate pe pagina sursei**. Unde sursele diferă, am luat minimul.
+
+## 2. Vitara față de Duster (2022, 2026-12-11)
+
+| | Suzuki Vitara | Dacia Duster | Diferență |
+|---|---|---|---|
+| Lungime | 4.175 mm | 4.341 mm | −166 mm |
+| Lățime fără oglinzi | 1.775 mm | 1.804 mm | −29 mm |
+| Înălțime | 1.595–1.610 mm | 1.682–1.693 mm | ~−90 mm |
+| Ampatament | 2.500 mm | 2.673–2.676 mm | ~−175 mm |
+| Portbagaj | 289–375 l | 445–517 l | ~−100 l |
+
+Surse: [CarsGuide Vitara](https://www.carsguide.com.au/suzuki/vitara/car-dimensions/2022), [AutoTijd Vitara](https://autotijd.be/en/dimensions/suzuki/vitara-2018-2024), [Carwow Vitara](https://www.carwow.co.uk/suzuki/vitara/specifications), [AutoTijd Duster](https://autotijd.be/en/dimensions/dacia/duster-2022-2024), [Vehiclescore Duster](https://vehiclescore.co.uk/car-dimensions-check/dacia/duster), [Carwow Duster](https://carwow.co.uk/dacia/duster/specifications).
+
+## 3. Lungimea modelelor din listă (mm, 2026-12-11)
+
+Modelele sub 4.300 mm sunt cele scoase din top. Coloana „sursă” e prima sursă dată de căutare.
+
+| Model | Lungime mm | Intră? | Sursă |
+|---|---|---|---|
+| Dacia Duster | 4341–4343 | da | [autotijd](https://autotijd.be/en/dimensions/dacia/duster-2022-2024) |
+| Ford Puma | 4186–4207 | nu | [auto-data](https://www.auto-data.net/en/x-41458) |
+| Dacia Sandero / Stepway | 4088 / 4099 | nu | [auto-data](https://auto-data.net/en/dacia-sandero-iii-1.0-tce-91hp-cvt-43540) |
+| Peugeot 2008 | 4300–4304 | da, la limită | [vehiclesizes](https://www.vehiclesizes.com/cars/peugeot/2008/2008-ii-facelift-2023-suv) |
+| Ford EcoSport | 4096 (altă pagină: 4273 cu roata pe hayon) | nu | [auto-data](https://www.auto-data.net/en/ford-ecosport-ii-facelift-2017-1.0-ecoboost-100hp-41412) |
+| Renault Captur II | 4227–4239 | nu | [auto-data](https://www.auto-data.net/en/renault-captur-ii-facelift-2024-1.3-tce-140hp-mild-hybrid-51508) |
+| Volkswagen T-Cross | 4108–4135 | nu | [auto-data](https://www.auto-data.net/en/volkswagen-t-cross-facelift-2023-1.0-tsi-110hp-50253) |
+| Renault Arkana | 4568 | da | [autotijd](https://autotijd.be/en/dimensions/renault/arkana) |
+| Opel Crossland | 4217–4229 | nu | [auto-data](https://www.auto-data.net/en/opel-crossland-facelift-2020-1.2i-83hp-41579) |
+| Skoda Kamiq | 4241 | nu | [auto-data](https://auto-data.net/en/skoda-kamiq-model-2473) |
+| Peugeot 3008 | 4447 | da | [auto-data](https://www.auto-data.net/en/peugeot-3008-model-577) |
+| Hyundai Kona (gen. 1) | 4205–4215 | nu | [autotijd](https://autotijd.be/en/dimensions/hyundai/kona-2021-2023) |
+| Ford Kuga | 4614–4629 | da | [auto-data](https://www.auto-data.net/en/ford-kuga-iii-generation-6739) |
+| Kia Sportage (Europa) | 4515 | da | [automobiledimension](https://automobiledimension.com/model/kia/sportage) |
+| Opel Grandland | 4477 | da | [auto-data](https://auto-data.net/en/opel-grandland-facelift-2021-generation-8518) |
+| SsangYong / KGM Tivoli | 4225 | nu | [auto-data](https://auto-data.net/en/ssangyong-tivoli-facelift-2019-1.6-e-xdi-136hp-42785) |
+| Seat Arona | 4153 | nu | [auto-data](https://www.auto-data.net/en/seat-arona-facelift-2021-generation-8465) |
+| Nissan Juke | 4210 | nu | [autotijd](https://autotijd.be/en/dimensions/nissan/juke-2019-2024) |
+| Mazda CX-30 | 4395 | da | [automobiledimension](https://www.automobiledimension.com/model/mazda/cx-30) |
+| Jeep Renegade | 4236 | nu | [auto-data](https://www.auto-data.net/en/jeep-renegade-facelift-2019-2.0-multijet-140hp-4x4-35850) |
+| MG ZS | 4314–4323 | da, la limită | [autotijd](https://autotijd.be/en/dimensions/mg/zs-2021-2024) |
+| Nissan Qashqai (J12) | 4425 | da | [auto-data](https://www.auto-data.net/en/nissan-qashqai-iii-j12-1.3-dig-t-158hp-mild-hybrid-4x4-xtronic-43430) |
+| Volkswagen T-Roc | 4236 | nu | [auto-data](https://www.auto-data.net/en/x-45209) |
+| Suzuki S-Cross | 4300–4305 | da, la limită | [auto-data](https://auto-data.net/en/suzuki-s-cross-iii-1.5-dualjet-116hp-hybrid-ags-46719) |
+| Suzuki Vitara | 4175 (facelift 2024: 4275) | nu | [auto-data](https://www.auto-data.net/en/suzuki-vitara-iv-facelift-2018-generation-6598) |
+| Jeep Compass | 4394–4404 | da | [auto-data](https://www.auto-data.net/en/jeep-compass-ii-mp-facelift-2021-1.3-gse-t4-130hp-43188) |
+| Hyundai Tucson | 4500–4640 (surse în dezacord) | da | [autotijd](https://autotijd.be/en/dimensions/hyundai/tucson-2021-2024) |
+| MG HS | 4574 | da | [autotijd](https://autotijd.be/en/dimensions/mg/hs-2020-2023) |
+| Citroën C3 | 3996 | nu | [auto-data](https://www.auto-data.net/en/citroen-c3-iii-facelift-2020-1.2-puretech-83hp-39381) |
+| Opel Mokka (B) | 4151 | nu | [auto-data](https://www.auto-data.net/en/opel-mokka-b-generation-7931) |
+| Citroën C5 Aircross | 4500 | da | [auto-data](https://www.auto-data.net/en/citroen-c5-aircross-i-phase-ii-2022-generation-8774) |
+| Seat Ateca | 4381 | da | [auto-data](https://www.auto-data.net/en/seat-ateca-i-facelift-2020-2.0-tsi-190hp-4drive-dsg-41104) |
+| Fiat 500X | 4248–4273 | nu | [auto-data](https://www.auto-data.net/en/fiat-500x-urban-facelift-2018-generation-6591) |
+| Dacia Logan | 4396 | da | [auto-data](https://www.auto-data.net/en/dacia-logan-iii-1.0-tce-91hp-44315) |
+| Skoda Karoq | 4382–4390 | da | [auto-data](https://auto-data.net/en/skoda-karoq-facelift-2021-1.0-tsi-110hp-49130) |
+| MG EHS | 4574–4610 | da | [autotijd](https://autotijd.be/en/dimensions/mg/ehs) |
+| Toyota C-HR | 4390 | da | [auto-data](https://www.auto-data.net/en/toyota-c-hr-i-facelift-2020-generation-7394) |
+| Toyota RAV4 | 4600–4615 | da | [cars-data](https://cars-data.com/en/toyota/rav4/dimensions) |
+| Suzuki Ignis | 3700 | nu | [auto-data](https://www.auto-data.net/en/suzuki-ignis-model-1890) |
+| Mazda CX-5 | 4550–4575 | da | [auto-data](https://www.auto-data.net/en/mazda-cx-5-model-1944) |
+| Audi Q3 | 4484–4485 | da | [autotijd](https://autotijd.be/en/dimensions/audi/q3-2019-2025) |
+| Kia Niro (din 2022) | 4420 | da | [auto-data](https://www.auto-data.net/en/kia-niro-ii-e-niro-64.8-kwh-204hp-45731) |
+| Renault Koleos | 4672–4673 | da | [auto-data](https://auto-data.net/en/renault-koleos-ii-phase-ii-2019-2.0-blue-dci-184hp-4x4-i-x-tronic-52124) |
+| Nissan X-Trail (T32; T33 din 2022, ~4680, necăutat) | 4690 | da | [auto-data](https://www.auto-data.net/en/nissan-x-trail-iii-t32-facelift-2017-2.5i-171hp-4wd-xtronic-cvt-49584) |
+| Dacia Lodgy | 4498 | da | [auto-data](https://www.auto-data.net/en/dacia-lodgy-facelift-2017-generation-6290) |
+
+Fără lungime (trec filtrul, neverificate): Opel Combo, Citroën Berlingo, VW Caddy, Peugeot Partner, Renault Express, Dacia Dokker (utilitare, scoase oricum ca „marfă”), plus mărci rare din listă (BMW X5, Audi A3/A4/Q5, VW Tiguan, Opel Astra, Peugeot 308 și 5008 etc.).
+
+## 4. Cum se ordonează topul de 3 (2026-12-11)
+
+- Scor = cât sub prețul estimat (regresie pe model, vârstă, km), minus bonusul de durabilitate din `calitate.js`. Cel mai mic scor e primul.
+- Peste 20% sub estimare nu intră (suspect: momeală sau avarie). Maximum 2 din același model.
+- Semnul ⚡ e altă măsură: cel puțin 20% sub mediana anunțurilor cu același model, anul ±1, km ±30.000, văzute în ultimele 7 zile. Urcă anunțul primul în lista de jos, nu în top.
+- Peugeot 2008 1.5 BlueHDi (10.600 €, Bârlad): ⚡ 21% sub mediană, 17% sub estimarea din regresie. Înainte de criteriul de lungime era pe locul 39 din 567. După, e pe locul 4; primele trei sunt Kia Sportage și doi Duster (calcul pe `masini.json` din 2026-12-11).
+
+## 5. Neverificat
+
+- `masini.json`, câmpul `observatii`, spune să eviți Peugeot 2008 1.2 și 1.5 din cauza curelei în baie de ulei. Nu am verificat dacă se aplică și motorului 1.5 BlueHDi.
