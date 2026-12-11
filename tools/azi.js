@@ -31,6 +31,11 @@ if (RESPINSE_FARA_DATE.length) console.error(`ATENTIE tools/respinse.json: ${RES
 // Gusterita a stat pe locul 1 cu "curte 200 mp" si "77 mp utili" din fisa, desi
 // contractul si agentul dadeau ~100 mp de curte si mai putini mp utili (2026-12-11).
 const CORECTII = new Map(JSON.parse(fs.readFileSync(path.join(__dirname, 'corectii.json'), 'utf8')).case.map(c => [c.id, c]));
+// Un anunt dovedit pe poze ca fiind o casa anume (tools/aceeasi-casa.json) e acea casa,
+// nu o casa respinsa revenita cu alt ID. Dupa corectia la 117 mp, anuntul Virtual
+// Imobiliare al casei de pe Celibidache, pus de Storia la Terezian, semana cu casa
+// respinsa IDHeWV (Terezian, 117 mp, pret in 15%) si scotea toata casa din top (2026-12-11).
+const DOVEDITE = new Set(JSON.parse(fs.readFileSync(path.join(__dirname, 'aceeasi-casa.json'), 'utf8')).case.flatMap(c => c.anunturi || []));
 const ID_AP_RESPINSE = new Set((respinse.apartamente || []).map(x => x.id));
 const MASINI_RESPINSE = new RegExp(
   respinse.masini.map(x => x.model).concat(respinse.modele_prea_mici)
@@ -134,7 +139,7 @@ function motivePicareCasa(x) {
   // aceeasi casa in cartiere diferite. Dintre potriviri iau pretul cel mai apropiat:
   // casa de 180.000 € din Terezian era legata de Petru Maior (210.000 €), nu de
   // casa de pe Drumul Ocnei (180.000 €), care e ea (2026-12-11).
-  const r = respinse.case.filter(c => c.zona && c.mpu && c.mpu === x.mpu && x.pret
+  const r = !DOVEDITE.has(idAnunt(x.url)) && respinse.case.filter(c => c.zona && c.mpu && c.mpu === x.mpu && x.pret
     && Math.abs(x.pret - c.pret) <= c.pret * 0.15
     && fara(c.zona).split('/').map(p => p.trim()).some(p => p && z.includes(p)))
     .sort((a, b) => Math.abs(x.pret - a.pret) - Math.abs(x.pret - b.pret))[0];

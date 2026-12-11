@@ -36,6 +36,102 @@
    "ce": "Terezian, casa cu gradina, acces auto si garaj, 219.000 EUR, imobiliare.ro",
    "teren": 428,
    "sursa": "fisa casei din Terezian (docs/case/terezian-219k.md): acelasi titlu ca anunturile TABOO, lajumate si Storia ale casei de 219.000 EUR, care scriu teren 428 mp, din care ~300 mp liberi. imobiliare.ro scrie teren 300 mp, adica curtea libera, iar cu 300 anuntul era unit gresit cu casa de pe Celibidache (teren 300, acelasi pret la 2%) si ii dadea pretul de 219.000 (2026-12-11)."
+  },
+  {
+   "id": "IDJfcc",
+   "ce": "Gusterita, strada Sergiu Celibidache 4, IPRESTIGE, 223.700 EUR",
+   "mpu": 117,
+   "sursa": "planul cu tabelul de suprafete trimis de agent prin Mihai pe 2026-12-11: 117,2 mp utili, parter 58,7 (cu camara de 1,0) si mansarda 58,5; balconul de 1,6 in plus. Anuntul scrie 120. Mansarda e socotita toata podeaua, de la perete la perete, fara prag de inaltime. docs/case/gusterita-celibidache-4.md"
+  },
+  {
+   "id": "IDIVSB",
+   "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul TABOO",
+   "mpu": 117,
+   "sursa": "ca la IDJfcc: tabelul de suprafete trimis de agent (Mihai, 2026-12-11)"
+  },
+  {
+   "id": "IDJpRA",
+   "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul TABOO, al doilea anunt",
+   "mpu": 117,
+   "sursa": "ca la IDJfcc: tabelul de suprafete trimis de agent (Mihai, 2026-12-11)"
+  },
+  {
+   "id": "IDIrXe",
+   "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul I-Imob",
+   "mpu": 117,
+   "sursa": "ca la IDJfcc: tabelul de suprafete trimis de agent (Mihai, 2026-12-11)"
+  },
+  {
+   "id": "IDJhHW",
+   "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul Caburgan",
+   "mpu": 117,
+   "sursa": "ca la IDJfcc: tabelul de suprafete trimis de agent (Mihai, 2026-12-11)"
+  },
+  {
+   "id": "IDJhuK",
+   "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul Virtual Imobiliare",
+   "mpu": 117,
+   "sursa": "ca la IDJfcc: tabelul de suprafete trimis de agent (Mihai, 2026-12-11)"
+  },
+  {
+   "id": "IDJht8",
+   "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul GRN Top Invest",
+   "mpu": 117,
+   "sursa": "ca la IDJfcc: tabelul de suprafete trimis de agent (Mihai, 2026-12-11)"
+  },
+  {
+   "id": "IDJ2iU",
+   "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul HBS Expert",
+   "mpu": 117,
+   "sursa": "ca la IDJfcc: tabelul de suprafete trimis de agent (Mihai, 2026-12-11)"
+  },
+  {
+   "id": "IDIRWm",
+   "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul New Concept Living",
+   "mpu": 117,
+   "sursa": "ca la IDJfcc: tabelul de suprafete trimis de agent (Mihai, 2026-12-11)"
+  },
+  {
+   "id": "IDIRWD",
+   "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul Welhome",
+   "mpu": 117,
+   "sursa": "ca la IDJfcc: tabelul de suprafete trimis de agent (Mihai, 2026-12-11)"
+  },
+  {
+   "id": "IDJkQo",
+   "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul Azura Estate",
+   "mpu": 117,
+   "sursa": "ca la IDJfcc: tabelul de suprafete trimis de agent (Mihai, 2026-12-11)"
+  },
+  {
+   "id": "IDJibH",
+   "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul Living Vision",
+   "mpu": 117,
+   "sursa": "ca la IDJfcc: tabelul de suprafete trimis de agent (Mihai, 2026-12-11)"
+  },
+  {
+   "id": "IDJk3x",
+   "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul Atum Imobiliare",
+   "mpu": 117,
+   "sursa": "ca la IDJfcc: tabelul de suprafete trimis de agent (Mihai, 2026-12-11)"
+  },
+  {
+   "id": "IDJdeG",
+   "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul MAAC Imobiliare",
+   "mpu": 117,
+   "sursa": "ca la IDJfcc: tabelul de suprafete trimis de agent (Mihai, 2026-12-11)"
+  },
+  {
+   "id": "IDJcXI",
+   "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul preluat de pe OLX",
+   "mpu": 117,
+   "sursa": "ca la IDJfcc: tabelul de suprafete trimis de agent (Mihai, 2026-12-11)"
+  },
+  {
+   "id": "https://www.olx.ro/d/oferta/casa-de-vanzare-in-sibiu-proprietar-IDl6zzc.html",
+   "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul OLX, cont de persoana fizica",
+   "mpu": 117,
+   "sursa": "ca la IDJfcc: tabelul de suprafete trimis de agent (Mihai, 2026-12-11)"
   }
  ]
 }
