@@ -9,6 +9,7 @@
 - Casă cu parter și mansardă, garaj, teren de 300 sau 325 mp, finisată și mobilată în poze.
 - Cere cât cer, la mijloc, casele din Gușterița. Din ce am găsit în tot Sibiul, nicio casă activă nu e clar mai bună.
 - De lămurit: garajul nu e în cartea funciară, de ce s-a făcut hidroizolația parterului în 2025, anul real din acte și cât din mansardă are înălțime de om.
+- Toate cele 243 de poze, din 17 anunțuri, sunt văzute și salvate în `docs/case/poze/gusterita-celibidache-4/`. Ce arată ele e în „Ce știm sigur”.
 - Detaliile, cu toate sursele, sunt pe pagina casei.
 
 ## Anunțuri
@@ -28,19 +29,36 @@
 | [Storia](https://www.storia.ro/ro/oferta/casa-individuala-cu-4-camere-si-teren-300-mp-gusterita-sibiu-IDJibH) | 223.700 € | Living Vision | 2026-12-10 |
 | [Storia](https://www.storia.ro/ro/oferta/casa-individuala-4-camere-teren-300-de-mp-zona-gusterita-sibiu-IDJk3x) | 229.900 € | Atum Imobiliare | 2026-12-10, din 23 noiembrie |
 | [Storia](https://www.storia.ro/ro/oferta/cas-4-camere-de-vnzare-sibiu-guteria-120-mp-IDJdeG) | 229.900 € | MAAC Imobiliare | 2026-12-10, din 12 noiembrie |
-| [Storia](https://www.storia.ro/ro/oferta/casa-de-vanzare-in-sibiu-proprietar-IDJcXI) | 229.500 € | preluat de pe OLX | 2026-12-10 |
-| [OLX, „PROPRIETAR”](https://www.olx.ro/d/oferta/casa-de-vanzare-in-sibiu-proprietar-IDl6zzc.html) | 223.700 € | - | 2026-12-04; necitit, OLX nu se poate citi direct |
-| [Facebook](https://www.facebook.com/marketplace/item/1763324018094607/) | 229.500 € | VivoImob Sibiu, agentul vizionării | 2026-12-10; comision 0% |
+| [Storia](https://www.storia.ro/ro/oferta/casa-de-vanzare-in-sibiu-proprietar-IDJcXI) | 229.500 € | preluat de pe OLX, de pe un cont de agenție | 2026-12-11; textul e cuvânt cu cuvânt al Living Vision |
+| [OLX, „PROPRIETAR”](https://www.olx.ro/d/oferta/casa-de-vanzare-in-sibiu-proprietar-IDl6zzc.html) | 223.700 € | cont de persoană fizică | 2026-12-11, citit în browser: textul e al Living Vision, cele 8 poze sunt ale MAAC fără siglă; nu se poate spune dacă e proprietarul |
+| [Facebook](https://www.facebook.com/marketplace/item/1763324018094607/) | 229.500 € | VivoImob Sibiu, agentul vizionării | 2026-12-11; comision 0%, 5 poze |
 | [Storia](https://www.storia.ro/ro/oferta/vand-casa-individuala-in-sibiu-gusterita-4-cam-garaj-IDJ16E) | 234.900 / 245.000 € | - | șters |
 
 ## Ce știm sigur
 | Ce | Sursa |
 |---|---|
 | 116,2 mp utili: parter 57,7 (living 38,7, bucătărie 9,2), mansardă 58,5 (dormitoare 17,4 / 13,6 / 9,2, baie 5,5) | planul primit de Mihai |
+| Alt plan, din anunțul Atum, dă 112,6 mp: parter 57,2 (living 36,6, bucătărie 9,3, hol 7,2, baie 4,0), mansardă 55,4 (dormitoare 16,2 / 12,8 / 10,8, hol 11,9, baie 3,75) | pozele 139 și 140 din `poze/gusterita-celibidache-4/` |
 | Garajul e folosibil, dar nu e în cartea funciară | vizionarea din 2026-12-09 |
 | Pârâul de lângă e foarte mic; din casă autostrada nu se aude | vizionarea din 2026-12-09 |
 | Pe harta de inundații a Apelor Române e în zona „o dată la 100 de ani”, nu în cea „o dată la 10 ani” | harta oficială, citită pe 2026-12-10 (pagina casei, Riscuri) |
-| „Hidroizolație la parter, 2025” scrie în 8 din cele 15 anunțuri de pe Storia | descrierile anunțurilor, 2026-12-10 |
+| „Hidroizolație la parter, 2025” scrie în 9 din cele 17 anunțuri (8 din 15 pe Storia, plus OLX); IPRESTIGE scrie „refăcută”, deci a mai fost una | descrierile anunțurilor, 2026-12-11 |
+| Anunțurile se contrazic la an: 2000 (I-Imob), 2007 (Atum, Azura, MAAC, GRN în text), 2008 (TABOO), 2010 (IPRESTIGE, HBS, Caburgan, New Concept, Welhome). Trei scriu „nouă”, deși Atum scrie „renovată în 2020, mai ales finisajele interioare” | descrierile celor 17 anunțuri, 2026-12-11 |
+| Și la mp: 110 utili (8 anunțuri), 117 (TABOO), 120 (5), 124 (I-Imob); construiți 131 (TABOO), 150 (MAAC), 165 desfășurați (I-Imob, IPRESTIGE, GRN). Atum: amprenta la sol ~75 mp, deschidere la stradă 16 m, curte liberă 225 mp | descrierile celor 17 anunțuri |
+| Caloriferele sunt „din aluminiu” la TABOO și „din oțel” la I-Imob și Atum; centrala Ariston e din 2025 la 9 anunțuri | descrierile anunțurilor |
+| Texte copiate: OLX „PROPRIETAR” și copia lui de pe Storia au textul Living Vision; Caburgan = Virtual Imobiliare; New Concept = Welhome (același număr intern) | descrierile anunțurilor |
+| Pozele: 243 în cele 17 anunțuri, 168 fotografii diferite. Fiecare e salvată o dată în `docs/case/poze/gusterita-celibidache-4/`, cu `index.json` (ce anunț a urcat-o) și `note-poze.json` (ce se vede în fiecare) | descărcate și comparate pe 2026-12-11 |
+| Nicio poză din interior nu arată pete, mucegai, igrasie sau fisuri. Pozele sunt însă cu unghi larg și foarte luminate, deci asta nu dovedește că nu sunt | toate cele 168 |
+| Burlanul din dreapta ușii de la intrare se termină într-o țeavă dusă oblic pe pavaj, la ~1 m de perete. În spate, de la burlan pleacă pe iarbă o țeavă lungă de PVC, cu capăt portocaliu, de canalizare. Cineva duce apa de ploaie departe de ziduri | pozele 1, 10, 69, 70, 148 (față), 2, 72, 146 (spate) |
+| Jos, pe ~30 cm, peretele e placat cu plăci deschise la culoare. Pe ele nu se vede umezeală în nicio poză | pozele 2, 30, 145, 146 |
+| Baia de la parter are tavan fals din plăci de birou, cu bandă albastră lipită pe margini, și pe ușă o pictogramă de WC ca la birou | pozele 12, 13, 60, 95 |
+| Clădirea albă din fundul curții pavate e garajul: din panouri, pe două niveluri, cu geamuri de plastic. Înăuntru, pe jos e nisip, nu pardoseală. Pereții sunt din rogojini de stuf și plăci OSB pe schelet de lemn, cu tavan fals și lămpi de birou. Nu e spațiu de locuit | pozele 1, 121, 149 (afară), 51, 99, 147 (înăuntru) |
+| În față curtea e aproape toată pavată, cu mușchi în rosturi pe alocuri. Gazonul e doar în spate, între casă și un gard de beton, cu grătarul de cărămidă. Casa vecinului din stânga e chiar pe marginea curții pavate | pozele 70, 121, 72, 145 |
+| La Azura, poza grădinii e marcată de Storia „editată cu AI”, cu iarbă deasă și soare. În celelalte poze iarba e rară. Toate pozele MAAC sunt marcate „editată cu AI”, iar anunțul OLX „PROPRIETAR” are aceleași poze, fără siglă | pozele 111, 150–155, 152, 154, 157 |
+| Mansarda: tavan înclinat în toate camerele. În baia de sus, cada cu hidromasaj și WC-ul stau sub pantă | pozele 6, 38, 94, 108 |
+| Scara spre mansardă are trepte înalte, e cotită sus și nu are mână curentă pe partea liberă. Sus e o balustradă de lemn | pozele 5, 11, 62 |
+| Peste curte și peste stradă trec fire electrice aeriene | pozele 148, 160 |
+| Sub centrala din bucătărie țevile, printre ele cea galbenă de gaz, și cablurile sunt la vedere | poza 127 |
 | Livingul, dormitorul de 13,6 mp și balconul dau spre sud-sud-vest | Street View și satelit, 2026-12-10 |
 | Prețul a scăzut de la 245.000 € (2026-09-21) la 223.700 € (2026-12-02), în aceleași zile la toate agențiile | istoricul anunțurilor (pagina casei) |
 | Legea locuinței numără la suprafața utilă toată podeaua; cere 2,55 m la camerele de locuit, mansarda e scutită | anexa 1 la Legea 114/1996 |
@@ -60,6 +78,8 @@
 ## Hotărârile lui Mihai
 | Data | Cuvintele lui |
 |---|---|
+| 2026-12-11 | „Agentul cu care vorbesc nu prea îmi place pot să contactez direct proprietarul ? Să ai dau o ofertă în mână ?” |
+| 2026-12-11 | „Dar da uitate la toate pozele” |
 | 2026-12-10 | Mesajul pentru agent: fără „revin după vizionare”, fără adresă, fără prețul final; „ne gândim să facem o ofertă”, plus facturile la gaz, hidroizolația, gurile de plastic de lângă perete și burlanele prelungite. |
 
 ## Întrebări deschise
@@ -70,10 +90,15 @@
 - Releveul cu înălțimile: mansarda și tavanul de la parter.
 - Ce sunt gurile de plastic de lângă perete și de ce sunt burlanele prelungite.
 - Terenul: 300 sau 325 mp.
+- De ce are baia de la parter tavan fals de birou: ce e deasupra lui?
+- Planurile nu se potrivesc: 116,2 mp în cel primit de Mihai, 112,6 mp în cel de la Atum. Care e releveul din acte?
+- Ce s-a renovat în 2020 (Atum) și ce în 2025.
+- Anunțul OLX „PROPRIETAR” e chiar al proprietarului? Numele contului se poate compara cu cel din extrasul de carte funciară.
 
 ## Istoric
 | Data | Ce s-a întâmplat |
 |---|---|
+| 2026-12-11 | Descărcate și comparate toate pozele: 243 în 17 anunțuri, 168 diferite, salvate în repo. Citite toate descrierile, inclusiv cea de pe OLX. Interior fără urme vizibile de umezeală. Burlanele sunt prelungite, departe de ziduri. Garajul e neterminat pe dinăuntru. Baia de jos are tavan fals de birou. Anunțul „PROPRIETAR” are textul Living Vision și pozele MAAC. Mihai întreabă dacă poate merge direct la proprietar. |
 | 2026-12-10 | Găsit al 15-lea anunț pe Storia (Virtual Imobiliare) și cel de pe Facebook al agentului vizionării: 17 anunțuri în total. Estimată mansarda. Recăutat tot Sibiul: nimic clar mai bun. Pregătit mesajul pentru agent. |
 | 2026-12-09 | Vizionare. |
 | 2026-12-08 | TABOO coboară la 222.900 €, I-Imob la 223.600 €. |

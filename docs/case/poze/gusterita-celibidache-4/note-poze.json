@@ -1,0 +1,2923 @@
+{
+ "nota": "Ce se vede in fiecare din cele 168 de fotografii diferite ale casei (243 de poze in 17 anunturi), 2026-12-11. Descrierile au fost facute automat, foaie cu foaie; campul verificat arata pozele pe care le-am verificat eu, una cate una. In fisa casei intra doar ce e verificat.",
+ "poze": [
+  {
+   "nr": 1,
+   "fisier": "001.jpg",
+   "apare_in": [
+    "HBS-01",
+    "NewConcept-05",
+    "Welhome-05"
+   ],
+   "spatiu": "Fatada fata si curte pavata (intrare)",
+   "nivel": "exterior",
+   "ce_se_vede": "Casa cu parter si mansarda, tencuiala gri, soclu nevizibil clar la intrare, acoperis tigla rosie, ferestre PVC albe, balcon/ex-erker tencuit la etaj, usa de intrare retrasa sub nisa cu treapta. Pe stanga o anexa/hala alba (panouri) cu ferestre si porti.",
+   "defecte": [
+    "Burlan metalic (dreapta, langa usa) se termina deasupra pavajului si pare rupt/rasucit, iese oblic spre pavaj, nu e legat la canalizare pluviala vizibila",
+    "Burlanul din stanga usii coboara pe fatada pana la sol, fara colector vizibil",
+    "Cateva pete/umbre mai deschise pe tencuiala gri (stanga usii), tencuiala neuniforma",
+    "Pavaj cu rosturi uzate si usor denivelat in zona din stanga"
+   ],
+   "limitari": [],
+   "exterior": "Curte pavata cu pavele rosii/gri, fara iarba in fata; casa tencuita gri fara termosistem vizibil clar; acoperis tigla ceramica rosie; burlane metalice gri; anexa alba in stanga la cativa metri; vecin cu casa in dreapta, aproape; doua tuia in dreapta; garduri mici",
+   "nesigur": "Nu se poate stabili daca exista izolatie termica pe fatada; baza peretelui acoperita de pavaj/obiecte.",
+   "verificat": "burlan dus pe pavaj, verificat"
+  },
+  {
+   "nr": 2,
+   "fisier": "002.jpg",
+   "apare_in": [
+    "HBS-02",
+    "NewConcept-08",
+    "Welhome-08"
+   ],
+   "spatiu": "Fatada spate/lateral cu gradina",
+   "nivel": "exterior",
+   "ce_se_vede": "Fatada gri tencuita, geam PVC dublu si usa PVC alba, lucarna mansarda cu perete alb, soclu placat cu piatra/placi bej la baza, acoperis tigla rosie, burlan metalic. In dreapta o magazie/anexa cu tabla rosie si perete gri placat. Gazon.",
+   "defecte": [
+    "Teava PVC alba/bej lunga pe iarba, langa casa, aruncata jos (evacuare apa sau conducta neinstalata)",
+    "Soclul placat cu piatra are rosturi/placi neuniforme, cu pete si aspect mai murdar langa colt (zona stanga jos)",
+    "Burlanul din stanga coboara pana la sol fara evacuare vizibila",
+    "Un fir/sarma intinsa orizontal pe fatada (uscator?) si un cablu aerian"
+   ],
+   "limitari": [],
+   "exterior": "Gazon, vita de vie/arbust in stanga, trandafiri pe peretele anexei, vecin foarte aproape (casa galbena in spate); anexa joasa in dreapta aproape de casa",
+   "nesigur": "Teava de pe iarba: nu se vede la ce e legata.",
+   "verificat": "teava PVC pe iarba si soclu placat, verificat"
+  },
+  {
+   "nr": 3,
+   "fisier": "003.jpg",
+   "apare_in": [
+    "HBS-03",
+    "NewConcept-01",
+    "Welhome-01"
+   ],
+   "spatiu": "Living + zona de dining, open space",
+   "nivel": "parter",
+   "ce_se_vede": "Podea laminat/vinil imitatie lemn maro-gri, pereti albi, tavan fals gips-carton cu spoturi, canapea coltar maro, masa din lemn cu scaune albe, geam mare cu perdea alba, usa balcon in stanga",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": "Tip exact de pardoseala (laminat vs vinil).",
+   "verificat": null
+  },
+  {
+   "nr": 4,
+   "fisier": "004.jpg",
+   "apare_in": [
+    "HBS-04",
+    "NewConcept-15",
+    "Welhome-15"
+   ],
+   "spatiu": "Bucatarie (zona cu centrala si masina de spalat)",
+   "nivel": "parter",
+   "ce_se_vede": "Mobilier bucatarie visiniu, blat gri, plita pe gaz cu 4 ochiuri, masina de spalat, cuptor microunde, centrala termica murala pe perete alb, calorifer panou alb sub fereastra, fereastra PVC dubla cu gratar de metal afara, laminat gri",
+   "defecte": [
+    "Zona de sus a peretelui din stanga (langa tavan) pare cu usoara umbra la colt, nu clar"
+   ],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": "Umbra de la colt tavan poate fi doar lumina.",
+   "verificat": null
+  },
+  {
+   "nr": 5,
+   "fisier": "005.jpg",
+   "apare_in": [
+    "HBS-05",
+    "NewConcept-03",
+    "Welhome-03"
+   ],
+   "spatiu": "Scara spre mansarda si zona de dining",
+   "nivel": "parter",
+   "ce_se_vede": "Scara interioara cu trepte tip podest placate cu lemn/piatra si covorase antiderapante, perete alb, ferestre/usa spre balcon, masa dining cu scaune albe, spoturi, tavan fals; sub scara un panou/usa de lemn rezemat",
+   "defecte": [
+    "Un panou maro (usa sau placa) rezemat de peretele sub scara"
+   ],
+   "limitari": [
+    "Scara abrupta, cu trepte inalte si fara balustrada/mana curenta vizibila pe partea deschisa",
+    "Spatiu inchis sub scara"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": "verificat"
+  },
+  {
+   "nr": 6,
+   "fisier": "006.jpg",
+   "apare_in": [
+    "HBS-06",
+    "NewConcept-19",
+    "Welhome-19"
+   ],
+   "spatiu": "Dormitor matrimonial",
+   "nivel": "mansarda",
+   "ce_se_vede": "Parchet lemn deschis, pereti albi, tavan inclinat, pat cu tablie neagra, dulap negru cu oglinzi, comoda, fereastra Velux pe tavan sus in dreapta, usa lemn",
+   "defecte": [],
+   "limitari": [
+    "Tavan inclinat vizibil in dreapta si deasupra patului"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": "verificat"
+  },
+  {
+   "nr": 7,
+   "fisier": "007.jpg",
+   "apare_in": [
+    "HBS-07",
+    "NewConcept-20",
+    "Welhome-20"
+   ],
+   "spatiu": "Camera copil",
+   "nivel": "mansarda",
+   "ce_se_vede": "Parchet lemn deschis, pat o persoana, dulap/ etajera lemn, fereastra PVC cu perdea cu printese, calorifer alb sub fereastra, tavan inclinat",
+   "defecte": [],
+   "limitari": [
+    "Tavan inclinat taie o parte din camera in stanga",
+    "Camera relativ ingusta"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 8,
+   "fisier": "008.jpg",
+   "apare_in": [
+    "HBS-08"
+   ],
+   "spatiu": "Baie cu cada de hidromasaj",
+   "nivel": "mansarda",
+   "ce_se_vede": "Cada hidromasaj colt alb, gresie/faianta bej si banda negru-gri decorativa, fereastra PVC dubla cu deschidere glisanta/ batanta, vas WC alb, tavan alb cu spot",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": "Starea rosturilor nu se vede clar.",
+   "verificat": null
+  },
+  {
+   "nr": 9,
+   "fisier": "009.jpg",
+   "apare_in": [
+    "NewConcept-02",
+    "Welhome-02"
+   ],
+   "spatiu": "Zona dining spre living, vedere lunga",
+   "nivel": "parter",
+   "ce_se_vede": "Masa lunga din lemn cu scaune albe, podea imitatie lemn inchis, pereti albi, tavan fals cu spoturi, Velux sus dreapta, treapta/podest de lemn in dreapta jos, living in fundal cu canapea si comoda neagra",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 10,
+   "fisier": "010.jpg",
+   "apare_in": [
+    "NewConcept-04",
+    "Welhome-04"
+   ],
+   "spatiu": "Fatada fata si curte pavata",
+   "nivel": "exterior",
+   "ce_se_vede": "Aceeasi fatada ca in #1, vazuta din alt unghi: tencuiala gri, tigla rosie, anexa alba la stanga, curte pavata cu pavele rosii/gri",
+   "defecte": [
+    "Burlan metalic gri lung zace/atarna oblic langa usa, nu ajunge la scurgere (colt dreapta jos al casei)",
+    "Pavaj cu rosturi si pete, usor denivelat"
+   ],
+   "limitari": [],
+   "exterior": "Curte pavata mare, anexa alba/hala in stanga aproape de casa, vecini apropiati",
+   "nesigur": null,
+   "verificat": "verificat"
+  },
+  {
+   "nr": 11,
+   "fisier": "011.jpg",
+   "apare_in": [
+    "NewConcept-06",
+    "Welhome-06"
+   ],
+   "spatiu": "Scara si zona de dining",
+   "nivel": "parter",
+   "ce_se_vede": "Scara cu trepte lemn si covorase, usa/geam mare balcon cu perdea, masa lunga cu scaune albe, tavan fals cu spoturi",
+   "defecte": [],
+   "limitari": [
+    "Scara abrupta, trepte inalte, fara mana curenta vizibila pe latura deschisa"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": "verificat"
+  },
+  {
+   "nr": 12,
+   "fisier": "012.jpg",
+   "apare_in": [
+    "NewConcept-07",
+    "Welhome-07"
+   ],
+   "spatiu": "Baie/grup sanitar parter (cu faianta in carouri alb-negru)",
+   "nivel": "parter",
+   "ce_se_vede": "Faianta tip carouri alb/gri-negru pe pereti, lavoar alb, WC, dulap cu oglinda sus, radiator portprosop alb, tavan casetat tip placi (plafon fals cu casete)",
+   "defecte": [
+    "Tavan din casete/placi (tip birou) sugerand spatiu fost comercial/ adaptat"
+   ],
+   "limitari": [
+    "Baie mica"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": "tavan fals de birou, verificat"
+  },
+  {
+   "nr": 13,
+   "fisier": "013.jpg",
+   "apare_in": [
+    "NewConcept-09",
+    "Welhome-09"
+   ],
+   "spatiu": "Baie parter, cu usa marcata WC",
+   "nivel": "parter",
+   "ce_se_vede": "Usa lemn cu pictograma WC (barbati/femei), cabina de dus cu geam mat, fereastra PVC, faianta carouri, radiator portprosop, tavan casetat cu elemente albastre (banda/dispozitive)",
+   "defecte": [
+    "Doua obiecte albastre (banda/ senzori sau dopuri de protectie) fixate la tavan casetat",
+    "Pictograma WC pe usa - spatiu cu aspect de birou/comercial"
+   ],
+   "limitari": [
+    "Spatiu ingust"
+   ],
+   "exterior": null,
+   "nesigur": "Ce sunt obiectele albastre din tavan.",
+   "verificat": "tavan fals, banda albastra, pictograma WC, verificat"
+  },
+  {
+   "nr": 14,
+   "fisier": "014.jpg",
+   "apare_in": [
+    "NewConcept-10",
+    "Welhome-10"
+   ],
+   "spatiu": "Bucatarie, vedere spre geamuri",
+   "nivel": "parter",
+   "ce_se_vede": "Bucatarie visiniu, blat gri, plita, cuptor, hota, chiuveta cu doua cuve, backsplash marmura alb, calorifer panou alb, ferestre PVC cu mullions, tuia/verdeata afara, spoturi, laminat gri",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 15,
+   "fisier": "015.jpg",
+   "apare_in": [
+    "NewConcept-11",
+    "Welhome-11"
+   ],
+   "spatiu": "Living, fereastra mare",
+   "nivel": "parter",
+   "ce_se_vede": "Coltar maro, perdea alba pe fereastra mare, tavan fals cu spoturi, scaun alb, podea imitatie lemn inchis",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 16,
+   "fisier": "016.jpg",
+   "apare_in": [
+    "NewConcept-12",
+    "Welhome-12"
+   ],
+   "spatiu": "Living",
+   "nivel": "parter",
+   "ce_se_vede": "Coltar maro, scaune albe, tavan fals cu spoturi, pereti albi, podea imitatie lemn",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 17,
+   "fisier": "017.jpg",
+   "apare_in": [
+    "NewConcept-13",
+    "Welhome-13"
+   ],
+   "spatiu": "Living si dining, vedere lunga",
+   "nivel": "parter",
+   "ce_se_vede": "Coltar maro, scaune albe, in fundal masa dining; tavan fals cu spoturi, ferestre cu perdea",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 18,
+   "fisier": "018.jpg",
+   "apare_in": [
+    "NewConcept-14",
+    "Welhome-14"
+   ],
+   "spatiu": "Dining spre living si scara",
+   "nivel": "parter",
+   "ce_se_vede": "Masa de lemn cu scaune albe, tavan fals complex cu spoturi, Velux sus dreapta, trepte de lemn in dreapta, usa lemn in fund, comoda neagra",
+   "defecte": [],
+   "limitari": [
+    "Trepte/podest in dreapta, diferente de nivel in camera"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 19,
+   "fisier": "019.jpg",
+   "apare_in": [
+    "NewConcept-16",
+    "Welhome-16"
+   ],
+   "spatiu": "Bucatarie, vedere cu chiuveta si geamuri",
+   "nivel": "parter",
+   "ce_se_vede": "Mobilier visiniu, blat gri, chiuveta, plita gaz, cuptor, backsplash marmura, doua ferestre PVC cu mullions, calorifer panou alb, laminat gri inchis",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 20,
+   "fisier": "020.jpg",
+   "apare_in": [
+    "NewConcept-17",
+    "Welhome-17"
+   ],
+   "spatiu": "Camera mansarda cu dulap",
+   "nivel": "mansarda",
+   "ce_se_vede": "Parchet lemn, dulap alb-lemn, usa lemn spre hol in stanga, fereastra mica cu jaluzele albastre, calorifer alb, tavan inclinat, umerase/ suport haine",
+   "defecte": [],
+   "limitari": [
+    "Tavan inclinat in dreapta",
+    "Fereastra mica in panta"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 21,
+   "fisier": "021.jpg",
+   "apare_in": [
+    "NewConcept-18",
+    "Welhome-18"
+   ],
+   "spatiu": "Dormitor matrimonial",
+   "nivel": "mansarda",
+   "ce_se_vede": "Pat cu cuvertura gri, Velux/lucarna, calorifer alb, TV pe comoda, dulap negru, parchet, spoturi, tavan inclinat",
+   "defecte": [],
+   "limitari": [
+    "Tavan inclinat",
+    "Fereastra mica de mansarda (Velux)"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 22,
+   "fisier": "022.jpg",
+   "apare_in": [
+    "TABOO-01",
+    "TABOO2-01"
+   ],
+   "spatiu": "Dining/living spre scara",
+   "nivel": "parter",
+   "ce_se_vede": "Masa cu scaune albe, scara cu trepte lemn in dreapta, tavan fals cu spoturi, Velux sus, usa lemn in fund, living in stanga",
+   "defecte": [],
+   "limitari": [
+    "Diferenta de nivel/podest langa scara"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 23,
+   "fisier": "023.jpg",
+   "apare_in": [
+    "TABOO-02",
+    "TABOO2-02"
+   ],
+   "spatiu": "Living cu bibliotecă",
+   "nivel": "parter",
+   "ce_se_vede": "Coltar maro, masuta cu blat sticla, biblioteca alb-negru, tavan fals cu spoturi, podea imitatie lemn gri",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 24,
+   "fisier": "024.jpg",
+   "apare_in": [
+    "TABOO-03",
+    "TABOO2-03"
+   ],
+   "spatiu": "Dining spre living",
+   "nivel": "parter",
+   "ce_se_vede": "Masa cu scaune, living in fundal, tavan fals cu spoturi, comoda neagra, treapta de lemn jos stanga",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 25,
+   "fisier": "025.jpg",
+   "apare_in": [
+    "TABOO-04",
+    "TABOO2-04"
+   ],
+   "spatiu": "Scara si dining",
+   "nivel": "parter",
+   "ce_se_vede": "Scara de lemn cu trepte inalte placate, tavan fals cu spoturi, geam mare cu perdea, masa lunga cu scaune albe",
+   "defecte": [],
+   "limitari": [
+    "Scara abrupta, fara mana curenta pe latura deschisa",
+    "Spatiu sub scara ingust"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 26,
+   "fisier": "026.jpg",
+   "apare_in": [
+    "TABOO-05",
+    "TABOO2-05"
+   ],
+   "spatiu": "Bucatarie",
+   "nivel": "parter",
+   "ce_se_vede": "Mobilier visiniu, hota, plita, perdele rosii cu model, blat in forma de peninsula, laminat gri, spoturi",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 27,
+   "fisier": "027.jpg",
+   "apare_in": [
+    "TABOO-06",
+    "TABOO2-06"
+   ],
+   "spatiu": "Bucatarie, zona cu centrala si masina de spalat",
+   "nivel": "parter",
+   "ce_se_vede": "Plita gaz, masina de spalat, centrala termica murala, cuptor microunde, perdele, mobilier visiniu, laminat gri",
+   "defecte": [
+    "Cablu/ conducta vizibila langa centrala nu se vede clar"
+   ],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": "Eventuale conducte vizibile langa centrala.",
+   "verificat": null
+  },
+  {
+   "nr": 28,
+   "fisier": "028.jpg",
+   "apare_in": [
+    "TABOO-07",
+    "TABOO2-07"
+   ],
+   "spatiu": "Baie cu fereastra spre gard",
+   "nivel": "parter",
+   "ce_se_vede": "Lavoar pe dulap alb, WC, faianta carouri, fereastra PVC mare pe stanga, prin care se vede un gard de lemn/scandura foarte aproape",
+   "defecte": [],
+   "limitari": [
+    "Gard vecin la foarte mica distanta de fereastra, lumina limitata"
+   ],
+   "exterior": "Prin fereastra: gard din scanduri/placi de beton foarte aproape de casa",
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 29,
+   "fisier": "029.jpg",
+   "apare_in": [
+    "TABOO-08",
+    "TABOO2-08"
+   ],
+   "spatiu": "Baie, zona lavoar si dus",
+   "nivel": "parter",
+   "ce_se_vede": "Lavoar pe dulap alb, cabina dus cu geam mat, radiator portprosop, dulap lemn, priza, gresie gri inchis",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 30,
+   "fisier": "030.jpg",
+   "apare_in": [
+    "TABOO-09",
+    "TABOO2-09"
+   ],
+   "spatiu": "Gradina laterala",
+   "nivel": "exterior",
+   "ce_se_vede": "Gazon, trandafiri, perete tencuit gri in dreapta cu soclu placat, alee pavata in dreapta, gratar/ cuptor din caramida in fundal, gard/zid acoperit cu vita de vie, case vecine vizibile",
+   "defecte": [
+    "Soclul placat al casei (dreapta) are zone neuniforme"
+   ],
+   "limitari": [],
+   "exterior": "Gradina mica, ingradita cu zid/gard, gratar exterior din caramida, vecini la distanta mica",
+   "nesigur": null,
+   "verificat": "verificat"
+  },
+  {
+   "nr": 31,
+   "fisier": "031.jpg",
+   "apare_in": [
+    "TABOO-10",
+    "TABOO2-10"
+   ],
+   "spatiu": "Hol etaj cu balustrada",
+   "nivel": "mansarda",
+   "ce_se_vede": "Balustrada de lemn, usi lemn spre camere, parchet, spoturi, tavan inclinat",
+   "defecte": [],
+   "limitari": [
+    "Tavan inclinat",
+    "Hol mic"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 32,
+   "fisier": "032.jpg",
+   "apare_in": [
+    "TABOO-11",
+    "TABOO2-11"
+   ],
+   "spatiu": "Dormitor matrimonial",
+   "nivel": "mansarda",
+   "ce_se_vede": "Pat cu cuvertura crem, dulap alb-negru cu oglinzi, TV, Velux, calorifer, parchet",
+   "defecte": [],
+   "limitari": [
+    "Tavan inclinat"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 33,
+   "fisier": "033.jpg",
+   "apare_in": [
+    "TABOO-12",
+    "TABOO2-12"
+   ],
+   "spatiu": "Dormitor matrimonial, alt unghi",
+   "nivel": "mansarda",
+   "ce_se_vede": "Usa lemn, pat, TV pe comoda, Velux, calorifer, parchet",
+   "defecte": [],
+   "limitari": [
+    "Tavan inclinat"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 34,
+   "fisier": "034.jpg",
+   "apare_in": [
+    "TABOO-13",
+    "TABOO2-13"
+   ],
+   "spatiu": "Camera copil",
+   "nivel": "mansarda",
+   "ce_se_vede": "Pat cu sertar, covor cu strazi, parchet, fereastra cu perdea printese, dulap lemn",
+   "defecte": [],
+   "limitari": [
+    "Tavan inclinat"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 35,
+   "fisier": "035.jpg",
+   "apare_in": [
+    "TABOO-14",
+    "TABOO2-14"
+   ],
+   "spatiu": "Camera copil, alt unghi",
+   "nivel": "mansarda",
+   "ce_se_vede": "Pat cu sertar, dulap/etajera lemn, covor cu strazi, parchet",
+   "defecte": [],
+   "limitari": [
+    "Tavan inclinat"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 36,
+   "fisier": "036.jpg",
+   "apare_in": [
+    "TABOO-15",
+    "TABOO2-15"
+   ],
+   "spatiu": "Camera cu dulap si pat mic",
+   "nivel": "mansarda",
+   "ce_se_vede": "Dulap lemn-albastru, fereastra mica cu jaluzele, calorifer, pat, covor, parchet",
+   "defecte": [],
+   "limitari": [
+    "Tavan inclinat",
+    "Fereastra mica"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 37,
+   "fisier": "037.jpg",
+   "apare_in": [
+    "TABOO-16",
+    "TABOO2-16"
+   ],
+   "spatiu": "Camera cu dulap si comoda TV",
+   "nivel": "mansarda",
+   "ce_se_vede": "Dulap lemn-albastru, comoda TV, covor, parchet",
+   "defecte": [],
+   "limitari": [
+    "Tavan inclinat"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 38,
+   "fisier": "038.jpg",
+   "apare_in": [
+    "TABOO-17",
+    "TABOO2-17"
+   ],
+   "spatiu": "Baie mansarda cu cada hidromasaj",
+   "nivel": "mansarda",
+   "ce_se_vede": "Cada hidromasaj, WC cu capac mov, fereastra PVC, gresie neagra pe podea, faianta alba sus",
+   "defecte": [
+    "Cos de gunoi cu sac vizibil langa WC",
+    "Tavan inclinat deasupra zonei de cada"
+   ],
+   "limitari": [
+    "Tavan inclinat deasupra zonei"
+   ],
+   "exterior": null,
+   "nesigur": "Starea rosturilor.",
+   "verificat": "verificat"
+  },
+  {
+   "nr": 39,
+   "fisier": "039.jpg",
+   "apare_in": [
+    "TABOO-18",
+    "TABOO2-18"
+   ],
+   "spatiu": "Baie mansarda, zona lavoar",
+   "nivel": "mansarda",
+   "ce_se_vede": "Lavoar pe dulap alb-visiniu, oglinda cu rama rosie, radiator portprosop, dus manual, gresie neagra, usa lemn, WC cu capac mov",
+   "defecte": [],
+   "limitari": [
+    "Tavan inclinat"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 40,
+   "fisier": "040.jpg",
+   "apare_in": [
+    "TABOO-19",
+    "TABOO2-19"
+   ],
+   "spatiu": "Living",
+   "nivel": "parter",
+   "ce_se_vede": "Coltar maro, masuta cu blat sticla, biblioteca, tavan fals cu spoturi",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 41,
+   "fisier": "041.jpg",
+   "apare_in": [
+    "IImob-01"
+   ],
+   "spatiu": "Living mobilat modern",
+   "nivel": "parter",
+   "ce_se_vede": "TV mare pe perete, coltar gri, covor, plante, tavan fals cu spoturi, perdele bej, podea imitatie lemn",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 42,
+   "fisier": "042.jpg",
+   "apare_in": [
+    "IImob-02"
+   ],
+   "spatiu": "Dining si living cu scara",
+   "nivel": "parter",
+   "ce_se_vede": "Masa cu scaune albe, scara lemn in dreapta, oglinda mare, canapea, tavan fals complex",
+   "defecte": [],
+   "limitari": [
+    "Scara abrupta cu trepte inalte"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 43,
+   "fisier": "043.jpg",
+   "apare_in": [
+    "IImob-03"
+   ],
+   "spatiu": "Gradina si alee",
+   "nivel": "exterior",
+   "ce_se_vede": "Gazon verde, trandafiri, alee pavata, gratar zidit din caramida, gard din lemn, copac, case vecine",
+   "defecte": [
+    "Rosturi pavaj cu iarba/neuniform in partea dreapta jos"
+   ],
+   "limitari": [],
+   "exterior": "Gradina mica ingradita cu gard de lemn, gratar caramida in fund, vecini aproape",
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 44,
+   "fisier": "044.jpg",
+   "apare_in": [
+    "IImob-04"
+   ],
+   "spatiu": "Baie mansarda panoramic",
+   "nivel": "mansarda",
+   "ce_se_vede": "Cada, fereastra, WC cu capac mov, lavoar rosu-alb, tavan inclinat, faianta bej si alb-negru",
+   "defecte": [],
+   "limitari": [
+    "Tavan inclinat"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 45,
+   "fisier": "045.jpg",
+   "apare_in": [
+    "IImob-05"
+   ],
+   "spatiu": "Fatada fata, vara",
+   "nivel": "exterior",
+   "ce_se_vede": "Casa gri cu tigla rosie, anexa alba in stanga, curte pavata, tuia in dreapta, fire aeriene, gard",
+   "defecte": [],
+   "limitari": [],
+   "exterior": "Curte mare pavata, anexa alba, vecini aproape in dreapta",
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 46,
+   "fisier": "046.jpg",
+   "apare_in": [
+    "IImob-06"
+   ],
+   "spatiu": "Hol etaj cu balustrada",
+   "nivel": "mansarda",
+   "ce_se_vede": "Parchet lemn, balustrada lemn, ferestre PVC, calorifer, usa",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 47,
+   "fisier": "047.jpg",
+   "apare_in": [
+    "IImob-07"
+   ],
+   "spatiu": "Baie parter",
+   "nivel": "parter",
+   "ce_se_vede": "Faianta carouri alb-negru, lavoar, WC, fereastra PVC, dulap oglinda",
+   "defecte": [
+    "Teava/conducta alba vizibila pe perete langa WC (dreapta)"
+   ],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 48,
+   "fisier": "048.jpg",
+   "apare_in": [
+    "IImob-08",
+    "OLXpreluat-04",
+    "OLXproprietar-04"
+   ],
+   "spatiu": "Camera copil",
+   "nivel": "mansarda",
+   "ce_se_vede": "Pat, raft lemn, fereastra cu perdea printese, parchet",
+   "defecte": [],
+   "limitari": [
+    "Camera ingusta, tavan inclinat"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 49,
+   "fisier": "049.jpg",
+   "apare_in": [
+    "IImob-09"
+   ],
+   "spatiu": "Bucatarie",
+   "nivel": "parter",
+   "ce_se_vede": "Mobilier visiniu, perdele, centrala murala, masina de spalat, microunde, laminat gri",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 50,
+   "fisier": "050.jpg",
+   "apare_in": [
+    "IImob-10"
+   ],
+   "spatiu": "Camera cu dulap",
+   "nivel": "mansarda",
+   "ce_se_vede": "Usa lemn, dulap, fereastra cu jaluzele, pat, covor, parchet",
+   "defecte": [],
+   "limitari": [
+    "Tavan inclinat"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 51,
+   "fisier": "051.jpg",
+   "apare_in": [
+    "IImob-11"
+   ],
+   "spatiu": "Interior anexa/hala",
+   "nivel": "exterior (anexa)",
+   "ce_se_vede": "Spatiu mare cu pereti din stuf/trestie, grinzi de lemn aparente, tavan casetat cu corp de iluminat, usa alba, podea beton/ nisip neacoperita, cutii si lucruri depozitate",
+   "defecte": [
+    "Podea de beton brut/ pamant fara finisaj",
+    "Tavan casetat cu structura din lemn aparenta, aspect neterminat",
+    "Obiecte depozitate in dreapta"
+   ],
+   "limitari": [
+    "Spatiu neamenajat, fara incalzire vizibila"
+   ],
+   "exterior": "Anexa din lemn si panouri",
+   "nesigur": "Destinatia exacta (atelier/garaj/depozit).",
+   "verificat": "garajul pe dinauntru, verificat"
+  },
+  {
+   "nr": 52,
+   "fisier": "052.jpg",
+   "apare_in": [
+    "IImob-12"
+   ],
+   "spatiu": "Anexa vazuta din curte",
+   "nivel": "exterior",
+   "ce_se_vede": "Constructie alba cu acoperis tigla, geam mare la etaj, usi glisante jos, streasina din lemn, curte pavata cu pavele",
+   "defecte": [
+    "Streasina de lemn cu aspect imbatranit"
+   ],
+   "limitari": [],
+   "exterior": "Anexa cu etaj mic, vecin cu gard in stanga",
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 53,
+   "fisier": "053.jpg",
+   "apare_in": [
+    "Caburgan-01",
+    "Virtual-06"
+   ],
+   "spatiu": "Dining, vedere spre ferestre",
+   "nivel": "parter",
+   "ce_se_vede": "Masa din lemn, scaune albe, ferestre mari cu voal, calorifer, tavan fals cu spoturi",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 54,
+   "fisier": "054.jpg",
+   "apare_in": [
+    "Caburgan-02",
+    "Virtual-03"
+   ],
+   "spatiu": "Dining si scara",
+   "nivel": "parter",
+   "ce_se_vede": "Masa cu scaune, scara cu trepte lemn, usa lemn, ferestre, tavan fals",
+   "defecte": [],
+   "limitari": [
+    "Scara abrupta"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 55,
+   "fisier": "055.jpg",
+   "apare_in": [
+    "Caburgan-03",
+    "Virtual-05"
+   ],
+   "spatiu": "Dining spre hol",
+   "nivel": "parter",
+   "ce_se_vede": "Masa cu scaune albe, usa lemn, Velux sus dreapta, tavan fals complex, podest de lemn",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 56,
+   "fisier": "056.jpg",
+   "apare_in": [
+    "Caburgan-04",
+    "Virtual-02"
+   ],
+   "spatiu": "Living",
+   "nivel": "parter",
+   "ce_se_vede": "Coltar maro, covor, scaun alb, tavan fals cu spoturi, ferestre cu voal",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 57,
+   "fisier": "057.jpg",
+   "apare_in": [
+    "Caburgan-05",
+    "Virtual-09"
+   ],
+   "spatiu": "Hol de parter",
+   "nivel": "parter",
+   "ce_se_vede": "Hol cu usa lemn, vedere spre living si bucatarie, calorifer, tavan fals",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 58,
+   "fisier": "058.jpg",
+   "apare_in": [
+    "Caburgan-06"
+   ],
+   "spatiu": "Bucatarie",
+   "nivel": "parter",
+   "ce_se_vede": "Mobilier visiniu, cuptor, plita, hota, backsplash marmura, perdea",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 59,
+   "fisier": "059.jpg",
+   "apare_in": [
+    "Caburgan-07",
+    "Virtual-11"
+   ],
+   "spatiu": "Bucatarie, zona cu centrala",
+   "nivel": "parter",
+   "ce_se_vede": "Centrala murala, frigider inox, masina de spalat, microunde, laminat gri",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 60,
+   "fisier": "060.jpg",
+   "apare_in": [
+    "Caburgan-08",
+    "Virtual-07"
+   ],
+   "spatiu": "Baie parter",
+   "nivel": "parter",
+   "ce_se_vede": "Faianta carouri, lavoar, WC, radiator portprosop, dulap oglinda, tavan casetat",
+   "defecte": [
+    "Tavan din casete (aspect comercial)"
+   ],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": "verificat"
+  },
+  {
+   "nr": 61,
+   "fisier": "061.jpg",
+   "apare_in": [
+    "Caburgan-09",
+    "Virtual-08"
+   ],
+   "spatiu": "Baie/dus la mansarda, vazut de la usa",
+   "nivel": "mansarda",
+   "ce_se_vede": "Cabina de dus cu usa glisanta din sticla mata, gresie neagra-alba in dame pe perete, fereastra mare PVC alb cu geam dublu/tripan (canat batant + fix), usa de interior furniruita stejar, plafon cu panouri casetate",
+   "defecte": [],
+   "limitari": [
+    "Spatiu ingust, cabina de dus langa fereastra",
+    "Plafon inclinat/jos pe o parte"
+   ],
+   "exterior": "Pe fereastra se vede un gard de scanduri/panouri si un salcie vecina aproape",
+   "nesigur": "Nu se vede clar daca e aceeasi baie ca la 65 sau a doua baie",
+   "verificat": null
+  },
+  {
+   "nr": 62,
+   "fisier": "062.jpg",
+   "apare_in": [
+    "Caburgan-10",
+    "Virtual-12"
+   ],
+   "spatiu": "Hol/palier etaj la capatul scarii",
+   "nivel": "mansarda",
+   "ce_se_vede": "Parchet de bambus/lemn cald, balustrada lemn cu stalpi strunjiti, scara de lemn spre parter, radiator de panou alb, usa stejar, spoturi in tavan, fereastra mica cu geam mat, covor rotund gri",
+   "defecte": [],
+   "limitari": [
+    "Scara de lemn cu rotire/ingusta la capat, balustrada joasa"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": "verificat"
+  },
+  {
+   "nr": 63,
+   "fisier": "063.jpg",
+   "apare_in": [
+    "Caburgan-11",
+    "Virtual-13"
+   ],
+   "spatiu": "Dormitor matrimonial mansarda",
+   "nivel": "mansarda",
+   "ce_se_vede": "Parchet bambus, pat negru wenge, noptiere, comoda cu TV, radiator, spoturi, fereastra de acoperis tip lucarna in panta",
+   "defecte": [],
+   "limitari": [
+    "Tavan inclinat puternic pe o latura, peretele lateral scund",
+    "Lumina naturala putina, o singura lucarna mica"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 64,
+   "fisier": "064.jpg",
+   "apare_in": [
+    "Caburgan-12",
+    "Virtual-14"
+   ],
+   "spatiu": "Dormitor matrimonial mansarda, spre dulap",
+   "nivel": "mansarda",
+   "ce_se_vede": "Dulap mare negru cu oglinzi, pat, parchet bambus, tavan inclinat, fereastra de acoperis in panta",
+   "defecte": [],
+   "limitari": [
+    "Tavan inclinat reduce zona utilizabila langa pat"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 65,
+   "fisier": "065.jpg",
+   "apare_in": [
+    "Caburgan-13",
+    "Virtual-16"
+   ],
+   "spatiu": "Baie mare mansarda cu cada de hidromasaj de colt",
+   "nivel": "mansarda",
+   "ce_se_vede": "Cada de colt alba cu hidromasaj, gresie neagra pe pardoseala, faianta alba cu banda in dame negru/gri, fereastra PVC alb cu sprosuri, spoturi, vas WC",
+   "defecte": [],
+   "limitari": [
+    "Plafon cu panta in zona"
+   ],
+   "exterior": "Pe fereastra: gard de beton si teren vecin",
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 66,
+   "fisier": "066.jpg",
+   "apare_in": [
+    "Caburgan-14",
+    "Virtual-15"
+   ],
+   "spatiu": "Baie secundara/lavoar mansarda",
+   "nivel": "mansarda",
+   "ce_se_vede": "WC alb cu capac mov, lavoar cu dulap alb-rosu, oglinda cu rama rosie, calorifer portprosop alb, faianta alba mare, gresie neagra, tavan inclinat cu panou casetat",
+   "defecte": [],
+   "limitari": [
+    "Tavan foarte inclinat deasupra WC-ului, spatiu ingust",
+    "Cap de dus/scurgere nu se vede"
+   ],
+   "exterior": null,
+   "nesigur": "Panou de tavan din dreapta sus (posibil trapa/ventilatie) nu se distinge",
+   "verificat": null
+  },
+  {
+   "nr": 67,
+   "fisier": "067.jpg",
+   "apare_in": [
+    "Caburgan-15",
+    "Virtual-18"
+   ],
+   "spatiu": "Camera copil mansarda",
+   "nivel": "mansarda",
+   "ce_se_vede": "Pat simplu cu sertare, dulap stejar, fereastra PVC cu perdea cu printese, parchet bambus, spoturi, radiator sub fereastra",
+   "defecte": [],
+   "limitari": [
+    "Tavan inclinat langa pat"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 68,
+   "fisier": "068.jpg",
+   "apare_in": [
+    "Caburgan-16",
+    "Virtual-17"
+   ],
+   "spatiu": "Camera/dressing mansarda cu dulap mare",
+   "nivel": "mansarda",
+   "ce_se_vede": "Dulap mare alb/lemn, cuier mobil, parchet bambus, radiator, fereastra mica in capat cu jaluzele verticale albastre, tavan inclinat",
+   "defecte": [],
+   "limitari": [
+    "Panta pronuntata a acoperisului, fereastra mica si departe, camera lunga si ingusta"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 69,
+   "fisier": "069.jpg",
+   "apare_in": [
+    "Caburgan-17",
+    "Virtual-01"
+   ],
+   "spatiu": "Fatada principala/curte pavata",
+   "nivel": "exterior",
+   "ce_se_vede": "Casa tencuita gri-albastrui, acoperis tigla rosie, ferestre PVC, balcon/ferestra cu geam inalt, pavaj de beton rosu-gri in curte, scaune albe, tuia in dreapta",
+   "defecte": [
+    "Burlan lung care coboara pe peretele din dreapta si ajunge pe pavaj, cu capatul de evacuare fix langa perete/coltar",
+    "Un burlan separat/deviat ajunge in jos pe pavaj, tevi vizibile pe jos in dreapta",
+    "Tencuiala fatadei pare cu pete neuniforme/texturi (aspect de tencuiala vopsita, nu termosistem clar)"
+   ],
+   "limitari": [],
+   "exterior": "Fatada tencuita gri-albastrui, soclu nu se distinge clar; pavaj beton la fata casei; gard negru in dreapta; cladire vecina (hala/anexa) la stanga; acoperis tigla rosie; burlane care evacueaza pe pavaj langa perete",
+   "nesigur": "Tipul de izolatie (polistiren) nu poate fi confirmat din poza",
+   "verificat": "verificat"
+  },
+  {
+   "nr": 70,
+   "fisier": "070.jpg",
+   "apare_in": [
+    "Caburgan-18",
+    "Virtual-20"
+   ],
+   "spatiu": "Curte pavata, privita spre casa si anexa",
+   "nivel": "exterior",
+   "ce_se_vede": "Curte larga cu pavaj beton rosu/gri, casa gri-albastrui, in stanga o hala/anexa alba cu acoperis in doua ape si ferestre mari, gard negru, cabluri aeriene deasupra",
+   "defecte": [
+    "Burlan/teava pe pavaj langa coltul casei, evacuare la nivelul solului",
+    "Pavajul in prim-plan are un colt cu pamant/vegetatie, margine neterminata"
+   ],
+   "limitari": [],
+   "exterior": "Anexa alba mare la cativa metri de casa (probabil atelier/garaj), pavaj mare, gard metalic, cabluri electrice aeriene; vecini apropiati",
+   "nesigur": "Destinatia anexei albe nu e clara",
+   "verificat": "verificat"
+  },
+  {
+   "nr": 71,
+   "fisier": "071.jpg",
+   "apare_in": [
+    "Caburgan-19"
+   ],
+   "spatiu": "Gradina din spate, spre anexa si gratar",
+   "nivel": "exterior",
+   "ce_se_vede": "Gazon verde, gratar/cuptor de caramida cu stiva de lemne, gard de beton prefabricat cu vita, casa vecina apropiata cu panouri solare, anexa/magazie cu acoperis rosu si tabla gri pe perete",
+   "defecte": [
+    "Tub alb/teava din PVC pe iarba, in prim plan, capat iesit din pamant",
+    "Peretele anexei are tabla gri cu zone neuniforme",
+    "Jgheab/burlan pe peretele anexei"
+   ],
+   "limitari": [
+    "Curte relativ ingusta, vecinii foarte aproape (gard de beton ~2 m)"
+   ],
+   "exterior": "Gazon, gard beton, gratar zidit, vecini lipiti de gard, anexa/magazie lipita de casa cu acoperis tigla rosie",
+   "nesigur": "Rostul tevii de pe iarba (scurgere? hidrofor?) nu se distinge",
+   "verificat": null
+  },
+  {
+   "nr": 72,
+   "fisier": "072.jpg",
+   "apare_in": [
+    "Caburgan-20"
+   ],
+   "spatiu": "Gradina din spate, spre gratar",
+   "nivel": "exterior",
+   "ce_se_vede": "Gazon, gratar zidit din caramida cu lemne, gard beton cu vita uscata, vecini cu acoperisuri si panouri solare, peretele casei cu burlan in dreapta",
+   "defecte": [
+    "Teava lunga alba/gri pe iarba, cu capat portocaliu (furtun/ burlan evacuare pe gazon)",
+    "Burlan pe peretele casei cu evacuare la sol langa fundatie",
+    "Fasie de beton/pavaj cu muschi langa perete"
+   ],
+   "limitari": [
+    "Gradina mica, strans intre casa si gard, vecini aproape"
+   ],
+   "exterior": "Gazon, gard prefabricat beton, vecini la cativa metri, gratar zidit, trotuar de protectie ingust langa casa",
+   "nesigur": "Ce este exact teava de pe iarba",
+   "verificat": "teava cu capat portocaliu pe iarba, verificat"
+  },
+  {
+   "nr": 73,
+   "fisier": "073.jpg",
+   "apare_in": [
+    "IPRESTIGE-01"
+   ],
+   "spatiu": "Fatada spre strada cu poarta si gard",
+   "nivel": "exterior",
+   "ce_se_vede": "Casa gri cu acoperis tigla rosie, gard metalic negru cu poarta, soclu gard placat cu piatra/caramida, pavaj rosu, tuia, vecin cu casa alba la stanga",
+   "defecte": [],
+   "limitari": [],
+   "exterior": "Fatada tencuita gri, soclu din gard placat cu piatra, poarta metalica negra, strada cu cabluri aeriene, vecini lipiti pe laterale",
+   "nesigur": "Poza pare luata pe timp insorit/alta data (vara)",
+   "verificat": null
+  },
+  {
+   "nr": 74,
+   "fisier": "074.jpg",
+   "apare_in": [
+    "IPRESTIGE-02"
+   ],
+   "spatiu": "Living/zona de zi, masa, scara",
+   "nivel": "parter",
+   "ce_se_vede": "Spatiu deschis cu masa lemn si scaune albe, pardoseala laminat/vinil imitatie lemn gri-maro, scara placata cu lemn/gresie spre mansarda, tavan fals cu spoturi, mobila neagra/alba, usa de baie",
+   "defecte": [],
+   "limitari": [
+    "Scara cu trepte inalte/lata la baza, deschisa spre living"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 75,
+   "fisier": "075.jpg",
+   "apare_in": [
+    "IPRESTIGE-03"
+   ],
+   "spatiu": "Zona de sezut (living) cu colt de canapea",
+   "nivel": "parter",
+   "ce_se_vede": "Canapea de colt maro, masa de sticla, biblioteca neagra/alba, laminat gri-maro, tavan fals cu spoturi, ferestre mari cu perdele",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 76,
+   "fisier": "076.jpg",
+   "apare_in": [
+    "IPRESTIGE-04"
+   ],
+   "spatiu": "Camera copil mansarda cu birou",
+   "nivel": "mansarda",
+   "ce_se_vede": "Pat cu sertare, raft si birou lemn, perdea cu printese, parchet bambus, tavan inclinat",
+   "defecte": [],
+   "limitari": [
+    "Tavan inclinat peste pat"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 77,
+   "fisier": "077.jpg",
+   "apare_in": [
+    "IPRESTIGE-05"
+   ],
+   "spatiu": "Dormitor matrimonial mansarda, spre usa",
+   "nivel": "mansarda",
+   "ce_se_vede": "Pat rotunjit, dulap negru cu oglinzi, TV, fereastra mica de acoperis, parchet bambus, usa lemn",
+   "defecte": [],
+   "limitari": [
+    "Panta de acoperis, fereastra mica"
+   ],
+   "exterior": null,
+   "nesigur": "Poza foarte deformata (unghi mare)",
+   "verificat": null
+  },
+  {
+   "nr": 78,
+   "fisier": "078.jpg",
+   "apare_in": [
+    "IPRESTIGE-06"
+   ],
+   "spatiu": "Camera mansarda cu dulap mare",
+   "nivel": "mansarda",
+   "ce_se_vede": "Dulap alb/negru, cuier, radiator, fereastra mica cu jaluzele, parchet bambus, tavan inclinat",
+   "defecte": [],
+   "limitari": [
+    "Tavan inclinat, camera lunga, fereastra mica"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 79,
+   "fisier": "079.jpg",
+   "apare_in": [
+    "IPRESTIGE-07"
+   ],
+   "spatiu": "Bucatarie",
+   "nivel": "parter",
+   "ce_se_vede": "Mobilier rosu, blat gri, cuptor incorporat, hota, aragaz, frigider Hotpoint negru, microunde, centrala termica murala in dreapta sus, calorifer, laminat gri, fereastra cu perdea",
+   "defecte": [],
+   "limitari": [
+    "Bucatarie mica, in linie"
+   ],
+   "exterior": null,
+   "nesigur": "Marca/tipul centralei (se vede doar o bucata)",
+   "verificat": null
+  },
+  {
+   "nr": 80,
+   "fisier": "080.jpg",
+   "apare_in": [
+    "IPRESTIGE-08"
+   ],
+   "spatiu": "Gradina din spate, vara",
+   "nivel": "exterior",
+   "ce_se_vede": "Gazon, vita de vie pe gard, gratar zidit, casa vecina cu panouri solare, fasie de pavaj",
+   "defecte": [],
+   "limitari": [
+    "Gradina mica, gard comun cu vecinii"
+   ],
+   "exterior": "Gazon, gard de beton cu vita, gratar, vecin cu panouri solare aproape",
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 81,
+   "fisier": "081.jpg",
+   "apare_in": [
+    "GRN-01"
+   ],
+   "spatiu": "Living deschis cu zona de masa si colt de canapea",
+   "nivel": "parter",
+   "ce_se_vede": "Masa lemn cu 6 scaune albe, canapea maro in fund, laminat gri-maro, tavan fals in trepte cu spoturi, comoda neagra",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 82,
+   "fisier": "082.jpg",
+   "apare_in": [
+    "GRN-02"
+   ],
+   "spatiu": "Zona de masa spre scara si ferestre",
+   "nivel": "parter",
+   "ce_se_vede": "Scara placata cu lemn/gresie maro, usa de baie, calorifer jos, ferestre mari cu perdele, laminat, tavan fals",
+   "defecte": [],
+   "limitari": [
+    "Scara deschisa cu trepte inalte, palier"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 83,
+   "fisier": "083.jpg",
+   "apare_in": [
+    "GRN-03"
+   ],
+   "spatiu": "Zona de masa spre fereastra mare",
+   "nivel": "parter",
+   "ce_se_vede": "Masa cu scaune, fereastra mare tip bovindou cu perdele, canapea, tavan fals cu spoturi, laminat",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 84,
+   "fisier": "084.jpg",
+   "apare_in": [
+    "GRN-04"
+   ],
+   "spatiu": "Zona de sezut cu canapea",
+   "nivel": "parter",
+   "ce_se_vede": "Canapea de colt, masuta, covor, ferestre cu perdele, bloc tavan fals cu spoturi, laminat",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 85,
+   "fisier": "085.jpg",
+   "apare_in": [
+    "GRN-05"
+   ],
+   "spatiu": "Living vazut dinspre intrare",
+   "nivel": "parter",
+   "ce_se_vede": "Masa si scaune, canapea in fund, comoda neagra, laminat, plinta neagra, tavan fals",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 86,
+   "fisier": "086.jpg",
+   "apare_in": [
+    "GRN-06"
+   ],
+   "spatiu": "Bucatarie",
+   "nivel": "parter",
+   "ce_se_vede": "Mobilier rosu inchis, cuptor, aragaz, hota, backsplash imitatie marmura, fereastra cu perdea, laminat, calorifer sub geam",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 87,
+   "fisier": "087.jpg",
+   "apare_in": [
+    "GRN-07"
+   ],
+   "spatiu": "Bucatarie, alt unghi",
+   "nivel": "parter",
+   "ce_se_vede": "Mobilier rosu, aragaz, cuptor, hota, centrala/aparat in dreapta sus, microunde pe blat",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 88,
+   "fisier": "088.jpg",
+   "apare_in": [
+    "GRN-08"
+   ],
+   "spatiu": "Dormitor matrimonial mansarda",
+   "nivel": "mansarda",
+   "ce_se_vede": "Pat negru, noptiere, TV pe comoda, radiator, fereastra mica de acoperis, parchet bambus",
+   "defecte": [],
+   "limitari": [
+    "Tavan inclinat pe doua laturi, fereastra mica"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 89,
+   "fisier": "089.jpg",
+   "apare_in": [
+    "GRN-09"
+   ],
+   "spatiu": "Dormitor matrimonial mansarda, alt unghi",
+   "nivel": "mansarda",
+   "ce_se_vede": "Pat, TV pe dulap, radiator, fereastra de acoperis, parchet bambus",
+   "defecte": [],
+   "limitari": [
+    "Tavan inclinat"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 90,
+   "fisier": "090.jpg",
+   "apare_in": [
+    "GRN-10"
+   ],
+   "spatiu": "Camera copil mansarda",
+   "nivel": "mansarda",
+   "ce_se_vede": "Pat cu sertare, dulap, perdea cu printese, radiator, parchet bambus",
+   "defecte": [],
+   "limitari": [
+    "Tavan inclinat peste pat"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 91,
+   "fisier": "091.jpg",
+   "apare_in": [
+    "GRN-11"
+   ],
+   "spatiu": "Camera copil mansarda, spre pat",
+   "nivel": "mansarda",
+   "ce_se_vede": "Pat cu sertare, dulap superior, radiator, panouri decorative in perete, parchet bambus",
+   "defecte": [],
+   "limitari": [
+    "Tavan inclinat puternic pe dreapta"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 92,
+   "fisier": "092.jpg",
+   "apare_in": [
+    "GRN-12"
+   ],
+   "spatiu": "Camera lunga cu dulap mare",
+   "nivel": "mansarda",
+   "ce_se_vede": "Dulap alb/lemn, fereastra mica cu jaluzele albastre, radiator, parchet bambus",
+   "defecte": [],
+   "limitari": [
+    "Tavan inclinat, lunga si ingusta, fereastra mica la capat"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 93,
+   "fisier": "093.jpg",
+   "apare_in": [
+    "GRN-13"
+   ],
+   "spatiu": "Baie mare mansarda",
+   "nivel": "mansarda",
+   "ce_se_vede": "Cada hidromasaj de colt, gresie neagra, faianta cu banda in dame, fereastra PVC cu sprosuri, usa lemn",
+   "defecte": [],
+   "limitari": [],
+   "exterior": "Prin fereastra se vad tuia/vegetatie",
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 94,
+   "fisier": "094.jpg",
+   "apare_in": [
+    "GRN-14"
+   ],
+   "spatiu": "Baie mare mansarda, spre fereastra",
+   "nivel": "mansarda",
+   "ce_se_vede": "Cada hidromasaj, WC cu capac mov, fereastra cu sprosuri, faianta cu banda in dame, tavan inclinat",
+   "defecte": [],
+   "limitari": [
+    "Tavan inclinat deasupra cazii"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": "verificat"
+  },
+  {
+   "nr": 95,
+   "fisier": "095.jpg",
+   "apare_in": [
+    "GRN-15"
+   ],
+   "spatiu": "Baie/toaleta cu faianta in dame",
+   "nivel": "parter",
+   "ce_se_vede": "Faianta alb-gri/negru in dame, lavoar cu dulap, WC, oglinda cu dulap, calorifer portprosop, bara de sprijin, fereastra mica cu glaf de PVC, tavan cu panouri casetate",
+   "defecte": [
+    "Rost/tevi cromate ale caloriferului la baza (zona dreapta) cu coloana de teava vizibila, fara defect clar",
+    "Tavan din panouri casetate (nu beton/gips)"
+   ],
+   "limitari": [
+    "Baie mica"
+   ],
+   "exterior": null,
+   "nesigur": "Daca e parter (conexiune cu holul) sau mansarda nu e clar; bara de sprijin sugereaza baie adaptata",
+   "verificat": "verificat"
+  },
+  {
+   "nr": 96,
+   "fisier": "096.jpg",
+   "apare_in": [
+    "GRN-16"
+   ],
+   "spatiu": "Baie secundara, lavoar si usa",
+   "nivel": "mansarda",
+   "ce_se_vede": "Lavoar cu dulap alb-rosu, oglinda cu rama rosie, calorifer portprosop, usa lemn, faianta alba mare, tavan inclinat",
+   "defecte": [],
+   "limitari": [
+    "Tavan inclinat deasupra, panou in colt sus"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 97,
+   "fisier": "097.jpg",
+   "apare_in": [
+    "GRN-17"
+   ],
+   "spatiu": "Palier/hol mansarda",
+   "nivel": "mansarda",
+   "ce_se_vede": "Balustrada lemn, ferestre mici, usa lemn mare, parchet bambus, covor rotund, spoturi",
+   "defecte": [],
+   "limitari": [
+    "Spatiu de circulatie, ferestre mici"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 98,
+   "fisier": "098.jpg",
+   "apare_in": [
+    "GRN-18"
+   ],
+   "spatiu": "Palier/hol mansarda cu usi",
+   "nivel": "mansarda",
+   "ce_se_vede": "Trei usi lemn, balustrada, parchet, covor rotund",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 99,
+   "fisier": "099.jpg",
+   "apare_in": [
+    "GRN-19"
+   ],
+   "spatiu": "Spatiu nefinisat mare (garaj/pod/anexa neamenajata)",
+   "nivel": "nu se vede",
+   "ce_se_vede": "Pardoseala de ciment brut/sapa prafuita si neterminata, pereti cu carcasa de lemn si panouri OSB si rogojini de stuf, tavan din placi casetate cu un corp de iluminat, caramida/ teava, galeti si saci de gunoi, matura",
+   "defecte": [
+    "Pardoseala fara finisaj, praf si ciment pe jos",
+    "Pereti din OSB si stuf, neizolati/neterminati",
+    "Lucrari neterminate vizibile: sapa, cadru lemn expus",
+    "Obiecte si saci depozitati, aspect de santier"
+   ],
+   "limitari": [
+    "Neamenajat, nu e spatiu de locuit in starea actuala"
+   ],
+   "exterior": null,
+   "nesigur": "Nu e clar daca e parter, garaj sau anexa; nu se vede acoperisul",
+   "verificat": "garajul pe dinauntru, verificat"
+  },
+  {
+   "nr": 100,
+   "fisier": "100.jpg",
+   "apare_in": [
+    "Azura-01"
+   ],
+   "spatiu": "Living cu scara spre mansarda",
+   "nivel": "parter",
+   "ce_se_vede": "Scara placata lemn, spatiu deschis cu masa cu scaune si canapea, laminat gri, tavan fals",
+   "defecte": [
+    "Zona stanga (sub scara) cu obiecte si lucruri depozitate, aspect dezordonat",
+    "Poza deformata, perete din dreapta curbat de lentila"
+   ],
+   "limitari": [
+    "Scara cu trepte inalte"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 101,
+   "fisier": "101.jpg",
+   "apare_in": [
+    "Azura-02"
+   ],
+   "spatiu": "Bucatarie goala, vazuta spre fereastra",
+   "nivel": "parter",
+   "ce_se_vede": "Mobilier rosu, aragaz, cuptor, hota, perdele rosii, laminat gri, blat",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 102,
+   "fisier": "102.jpg",
+   "apare_in": [
+    "Azura-03"
+   ],
+   "spatiu": "Bucatarie cu masina de spalat si centrala",
+   "nivel": "parter",
+   "ce_se_vede": "Masina de spalat, microunde, centrala termica murala pe perete, mobilier rosu, deschidere spre hol cu usa si exterior",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 103,
+   "fisier": "103.jpg",
+   "apare_in": [
+    "Azura-04"
+   ],
+   "spatiu": "Dormitor matrimonial mansarda",
+   "nivel": "mansarda",
+   "ce_se_vede": "Pat, dulap mare negru/alb, radiator, TV, fereastra de acoperis mica, parchet bambus",
+   "defecte": [],
+   "limitari": [
+    "Tavan inclinat"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 104,
+   "fisier": "104.jpg",
+   "apare_in": [
+    "Azura-05"
+   ],
+   "spatiu": "Camera mansarda cu dulap si covor de joaca",
+   "nivel": "mansarda",
+   "ce_se_vede": "Dulap lemn, comoda TV cu aparatura, covor de joaca verde, pat in prim plan, parchet bambus",
+   "defecte": [],
+   "limitari": [
+    "Tavan inclinat mult",
+    "Spatiu neomogen"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 105,
+   "fisier": "105.jpg",
+   "apare_in": [
+    "Azura-06"
+   ],
+   "spatiu": "Camera mansarda cu dulap",
+   "nivel": "mansarda",
+   "ce_se_vede": "Dulap, pat metalic, jaluzele albastre, radiator, covor de joaca, parchet",
+   "defecte": [],
+   "limitari": [
+    "Tavan inclinat",
+    "Fereastra mica"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 106,
+   "fisier": "106.jpg",
+   "apare_in": [
+    "Azura-07"
+   ],
+   "spatiu": "Camera copil mansarda",
+   "nivel": "mansarda",
+   "ce_se_vede": "Pat cu sertare, dulap, perdea cu printese, covor de joaca, radiator",
+   "defecte": [],
+   "limitari": [
+    "Tavan inclinat"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 107,
+   "fisier": "107.jpg",
+   "apare_in": [
+    "Azura-08"
+   ],
+   "spatiu": "Camera copil mansarda, alt unghi",
+   "nivel": "mansarda",
+   "ce_se_vede": "Pat cu sertare, dulap superior, covor de joaca, parchet bambus",
+   "defecte": [],
+   "limitari": [
+    "Tavan inclinat"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 108,
+   "fisier": "108.jpg",
+   "apare_in": [
+    "Azura-09"
+   ],
+   "spatiu": "Baie mare cu cada hidromasaj, de la usa",
+   "nivel": "mansarda",
+   "ce_se_vede": "Cada alba hidromasaj, gresie neagra, faianta cu banda in dame, fereastra PVC",
+   "defecte": [],
+   "limitari": [
+    "Tavan inclinat"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": "verificat"
+  },
+  {
+   "nr": 109,
+   "fisier": "109.jpg",
+   "apare_in": [
+    "Azura-10"
+   ],
+   "spatiu": "Baie/toaleta cu faianta in dame",
+   "nivel": "parter",
+   "ce_se_vede": "Fereastra PVC, lavoar cu dulap, WC alb, oglinda cu dulap, bara de sprijin, gresie gri, faianta alb-negru",
+   "defecte": [
+    "Tevi cromate vizibile langa bara in dreapta"
+   ],
+   "limitari": [
+    "Baie mica"
+   ],
+   "exterior": "Prin fereastra: gard si arbusti",
+   "nesigur": "Nivelul nu e clar",
+   "verificat": null
+  },
+  {
+   "nr": 110,
+   "fisier": "110.jpg",
+   "apare_in": [
+    "Azura-11"
+   ],
+   "spatiu": "Baie secundara cu lavoar si usa spre palier",
+   "nivel": "mansarda",
+   "ce_se_vede": "Lavoar cu dulap alb-rosu, oglinda, calorifer portprosop, usa spre palier cu balustrada, gresie neagra",
+   "defecte": [],
+   "limitari": [
+    "Tavan inclinat"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 111,
+   "fisier": "111.jpg",
+   "apare_in": [
+    "Azura-12"
+   ],
+   "spatiu": "Gradina din spate cu pavaj, vara",
+   "nivel": "exterior",
+   "ce_se_vede": "Gazon, vita de vie, gratar, pavaj granit, vecini cu panouri solare",
+   "defecte": [],
+   "limitari": [
+    "Poza marcata 'editata cu AI' in coltul din dreapta jos, nu reprezinta neaparat starea reala"
+   ],
+   "exterior": "Gazon, vita, gratar, gard, vecini aproape",
+   "nesigur": "Poza editata cu AI, nu fiabila",
+   "verificat": "marcata de Storia editata cu AI, verificat"
+  },
+  {
+   "nr": 112,
+   "fisier": "112.jpg",
+   "apare_in": [
+    "Azura-13"
+   ],
+   "spatiu": "Scara si living",
+   "nivel": "parter",
+   "ce_se_vede": "Scara placata lemn cu trepte inalte, masa cu scaune, canapea, laminat",
+   "defecte": [],
+   "limitari": [
+    "Scara deschisa cu trepte inalte, fara balustrada vizibila"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 113,
+   "fisier": "113.jpg",
+   "apare_in": [
+    "LivingVision-01"
+   ],
+   "spatiu": "Scara si zona de masa",
+   "nivel": "parter",
+   "ce_se_vede": "Scara placata cu lemn/gresie, masa cu scaune, ferestre cu perdele, laminat gri inchis, spoturi",
+   "defecte": [],
+   "limitari": [
+    "Treapta inalta"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 114,
+   "fisier": "114.jpg",
+   "apare_in": [
+    "LivingVision-02"
+   ],
+   "spatiu": "Zona de sezut",
+   "nivel": "parter",
+   "ce_se_vede": "Canapea de colt, masuta, covor, ferestre cu perdele, tavan fals cu spoturi, laminat",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 115,
+   "fisier": "115.jpg",
+   "apare_in": [
+    "LivingVision-03"
+   ],
+   "spatiu": "bucătărie",
+   "nivel": "parter",
+   "ce_se_vede": "Bucătărie liniară cu mobilă bordo, blat gri, chiuvetă inox, plită cu gaz, cuptor încorporat, hotă, faianță tip marmură pe peretele de deasupra blatului. Pardoseală laminat gri-maro, pereți albi, spoturi în tavan. Fereastră mare cu perdea albă lungă, calorifer sub fereastră (parțial ascuns de perdea).",
+   "defecte": [],
+   "limitari": [
+    "Bucătărie îngustă, liniară, cu un singur șir de mobilă"
+   ],
+   "exterior": null,
+   "nesigur": "Perdeaua acoperă fereastra și calea peretelui de sub ea; nu se vede starea geamului/tocului.",
+   "verificat": null
+  },
+  {
+   "nr": 116,
+   "fisier": "116.jpg",
+   "apare_in": [
+    "LivingVision-04"
+   ],
+   "spatiu": "baie cu cadă jacuzzi",
+   "nivel": "mansardă",
+   "ce_se_vede": "Cadă de colț cu hidromasaj, faianță alb/negru/gri în model damier pe un perete, gresie neagră pe jos, WC cu capac mov, fereastră PVC albă cu grilaj (muntini) și geam termopan, ușă din lemn deschisă în stânga. Spot în tavan.",
+   "defecte": [],
+   "limitari": [
+    "Baie cu tavan înclinat în partea opusă ferestrei (vezi 126, 144)"
+   ],
+   "exterior": "Prin fereastră se vede un copac cu ramuri (salcie) și un gard.",
+   "nesigur": "Nivelul (mansardă) dedus din tavanul înclinat văzut în 126/144, nu direct din această poză.",
+   "verificat": null
+  },
+  {
+   "nr": 117,
+   "fisier": "117.jpg",
+   "apare_in": [
+    "LivingVision-05"
+   ],
+   "spatiu": "dormitor mic cu pat single (perdele cu prințese)",
+   "nivel": "mansardă",
+   "ce_se_vede": "Pat single cu sertar, parchet din lemn (bambus/lemn deschis), pereți albi, tavan înclinat, fereastră PVC mare cu perdea cu prințese, calorifer pe peretele din fund, dulap/ușă din lemn în stânga. Pe peretele din stânga se vede un panou dreptunghiular alb înscris în perete (aspect de placă/clapă de acces sau petic).",
+   "defecte": [
+    "Panou dreptunghiular alb încastrat în peretele din stânga-sus, ca o clapă de acces sau o zonă reparată; cauza nu se vede"
+   ],
+   "limitari": [
+    "Tavan înclinat coboară deasupra patului"
+   ],
+   "exterior": null,
+   "nesigur": "Ce este panoul dreptunghiular de pe perete.",
+   "verificat": "ramele albe par decorative (baghete), nu petice; verificat"
+  },
+  {
+   "nr": 118,
+   "fisier": "118.jpg",
+   "apare_in": [
+    "LivingVision-06"
+   ],
+   "spatiu": "dormitor/cameră goală cu dulap",
+   "nivel": "mansardă",
+   "ce_se_vede": "Cameră mare cu parchet lemn, dulap înalt negru/alb, umerar de haine pe roți, calorifer sub fereastra mică din fund, prize pe perete, plintă lemn. Tavan puternic înclinat în dreapta.",
+   "defecte": [],
+   "limitari": [
+    "Tavan înclinat foarte jos pe partea dreaptă, spațiu util redus",
+    "Fereastră mică, cameră mai întunecată"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 119,
+   "fisier": "119.jpg",
+   "apare_in": [
+    "LivingVision-07"
+   ],
+   "spatiu": "curte din spate / grădină",
+   "nivel": "exterior",
+   "ce_se_vede": "Peluză de iarbă, gard din plăci de beton înalt, grătar/cuptor din cărămidă lângă gard, vie și tufe pe gard, alee pavată cu pavele pe dreapta jos. Alături stânga: peretele casei/hanga cu streașină.",
+   "defecte": [
+    "Țeavă sau bară albă întinsă pe iarbă în dreapta (se vede și în 146 ca o bârnă/țeavă)",
+    "Pavele cu iarbă/ierburi între ele la marginea aleii, jos dreapta"
+   ],
+   "limitari": [],
+   "exterior": "Curte mică, rectangulară, ~ 100 mp liberi estimat vizual (neverificat); gard de beton prefabricat înalt pe fund; case vecine cu acoperiș țiglă vizibile peste gard, aproape; grătar zidit lângă gard.",
+   "nesigur": "Ce este obiectul alb de pe iarbă (țeavă, lemn, element de schelă).",
+   "verificat": null
+  },
+  {
+   "nr": 120,
+   "fisier": "120.jpg",
+   "apare_in": [
+    "LivingVision-08"
+   ],
+   "spatiu": "dormitor matrimonial",
+   "nivel": "mansardă",
+   "ce_se_vede": "Pat dublu, noptiere, comodă cu TV, dulap negru, covor, parchet lemn, spoturi încastrate în tavan, calorifer sub fereastra mică de mansardă (Velux/lucarnă) cu geam. Pereți albi.",
+   "defecte": [],
+   "limitari": [
+    "Tavan înclinat",
+    "Fereastră mică în lucarnă"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 121,
+   "fisier": "121.jpg",
+   "apare_in": [
+    "LivingVision-09"
+   ],
+   "spatiu": "curte pavată față/lateral cu anexă",
+   "nivel": "exterior",
+   "ce_se_vede": "Curte pavată cu pavele gri cu benzi roșii, anexă prefabricată albă (panouri tip sandwich, geamuri mari, etaj sub acoperiș) la fund, casa gri tencuită în dreapta cu ferestre PVC mari și două scaune albe, perete înalt vecin crem în stânga cu streașină.",
+   "defecte": [
+    "Pavele cu pată întunecată, verzuie (mușchi/alge, umezeală) pe tot colțul stâng și central din prim-plan",
+    "Peretele vecin din stânga este direct lângă curte, foarte aproape"
+   ],
+   "limitari": [
+    "Curte ocupată în mare parte de pavaj și anexă; clădire vecină foarte aproape pe stânga"
+   ],
+   "exterior": "Fațada casei: tencuială gri uniformă pe termosistem presupus (neverificat), streașină roșie, ferestre PVC mari cu rulou/perdea. Anexă albă cu streașină roșie și acoperiș tablă. Vecin la stânga: perete înalt crem cu streașină, la câțiva metri.",
+   "nesigur": "Dacă fațada are termosistem (nu se vede grosimea); starea soclului nu se vede.",
+   "verificat": "verificat"
+  },
+  {
+   "nr": 122,
+   "fisier": "122.jpg",
+   "apare_in": [
+    "LivingVision-10"
+   ],
+   "spatiu": "curte pavată cu anexă, alt unghi",
+   "nivel": "exterior",
+   "ce_se_vede": "Anexă albă prefabricată cu geamuri mari, copertină/streașină mai întunecată în față, pavaj gri cu benzi roșii, casa gri la dreapta cu ferestre PVC și două scaune albe, gard de beton în stânga.",
+   "defecte": [
+    "Copertina anexei pare întunecată/uzată, cu margine neregulată",
+    "Pavele cu zone mai întunecate (mușchi) în prim-plan stânga"
+   ],
+   "limitari": [],
+   "exterior": "Anexa este lipită de gardul din stânga; spațiul liber dintre anexă și casă e doar pavaj.",
+   "nesigur": "Starea exactă a copertinei.",
+   "verificat": null
+  },
+  {
+   "nr": 123,
+   "fisier": "123.jpg",
+   "apare_in": [
+    "LivingVision-11"
+   ],
+   "spatiu": "dormitor matrimonial",
+   "nivel": "mansardă",
+   "ce_se_vede": "Pat dublu cu cap de pat negru, TV pe comodă neagră, dulap negru cu oglinzi în fund, parchet lemn deschis, pereți și tavan albi, ușă lemn în dreapta.",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 124,
+   "fisier": "124.jpg",
+   "apare_in": [
+    "LivingVision-12"
+   ],
+   "spatiu": "cameră cu tavan înclinat și dulap",
+   "nivel": "mansardă",
+   "ce_se_vede": "Colț al camerei goale: parchet lemn, perete alb, tavan înclinat coborât, dulap cu ușă oglindă pe dreapta, spot în tavan.",
+   "defecte": [],
+   "limitari": [
+    "Tavan înclinat coboară aproape de pardoseală pe stânga, zonă greu utilizabilă (înălțime mică lângă perete)"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 125,
+   "fisier": "125.jpg",
+   "apare_in": [
+    "LivingVision-13"
+   ],
+   "spatiu": "dormitor mic cu pat single",
+   "nivel": "mansardă",
+   "ce_se_vede": "Pat single cu sertar, cadru de mobilă lemn deasupra patului, parchet lemn, calorifer pe dreapta jos, perete cu panouri dreptunghiulare albe încastrate (stânga și lângă ușa din dreapta). Tavan înclinat în dreapta.",
+   "defecte": [
+    "Două panouri dreptunghiulare albe încastrate în perete (stânga mare, dreapta mic), ca niște clapete de acces sau zone reparate"
+   ],
+   "limitari": [
+    "Tavan înclinat deasupra patului"
+   ],
+   "exterior": null,
+   "nesigur": "Ce sunt panourile din perete.",
+   "verificat": "ramele albe par decorative, nu petice; verificat"
+  },
+  {
+   "nr": 126,
+   "fisier": "126.jpg",
+   "apare_in": [
+    "LivingVision-14"
+   ],
+   "spatiu": "baie sub mansardă (zona lavoar și WC)",
+   "nivel": "mansardă",
+   "ce_se_vede": "Lavoar pe corp alb-roșu, oglindă cu ramă roșie, radiator-portprosop alb, gresie neagră, faianță albă. Tavan puternic înclinat deasupra lavoarului, WC cu capac mov în prim-plan.",
+   "defecte": [],
+   "limitari": [
+    "Tavan foarte înclinat deasupra zonei de lavoar/WC, la intrare e înalt doar pe o parte"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 127,
+   "fisier": "127.jpg",
+   "apare_in": [
+    "LivingVision-15"
+   ],
+   "spatiu": "bucătărie (zona centralei și aragaz)",
+   "nivel": "parter",
+   "ce_se_vede": "Centrală termică murală pe perete, deasupra cuptorului cu microunde, mașină de spălat frontală sub blat, frigider combină inox negru, mobilă bordo, laminat gri, perete alb, spot în tavan. Prin deschidere se vede holul.",
+   "defecte": [
+    "Țevi și cabluri vizibile jos sub centrală, nu sunt mascate (apar țevi galbene de gaz și cablu)"
+   ],
+   "limitari": [
+    "Spațiu îngust între frigider și blat"
+   ],
+   "exterior": null,
+   "nesigur": "Dacă centrala este în funcțiune/branduită și vechimea ei.",
+   "verificat": "verificat"
+  },
+  {
+   "nr": 128,
+   "fisier": "128.jpg",
+   "apare_in": [
+    "LivingVision-16"
+   ],
+   "spatiu": "scară interioară cu hol",
+   "nivel": "parter",
+   "ce_se_vede": "Scară din lemn deschis cu trepte acoperite cu protecții de covor, balustradă care lipsește, perete alb în stânga, uși/zonă sub scară, laminat închis pe jos, întrerupător. Scara urcă într-un spațiu alb.",
+   "defecte": [],
+   "limitari": [
+    "Scară relativ abruptă și îngustă, cu trepte late de lemn masiv fără balustradă vizibilă",
+    "Spațiu sub scară îngust"
+   ],
+   "exterior": null,
+   "nesigur": "Lățimea reală a scării.",
+   "verificat": null
+  },
+  {
+   "nr": 129,
+   "fisier": "129.jpg",
+   "apare_in": [
+    "LivingVision-17"
+   ],
+   "spatiu": "baie mică",
+   "nivel": "parter",
+   "ce_se_vede": "Lavoar pe corp alb, oglindă cu dulap, faianță damier gri/negru/alb pe pereți, WC alb, radiator-portprosop alb cu prosop, covoraș albastru, pardoseală neagră.",
+   "defecte": [],
+   "limitari": [
+    "Baie mică (≈4 mp conform planului 139)"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 130,
+   "fisier": "130.jpg",
+   "apare_in": [
+    "LivingVision-18"
+   ],
+   "spatiu": "baie mică cu cabină de duș",
+   "nivel": "parter",
+   "ce_se_vede": "Ușă din lemn deschisă, cabină de duș cu ușă glisantă din sticlă mată, fereastră PVC cu geam termopan și grilaj pe dreapta, faianță damier, tavan alb cu plăci, bară de sprijin pe perete.",
+   "defecte": [],
+   "limitari": [
+    "Baie îngustă și lungă",
+    "Ușa lovește ușa/ perete lângă cabină (spațiu strâmt)"
+   ],
+   "exterior": null,
+   "nesigur": "Starea rosturilor la cabină de duș nu se vede.",
+   "verificat": null
+  },
+  {
+   "nr": 131,
+   "fisier": "131.jpg",
+   "apare_in": [
+    "Atum-01"
+   ],
+   "spatiu": "living cu zonă de dining",
+   "nivel": "parter",
+   "ce_se_vede": "Living mare cu canapea colț din piele maro, măsuță, fotoliu alb, covor, masă de dining din lemn în stânga, tavan fals gips-carton cu spoturi, fereastră panoramică cu perdea, calorifer sub ea, laminat gri-maro, pereți albi.",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 132,
+   "fisier": "132.jpg",
+   "apare_in": [
+    "Atum-02"
+   ],
+   "spatiu": "living",
+   "nivel": "parter",
+   "ce_se_vede": "Același living, canapea colț maro, măsuță, scaune albe, tavan fals cu spoturi, laminat gri-maro, pereți albi, prize pe perete.",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 133,
+   "fisier": "133.jpg",
+   "apare_in": [
+    "Atum-03"
+   ],
+   "spatiu": "zonă de dining și scară",
+   "nivel": "parter",
+   "ce_se_vede": "Scară interioară din lemn cu trepte acoperite cu protecții de covor, masă lungă din lemn cu scaune albe, fereastră mare cu perdea albă, tavan fals cu spoturi, laminat gri-maro.",
+   "defecte": [],
+   "limitari": [
+    "Scara urcă pe un podium înalt, trepte abrupte, fără balustradă vizibilă"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 134,
+   "fisier": "134.jpg",
+   "apare_in": [
+    "Atum-04"
+   ],
+   "spatiu": "dining și living, vedere spre living",
+   "nivel": "parter",
+   "ce_se_vede": "Masă lungă din lemn cu scaune albe, în fund living cu canapea maro, tavan fals, spoturi, pardoseală laminat, o fereastră mică de acoperiș (Velux) sus în dreapta.",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": "Fereastra de acoperiș din colț sugerează că tavanul de aici e înclinat (zona scării / dublu volum).",
+   "verificat": null
+  },
+  {
+   "nr": 135,
+   "fisier": "135.jpg",
+   "apare_in": [
+    "Atum-05"
+   ],
+   "spatiu": "dormitor matrimonial",
+   "nivel": "mansardă",
+   "ce_se_vede": "Pat dublu, comodă cu TV, calorifer, fereastră mică de lucarnă cu geam, spoturi, parchet lemn, pereți albi.",
+   "defecte": [],
+   "limitari": [
+    "Tavan înclinat și lucarnă mică, lumină naturală puțină"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 136,
+   "fisier": "136.jpg",
+   "apare_in": [
+    "Atum-06"
+   ],
+   "spatiu": "dormitor matrimonial, alt unghi",
+   "nivel": "mansardă",
+   "ce_se_vede": "Pat dublu cu cap de pat negru, TV pe comodă, covor, calorifer sub lucarnă, spoturi, parchet lemn.",
+   "defecte": [],
+   "limitari": [
+    "Tavan înclinat"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 137,
+   "fisier": "137.jpg",
+   "apare_in": [
+    "Atum-07"
+   ],
+   "spatiu": "dormitor mic cu pat single",
+   "nivel": "mansardă",
+   "ce_se_vede": "Pat single cu sertar, covoraș, fereastră PVC mare cu perdea cu prințese, dulap lemn, parchet lemn, calorifer pe fund, panou dreptunghiular pe perete.",
+   "defecte": [
+    "Panou dreptunghiular alb încastrat în perete, deasupra patului, ca o clapă sau un petic"
+   ],
+   "limitari": [
+    "Tavan înclinat"
+   ],
+   "exterior": null,
+   "nesigur": "Ce este panoul de pe perete.",
+   "verificat": null
+  },
+  {
+   "nr": 138,
+   "fisier": "138.jpg",
+   "apare_in": [
+    "Atum-08"
+   ],
+   "spatiu": "cameră goală cu dulap și umerar",
+   "nivel": "mansardă",
+   "ce_se_vede": "Dulap negru/alb, parchet lemn, calorifer sub fereastra mică, tavan înclinat în dreapta, perete alb, prize.",
+   "defecte": [],
+   "limitari": [
+    "Tavan înclinat coboară spre pardoseală în dreapta"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 139,
+   "fisier": "139.jpg",
+   "apare_in": [
+    "Atum-09"
+   ],
+   "spatiu": "plan parter",
+   "nivel": "parter",
+   "ce_se_vede": "Plan 2D: Living 36,61 mp (cu scara), Bucătărie 9,31 mp, Hol 7,23 mp, Baie 4,01 mp. Intrare pe latura de jos, între living și hol. O ușă în colțul stânga-jos (ieșire laterală). Zona sus-stânga a livingului pare o nișă/încăpere deschisă.",
+   "defecte": [],
+   "limitari": [
+    "Intrare directă într-un hol îngust"
+   ],
+   "exterior": null,
+   "nesigur": "Cotele sunt cele scrise pe plan, nu măsurate.",
+   "verificat": "planul parterului, Atum, verificat"
+  },
+  {
+   "nr": 140,
+   "fisier": "140.jpg",
+   "apare_in": [
+    "Atum-10"
+   ],
+   "spatiu": "plan mansardă",
+   "nivel": "mansardă",
+   "ce_se_vede": "Plan 2D: Dormitor 16,18 mp, Dormitor 10,78 mp, Dormitor 12,77 mp, Hol 11,94 mp (cu scara), Baie 3,75 mp.",
+   "defecte": [],
+   "limitari": [
+    "Suprafețele de pe plan nu țin cont de tavanul înclinat"
+   ],
+   "exterior": null,
+   "nesigur": "Cotele sunt cele scrise pe plan.",
+   "verificat": "planul mansardei, Atum, verificat"
+  },
+  {
+   "nr": 141,
+   "fisier": "141.jpg",
+   "apare_in": [
+    "Atum-11"
+   ],
+   "spatiu": "bucătărie",
+   "nivel": "parter",
+   "ce_se_vede": "Bucătărie bordo, plită cu gaz, cuptor, hotă, faianță marmură, laminat, fereastră mare cu perdea, calorifer sub fereastră.",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 142,
+   "fisier": "142.jpg",
+   "apare_in": [
+    "Atum-12"
+   ],
+   "spatiu": "baie mică cu fereastră",
+   "nivel": "parter",
+   "ce_se_vede": "Lavoar pe corp alb, WC, faianță damier, radiator-portprosop cu prosop, covoraș, fereastră PVC în stânga cu grilaj.",
+   "defecte": [],
+   "limitari": [],
+   "exterior": "Prin fereastră se vede un gard metalic negru.",
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 143,
+   "fisier": "143.jpg",
+   "apare_in": [
+    "Atum-13"
+   ],
+   "spatiu": "baie cu cadă jacuzzi",
+   "nivel": "mansardă",
+   "ce_se_vede": "Cadă de colț cu hidromasaj, fereastră PVC cu grilaj, WC mov, covorașe, gresie neagră, faianță alb și damier negru, tavan înclinat în dreapta.",
+   "defecte": [],
+   "limitari": [
+    "Tavan înclinat pe partea cu WC"
+   ],
+   "exterior": "Prin fereastră se vede un copac (salcie) și clădiri din vecinătate.",
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 144,
+   "fisier": "144.jpg",
+   "apare_in": [
+    "Atum-14"
+   ],
+   "spatiu": "baie sub mansardă, vedere spre hol",
+   "nivel": "mansardă",
+   "ce_se_vede": "Lavoar cu mobilier alb-roșu, oglindă cu ramă roșie, radiator-portprosop, gresie neagră, ușă de lemn deschisă către holul de la etaj cu balustradă din lemn și parchet.",
+   "defecte": [],
+   "limitari": [
+    "Tavan înclinat deasupra lavoarului"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 145,
+   "fisier": "145.jpg",
+   "apare_in": [
+    "Atum-15"
+   ],
+   "spatiu": "curte din spate, lateral casa",
+   "nivel": "exterior",
+   "ce_se_vede": "Peluză, alee pavată cu pavele de beton pe lângă peretele casei (gri tencuit), gard de beton cu grătar zidit și lemne, tufe, case vecine cu acoperiș țiglă și panouri solare în fund.",
+   "defecte": [
+    "Pavele alee cu ierburi între ele și margine denivelată/înclinată spre perete",
+    "Bordură/bandă de beton ruptă sau înclinată la marginea peluzei",
+    "Soclul casei are un strat alb/crem neregulat (placare) care arată uzat și murdar în dreapta",
+    "Un cablu/scândură pe iarbă în stânga"
+   ],
+   "limitari": [],
+   "exterior": "Fațadă gri tencuită, soclu placat cu piatră/ceramică crem. Curtea e îngustă, gard de beton înalt, vecini aproape.",
+   "nesigur": "Starea exactă a soclului și dacă pavajul are pantă spre perete.",
+   "verificat": "verificat"
+  },
+  {
+   "nr": 146,
+   "fisier": "146.jpg",
+   "apare_in": [
+    "Atum-16"
+   ],
+   "spatiu": "curte din spate, vedere spre anexă",
+   "nivel": "exterior",
+   "ce_se_vede": "Peluză cu frunze uscate, alee pavată lângă casă, șopron/anexă gri cu acoperiș roșu în fund, grătar zidit cu lemne, gard de beton, case vecine.",
+   "defecte": [
+    "Bârnă/țeavă albă culcată pe iarbă, în primul plan",
+    "Pată umedă/udă pe pavaj și pe peretele casei lângă streașină jos-stânga",
+    "Pavajul aleii cu ierburi și mușchi la margini",
+    "Streașină și burlan în stânga sus cu pată întunecată"
+   ],
+   "limitari": [],
+   "exterior": "Anexă gri cu acoperiș roșu în fundul curții; gard beton; vecini aproape, cu case etajate.",
+   "nesigur": "Dacă pata umedă vine dintr-un burlan sau dintr-o scurgere.",
+   "verificat": "verificat"
+  },
+  {
+   "nr": 147,
+   "fisier": "147.jpg",
+   "apare_in": [
+    "Atum-17"
+   ],
+   "spatiu": "interior anexă (șopron/atelier)",
+   "nivel": "exterior",
+   "ce_se_vede": "Încăpere neterminată: pardoseală de beton brut/șapă cu praf, pereți din lemn și stuf, panouri OSB, tavan cu plăci false, ușă lemn în fund, unelte (lopată, mătură), saci, bidoane în dreapta.",
+   "defecte": [
+    "Pardoseală din beton brut, prăfuită",
+    "Pereți neterminați din lemn, stuf și OSB",
+    "Lucrare neterminată, depozitare de saci și bidoane",
+    "Colțul de sus-dreapta cu lemn întunecat"
+   ],
+   "limitari": [
+    "Încăpere de depozit/atelier, nu locuibilă în starea actuală"
+   ],
+   "exterior": null,
+   "nesigur": "Dacă anexa e încălzită sau racordată la utilități.",
+   "verificat": "verificat"
+  },
+  {
+   "nr": 148,
+   "fisier": "148.jpg",
+   "apare_in": [
+    "Atum-18"
+   ],
+   "spatiu": "fațada principală cu intrarea",
+   "nivel": "exterior",
+   "ce_se_vede": "Casă gri tencuită cu două niveluri, fronton alb cu streașină roșie, balcon, ferestre PVC, ușă de intrare sub copertină, poartă din tablă și gard, alee pavată cu pavele, scaune albe, fire electrice aeriene.",
+   "defecte": [
+    "Burlan care coboară până la nivelul solului lângă peretele casei, lângă intrare, cu capăt vizibil jos",
+    "Tencuială cu pete închise, neuniformă pe fațadă",
+    "Pavaj cu pete întunecate/mușchi în zona din față",
+    "Fire aeriene mai multe deasupra, aproape de casă"
+   ],
+   "limitari": [],
+   "exterior": "Fațadă gri, acoperiș cu șarpantă și țiglă, poartă și gard metalic înalt, vecin în stânga.",
+   "nesigur": "Unde se descarcă burlanul.",
+   "verificat": "verificat"
+  },
+  {
+   "nr": 149,
+   "fisier": "149.jpg",
+   "apare_in": [
+    "Atum-19"
+   ],
+   "spatiu": "curte cu anexă, spre casă",
+   "nivel": "exterior",
+   "ce_se_vede": "Anexă prefabricată albă cu geamuri, copertină mai întunecată, casa gri în dreapta, pavaj gri/roșu, scaune albe, o cutie de carton lângă anexă, vecin în stânga.",
+   "defecte": [
+    "Pavaj cu pete verzui (mușchi) în stânga",
+    "Copertina anexei îmbătrânită, cu pete",
+    "Cutie de carton și obiecte lăsate lângă anexă"
+   ],
+   "limitari": [],
+   "exterior": "Anexă lipită de gardul vecin; curtea e îngustă.",
+   "nesigur": null,
+   "verificat": "garajul pe doua niveluri, verificat"
+  },
+  {
+   "nr": 150,
+   "fisier": "150.jpg",
+   "apare_in": [
+    "MAAC-01"
+   ],
+   "spatiu": "dining și living, vedere spre bucătărie",
+   "nivel": "parter",
+   "ce_se_vede": "Masă din lemn cu scaune albe, tavan fals cu spoturi, scară din lemn pe dreapta, ușă lemn, bucătărie neagră vizibilă în fund. Poză marcată \"editată cu AI\".",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": "Poza e editată cu AI; culori și detalii pot fi modificate. Bucătăria din fund (negru) nu corespunde cu bucătăria bordo din celelalte poze, deci e posibil să fie alterată.",
+   "verificat": "marcata de Storia editata cu AI, verificat"
+  },
+  {
+   "nr": 151,
+   "fisier": "151.jpg",
+   "apare_in": [
+    "MAAC-02"
+   ],
+   "spatiu": "living",
+   "nivel": "parter",
+   "ce_se_vede": "Canapea colț maro, măsuță de sticlă, bibliotecă neagră/albă, tavan fals cu spoturi, laminat, fereastră cu perdea. Poză editată cu AI.",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": "Poza editată cu AI, deformată (unghi foarte larg).",
+   "verificat": null
+  },
+  {
+   "nr": 152,
+   "fisier": "152.jpg",
+   "apare_in": [
+    "MAAC-03",
+    "OLXpreluat-03",
+    "OLXproprietar-03"
+   ],
+   "spatiu": "dormitor matrimonial",
+   "nivel": "mansardă",
+   "ce_se_vede": "Pat dublu cu cap negru, noptiere, dulap negru cu ușă oglindă, parchet lemn, ușă lemn în stânga, lucarnă cu geam, calorifer. Poză editată cu AI.",
+   "defecte": [],
+   "limitari": [
+    "Tavan înclinat"
+   ],
+   "exterior": null,
+   "nesigur": "Poza editată cu AI.",
+   "verificat": null
+  },
+  {
+   "nr": 153,
+   "fisier": "153.jpg",
+   "apare_in": [
+    "MAAC-04"
+   ],
+   "spatiu": "dormitor mic cu pat single",
+   "nivel": "mansardă",
+   "ce_se_vede": "Pat single, perdea cu prințese, raft și birou din lemn, calorifer, parchet, tavan înclinat. Poză editată cu AI.",
+   "defecte": [],
+   "limitari": [
+    "Tavan înclinat"
+   ],
+   "exterior": null,
+   "nesigur": "Poza editată cu AI.",
+   "verificat": null
+  },
+  {
+   "nr": 154,
+   "fisier": "154.jpg",
+   "apare_in": [
+    "MAAC-05",
+    "OLXpreluat-05",
+    "OLXproprietar-05"
+   ],
+   "spatiu": "cameră goală cu dulap",
+   "nivel": "mansardă",
+   "ce_se_vede": "Dulap negru/alb, umerar de haine, parchet lemn, tavan înclinat, calorifer sub fereastră. Poză editată cu AI.",
+   "defecte": [],
+   "limitari": [
+    "Tavan înclinat"
+   ],
+   "exterior": null,
+   "nesigur": "Poza editată cu AI.",
+   "verificat": null
+  },
+  {
+   "nr": 155,
+   "fisier": "155.jpg",
+   "apare_in": [
+    "MAAC-06"
+   ],
+   "spatiu": "bucătărie",
+   "nivel": "parter",
+   "ce_se_vede": "Bucătărie roșie, frigider combinat negru, fereastră mare cu perdea, calorifer sub fereastră, laminat, cuptor cu microunde pe blatul gri. Poză editată cu AI.",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": "Poza editată cu AI; culoarea mobilei apare mai roșie decât în pozele nemodificate (bordo).",
+   "verificat": null
+  },
+  {
+   "nr": 156,
+   "fisier": "156.jpg",
+   "apare_in": [
+    "MAAC-07",
+    "OLXpreluat-08",
+    "OLXproprietar-08"
+   ],
+   "spatiu": "curte din spate",
+   "nivel": "exterior",
+   "ce_se_vede": "Peluză cu iarbă, vie deasupra gardului, grătar zidit, aleea pavată în dreapta jos, case vecine cu panouri solare în fund, un șopron vechi din lemn în dreapta fundului. Poză din sezon cald, cu umbre puternice.",
+   "defecte": [],
+   "limitari": [],
+   "exterior": "Curte mică, vecini foarte aproape peste gard; vegetație densă pe gard.",
+   "nesigur": "Poză făcută vara, starea gardului sub vegetație nu se vede.",
+   "verificat": null
+  },
+  {
+   "nr": 157,
+   "fisier": "157.jpg",
+   "apare_in": [
+    "OLXpreluat-01",
+    "OLXproprietar-01"
+   ],
+   "spatiu": "dining și living, vedere spre bucătărie",
+   "nivel": "parter",
+   "ce_se_vede": "Masă din lemn cu scaune albe, tavan fals cu spoturi, scară din lemn pe dreapta, ușă lemn în fund, bucătărie neagră în fund. Calitate mai scăzută, culori saturate.",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": "Bucătăria din fund apare neagră, diferit de bordo din celelalte poze (probabil poză retușată/versiune veche, sau culori alterate).",
+   "verificat": null
+  },
+  {
+   "nr": 158,
+   "fisier": "158.jpg",
+   "apare_in": [
+    "OLXpreluat-02",
+    "OLXproprietar-02"
+   ],
+   "spatiu": "living",
+   "nivel": "parter",
+   "ce_se_vede": "Canapea colț maro, măsuță de sticlă, bibliotecă neagră/albă, tavan fals cu spoturi, fereastră cu perdea.",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 159,
+   "fisier": "159.jpg",
+   "apare_in": [
+    "OLXpreluat-06",
+    "OLXproprietar-06"
+   ],
+   "spatiu": "bucătărie",
+   "nivel": "parter",
+   "ce_se_vede": "Bucătărie bordo, frigider combină negru, microunde, fereastră cu perdea, calorifer, laminat.",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 160,
+   "fisier": "160.jpg",
+   "apare_in": [
+    "OLXpreluat-07",
+    "OLXproprietar-07"
+   ],
+   "spatiu": "fațada din stradă",
+   "nivel": "exterior",
+   "ce_se_vede": "Casă gri tencuită cu acoperiș țiglă și fronton, gard metalic înalt pe zid de piatră, poartă, stradă asfaltată, fire electrice aeriene, tuia în dreapta, case vecine la stânga cu mansardă.",
+   "defecte": [
+    "Fire aeriene numeroase peste/lângă casă",
+    "Tencuială gri cu pete închise, neuniformă"
+   ],
+   "limitari": [],
+   "exterior": "Casă retrasă puțin de la stradă, închisă cu gard; vecini apropiați pe ambele părți; stradă îngustă.",
+   "nesigur": null,
+   "verificat": "verificat"
+  },
+  {
+   "nr": 161,
+   "fisier": "161.jpg",
+   "apare_in": [
+    "Virtual-04"
+   ],
+   "spatiu": "scară și dining",
+   "nivel": "parter",
+   "ce_se_vede": "Scară din lemn cu trepte acoperite cu protecții de covor, masă cu scaune albe, fereastră mare cu perdea, tavan înclinat/cu mansardă deasupra scării, laminat.",
+   "defecte": [],
+   "limitari": [
+    "Scară abruptă, trepte înalte"
+   ],
+   "exterior": null,
+   "nesigur": "Poză cu filigran, posibil virtual-staging/ retușată.",
+   "verificat": null
+  },
+  {
+   "nr": 162,
+   "fisier": "162.jpg",
+   "apare_in": [
+    "Virtual-10"
+   ],
+   "spatiu": "bucătărie",
+   "nivel": "parter",
+   "ce_se_vede": "Bucătărie bordo, plită gaz, cuptor, hotă, faianță marmură, chiuvetă.",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": "Poză cu filigran, culorile par intensificate.",
+   "verificat": null
+  },
+  {
+   "nr": 163,
+   "fisier": "163.jpg",
+   "apare_in": [
+    "Virtual-19"
+   ],
+   "spatiu": "dormitor mic cu pat single",
+   "nivel": "mansardă",
+   "ce_se_vede": "Pat single cu sertar, cadru de mobilă lemn, calorifer, parchet lemn, covoraș, perete cu două panouri dreptunghiulare albe încastrate, tavan înclinat.",
+   "defecte": [
+    "Două panouri dreptunghiulare albe încastrate în perete, stânga mare și lângă ușă mic, ca niște clapete sau petice"
+   ],
+   "limitari": [
+    "Tavan înclinat"
+   ],
+   "exterior": null,
+   "nesigur": "Ce sunt panourile.",
+   "verificat": null
+  },
+  {
+   "nr": 164,
+   "fisier": "164.jpg",
+   "apare_in": [
+    "Facebook-01"
+   ],
+   "spatiu": "dining și living, de la scară",
+   "nivel": "parter",
+   "ce_se_vede": "Treaptă cu covor în prim-plan, masă cu scaune albe, living în fund cu canapea maro închis, tavan fals cu elemente negre, laminat gri-maro.",
+   "defecte": [],
+   "limitari": [
+    "Treaptă lată la baza scării"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 165,
+   "fisier": "165.jpg",
+   "apare_in": [
+    "Facebook-02"
+   ],
+   "spatiu": "dining și living",
+   "nivel": "parter",
+   "ce_se_vede": "Masă din lemn cu scaune albe, scara din lemn în dreapta jos, canapea maro în fund, laminat.",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 166,
+   "fisier": "166.jpg",
+   "apare_in": [
+    "Facebook-03"
+   ],
+   "spatiu": "bucătărie",
+   "nivel": "parter",
+   "ce_se_vede": "Bucătărie bordo, frigider negru, blat gri, fereastră cu perdea, laminat.",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 167,
+   "fisier": "167.jpg",
+   "apare_in": [
+    "Facebook-04"
+   ],
+   "spatiu": "baie cu jacuzzi",
+   "nivel": "mansardă",
+   "ce_se_vede": "Cadă de colț cu hidromasaj, WC cu capac albastru-mov, covorașe, gresie neagră, fereastră PVC cu grilaj.",
+   "defecte": [],
+   "limitari": [],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  },
+  {
+   "nr": 168,
+   "fisier": "168.jpg",
+   "apare_in": [
+    "Facebook-05"
+   ],
+   "spatiu": "dormitor matrimonial",
+   "nivel": "mansardă",
+   "ce_se_vede": "Pat dublu cu cap negru, TV pe comodă, dulap cu oglinzi în dreapta, calorifer, lucarnă, parchet lemn, covor.",
+   "defecte": [],
+   "limitari": [
+    "Tavan înclinat"
+   ],
+   "exterior": null,
+   "nesigur": null,
+   "verificat": null
+  }
+ ]
+}
