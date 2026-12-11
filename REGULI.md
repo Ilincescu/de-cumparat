@@ -190,7 +190,7 @@ Fiecare are un filtru sau un pas în cod; aici e motivul.
 **Proprietarul direct**
 - Pentru fiecare din top 3 se caută anunțul proprietarului: Publi24 (`?commercial=false`), OLX (persoane fizice), Facebook Marketplace.
 - **Mesajul către proprietar:** scurt, nu pomenește celelalte anunțuri, nu afirmă ce scrie în CF — întreabă.
-- **Mesajul către agent sau proprietar: două-trei propoziții, doar ce lipsește încă.** Fără listă numerotată, fără explicații despre cum să măsoare, fără întrebări la care Mihai știe deja răspunsul (2026-12-11, după o ciornă cu 5 puncte: „vreai ceva mult mai scurt”).
+- **Mesajul către agent sau proprietar: două-trei propoziții, doar ce lipsește încă.** Fără listă numerotată, fără explicații despre cum să măsoare, fără întrebări la care Mihai știe deja răspunsul (2026-12-11, după o ciornă cu 5 puncte: „vreai ceva mult mai scurt”). **Înainte de ciornă citesc „Ce știm sigur” și „Hotărârile lui Mihai” din fișa casei** și scot ce e deja acolo: „e liberă acum?” (goală de ~8 luni) și „dacă e intabulat garajul” (nu e) erau în fișă sau în ce-mi spusese, iar Mihai: „garajul nu e intabulat ti-am mai zis de multe ori, salveaza” (2026-12-11).
 
 **Locația**
 - Când anunțul nu dă numărul, se caută din poze (firme, plăcuțe, case vecine) și harta OSM, cu „probabil” până se confirmă la fața locului. Ce se află se salvează ca notă în `favorite.json` la anunț, ca să o vadă și Raluca.

@@ -96,6 +96,7 @@
 ## Hotărârile lui Mihai
 | Data | Cuvintele lui |
 |---|---|
+| 2026-12-11 | „garajul nu e intabulat ti-am mai zis de multe ori, salveaza”. Nu se mai întreabă „dacă e intabulat”: se spune ca fapt, iar extrasul se cere ca să se vadă ce e trecut pe teren și construcții. |
 | 2026-12-11 | „Agentul cu care vorbesc nu prea îmi place pot să contactez direct proprietarul ? Să ai dau o ofertă în mână ?” |
 | 2026-12-11 | „Dar da uitate la toate pozele” |
 | 2026-12-10 | Mesajul pentru agent: fără „revin după vizionare”, fără adresă, fără prețul final; „ne gândim să facem o ofertă”, plus facturile la gaz, hidroizolația, gurile de plastic de lângă perete și burlanele prelungite. |
