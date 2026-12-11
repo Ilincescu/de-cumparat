@@ -76,8 +76,9 @@
 |---|---|
 | ~38–48 mp din mansardă au peste 1,80 m, deci ~96–106 mp „în picioare” pentru toată casa | din pozele anunțurilor, cu ușile ca reper (2026-12-10) |
 | Tavanul de la parter, 2,2–2,6 m | din poze; nemăsurat |
+| Închirierea ar putea explica baia de jos cu tavan fals și pictogramă de WC de birou și garajul cu lămpi de birou; asta e doar o bănuială, de întrebat ce au făcut chiriașii în casă | pozele 12, 13, 60, 95 și 51, 99, 147; neconfirmat |
 | La ~102 mp în picioare și 1.902 €/mp (mediana Gușteriței) ies ~193.000 € | calcul de negociere, nu evaluare |
-| Gazul pe un an, 4.265 lei, înseamnă cel puțin ~13.800 kWh, adică ~118 kWh pe mp pentru încălzire, apă caldă și gătit. Mihai, 2026-12-11: „pare destul de mult nu este asa de calduroasa”. Clasa reală o dă certificatul energetic, cerut | la prețul plafonat de cel mult 0,31 lei/kWh (OUG 12/2026, aprilie 2026 – martie 2027) |
+| Din lei nu se poate trece în kWh: o factură de gaz are în ea și distribuția, transportul și TVA, iar sumele sunt estimate. Mihai, 2026-12-11: „pare destul de mult nu este asa de calduroasa”. Consumul real în kWh se vede în aplicația furnizorului, la „Consum”, iar clasa casei o dă certificatul energetic | Mihai, 2026-12-11; facturile de mai sus |
 | Facturile de gaz și curent sunt pe estimări, nu pe citiri, deci lunile se pot muta între ele; totalul pe an e mai sigur. Factura negativă din septembrie pare o regularizare după o citire reală | spusa agentului și sumele; perioada și felul citirii se văd doar în PDF-ul fiecărei facturi |
 | Din poze, burlanele duc apa pe teren, nu în canal: în față pe pavaj, în spate pe iarbă. Tuburile acoperite din față par racordurile pregătite spre canal. Confirmat de Mihai pe 2026-12-11, vezi „Ce știm sigur” | pozele 1, 10, 69, 70, 148 și 2, 72, 146 |
 | Dacă strada are o singură canalizare și burlanele se leagă legal, apa de ploaie ar costa ~60–65 mc pe an (0,2 mc × 300–325 mp) × 6,54 lei/mc ≈ 390–425 lei pe an (≈ 73–79 €), dacă se plătește la tariful de canalizare pentru populație | art. 215 din regulament; [tarifele Apă Canal Sibiu de la 1 iulie 2026](https://www.apacansb.ro/wp-content/uploads/2026/06/PRETURI_TARIFE_1-IULIE_2026_1_AUGUST_2025-1.pdf) |
@@ -85,7 +86,7 @@
 ## Ce a spus agentul sau vânzătorul
 | Data | Ce a spus |
 |---|---|
-| 2026-12-11 | Din ce a înțeles Mihai: proprietarul vinde pentru că s-a mutat la Făgăraș. Facturile arată chiriași în tot 2026, deci s-a mutat probabil înainte și a închiriat-o. De când e închiriată și dacă mai stă cineva în ea: de întrebat. |
+| 2026-12-11 | Din ce a înțeles Mihai: proprietarul vinde pentru că s-a mutat la Făgăraș. Agentul spune că a fost închiriată și că chiriașii nu trimiteau indexul. Nu știm de când a fost închiriată, până când, nici dacă stă cineva în ea acum. Mihai: „cum de a fost inchiriata ... deci e mutat demult ?” |
 | 2026-12-11 | A trimis planul cu tabelul de suprafețe (117,2 mp utili) și capturi cu facturile de gaz și curent din 2026: „La facturi trebuie specificat ca chiriasii nu trimiteau citirile nici la gaz nici la curent. De aceea pot fii diferente mari intre luni consecutive”. Despre tuburile de plastic acoperite din fața casei și burlanele prelungite, după cum a povestit Mihai: „toata strada, toti toata casele din zona si-au conectat scurgerile direct la canalizeaza principala dar din cate a inteles nu e chiar legal dar toti au facut asa, dar el nu a vrut sa le puna si a facut acele prelungiri in afara, dar ele sunt conectate la canalizarea principala, dar el vroia legal”. La înălțimi și la extrasul de carte funciară n-a răspuns. |
 | 2026-12-09 | Garajul nu e intabulat. Vânzătorul urmează să răspundă: dacă s-a făcut hidroizolația, facturile la gaz de anul trecut, dacă e construită în 2009. |
 
@@ -103,6 +104,8 @@
 - Garajul: intabulat înainte de antecontract sau prețul fără el.
 - Releveul cu înălțimile: mansarda și tavanul de la parter. Planul primit pe 2026-12-11 nu are nicio înălțime.
 - Ce sunt gurile de plastic de lângă perete și de ce sunt burlanele prelungite: agentul spune că vânzătorul n-a vrut să lege burlanele în canalizare, cum au făcut vecinii. Apa merge acum pe teren, iar tuburile acoperite sunt racordurile spre canalizare (Mihai, 2026-12-11). Rămâne de aflat: canalizarea străzii e una singură sau separată? (la Apă Canal Sibiu, biroul de avize tehnice)
+- Chiriașii: de când și până când a fost închiriată, ce au făcut în casă (birou?), dacă stă cineva în ea acum și dacă e liberă la predare.
+- Certificatul energetic: clasa casei și consumul pe mp, ca să se vadă dacă gazul de ~4.265 lei pe an e mult pentru casa asta.
 - Pe facturile de curent adresa e „nr. 4, apt. 2”: casa e intabulată ca apartament? Terenul e doar al ei sau în cotă cu vecinul? Se vede în extrasul de carte funciară.
 - Terenul: 300 sau 325 mp.
 - De ce are baia de la parter tavan fals de birou: ce e deasupra lui?
