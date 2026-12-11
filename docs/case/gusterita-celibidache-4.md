@@ -43,6 +43,7 @@
 | A doua serie de facturi (Electrica, sume aproape egale în fiecare lună, deci probabil curentul): 10 facturi emise între ianuarie și octombrie 2026, în total 1.778,48 lei (≈ 332 €), ~178 lei pe lună | capturile trimise de agent, 2026-12-11 |
 | Pe facturile Electrica adresa e „str. Sergiu Celibidache nr. 4, apt. 2” | capturile trimise de agent, 2026-12-11 |
 | Casa a fost închiriată | agentul, 2026-12-11 |
+| Casa e goală de vreo 8 luni, adică din aprilie 2026 încoace. Facturile de după, de la mai încoace (mai 635 lei, iunie 312), sunt deci estimări pentru o casă goală, nu consum real | Mihai, 2026-12-11: „nu e nimeni acolo de mai multe luni cam 8”; sumele din capturile de gaz |
 | Apa de ploaie merge acum pe teren, nu în canalizare: în față pe pavaj, în spate pe iarbă. Tuburile acoperite din fața casei sunt racordurile spre canalizare, nefolosite | Mihai, 2026-12-11: „acum apa de ploaie merge pe teren nu in canalizare, da tuburile acoperite sunt racordile spre canalizare”; pozele 1, 10, 69, 70, 148 și 2, 72, 146 |
 | Regula din Sibiu pentru apa de pe acoperiș: unde canalizarea străzii e separată (una pentru apa din casă, alta pentru ploaie), e interzis să legi burlanele în canalizarea casei; amenda e 2.000–5.000 lei. Unde e una singură pentru amândouă, burlanele se pot lega, cu avizul Apă Canal, iar apa de ploaie se plătește: 0,2 mc pe an pentru fiecare mp de teren | [regulamentul serviciului de apă și canalizare din județul Sibiu](https://www.apacansb.ro/wp-content/uploads/2020/01/regulamentapacan.pdf) (aprobat de Asociația de Apă Sibiu, hotărârea 7/2010): art. 215, art. 220 alin. 4, 5, 8 și 13, art. 265 pct. 5 |
 | 116,2 mp utili: parter 57,7 (living 38,7, bucătărie 9,2), mansardă 58,5 (dormitoare 17,4 / 13,6 / 9,2, baie 5,5) | planul primit de Mihai |
@@ -86,7 +87,7 @@
 ## Ce a spus agentul sau vânzătorul
 | Data | Ce a spus |
 |---|---|
-| 2026-12-11 | Din ce a înțeles Mihai: proprietarul vinde pentru că s-a mutat la Făgăraș. Agentul spune că a fost închiriată și că chiriașii nu trimiteau indexul. Nu știm de când a fost închiriată, până când, nici dacă stă cineva în ea acum. Mihai: „cum de a fost inchiriata ... deci e mutat demult ?” |
+| 2026-12-11 | Din ce a înțeles Mihai: proprietarul vinde pentru că s-a mutat la Făgăraș. Agentul spune că a fost închiriată și că chiriașii nu trimiteau indexul. Mihai: „cum de a fost inchiriata ... deci e mutat demult ?”. Tot Mihai: nu e nimeni în casă de vreo 8 luni. Nu știm de când a fost închiriată. |
 | 2026-12-11 | A trimis planul cu tabelul de suprafețe (117,2 mp utili) și capturi cu facturile de gaz și curent din 2026: „La facturi trebuie specificat ca chiriasii nu trimiteau citirile nici la gaz nici la curent. De aceea pot fii diferente mari intre luni consecutive”. Despre tuburile de plastic acoperite din fața casei și burlanele prelungite, după cum a povestit Mihai: „toata strada, toti toata casele din zona si-au conectat scurgerile direct la canalizeaza principala dar din cate a inteles nu e chiar legal dar toti au facut asa, dar el nu a vrut sa le puna si a facut acele prelungiri in afara, dar ele sunt conectate la canalizarea principala, dar el vroia legal”. La înălțimi și la extrasul de carte funciară n-a răspuns. |
 | 2026-12-09 | Garajul nu e intabulat. Vânzătorul urmează să răspundă: dacă s-a făcut hidroizolația, facturile la gaz de anul trecut, dacă e construită în 2009. |
 
@@ -104,7 +105,7 @@
 - Garajul: intabulat înainte de antecontract sau prețul fără el.
 - Releveul cu înălțimile: mansarda și tavanul de la parter. Planul primit pe 2026-12-11 nu are nicio înălțime.
 - Ce sunt gurile de plastic de lângă perete și de ce sunt burlanele prelungite: agentul spune că vânzătorul n-a vrut să lege burlanele în canalizare, cum au făcut vecinii. Apa merge acum pe teren, iar tuburile acoperite sunt racordurile spre canalizare (Mihai, 2026-12-11). Rămâne de aflat: canalizarea străzii e una singură sau separată? (la Apă Canal Sibiu, biroul de avize tehnice)
-- Chiriașii: de când și până când a fost închiriată, ce au făcut în casă (birou?), dacă stă cineva în ea acum și dacă e liberă la predare.
+- Chiriașii: de când a fost închiriată și ce au făcut în casă (birou?). Că e goală acum se știe, nu se mai întreabă.
 - Certificatul energetic: clasa casei și consumul pe mp, ca să se vadă dacă gazul de ~4.265 lei pe an e mult pentru casa asta.
 - Pe facturile de curent adresa e „nr. 4, apt. 2”: casa e intabulată ca apartament? Terenul e doar al ei sau în cotă cu vecinul? Se vede în extrasul de carte funciară.
 - Terenul: 300 sau 325 mp.
