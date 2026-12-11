@@ -11,7 +11,7 @@ Refăcut cu `node tools/case/index.js` pe 2026-12-11. Formatul fișelor: [README
 | [Gușterița, strada Sergiu Celibidache 4, 116 mp, 223.700 €](gusterita-celibidache-4.md) | vizionată 2026-12-09, favorita | 2026-12-11 |
 | [Terezian / Marmelada, Drumul Ocnei, 90 mp, 180.000 €](terezian-drumul-ocnei-90mp.md) | respinsă 2026-12-11 | 2026-12-11 |
 | [Terezian, casă cu grădină, acces auto și garaj, 96 mp, 219.000 €](terezian-219k.md) | de urmărit; picată la filtre: o agenție scrie demisol, iar casa cu demisol nu intră în top | 2026-12-11 |
-| [Țiglari, zona Atlasib / Pamira, 190 mp, 229.000 € (Facebook)](tiglari-229k.md) | de urmărit; pică la cel puțin 2 reguli: peste 160 mp și cu subsol. Probabil și la a treia: mai multe clădiri pe teren. | 2026-12-11 |
+| [Țiglari, zona Atlasib / Pamira, 190 mp, 229.000 € (Facebook)](tiglari-229k.md) | de urmărit; e în comparație, nu e scoasă de nicio regulă. Pierde puncte la mărime (190 mp, peste 160) și la curte (580 mp, peste 450). Rămâne de lămurit dacă clădirea joasă separată e a doua locuință; dacă da, pică la regula „singur în clădire și în curte”. | 2026-12-11 |
 
 ## Respinse, fără fișă încă
 

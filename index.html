@@ -82,6 +82,9 @@
   .chip.tare{background:var(--warn);border-color:transparent;color:var(--surface-2);font-weight:700}
   .flag{font-size:12px;background:var(--warn-soft);color:var(--warn);border-radius:9px;
     padding:7px 9px;line-height:1.35}
+  .scor{font-size:12.5px;background:var(--surface-2);border:1px solid var(--line);border-radius:9px;padding:7px 9px;line-height:1.35}
+  .scor.out{border-color:var(--warn);color:var(--warn);background:var(--warn-soft)}
+  .scor ol{margin:3px 0 0 18px;padding:0}
   .acts{display:flex;gap:6px;margin-top:2px;flex-wrap:wrap}
   .acts a,.acts button{flex:0 0 auto;text-align:center;font:inherit;font-size:12px;font-weight:600;
     padding:5px 10px;border-radius:8px;cursor:pointer;text-decoration:none;border:1px solid var(--line)}
@@ -769,7 +772,46 @@
       if(state.k==="casa" && state.mingm && !(curteL(o)>=state.mingm)) return false;
       return true;
     // tare = oferta rara (tools/oferte-tari.js): prima in lista, ca sa nu se piarda
-    }).sort(function(a,b){return (b.tare?1:0)-(a.tare?1:0) || a.p-b.p;});
+    // Casele: dupa punctajul topului (Mihai, 2026-12-11), intai cele care trec de
+    // filtre, apoi cele scoase, la urma cele fara punctaj; la egalitate, dupa pret.
+    }).sort(function(a,b){
+      if(state.k==="casa"&&!isCar()&&!isBike()){
+        var x=ordineCasa(a), y=ordineCasa(b);
+        return (b.tare?1:0)-(a.tare?1:0) || x[0]-y[0] || y[1]-x[1] || a.p-b.p;
+      }
+      return (b.tare?1:0)-(a.tare?1:0) || a.p-b.p;
+    });
+  }
+
+  // Punctajul topului pentru fiecare casa, scris de tools/azi.js in azi.json.
+  // Cheia e ID-ul de la capatul linkului (ca idAnunt din tools/azi.js).
+  function idAnunt(u){ var m=/-(ID[A-Za-z0-9]+)(?:\.html)?$/.exec(String(u)); return m?m[1]:String(u); }
+  function puncteCasa(o){
+    if(!AZI||!AZI.punctaje) return null;
+    return AZI.punctaje.case[idAnunt(o.u)]||{lipsa:true};
+  }
+  function ordineCasa(o){
+    var p=puncteCasa(o);
+    if(!p||p.lipsa) return [2,-1];
+    return [p.scoasa?1:0, p.s==null?-1:p.s];
+  }
+  function scorCasa(o){
+    var p=puncteCasa(o);
+    if(!p) return '';
+    if(p.lipsa) return '<div class="scor"><b>Fără punctaj:</b> anunțul nu e în scanarea de azi.</div>';
+    var acelasi=p.aceeasi?' · alt anunț al aceleiași case':'', cap, titlu;
+    if(p.scoasa){
+      cap='<b>Scoasă din top</b>'+(p.s!=null?' · ar avea '+p.s+' puncte':'');
+      titlu='De ce:';
+    }else if(p.top){
+      cap='<b>Locul '+p.top+' în top</b> · '+p.s+' puncte'+acelasi;
+    }else{
+      cap='<b>'+p.s+' puncte</b> · locul '+p.loc+' din '+AZI.punctaje.din+' case care trec de filtre'+acelasi;
+      titlu='Unde pierde puncte față de locul 3:';
+    }
+    var m=p.m||[];
+    return '<div class="scor'+(p.scoasa?' out':'')+'">'+cap+
+      (m.length?'<br>'+titlu+'<ol>'+m.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ol>':'')+'</div>';
   }
 
   function render(){
@@ -779,6 +821,7 @@
     list=list.filter(function(o){return !TOP_URLS[o.u];}); // ce e in top nu se mai repeta in lista
     var n=favCount();
     el("count").textContent=list.length+(list.length===1?" anunț":" anunțuri")+" sub "+money(state.maxp)+
+      (state.k==="casa"&&AZI&&AZI.punctaje?", ordonate după punctajul din top: întâi cele care trec de filtre, apoi cele scoase":"")+
       (n?"  ·  "+n+(n===1?" favorit":" favorite")+" salvate pe dispozitivul ăsta":"");
     g.innerHTML=list.map(function(o){
       var i=all.indexOf(o), picked=state.pick[state.k]===i, chips=[], head, flag="", badge="";
@@ -827,7 +870,7 @@
         '<div class="t">'+head+'</div>'+
         (o.tare?'<div class="tare-motiv">⚡ '+o.tare+'</div>':'')+
         '<div class="chips">'+shChips+(o.tare?'<span class="chip tare" title="'+o.tare+'">⚡ ofertă rară</span>':'')+badge+chips.map(function(c){return '<span class="chip">'+c+'</span>';}).join("")+'</div>'+
-        flag+shNote+notaHtml+
+        (state.k==="casa"&&!isCar()&&!isBike()?scorCasa(o):"")+flag+shNote+notaHtml+
         '<div class="acts"><a href="'+o.u+'" target="_blank" rel="noopener">Vezi anunțul</a>'+
         '<button data-i="'+i+'">'+(picked?"Ales ✓":"Alege")+'</button>'+
         '<button class="star'+(favs[o.u]?' on':'')+'" data-fav="'+o.u+'" title="Favorit">'+
@@ -1279,7 +1322,8 @@
   }
 
   fetch("azi.json?v="+Date.now()).then(function(r){return r.json();})
-    .then(function(a){ AZI=a; dimineata(); })["catch"](function(){});
+    // Daca lista e deja desenata, o desenez din nou: punctajele caselor vin de aici.
+    .then(function(a){ AZI=a; if(IMO.anunturi.length) render(); dimineata(); })["catch"](function(){});
 
   Promise.all([
     fetch("date.json?v="+Date.now()).then(function(r){return r.json();}),

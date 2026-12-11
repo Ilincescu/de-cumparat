@@ -111,51 +111,69 @@ function curteLibera(x) {
   return { mp: null, sigur: false };
 }
 
-function filtreazaCasa(x) {
+// Toate motivele pentru care o casa iese din top, in ordinea filtrelor. Pagina
+// arata primele 3 pe fiecare casa din lista (Mihai, 2026-12-11: "sa pui motivele
+// pe scurt, top 3 motive de ce nu sunt in top"). filtreazaCasa ia primul.
+function motivePicareCasa(x) {
+  const m = [];
   const t = (x.titlu || '') + ' ' + (x.descriere || '');
-  if (ID_RESPINSE.has(idAnunt(x.url))) return 'respinsa deja';
+  if (ID_RESPINSE.has(idAnunt(x.url))) m.push('respinsa deja');
   // Aceeasi casa republicata de alta agentie are alt ID: Turnisor IDHgc3 a revenit
   // ca IDIVfX pe locul 1, fara casa din spate pomenita in text. Potrivesc si pe
   // proprietate: cartier + mp utili + pret in 15%.
   const z = fara(x.zona || '');
   const r = respinse.case.find(c => c.zona && c.mpu && fara(c.zona) && z.includes(fara(c.zona))
     && c.mpu === x.mpu && x.pret && Math.abs(x.pret - c.pret) <= c.pret * 0.15);
-  if (r) return `respinsa deja, aceeasi proprietate ca ${r.id}`;
-  if (x.exclus && x.exclus.length) return 'exclusa automat: ' + [].concat(x.exclus).join(', ');
-  if (AFARA.test(t)) return 'in afara orasului';
-  if (COMUNA.test(t)) return 'curte comuna';
-  if (CORPURI.test(t)) return 'doua corpuri sau garsoniera';
-  if (CLADIRE_COMUNA.test(t)) return 'cladire comuna (apartament la casa, etaj sau parter de vila)';
-  if (SERVITUTE.test(t)) return 'acces prin curtea altuia';
-  if (IGRASIE.test(t)) return 'igrasie';
+  if (r && !m.length) m.push(`respinsa deja, aceeasi proprietate ca ${r.id}`);
+  if (x.exclus && x.exclus.length) m.push('exclusa automat: ' + [].concat(x.exclus).join(', '));
+  if (AFARA.test(t)) m.push('in afara orasului');
+  if (COMUNA.test(t)) m.push('curte comuna');
+  // Si in link: titlul duplexului din Gusterita scria doar "Casa cu etaj", linkul scria "duplex".
+  if (CORPURI.test(t + ' ' + (x.url || ''))) m.push('doua corpuri sau garsoniera');
+  if (CLADIRE_COMUNA.test(t)) m.push('cladire comuna (apartament la casa, etaj sau parter de vila)');
+  if (SERVITUTE.test(t)) m.push('acces prin curtea altuia');
+  if (IGRASIE.test(t)) m.push('igrasie');
   // 250.000 e pentru casa SI apartament; ~50.000 raman pentru apartament.
-  if (!x.pret || x.pret > BUGET_CASA) return 'peste buget';
+  if (!x.pret || x.pret > BUGET_CASA) m.push('peste buget');
   // Sub 20.000 nu e o casa intreaga: cota, avans sau chirie (ca PRET_MINIM din surse-case.js)
-  if (x.pret < 20000) return 'pret nerealist pentru o casa';
-  if (!x.mpu || x.mpu < 50) return 'sub 50 mp utili';
-  if (BETON.test(t)) return 'curte pavata, nu verde';
+  if (x.pret < 20000) m.push('pret nerealist pentru o casa');
+  if (!x.mpu || x.mpu < 50) m.push('sub 50 mp utili');
+  if (BETON.test(t)) m.push('curte pavata, nu verde');
   const c = curteLibera(x);
-  if (c.mp != null && c.mp < 100) return `curte ~${c.mp} mp, sub 100`;
-  if (c.mp == null) return 'nu scrie terenul';
-  return null;
+  if (c.mp != null && c.mp < 100) m.push(`curte ~${c.mp} mp, sub 100`);
+  if (c.mp == null) m.push('nu scrie terenul');
+  return m;
+}
+
+function filtreazaCasa(x) {
+  return motivePicareCasa(x)[0] || null;
+}
+
+// Punctajul pe bucati, ca pagina sa poata spune unde pierde o casa fata de top.
+// e = ce scrie pe pagina cand casa pierde puncte la bucata aia.
+function componenteCasa(x) {
+  const c = curteLibera(x);
+  const t = (x.titlu || '') + ' ' + (x.descriere || '');
+  const pmp = x.pret && x.mpu ? Math.round(x.pret / x.mpu) : null;
+  return [
+    // gradina, dar nu de intretinut cu tractorul
+    { p: c.mp >= 150 && c.mp <= 450 ? 30 : c.mp > 450 ? 18 : 12,
+      e: c.mp == null ? 'curtea nu e scrisă' : c.mp > 450 ? `curte ~${c.mp} mp, peste 450` : `curte ~${c.mp} mp, sub 150` },
+    // Mihai, 2026-12-10: casele de 110-160 mp nu mai sunt depunctate ("are multi
+    // metri utili si pretul pe metru e mai ieftin"); conteaza pretul pe metru.
+    // Peste 160 mp = mult de incalzit.
+    { p: x.mpu >= 70 && x.mpu <= 160 ? 25 : x.mpu < 70 ? 14 : 10,
+      e: x.mpu < 70 ? `${x.mpu} mp utili, sub 70` : `${x.mpu} mp utili, peste 160` },
+    { p: x.stare === 'ready_to_use' ? 12 : 0, e: 'nu e dată gata de locuit' },
+    { p: Math.max(0, Math.round((PRET_MP_REPER - x.pret / x.mpu) / PRET_MP_REPER * 30)),
+      e: `preț pe metru mai mare: ${pmp == null ? '?' : pmp.toLocaleString('ro-RO')} €/mp` },
+    { p: Math.round((BUGET_CASA - x.pret) / BUGET_CASA * 8), e: 'preț mai mare' },
+    { p: VERDE.test(t) ? 10 : 0, e: 'anunțul nu pomenește grădină sau iarbă' },
+  ];
 }
 
 function punctajCasa(x) {
-  let p = 0;
-  const c = curteLibera(x);
-  if (c.mp >= 150 && c.mp <= 450) p += 30;      // gradina, dar nu de intretinut cu tractorul
-  else if (c.mp > 450) p += 18;
-  else p += 12;
-  // Mihai, 2026-12-10: casele de 110-160 mp nu mai sunt depunctate ("are multi
-  // metri utili si pretul pe metru e mai ieftin"); conteaza pretul pe metru.
-  if (x.mpu >= 70 && x.mpu <= 160) p += 25;
-  else if (x.mpu < 70) p += 14;
-  else p += 10;                                  // peste 160 mp = mult de incalzit
-  if (x.stare === 'ready_to_use') p += 12;
-  p += Math.max(0, Math.round((PRET_MP_REPER - x.pret / x.mpu) / PRET_MP_REPER * 30));
-  p += Math.round((BUGET_CASA - x.pret) / BUGET_CASA * 8);
-  if (VERDE.test((x.titlu || '') + ' ' + (x.descriere || ''))) p += 10;
-  return p;
+  return componenteCasa(x).reduce((s, c) => s + c.p, 0);
 }
 
 // ---------- apartamente ----------
@@ -526,12 +544,30 @@ function indexeazaGrupuri(toate) {
     const m = String(o.warn || '').match(/Acelasi imobil ca (ID[A-Za-z0-9]+)/);
     const a = m && dupaId.get(idAnunt(o.u)), b = m && dupaId.get(m[1]);
     const ga = a && dupaUrl.get(a.url), gb = b && dupaUrl.get(b.url);
-    if (!ga || !gb || ga === gb) return;
-    gb.anunturi.forEach(x => { if (!ga.anunturi.includes(x)) ga.anunturi.push(x); });
-    ga.sef = ga.anunturi.reduce((s, x) => ((x.pret || 1e9) < (s.pret || 1e9) ? x : s));
-    ga.anunturi.forEach(x => dupaUrl.set(x.url, ga));
+    uneste(ga, gb, dupaUrl);
+  });
+  // Aceeasi descriere, cuvant cu cuvant, e aceeasi casa, chiar daca fisa anuntului
+  // greseste cartierul sau terenul. Al doilea anunt TABOO al casei de pe Celibidache
+  // (IDJpRA: zona "Sibiu", teren 117) a stat separat pe locul 9 (2026-12-11).
+  const dupaText = new Map();
+  toate.forEach(x => {
+    const t = String(x.descriere || '').toLowerCase().replace(/\s+/g, ' ').trim();
+    if (t.length < 400) return;
+    // Tin minte anuntul, nu grupul: grupul poate fi inghitit intre timp de altul.
+    // Cer si acelasi pret sau aceiasi mp: un dezvoltator poate pune acelasi text la
+    // doua case din acelasi ansamblu, iar o unire gresita ascunde o casa adevarata.
+    const primul = dupaText.get(t);
+    if (!primul) dupaText.set(t, x);
+    else if (primul.pret === x.pret || (primul.mpu && primul.mpu === x.mpu)) uneste(dupaUrl.get(primul.url), dupaUrl.get(x.url), dupaUrl);
   });
   return dupaUrl;
+}
+
+function uneste(ga, gb, dupaUrl) {
+  if (!ga || !gb || ga === gb) return;
+  gb.anunturi.forEach(x => { if (!ga.anunturi.includes(x)) ga.anunturi.push(x); });
+  ga.sef = ga.anunturi.reduce((s, x) => ((x.pret || 1e9) < (s.pret || 1e9) ? x : s));
+  ga.anunturi.forEach(x => dupaUrl.set(x.url, ga));
 }
 
 function alege(lista, index) {
@@ -565,6 +601,58 @@ function alege(lista, index) {
   });
   grupuri.sort((a, b) => b.p - a.p);
   return { trec: grupuri, picate };
+}
+
+// Punctajul topului si motivele, pentru fiecare casa, ca lista de pe pagina sa fie
+// ordonata dupa el si sa spuna de ce o casa nu e in top. Mihai, 2026-12-11: "vreau la
+// fiecare patratel din lista sa pui si punctajul legat de top, si sa fie ordonate in
+// lista care nu a prins top 3 dupa acel punctaj ca sa vad de ce nu au intrat in top".
+// Cheia e ID-ul anuntului, ca pagina sa-l gaseasca din linkul din date.json.
+// Motivele unei case care trece sunt bucatile de punctaj la care pierde fata de
+// ultima casa din top; ale unei case scoase, filtrele la care pica.
+const MOTIVE_FRUMOASE = [
+  [/^respinsa deja.*/, 'e în lista ta de respinse'],
+  [/^in afara orasului$/, 'în afara orașului'], [/^curte comuna$/, 'curte comună'],
+  [/^doua corpuri( sau garsoniera)?$/, 'două corpuri, duplex sau garsonieră'],
+  [/^cladire comuna.*/, 'clădire comună (apartament la casă sau etaj de vilă)'],
+  [/^servitute$|^acces prin curtea altuia$/, 'acces prin curtea altuia'], [/^nefinisata$/, 'nefinisată'],
+  [/^peste buget$/, 'peste 230.000 €'], [/^pret nerealist pentru o casa$/, 'preț sub 20.000 €, nu e o casă întreagă'],
+  [/^curte pavata, nu verde$/, 'anunțul scrie curte pavată'], [/^nu scrie terenul$/, 'anunțul nu scrie terenul'],
+  [/^igrasie$/, 'anunțul pomenește igrasie sau umezeală'],
+];
+// "exclusa automat: curte comuna, nefinisata" sunt doua motive, nu unul.
+const frumoase = lista => [...new Set(lista
+  .flatMap(e => e.startsWith('exclusa automat: ') ? e.slice('exclusa automat: '.length).split(', ') : [e])
+  .map(e => MOTIVE_FRUMOASE.reduce((s, [re, nou]) => s.replace(re, nou), e)))];
+
+function punctajePagina(toate, index, top) {
+  const { trec } = alege(toate, index);
+  const loc = new Map(top.map((g, i) => [g.x.url, i + 1]));
+  const ultim = top[top.length - 1];
+  const ref = ultim ? componenteCasa(ultim.x) : null;
+  const out = {};
+  trec.forEach((g, i) => {
+    const l = loc.get(g.x.url) || null;
+    let m = [];
+    if (!l && ref) {
+      m = g.p >= ultim.p
+        ? ['punctaj cât locul 3, dar topul ia întâi casele postate de curând']
+        : componenteCasa(g.x).map((c, j) => ({ e: c.e, d: c.p - ref[j].p }))
+          .filter(c => c.d < 0).sort((a, b) => a.d - b.d).slice(0, 3).map(c => `${c.e} (−${-c.d} ${c.d === -1 ? 'punct' : 'puncte'})`);
+    }
+    out[idAnunt(g.x.url)] = { s: g.p, loc: i + 1, top: l, m };
+    g.alte.forEach(a => { out[idAnunt(a.url)] = { s: g.p, loc: i + 1, top: l, m, aceeasi: g.x.url }; });
+  });
+  toate.forEach(x => {
+    if (out[idAnunt(x.url)]) return;
+    const g = index.get(x.url);
+    let m = frumoase(motivePicareCasa(x));
+    if (!m.length && g) m = frumoase(g.anunturi.flatMap(motivePicareCasa)).map(e => e + ' (în alt anunț al aceleiași case)');
+    if (!m.length && g && g.anunturi.some(a => DEMISOL.test((a.titlu || '') + ' ' + (a.descriere || '')))) m = ['are demisol'];
+    const s = punctajCasa(x);
+    out[idAnunt(x.url)] = { s: Number.isFinite(s) ? s : null, scoasa: true, m: m.slice(0, 3) };
+  });
+  return { din: trec.length, case: out };
 }
 
 // Ultima plasa, inainte de orice afisare. Marcarea link-urilor moarte se face
@@ -603,7 +691,9 @@ function caseExterne() {
     .map(o => ({
       tip: 'casa', sursa: o.src, titlu: o.t, descriere: o.g || '', pret: o.p, mpu: o.a || null,
       camere: o.r || null, zona: o.z, url: o.u, creat: o.d,
-      teren: nr(/teren\s*(\d+)/i, o.g), exclus: null,
+      // d2 = duplex sau case insiruite, din textul intreg citit de surse-case.js. Fara el,
+      // duplexul din Gusterita (imobiliare 275785753) a stat pe locul 5 (2026-12-11).
+      teren: nr(/teren\s*(\d+)/i, o.g), exclus: o.d2 ? ['doua corpuri'] : null,
     }));
 }
 const toateCasele = azi.filter(x => x.tip === 'casa').concat(caseExterne());
@@ -758,6 +848,7 @@ if (scrie) {
     // Mihai, 2026-12-01: ce n-am reusit sa caut. Pagina il arata cu rosu.
     nu_am_cautat: nuAmCautat(),
     case_demisol: [...CASE_DEMISOL],
+    punctaje: punctajePagina(toateCasele, index, topCase),
     case: topCase.map(({ x, p, alte, demisol }) => {
       const c = curteLibera(x);
       return {
