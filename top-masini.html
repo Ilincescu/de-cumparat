@@ -61,7 +61,7 @@
 </header>
 
 <h2 class="sect">Top live, după prețul tău</h2>
-<p class="lede">Se recalculează singur când muți prețul sau alegi modele. Din 2020, sub 100.000 km, fără avariate, utilitare, gardă joasă sau capcane marcate.
+<p class="lede">Se recalculează singur când muți prețul sau alegi modele. Din 2020, sub 100.000 km, lungime de cel puțin 4,30 m (cam cât un Duster), fără avariate, utilitare, gardă joasă sau capcane marcate.
   Ordinea e după raportul calitate-preț: cât sub prețul obișnuit e mașina față de același model, la aceeași vârstă, km și dotare, cu bonus pentru mărcile care țin mai mult (estimare, vezi calitate.js). Peste 20% sub piață e suspect (momeală sau avarie) și nu intră.</p>
 <div class="card">
   <label for="lp"><b>Preț max: <span id="lpv"></span></b></label>
@@ -75,7 +75,7 @@
 <div id="live"></div>
 
 <h2 class="sect">Practice, în bugetul tău</h2>
-<p class="lede">Primele 3 din căutarea zilnică: din 2020, sub 100.000 km, SUV sau crossover, fără garda joasă,
+<p class="lede">Primele 3 din căutarea zilnică: din 2020, sub 100.000 km, SUV sau crossover de cel puțin 4,30 m, fără garda joasă,
   fără utilitare, avariate sau preluări de leasing. Buget maxim 17.500 €.</p>
 <p class="stamp" id="stamp-practice">se citește topul…</p>
 <div id="practice"></div>
@@ -88,6 +88,7 @@
 <footer>Ce scrie aici vine din anunțuri. Kilometrii și prețul se verifică la vânzător (talon, istoric de service, kilometraj la ITP), iar mașina la un service independent.</footer>
 </div>
 <script src="calitate.js"></script>
+<script src="lungimi.js"></script>
 <script>
 function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];}); }
 function euro(n){ return n ? Math.round(n).toLocaleString("ro-RO")+" €" : "preț necunoscut"; }
@@ -174,7 +175,7 @@ fetch("dorinte.json?v="+Date.now()).then(function(r){return r.json();}).then(fun
     return out;
   }
 
-  function ok(o){return !(o.mort||o.av||o.dup||o.gj||o.warn||o.an<2020||!(o.p>=3000)||!(o.km<100000)||o.p>price||DE_MARFA.test(o.m||""));}
+  function ok(o){return !(o.mort||o.av||o.dup||o.gj||o.warn||o.an<2020||!(o.p>=3000)||!(o.km<100000)||o.p>price||DE_MARFA.test(o.m||"")||window.PREA_MICA(o));}
   function draw(){
     var base0=L.filter(ok), fc={};
     base0.forEach(function(o){var f=fo(o);fc[f]=(fc[f]||0)+1;});

@@ -18,6 +18,7 @@ const RADACINA = path.join(__dirname, '..');
 const DOSAR = path.join(__dirname, 'snapshots');
 
 const { grupeaza } = require('./dubluri.js');
+const { preaMica } = require('../lungimi.js');
 
 const respinse = JSON.parse(fs.readFileSync(path.join(__dirname, 'respinse.json'), 'utf8'));
 const ID_RESPINSE = new Set(respinse.case.map(x => x.id));
@@ -395,6 +396,7 @@ function filtreazaMasina(m) {
   if (m.av) return 'avariata: ' + (m.av_motiv || '');
   if (m.leasing || LEASING.test((m.m || '') + ' ' + (m.warn || ''))) return 'preluare leasing, pretul e doar avansul';
   if (MASINI_RESPINSE.test(m.m || '')) return 'respinsa sau mai mica decat C3';
+  if (preaMica(m)) return 'mai scurta de 4,30 m (cam cat un Duster, REGULI.md 2026-12-11)';
   if (!m.an || m.an < 2020) return 'mai veche de 2020';
   if (!m.km || m.km >= 100000) return 'peste 100.000 km';
   // Bugetul e 10.000; pana la 15.000 doar pentru o oferta rara (tare, din

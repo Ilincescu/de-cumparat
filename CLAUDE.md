@@ -50,4 +50,5 @@ excursii si alte lucruri de cumparat. Totul in romana.
 |---|---|---|
 | Mini PC pentru televizor 4K si server 24/7 (OLX) | `docs/mini-pc-tv-server.md` | cautat 2026-11-22, nimic cumparat |
 | Mini PC N150/N100, 16 GB / 512 GB, in stoc pe eMAG | `docs/mini-pc-emag.md` | blocat de captcha din cloud, 0 rezultate; de rulat de pe laptop |
+| Mașini: lungimi pe model (criteriul „cam cât un Duster”), cum se ordonează topul de 3, ce am investigat | `docs/masini-modele.md`, datele în `lungimi.js` | făcut 2026-12-11, lungimi neverificate pe paginile sursă |
 | Toate anunțurile de case din Gușterița, centralizat (text întreg, caracteristici, poze) | datele: `tools/snapshots/gusterita-anunturi-2026-12-10.json`; de citit: `docs/gusterita-case.md` (local, nu e în git) | strâns 2026-12-10, se reface cu `node tools/gusterita/anunturi.js` |

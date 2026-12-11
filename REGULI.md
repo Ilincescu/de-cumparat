@@ -204,6 +204,18 @@ nu vrea doar apartament la mansardă (filtrul de la apartamente rămâne).
 70–100); prețul contează pe metru (reper 2.600 €/mp), nu doar ca sumă. Topul de case de pe
 pagină e același cu cel din raport (`azi.json`), filtrat doar după preț și zonă.
 
+**Mașina trebuie să fie cam cât un Duster** (2026-12-11): lungime de cel puțin ~4,30 m
+(Duster 4,341 m; Vitara 4,175 m e prea mică). Topul de 3 din „În dimineața asta” și
+`top-masini.html` nu arată modelele mai scurte. Lungimile, cu sursă și dată, sunt în
+`docs/masini-modele.md`. Peste 20% sub piață nu intră în top (suspect: momeală sau avarie);
+semnul ⚡ cere cel puțin 20% sub mediana anunțurilor asemănătoare, deci cele două praguri
+nu sunt la fel. Înainte să propun o mașină, o trec prin aceste reguli.
+
+**Ce primesc ca regulă sau feedback se salvează în aceeași sesiune** (2026-12-11, „și
+regulile și feedbackul ce îți dau”): regula în acest fișier, cu data și greșeala din care
+a ieșit; ce am investigat, în `docs/`; nu rămâne doar în conversație, fiindcă nu am istoric
+între sesiuni.
+
 **Mâncare, la excursii și restaurante** (2026-11-24): **Raluca e vegetariană**, iar Mihai mănâncă orice („ține minte asta”). La orice restaurant sau cazare propus scriu ce opțiuni vegetariene are sau că n-am găsit meniul; nu presupun. Vezi `weekend-nasi.html`.
 
 **Nu vrea chiriaș în curte.** A spus-o pe 3 octombrie 2026. Garsoniera din Berzelor nu

@@ -432,6 +432,7 @@
 </div>
 
 <script src="calitate.js"></script>
+<script src="lungimi.js"></script>
 <script>
 (function(){
   var root=document.documentElement;
@@ -1164,7 +1165,7 @@
     // lista fixa din azi.json. Scor: mai nou, mai putini km, mai ieftin (ca in top-masini.html).
     if(masini){
       var VAL=valoriPiata(CAR.masini,baseModel);
-      lista=visible().filter(function(o){return o.p>=3000&&VAL[o.u]&&VAL[o.u].res>-0.20;}).map(function(o){
+      lista=visible().filter(function(o){return o.p>=3000&&!window.PREA_MICA(o)&&VAL[o.u]&&VAL[o.u].res>-0.20;}).map(function(o){
         var v=VAL[o.u];
         return {sc:v.scor,res:v.res,pred:v.pred,nivel:v.nivel,pret:o.p,url:o.u,model:o.m,an:o.an,km:o.km,zona:o.z,hib:(window.hibridInfo?window.hibridInfo(o):[]),hn:o.hn||"",warn:o.warn||(o.inm?'Neînmatriculată în România ("'+o.inm+'"): la preț am adăugat ~'+(window.COST_INM||0)+' € pentru RAR, certificat, plăcuțe și inspecție tehnică.':null)||(v.res<-0.12?'Mult sub piață: verifică dacă e înmatriculată în România (altfel plătești tu taxe și înmatriculare), dacă e avariată sau preluare de leasing.':null)};
       }).sort(function(a,b){return a.sc-b.sc;});
