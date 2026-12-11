@@ -6,7 +6,7 @@ Când investighez altceva despre un model (curea, motor, probleme cunoscute), ad
 ## 1. Cerința lui Mihai: cam cât un Duster (2026-12-11)
 
 - Vitara a ieșit de trei ori în top 3 și Mihai a spus că e prea mică: „aș vrea să fie cam cât un Duster ca dimensiuni”.
-- Prag: **lungime de cel puțin 4.300 mm** (Duster 4.341 mm). Modelele mai scurte nu intră în topul de 3 de pe `index.html`, în `top-masini.html` și în `tools/azi.js`. Semnul ⚡ (`tools/oferte-tari.js`) are încă lista veche `SUB_4_25`.
+- Prag: **lungime de cel puțin 4.300 mm** (Duster 4.341 mm). Modelele mai scurte nu intră în topul de 3 de pe `index.html`, în `top-masini.html`, în `tools/azi.js` și nu primesc semnul ⚡ (`tools/oferte-tari.js`, care înainte avea lista de nume `SUB_4_25`).
 - Lungimile sunt în `lungimi.js` (minimul găsit pentru generația din 2020–2024). Un model care nu e în listă trece.
 - Starea: lungimile vin din rezumatele căutării web, nu din paginile deschise, deci **neverificate pe pagina sursei**. Unde sursele diferă, am luat minimul.
 

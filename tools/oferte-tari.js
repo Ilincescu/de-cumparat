@@ -67,13 +67,15 @@ const apTari = marcheaza(
   0.6, 20);
 
 // Masina: acelasi model, an +-1, km +-30.000. Garda joasa si Duster nu, si nici
-// crossoverele sub ~4,25 m - a refuzat Vitara (4,17 m) ca prea mica.
-const SUB_4_25 = /stepway|sandero|crossland|ecosport|puma|captur|juke|t-?cross|kamiq|vitara|jimny|ignis|aircross|taigo|kona|stonic|express|dokker/i;
+// modelele sub 4,30 m (cam cat un Duster, REGULI.md 2026-12-11; lungimile sunt in
+// lungimi.js, aceleasi ca in topul de 3). Utilitarele Express si Dokker nu au lungime acolo.
+const { preaMica } = require('../lungimi.js');
+const UTILITARE = /express|dokker/i;
 const masini = m.masini;
 const masiniVii = masini.filter(o => viu(o) && o.p && !o.gj);
 const model = o => String(o.m || '').toLowerCase().split(/\s+/).slice(0, 2).join(' ');
 const masiniTari = marcheaza(
-  masini.filter(o => !o.gj && !/duster/i.test(o.m || '') && !SUB_4_25.test(o.m || '')
+  masini.filter(o => !o.gj && !/duster/i.test(o.m || '') && !UTILITARE.test(o.m || '') && !preaMica(o)
     && o.an >= 2020 && o.km < 100000),
   o => masiniVii.filter(x => x !== o && model(x) === model(o)
     && Math.abs(x.an - o.an) <= 1 && Math.abs(x.km - o.km) <= 30000),
