@@ -91,6 +91,7 @@
 | 2026-12-11 | Agentul i-a trimis lui Mihai a doua oară același plan, acum cu tabelul de suprafețe. Mihai: „mi-a mai trimis odata acel plan”. Planul nu are înălțimi, deci lipsește tot releveul cu înălțimi. Mihai nu știa că a fost chiriaș în casă: „ce nu stiam era ca a fost un chiarias acolo”. |
 | 2026-12-11 | Din ce a înțeles Mihai: proprietarul vinde pentru că s-a mutat la Făgăraș. Agentul spune că a fost închiriată și că chiriașii nu trimiteau indexul. Mihai: „cum de a fost inchiriata ... deci e mutat demult ?”. Tot Mihai: nu e nimeni în casă de vreo 8 luni. Nu știm de când a fost închiriată. |
 | 2026-12-11 | A trimis planul cu tabelul de suprafețe (117,2 mp utili) și capturi cu facturile de gaz și curent din 2026: „La facturi trebuie specificat ca chiriasii nu trimiteau citirile nici la gaz nici la curent. De aceea pot fii diferente mari intre luni consecutive”. Despre tuburile de plastic acoperite din fața casei și burlanele prelungite, după cum a povestit Mihai: „toata strada, toti toata casele din zona si-au conectat scurgerile direct la canalizeaza principala dar din cate a inteles nu e chiar legal dar toti au facut asa, dar el nu a vrut sa le puna si a facut acele prelungiri in afara, dar ele sunt conectate la canalizarea principala, dar el vroia legal”. La înălțimi și la extrasul de carte funciară n-a răspuns. |
+| 2026-12-11 | Hidroizolația din 2025 s-a făcut pe interior, nu pe exterior (spusă de agent, după Mihai: „zicea ca hidroizolatia a fost facuta pe interior”). Nu se știe la ce pereți, până la ce înălțime și de ce. |
 | 2026-12-09 | Garajul nu e intabulat. Vânzătorul urmează să răspundă: dacă s-a făcut hidroizolația, facturile la gaz de anul trecut, dacă e construită în 2009. |
 
 ## Hotărârile lui Mihai
@@ -102,7 +103,7 @@
 | 2026-12-10 | Mesajul pentru agent: fără „revin după vizionare”, fără adresă, fără prețul final; „ne gândim să facem o ofertă”, plus facturile la gaz, hidroizolația, gurile de plastic de lângă perete și burlanele prelungite. |
 
 ## Întrebări deschise
-- Hidroizolația din 2025: de ce s-a făcut, a fost umezeală înainte?
+- Hidroizolația din 2025, făcută pe interior: de ce s-a făcut, a fost umezeală înainte, la ce pereți și până la ce înălțime? Pe interior, tratamentul ajută la infiltrări punctuale, dar nu oprește apa din pământ; protecția de durată e pe exterior, cu drenaj ([Spotmedia](https://spotmedia.ro/stiri/magazin-si-stiinta/hidroizolatii-la-subsol-si-fundatii-solutii-reale-impotriva-infiltratiilor-si-mucegaiului), [Hornbach](https://www.hornbach.ro/proiecte/hidroizolatia-fundatiei-casei-tipuri-metode/); surse comerciale, nu o normă).
 - Facturile la gaz de anul trecut: primite pe 2026-12-11 pentru 2026. Închis: Mihai, 2026-12-11: „Nu mai e nevoie de alte facturi”.
 - Anul construcției (2009?) și actele: autorizația, recepția, extrasul de carte funciară.
 - Garajul: intabulat înainte de antecontract sau prețul fără el.
