@@ -6,8 +6,8 @@
 - **Actualizat:** 2026-12-11
 
 ## Pe scurt
-- E mai mare decât Celibidache 4 și mai ieftină cu 24.700 € la prețul din anunț. MAAC cere 2% comision (3.980 €), iar Celibidache se poate cumpăra direct de la proprietar (are anunț pe OLX), deci diferența reală e ~20.700 €.
-- Locul probabil: pe partea de vest a străzii Oltețului, între pârâu și stradă, chiar la sud de intersecția cu strada Anul 1848 ([harta](https://www.openstreetmap.org/?mlat=45.81073&mlon=24.17441#map=19/45.81073/24.17441)). Nu e confirmat.
+- E mai mare decât Celibidache 4 și mai ieftină cu 24.700 € la prețul din anunț. MAAC cere 2% comision (3.980 €). La Celibidache, anunțul OLX „PROPRIETAR” nu e dovedit că e al proprietarului; cu 2% comision la amândouă, diferența e ~24.400 € (227.358 € față de 202.980 €), iar la prețul din anunț 24.700 €.
+- Locul probabil: pe partea de vest a străzii Oltețului, între pârâu și stradă, chiar la sud de intersecția cu strada Anul 1848 ([harta](https://www.openstreetmap.org/?mlat=45.81073&mlon=24.17441#map=19/45.81073/24.17441)). Nu e confirmat. Pe Google Maps, același punct: https://www.google.com/maps?q=45.81073,24.17441 (adresa exactă nu se știe; anunțul Casa Invest scrie „strada Podului”). Celibidache 4, pentru comparație, are adresă: https://www.google.com/maps/search/?api=1&query=Strada+Sergiu+Celibidache+4+Sibiu
 - Din acte (releveu și plan de amplasament din 2022): teren de 326 mp, casa de 94 mp la sol, deci 232 mp de curte liberă. 146 mp utili: 74 mp la parter, 72 mp la etaj.
 - Terenul e o fâșie îngustă, de 9,6 m lățime la un capăt și 7,5 m la celălalt, lungă de ~38 m. Casa stă în fundul terenului, lângă pârâu. Curtea din față, spre stradă, are ~185 mp; în spate rămân ~29 mp. Singura poză de afară arată pietriș și un șopron, care nu apare în plan.
 - O singură baie, la parter; cele trei camere sunt la etaj.
@@ -56,6 +56,26 @@
 | Data | Cuvintele lui |
 |---|---|
 | 2026-12-10 | A văzut și el că grădina e foarte mică. Cuvintele exacte nu sunt salvate. |
+
+## Comparație cu Celibidache 4 la egalitate de punctaj (82 la 82, 2026-12-11)
+Mihai, 2026-12-11: „vreau mai degraba cand sunt la egalitate sa compar sa vad, ce avantaje are una si alta. Din ce vad. Casa din gusterita are multi mai mult spatiu”. Regula e în `REGULI.md`. Punctajul pe bucăți: curte 30 la amândouă, mp utili 25 la amândouă, gata de locuit 12 la amândouă, preț pe mp 14 aici față de 5, preț total 1 față de 0, „grădină sau iarbă” în anunț 0 aici față de 10 (cuvinte din text, nu verde măsurat).
+
+**Oltețului (199.000 €) are:**
+- 146 mp utili din releveu, cu 42 mp (40%) mai mult decât cei 104 din certificatul de la Celibidache; cu 29 mp mai mult decât cei 117 din tabelul agentului de acolo.
+- Preț mai mic cu ~24.400 € (cu 2% comision la amândouă) și 1.390 €/mp față de 2.186 €/mp la 104 mp (1.943 la 117).
+- Curte liberă mai mare pe hârtie: 232 mp față de ~192 mp.
+- Acte la îndemână: releveu și plan de amplasament din 2022.
+
+**Celibidache 4 (223.700 €) are:**
+- Teren mai lat: 300 mp compact, nu o fâșie de 7,5–9,6 m lățime și ~38 m lungime; spatele are gazon.
+- Garaj (nu e în cartea funciară, neterminat pe dinăuntru).
+- Finisată și mobilată; vizionată pe 9 decembrie; polistiren de 10 cm de jos până sus, centrală și hidroizolație (pe interior) din 2025; certificat energetic clasa B, făcut înainte de izolație.
+- Baia de la mansardă, lângă dormitoare, plus WC la parter; aici e o singură baie, la parter.
+- Extrasul de carte funciară primit: teren 300 mp, fără sarcini.
+
+**Nu se știe încă:**
+- Oltețului: adresa și lotul, 326 sau 313 mp în carte, șopronul, cât e verde, anul (2000 sau 2012), comisionul Casa Invest, dacă Mihai a vizionat-o.
+- Celibidache: înălțimile de la mansardă, canalizarea străzii pentru burlane, garajul în acte, cine a stat în casă.
 
 ## Întrebări deschise
 - Cartea funciară scrie 326 mp (măsurat în 2022) sau 313 mp (din actul vechi)? Cere extrasul de carte funciară.
