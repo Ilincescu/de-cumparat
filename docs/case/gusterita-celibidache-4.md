@@ -43,6 +43,7 @@
 | A doua serie de facturi (Electrica, sume aproape egale în fiecare lună, deci probabil curentul): 10 facturi emise între ianuarie și octombrie 2026, în total 1.778,48 lei (≈ 332 €), ~178 lei pe lună | capturile trimise de agent, 2026-12-11 |
 | Pe facturile Electrica adresa e „str. Sergiu Celibidache nr. 4, apt. 2” | capturile trimise de agent, 2026-12-11 |
 | Casa a fost închiriată | agentul, 2026-12-11 |
+| Apa de ploaie merge acum pe teren, nu în canalizare: în față pe pavaj, în spate pe iarbă. Tuburile acoperite din fața casei sunt racordurile spre canalizare, nefolosite | Mihai, 2026-12-11: „acum apa de ploaie merge pe teren nu in canalizare, da tuburile acoperite sunt racordile spre canalizare”; pozele 1, 10, 69, 70, 148 și 2, 72, 146 |
 | Regula din Sibiu pentru apa de pe acoperiș: unde canalizarea străzii e separată (una pentru apa din casă, alta pentru ploaie), e interzis să legi burlanele în canalizarea casei; amenda e 2.000–5.000 lei. Unde e una singură pentru amândouă, burlanele se pot lega, cu avizul Apă Canal, iar apa de ploaie se plătește: 0,2 mc pe an pentru fiecare mp de teren | [regulamentul serviciului de apă și canalizare din județul Sibiu](https://www.apacansb.ro/wp-content/uploads/2020/01/regulamentapacan.pdf) (aprobat de Asociația de Apă Sibiu, hotărârea 7/2010): art. 215, art. 220 alin. 4, 5, 8 și 13, art. 265 pct. 5 |
 | 116,2 mp utili: parter 57,7 (living 38,7, bucătărie 9,2), mansardă 58,5 (dormitoare 17,4 / 13,6 / 9,2, baie 5,5) | planul primit de Mihai |
 | Alt plan, din anunțul Atum, dă 112,6 mp: parter 57,2 (living 36,6, bucătărie 9,3, hol 7,2, baie 4,0), mansardă 55,4 (dormitoare 16,2 / 12,8 / 10,8, hol 11,9, baie 3,75) | pozele 139 și 140 din `poze/gusterita-celibidache-4/` |
@@ -77,7 +78,7 @@
 | Tavanul de la parter, 2,2–2,6 m | din poze; nemăsurat |
 | La ~102 mp în picioare și 1.902 €/mp (mediana Gușteriței) ies ~193.000 € | calcul de negociere, nu evaluare |
 | Facturile de gaz și curent sunt pe estimări, nu pe citiri, deci lunile se pot muta între ele; totalul pe an e mai sigur. Factura negativă din septembrie pare o regularizare după o citire reală | spusa agentului și sumele; perioada și felul citirii se văd doar în PDF-ul fiecărei facturi |
-| Din poze, burlanele duc apa pe teren, nu în canal: în față pe pavaj, în spate pe iarbă. Tuburile acoperite din față par racordurile pregătite spre canal | pozele 1, 10, 69, 70, 148 și 2, 72, 146; spusa agentului e neclară (vezi mai jos) |
+| Din poze, burlanele duc apa pe teren, nu în canal: în față pe pavaj, în spate pe iarbă. Tuburile acoperite din față par racordurile pregătite spre canal. Confirmat de Mihai pe 2026-12-11, vezi „Ce știm sigur” | pozele 1, 10, 69, 70, 148 și 2, 72, 146 |
 | Dacă strada are o singură canalizare și burlanele se leagă legal, apa de ploaie ar costa ~60–65 mc pe an (0,2 mc × 300–325 mp) × 6,54 lei/mc ≈ 390–425 lei pe an (≈ 73–79 €), dacă se plătește la tariful de canalizare pentru populație | art. 215 din regulament; [tarifele Apă Canal Sibiu de la 1 iulie 2026](https://www.apacansb.ro/wp-content/uploads/2026/06/PRETURI_TARIFE_1-IULIE_2026_1_AUGUST_2025-1.pdf) |
 
 ## Ce a spus agentul sau vânzătorul
@@ -95,11 +96,11 @@
 
 ## Întrebări deschise
 - Hidroizolația din 2025: de ce s-a făcut, a fost umezeală înainte?
-- Facturile la gaz de anul trecut: primite pe 2026-12-11 pentru 2026. Lipsesc noiembrie și decembrie 2025 și consumul în kWh (se vede în aplicație, la Consum).
+- Facturile la gaz de anul trecut: primite pe 2026-12-11 pentru 2026. Închis: Mihai, 2026-12-11: „Nu mai e nevoie de alte facturi”.
 - Anul construcției (2009?) și actele: autorizația, recepția, extrasul de carte funciară.
 - Garajul: intabulat înainte de antecontract sau prețul fără el.
 - Releveul cu înălțimile: mansarda și tavanul de la parter. Planul primit pe 2026-12-11 nu are nicio înălțime.
-- Ce sunt gurile de plastic de lângă perete și de ce sunt burlanele prelungite: agentul spune că vânzătorul n-a vrut să lege burlanele în canalizare, cum au făcut vecinii. Rămâne de aflat: acum apa de ploaie merge pe teren sau în canal? Canalizarea străzii e una singură sau separată? (la Apă Canal Sibiu, biroul de avize tehnice)
+- Ce sunt gurile de plastic de lângă perete și de ce sunt burlanele prelungite: agentul spune că vânzătorul n-a vrut să lege burlanele în canalizare, cum au făcut vecinii. Apa merge acum pe teren, iar tuburile acoperite sunt racordurile spre canalizare (Mihai, 2026-12-11). Rămâne de aflat: canalizarea străzii e una singură sau separată? (la Apă Canal Sibiu, biroul de avize tehnice)
 - Pe facturile de curent adresa e „nr. 4, apt. 2”: casa e intabulată ca apartament? Terenul e doar al ei sau în cotă cu vecinul? Se vede în extrasul de carte funciară.
 - Terenul: 300 sau 325 mp.
 - De ce are baia de la parter tavan fals de birou: ce e deasupra lui?
@@ -110,6 +111,7 @@
 ## Istoric
 | Data | Ce s-a întâmplat |
 |---|---|
+| 2026-12-11 | Mihai lămurește burlanele: apa merge pe teren, iar tuburile acoperite sunt racordurile spre canalizare. Nu mai cere alte facturi. Mesajul nou către agent: doar înălțimile și extrasul de carte funciară. |
 | 2026-12-11 | Agentul a trimis planul cu tabelul de suprafețe (117,2 mp utili), facturile de gaz și curent din 2026 și explicația pentru burlane. Casa a fost închiriată. La înălțimi n-a răspuns. Mihai: „nu cred ca a inteles intrebarea mea cu inaltimea”. Topul folosește acum 117 mp în loc de 120; punctajul rămâne 85, pe locul 1. |
 | 2026-12-11 | Descărcate și comparate toate pozele: 243 în 17 anunțuri, 168 diferite, salvate în repo. Citite toate descrierile, inclusiv cea de pe OLX. Interior fără urme vizibile de umezeală. Burlanele sunt prelungite, departe de ziduri. Garajul e neterminat pe dinăuntru. Baia de jos are tavan fals de birou. Anunțul „PROPRIETAR” are textul Living Vision și pozele MAAC. Mihai întreabă dacă poate merge direct la proprietar. |
 | 2026-12-10 | Găsit al 15-lea anunț pe Storia (Virtual Imobiliare) și cel de pe Facebook al agentului vizionării: 17 anunțuri în total. Estimată mansarda. Recăutat tot Sibiul: nimic clar mai bun. Pregătit mesajul pentru agent. |
