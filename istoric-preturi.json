@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-10",
+ "actualizat": "2026-12-12",
  "note": "Istoric de preturi. Cheia e ID-ul de la capatul linkului. Fiecare intrare are linkul, titlul si lista de preturi observate, cu data. Se scrie o valoare noua doar cand pretul se schimba.",
  "anunturi": {
   "IDIFiL": {
@@ -2571,6 +2571,10 @@
     {
      "d": "2026-11-18",
      "p": 58000
+    },
+    {
+     "d": "2026-12-12",
+     "p": 68000
     }
    ]
   },
@@ -21983,6 +21987,10 @@
     {
      "d": "2026-10-22",
      "p": 95000
+    },
+    {
+     "d": "2026-12-12",
+     "p": 80000
     }
    ]
   },
@@ -23645,6 +23653,10 @@
     {
      "d": "2026-12-04",
      "p": 73950
+    },
+    {
+     "d": "2026-12-12",
+     "p": 72450
     }
    ]
   },
@@ -36667,6 +36679,10 @@
     {
      "d": "2026-12-08",
      "p": 92950
+    },
+    {
+     "d": "2026-12-12",
+     "p": 90950
     }
    ]
   },
@@ -36879,6 +36895,10 @@
     {
      "d": "2026-11-09",
      "p": 106950
+    },
+    {
+     "d": "2026-12-12",
+     "p": 107950
     }
    ]
   },
@@ -42111,6 +42131,10 @@
     {
      "d": "2026-11-20",
      "p": 93000
+    },
+    {
+     "d": "2026-12-12",
+     "p": 89000
     }
    ]
   },
@@ -42421,6 +42445,10 @@
     {
      "d": "2026-11-21",
      "p": 229000
+    },
+    {
+     "d": "2026-12-12",
+     "p": 219000
     }
    ]
   },
@@ -48701,6 +48729,10 @@
     {
      "d": "2026-12-04",
      "p": 229000
+    },
+    {
+     "d": "2026-12-12",
+     "p": 219000
     }
    ]
   },
@@ -48751,6 +48783,10 @@
     {
      "d": "2026-12-04",
      "p": 64000
+    },
+    {
+     "d": "2026-12-12",
+     "p": 61990
     }
    ]
   },
@@ -50817,6 +50853,266 @@
     {
      "d": "2026-12-10",
      "p": 44000
+    }
+   ]
+  },
+  "IDJwzB": {
+   "u": "https://www.storia.ro/ro/oferta/cas-tradiional-gospodrie-generoas-chirpr-jud-sibiu-video-IDJwzB",
+   "t": "Casă tradițională & gospodărie generoasă | Chirpăr, jud. Sibiu | VIDEO",
+   "preturi": [
+    {
+     "d": "2026-12-12",
+     "p": 79000
+    }
+   ]
+  },
+  "IDJwf2": {
+   "u": "https://www.storia.ro/ro/oferta/casa-moderna-cu-4-camere-2-bai-si-curte-proprie-in-zona-arhitectilor-IDJwf2",
+   "t": "Casa moderna cu 4 camere 2 bai si curte proprie in zona Arhitectilor",
+   "preturi": [
+    {
+     "d": "2026-12-12",
+     "p": 220000
+    }
+   ]
+  },
+  "IDJulN": {
+   "u": "https://www.storia.ro/ro/oferta/casa-modern-4-camere-arhitecilor-sibiu-IDJulN",
+   "t": "Casa modernă 4 camere Arhitecților Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-12",
+     "p": 220000
+    }
+   ]
+  },
+  "IDJuTo": {
+   "u": "https://www.storia.ro/ro/oferta/comision-0-casa-de-vanzare-75-mp-si-curte-256-mp-tiglari-sibiu-IDJuTo",
+   "t": "COMISION 0 Casa de vanzare 75 mp si curte 256 mp Tiglari Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-12",
+     "p": 239000
+    }
+   ]
+  },
+  "IDJuHO": {
+   "u": "https://www.storia.ro/ro/oferta/casa-individuala-3-camere-teren-349-mp-zona-gusterita-IDJuHO",
+   "t": "Casa individuala 3 camere, teren 349 mp zona Gusterita",
+   "preturi": [
+    {
+     "d": "2026-12-12",
+     "p": 249000
+    }
+   ]
+  },
+  "IDJwyP": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-de-vanzare-52mp-zona-trei-stejari-aproape-de-promenada-mall-IDJwyP",
+   "t": "Apartament de vanzare 52mp zona Trei Stejari aproape de Promenada Mall",
+   "preturi": [
+    {
+     "d": "2026-12-12",
+     "p": 80000
+    }
+   ]
+  },
+  "IDJwyz": {
+   "u": "https://www.storia.ro/ro/oferta/garsoniera-de-vanzare-parter-25mpu-mobilata-utilata-vasile-aaron-sibiu-IDJwyz",
+   "t": "Garsoniera de vanzare parter 25mpu mobilata utilata Vasile Aaron Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-12",
+     "p": 59000
+    }
+   ]
+  },
+  "IDJwxY": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-de-vanzare-cu-2-camere-pivnita-balcon-centrul-istoric-sibiu-IDJwxY",
+   "t": "Apartament de vanzare cu 2 camere pivnita balcon Centrul Istoric Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-12",
+     "p": 92999
+    }
+   ]
+  },
+  "IDJwxX": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-3-camere-central-in-cea-mai-frumoasa-zona-a-orasului-sibiu-IDJwxX",
+   "t": "Apartament 3 camere central in cea mai frumoasa zona a orasului Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-12",
+     "p": 104999
+    }
+   ]
+  },
+  "IDJwxW": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-decomandat-43-mp-zona-calea-dumbravii-siretului-IDJwxW",
+   "t": "Apartament 2 camere decomandat 43 mp zona Calea Dumbravii Siretului",
+   "preturi": [
+    {
+     "d": "2026-12-12",
+     "p": 109900
+    }
+   ]
+  },
+  "IDJwvf": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-decomandat-renovat-balcon-zona-rahovei-milea-IDJwvf",
+   "t": "Apartament 2 camere decomandat, renovat, balcon - zona Rahovei / Milea",
+   "preturi": [
+    {
+     "d": "2026-12-12",
+     "p": 101000
+    }
+   ]
+  },
+  "IDJwmr": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-de-vanzare-2-camere-decomandat-rahovei-sibiu-IDJwmr",
+   "t": "Apartament de vanzare 2 camere decomandat Rahovei Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-12",
+     "p": 101000
+    }
+   ]
+  },
+  "IDJwjc": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-de-vnzare-sibiu-42-mp-parcare-IDJwjc",
+   "t": "Apartament 2 camere de vânzare | Sibiu | 42 mp | parcare",
+   "preturi": [
+    {
+     "d": "2026-12-12",
+     "p": 83000
+    }
+   ]
+  },
+  "IDJwih": {
+   "u": "https://www.storia.ro/ro/oferta/garsonier-de-vnzare-sibiu-lazaret-22-mp-IDJwih",
+   "t": "Garsonieră de vânzare | Sibiu, Lazaret | 22 mp",
+   "preturi": [
+    {
+     "d": "2026-12-12",
+     "p": 32000
+    }
+   ]
+  },
+  "IDJwhh": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-decomandat-de-vnzare-sibiu-central-37-mp-IDJwhh",
+   "t": "Apartament 2 camere decomandat de vânzare | Sibiu, Central | 37 mp",
+   "preturi": [
+    {
+     "d": "2026-12-12",
+     "p": 99990
+    }
+   ]
+  },
+  "IDJwg3": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-zona-vasile-aaron-IDJwg3",
+   "t": "Apartament 2 camere zona Vasile Aaron",
+   "preturi": [
+    {
+     "d": "2026-12-12",
+     "p": 64000
+    }
+   ]
+  },
+  "IDJweo": {
+   "u": "https://www.storia.ro/ro/oferta/garsoniera-renovata-zona-lazaret-IDJweo",
+   "t": "Garsoniera renovata zona Lazaret",
+   "preturi": [
+    {
+     "d": "2026-12-12",
+     "p": 52500
+    }
+   ]
+  },
+  "IDJw6x": {
+   "u": "https://www.storia.ro/ro/oferta/de-vnzare-3-camere-la-cheie-zon-bun-ideal-pentru-investiie-IDJw6x",
+   "t": "DE VÂNZARE | 3 CAMERE, LA CHEIE, ZONĂ BUNĂ! IDEAL PENTRU INVESTIȚIE",
+   "preturi": [
+    {
+     "d": "2026-12-12",
+     "p": 80000
+    }
+   ]
+  },
+  "IDJuRY": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-in-sibiu-pe-bvd-v-milea-IDJuRY",
+   "t": "Apartament 2 camere in Sibiu pe bvd V Milea",
+   "preturi": [
+    {
+     "d": "2026-12-12",
+     "p": 109000
+    }
+   ]
+  },
+  "IDJuRl": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-la-cas-cu-curte-i-teren-parcul-sub-arini-sib-IDJuRl",
+   "t": "Apartament 2 camere la casă, cu curte și teren – Parcul Sub Arini, Sib",
+   "preturi": [
+    {
+     "d": "2026-12-12",
+     "p": 82000
+    }
+   ]
+  },
+  "IDJuBe": {
+   "u": "https://www.storia.ro/ro/oferta/garsonier-tilica-40-mp-balcon-etaj-1-pre-negociabil-IDJuBe",
+   "t": "GARSONIERĂ | TILIȘCA | 40 MP | BALCON | ETAJ 1 | PREȚ NEGOCIABIL",
+   "preturi": [
+    {
+     "d": "2026-12-12",
+     "p": 77000
+    }
+   ]
+  },
+  "IDJunH": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-cu-dormitor-living-buctrie-baie-de-vnzare-str-uzin-IDJunH",
+   "t": "Apartament cu dormitor, living, bucătărie, baie de vânzare - Str. Uzin",
+   "preturi": [
+    {
+     "d": "2026-12-12",
+     "p": 106000
+    }
+   ]
+  },
+  "IDJurJ": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-1-camer-de-vnzare-sibiu-regim-hotelier-IDJurJ",
+   "t": "Apartament 1 cameră de vânzare | Sibiu | regim hotelier",
+   "preturi": [
+    {
+     "d": "2026-12-12",
+     "p": 92500
+    }
+   ]
+  },
+  "IDJure": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-decomandat-de-vnzare-sibiu-terezian-56-mp-IDJure",
+   "t": "Apartament 2 camere decomandat de vânzare | Sibiu, Terezian | 56 mp",
+   "preturi": [
+    {
+     "d": "2026-12-12",
+     "p": 85000
+    }
+   ]
+  },
+  "IDJuqE": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-piata-mare-sibiu-mobilat-si-utilat-terasa-15-mp-pivnita-IDJuqE",
+   "t": "Apartament Piata Mare Sibiu, mobilat si utilat, terasa 15 mp, pivnita",
+   "preturi": [
+    {
+     "d": "2026-12-12",
+     "p": 97000
+    }
+   ]
+  },
+  "IDGob7": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-cu-2-camere-decomandate-zona-rahovei-IDGob7",
+   "t": "Apartament cu 2 camere decomandate, zona Rahovei",
+   "preturi": [
+    {
+     "d": "2026-12-12",
+     "p": 106000
     }
    ]
   }
