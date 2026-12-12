@@ -268,3 +268,21 @@ Ce a hotărât Mihai pe 2026-11-22. Pagina și sarcina de prețuri la două zile
 - **Lista de dorințe, greu accesibile (2026-11-24).** Fiji, Raja Ampat, Bora Bora și Noua Caledonie nu intră în clasamentul Asiei, ci într-o secțiune separată („Pe lista de dorințe, greu de ajuns”), cu estimare aproximativă. Sunt o excepție de la „doar Asia”, cerută de Mihai. Cifrele de acolo sunt estimări din agregatoare, nu citiri din Google Flights, până când sunt înlocuite cu citiri.
 - **Orice zbor se caută pentru o lună (4 săptămâni), nu mai puțin (2026-12-04).** Dusul și întoarcerea sunt la 26–31 de zile distanță (de exemplu 20 februarie → 20 martie, nu 20 februarie → 14 martie). Asta ține și pentru zborurile spre locuri unde ai sta doar 10–12 nopți (Raja Ampat): se citesc datele întregii excursii, iar zborurile interne se așază în interiorul lunii. Înainte să pornesc o căutare, verific că perechea de date are 26–31 de zile.
 - **Raja Ampat, Sabah și traseul pe martie (2026-12-09).** Raja Ampat se face 6–7 nopți, nu o lună. Tawau cu Semporna și Kota Kinabalu, câte o săptămână. Între Raja Ampat și Tawau Mihai vrea să stea la Kuala Lumpur, nu la Bali. Excursia poate fi oricând în martie 2027, nu doar din februarie. Pentru snorkeling la Semporna martie–octombrie e perioada bună, deci Sabah vine în a doua jumătate a lunii. Eid al-Fitr cade în jur de 9–10 martie 2027: nu se planifică zboruri interne în Indonezia și Malaysia între 5 și 14 martie fără să se verifice prețul pe data exactă. Mihai vrea linkuri Google Flights la fiecare zbor găsit. Kayak cere verificarea „sunteți om” sesiunilor din cloud: prețurile de acolo se iau din browserul lui. Singapore ca hub nu a fost citit (Google a blocat sesiunea).
+
+## Preț pe metru pătrat: aceeași riglă pe ambele părți
+
+Când compar prețul unei case cu piața, numărătorul și numitorul trebuie măsurate la fel.
+Mediana din Gușterița e făcută din metrii **scriși în anunțuri**, care peste tot sunt mai
+mari decât cei din acte. Deci:
+
+- **Cât plătesc pe metru adevărat** se socotește pe metrii din actul oficial (certificat
+  energetic, releveu). Ăla e răspunsul la „ce iau pe banii mei”.
+- **Scumpă sau ieftină față de piață** se socotește cu aceeași riglă pe ambele părți: sau
+  metri de anunț la amândouă, sau metri oficiali la amândouă, umflând mediana cu același
+  raport. Nu pun metrii oficiali ai unei case față de mediana făcută din metri de anunț:
+  casa pare cu 13% peste piață fără să fie.
+- Scriu amândouă cifrele, nu una singură, și spun care la ce răspunde.
+
+Mihai, 2026-12-12: „comparatia corecta nu e cu cei din actul oficial cu cei 103 /104 m ?”
+Scrisesem pe pagina casei că „comparația corectă e pe 117,2”, ceea ce era greșit:
+e corectă doar pentru întrebarea despre poziția față de piață, nu pentru cât plătește el.
