@@ -41,7 +41,9 @@ Același text, același teren, același preț: o singură casă.
 -
 
 ## Hotărârile lui Mihai
--
+| Data | Cuvintele lui |
+|---|---|
+| 2026-12-12 | La întrebarea dacă corectez mp utili de la 104 la 52 (parterul; podul de 51,81 mp e neamenajat): „Da, corectează” |
 
 ## Întrebări deschise
 - Ce e la demisol și cât are: anunțul nu dă nici funcția, nici suprafața, nici înălțimea. E cei 24 mp de depozitare sau altceva?
