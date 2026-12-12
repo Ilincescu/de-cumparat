@@ -48,7 +48,7 @@ zone(grp='sudest', key='thailand', name='Thailanda + Malaezia', sub='Bangkok →
 zone(grp='sudest', key='vietnam', name='Vietnam', sub='Ho Chi Minh, Da Nang, Hoi An', flight=2404, avg=66,
      det=[
          '<b>Zbor:</b> direct la Ho Chi Minh, 1.202 € de persoană; prin Bangkok și zbor intern ar ieși mai ieftin (traseele Hanoi → Bangkok și Bangkok → Ho Chi Minh sunt în <a href="#date-ieftine">tabelul de trasee</a>).',
-         '<b>Vremea:</b> sudul e bun în ambele luni; centrul (Da Nang, Hoi An) e bun în martie și răcoros în februarie; nordul (Hanoi) e răcoros, 21–23°C.',
+         '<b>Vremea:</b> sudul e bun în ambele luni; centrul (Da Nang, Hoi An) e bun în martie, iar în februarie e răcoros și marea e la 23,5°C. Nordul (Hanoi) în februarie are 21,5°C ziua, 15,8°C noaptea, burniță și 1,5 ore de soare pe zi; 23,7°C ziua vine abia în martie. Citit pe 12 decembrie 2026. <span class="s"><a href="https://www.climatestotravel.com/climate/vietnam/hanoi">climatestotravel</a></span>',
          '<b>Intrare:</b> fără viză, 45 de zile.',
          '<b>Cheltuieli:</b> 66 $ pe zi de persoană, media budgetyourtrip, cu vizite.'],
      more='vietnam', moreName='Vietnam')
