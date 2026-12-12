@@ -42,8 +42,23 @@ const dosar = path.join(__dirname, 'snapshots');
 const ultim = fs.existsSync(dosar) ? fs.readdirSync(dosar).filter(x => /^storia-\d{4}-\d{2}-\d{2}\.json$/.test(x)).sort().pop() : null;
 const text = new Map();
 if (ultim) JSON.parse(fs.readFileSync(path.join(dosar, ultim), 'utf8')).forEach(x => text.set(x.url, `${x.titlu || ''} ${x.descriere || ''}`));
-// Costul real: pret + notar/intabulare + comision (0 cand anuntul scrie asa)
-const faraC = o => !!o.fc || FARA_COMISION.test(text.get(o.u) || o.t || '');
+// Comisionul aflat de la agent prin viu grai nu e scris in niciun anunt, deci
+// FARA_COMISION n-are ce prinde in text: vine din corectii.json, acelasi fisier
+// pe care il citeste si azi.js. Pana pe 2026-12-12 doar azi.js il citea, iar
+// pagina publicata arata mai departe cost total cu 2% comision la o casa cu
+// comision 0 (Mihai: "ca nu e comision am tot zis").
+const idAnunt = u => ((String(u).match(/-(ID[A-Za-z0-9]+)(?:\.html)?$/) || [])[1]) || String(u);
+const CORECTII = new Map(JSON.parse(fs.readFileSync(path.join(__dirname, 'corectii.json'), 'utf8'))
+  .case.map(c => [c.id, c]));
+const corectie = o => CORECTII.get(idAnunt(o.u)) || CORECTII.get(o.u);
+
+// Costul real: pret + notar/intabulare + comision (0 cand anuntul scrie asa
+// sau cand o corectie spune ca agentul nu ia comision)
+const faraC = o => {
+  const c = corectie(o);
+  if (c && c.fc != null) return !!c.fc;
+  return !!o.fc || FARA_COMISION.test(text.get(o.u) || o.t || '');
+};
 
 // Comparabile: case din oras, vii, nededublate, cu pret si mp utili credibili
 const comp = j.anunturi.filter(o => o.k === 'casa' && !o.mort && !o.dup && !o.af && o.p >= 20000 && o.a >= 40 && o.a <= 300)
