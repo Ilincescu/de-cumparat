@@ -41,7 +41,17 @@ const j = JSON.parse(fs.readFileSync(cale, 'utf8'));
 const dosar = path.join(__dirname, 'snapshots');
 const ultim = fs.existsSync(dosar) ? fs.readdirSync(dosar).filter(x => /^storia-\d{4}-\d{2}-\d{2}\.json$/.test(x)).sort().pop() : null;
 const text = new Map();
-if (ultim) JSON.parse(fs.readFileSync(path.join(dosar, ultim), 'utf8')).forEach(x => text.set(x.url, `${x.titlu || ''} ${x.descriere || ''}`));
+// Cand vinde proprietarul nu e nicio agentie care sa ia comision. Storia o spune
+// in rezultatul cautarii (isPrivateOwner), iar scan.js o salveaza ca `privat`;
+// azi.js o foloseste de mult in punctaj, dar in date.json nu ajungea, deci cardul
+// de pe pagina adauga mai departe 2% la o casa vanduta de proprietar (Mihai,
+// 2026-12-12, casa din Arhitectilor: "eu am vazut ca e direct proprietar deci
+// fara comision si negociabil ... unde scrie ?" - nicaieri, era pus din oficiu).
+const proprietar = new Set();
+if (ultim) JSON.parse(fs.readFileSync(path.join(dosar, ultim), 'utf8')).forEach(x => {
+  text.set(x.url, `${x.titlu || ''} ${x.descriere || ''}`);
+  if (x.privat) proprietar.add(x.url);
+});
 // Comisionul aflat de la agent prin viu grai nu e scris in niciun anunt, deci
 // FARA_COMISION n-are ce prinde in text: vine din corectii.json, acelasi fisier
 // pe care il citeste si azi.js. Pana pe 2026-12-12 doar azi.js il citea, iar
@@ -57,7 +67,7 @@ const corectie = o => CORECTII.get(idAnunt(o.u)) || CORECTII.get(o.u);
 const faraC = o => {
   const c = corectie(o);
   if (c && c.fc != null) return !!c.fc;
-  return !!o.fc || FARA_COMISION.test(text.get(o.u) || o.t || '');
+  return !!o.fc || proprietar.has(o.u) || FARA_COMISION.test(text.get(o.u) || o.t || '');
 };
 
 // Comparabile: case din oras, vii, nededublate, cu pret si mp utili credibili
@@ -68,9 +78,11 @@ let puse = 0, pecartier = 0, faraComisionN = 0;
 j.anunturi.forEach(o => {
   if (o.k !== 'casa') return;
   // `fc` ramane: la anunturile din alte surse il pune intrarea sau citirea de mana
-  ['pmp', 'pm', 'pn', 'pmin', 'pmax', 'ps', 'ct'].forEach(k => delete o[k]);
+  ['pmp', 'pm', 'pn', 'pmin', 'pmax', 'ps', 'ct', 'pv'].forEach(k => delete o[k]);
   if (!(o.p >= 20000 && o.a >= 40)) return;
   if (faraC(o)) { o.fc = true; faraComisionN++; }
+  // `pv` doar ca pagina sa scrie de ce nu e comision: proprietarul, nu anuntul.
+  if (proprietar.has(o.u)) o.pv = true;
   o.ct = costTotal(o.p, !!o.fc);
   const celelalte = comp.filter(x => x.o !== o);
   const acelasi = celelalte.filter(x => x.c && x.c === cartier(o));

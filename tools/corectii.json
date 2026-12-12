@@ -1,184 +1,193 @@
 {
-  "nota": "Ce stim despre o casa din acte, de la agent sau din masuratori si bate fisa anuntului. tools/azi.js le aplica inainte de filtre si punctaj, tools/verifica.js le arata. Fiecare corectie are sursa si data. Campuri: mpu (mp utili), teren, curte (curtea libera, in mp).",
-  "case": [
-    {
-      "id": "IDFYSP",
-      "ce": "Gusterita, strada Ceaikovski 29, GDN Imobiliare, 145.000 EUR",
-      "mpu": 66,
-      "teren": 183,
-      "curte": 100,
-      "sursa": "contractul din 2011: teren 183 mp in total, construit 82,80 mp, subsol cu pivnita si parter; agentul pe 2026-12-03: curte libera ~100 mp, iar cei 77 mp utili sunt de pe un releveu vechi. Mp utili la parter estimati la 64-70 (82,8 mp minus zidurile), aici 66. Corectat la cererea lui Mihai, 2026-12-11; docs/case/gusterita-ceaikovski-29.md"
-    },
-    {
-      "id": "IDI2JG",
-      "ce": "Gusterita, strada Oltetului, MAAC CP3266320, 199.000 EUR",
-      "mpu": 146,
-      "teren": 326,
-      "curte": 232,
-      "sursa": "releveul si planul de amplasament din 2022-06-08, trimise de agent prin Mihai pe 2026-12-11: teren masurat 326 mp (313 in actul vechi), o singura constructie, casa de 94 mp la sol; 74,09 mp utili la parter + 72,18 la etaj = 146,27. Curtea libera = 326 - 94. docs/case/gusterita-oltetului-vecina.md"
-    },
-    {
-      "id": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-275807197",
-      "ce": "aceeasi casa ca IDI2JG, anuntul MAAC de pe imobiliare.ro",
-      "mpu": 146,
-      "teren": 326,
-      "curte": 232,
-      "sursa": "ca la IDI2JG: releveul si planul de amplasament din 2022-06-08 (Mihai, 2026-12-11)"
-    },
-    {
-      "id": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-mobilata-3-camere-274166061",
-      "ce": "Terezian, casa cu gradina, acces auto si garaj, 219.000 EUR, imobiliare.ro",
-      "teren": 428,
-      "sursa": "fisa casei din Terezian (docs/case/terezian-219k.md): acelasi titlu ca anunturile TABOO, lajumate si Storia ale casei de 219.000 EUR, care scriu teren 428 mp, din care ~300 mp liberi. imobiliare.ro scrie teren 300 mp, adica curtea libera, iar cu 300 anuntul era unit gresit cu casa de pe Celibidache (teren 300, acelasi pret la 2%) si ii dadea pretul de 219.000 (2026-12-11)."
-    },
-    {
-      "id": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-mobilata-3-camere-275767225",
-      "ce": "Terezian, casa cu gradina, acces auto si garaj, 219.000 EUR, imobiliare.ro",
-      "teren": 428,
-      "sursa": "fisa casei din Terezian (docs/case/terezian-219k.md): acelasi titlu ca anunturile TABOO, lajumate si Storia ale casei de 219.000 EUR, care scriu teren 428 mp, din care ~300 mp liberi. imobiliare.ro scrie teren 300 mp, adica curtea libera, iar cu 300 anuntul era unit gresit cu casa de pe Celibidache (teren 300, acelasi pret la 2%) si ii dadea pretul de 219.000 (2026-12-11)."
-    },
-    {
-      "id": "IDJfcc",
-      "ce": "Gusterita, strada Sergiu Celibidache 4, IPRESTIGE, 223.700 EUR",
-      "mpu": 104,
-      "teren": 300,
-      "curte": 192,
-      "sursa": "certificatul energetic inregistrat la auditor pe 2020-04-28, trimis de agent prin Mihai pe 2026-12-11: aria utila 103,64 mp (aria construita desfasurata 151,4 mp). Tabelul de suprafete al agentului da 117,2 mp, cu camerele de la perete la perete; folosim cifra mai mica, din certificat. docs/case/gusterita-celibidache-4.md Teren 300 mp si curte libera 192 mp (300 minus 108 mp teren pentru constructii) din extrasul de carte funciara generat pe 2026-09-08, trimis de agent pe 2026-12-11; garajul nu e trecut in carte, deci curtea reala poate fi mai mica. Mihai, 2026-12-11: \"este 0 comision la sergiu celibidache la aceea casa asa a zis\". Agentul i-a spus prin viu grai ca la casa asta cumparatorul nu plateste comision; niciun anunt in afara de cel de pe Facebook al VivoImob nu scrie asta, deci regula din text nu o prinde. Nu e confirmat in scris.",
-      "fc": true
-    },
-    {
-      "id": "IDIVSB",
-      "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul TABOO",
-      "mpu": 104,
-      "teren": 300,
-      "curte": 192,
-      "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11). Mihai, 2026-12-11: \"este 0 comision la sergiu celibidache la aceea casa asa a zis\". Agentul i-a spus prin viu grai ca la casa asta cumparatorul nu plateste comision; niciun anunt in afara de cel de pe Facebook al VivoImob nu scrie asta, deci regula din text nu o prinde. Nu e confirmat in scris.",
-      "fc": true
-    },
-    {
-      "id": "IDJpRA",
-      "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul TABOO, al doilea anunt",
-      "mpu": 104,
-      "teren": 300,
-      "curte": 192,
-      "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11). Mihai, 2026-12-11: \"este 0 comision la sergiu celibidache la aceea casa asa a zis\". Agentul i-a spus prin viu grai ca la casa asta cumparatorul nu plateste comision; niciun anunt in afara de cel de pe Facebook al VivoImob nu scrie asta, deci regula din text nu o prinde. Nu e confirmat in scris.",
-      "fc": true
-    },
-    {
-      "id": "IDIrXe",
-      "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul I-Imob",
-      "mpu": 104,
-      "teren": 300,
-      "curte": 192,
-      "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11). Mihai, 2026-12-11: \"este 0 comision la sergiu celibidache la aceea casa asa a zis\". Agentul i-a spus prin viu grai ca la casa asta cumparatorul nu plateste comision; niciun anunt in afara de cel de pe Facebook al VivoImob nu scrie asta, deci regula din text nu o prinde. Nu e confirmat in scris.",
-      "fc": true
-    },
-    {
-      "id": "IDJhHW",
-      "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul Caburgan",
-      "mpu": 104,
-      "teren": 300,
-      "curte": 192,
-      "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11). Mihai, 2026-12-11: \"este 0 comision la sergiu celibidache la aceea casa asa a zis\". Agentul i-a spus prin viu grai ca la casa asta cumparatorul nu plateste comision; niciun anunt in afara de cel de pe Facebook al VivoImob nu scrie asta, deci regula din text nu o prinde. Nu e confirmat in scris.",
-      "fc": true
-    },
-    {
-      "id": "IDJhuK",
-      "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul Virtual Imobiliare",
-      "mpu": 104,
-      "teren": 300,
-      "curte": 192,
-      "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11). Mihai, 2026-12-11: \"este 0 comision la sergiu celibidache la aceea casa asa a zis\". Agentul i-a spus prin viu grai ca la casa asta cumparatorul nu plateste comision; niciun anunt in afara de cel de pe Facebook al VivoImob nu scrie asta, deci regula din text nu o prinde. Nu e confirmat in scris.",
-      "fc": true
-    },
-    {
-      "id": "IDJht8",
-      "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul GRN Top Invest",
-      "mpu": 104,
-      "teren": 300,
-      "curte": 192,
-      "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11). Mihai, 2026-12-11: \"este 0 comision la sergiu celibidache la aceea casa asa a zis\". Agentul i-a spus prin viu grai ca la casa asta cumparatorul nu plateste comision; niciun anunt in afara de cel de pe Facebook al VivoImob nu scrie asta, deci regula din text nu o prinde. Nu e confirmat in scris.",
-      "fc": true
-    },
-    {
-      "id": "IDJ2iU",
-      "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul HBS Expert",
-      "mpu": 104,
-      "teren": 300,
-      "curte": 192,
-      "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11). Mihai, 2026-12-11: \"este 0 comision la sergiu celibidache la aceea casa asa a zis\". Agentul i-a spus prin viu grai ca la casa asta cumparatorul nu plateste comision; niciun anunt in afara de cel de pe Facebook al VivoImob nu scrie asta, deci regula din text nu o prinde. Nu e confirmat in scris.",
-      "fc": true
-    },
-    {
-      "id": "IDIRWm",
-      "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul New Concept Living",
-      "mpu": 104,
-      "teren": 300,
-      "curte": 192,
-      "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11). Mihai, 2026-12-11: \"este 0 comision la sergiu celibidache la aceea casa asa a zis\". Agentul i-a spus prin viu grai ca la casa asta cumparatorul nu plateste comision; niciun anunt in afara de cel de pe Facebook al VivoImob nu scrie asta, deci regula din text nu o prinde. Nu e confirmat in scris.",
-      "fc": true
-    },
-    {
-      "id": "IDIRWD",
-      "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul Welhome",
-      "mpu": 104,
-      "teren": 300,
-      "curte": 192,
-      "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11). Mihai, 2026-12-11: \"este 0 comision la sergiu celibidache la aceea casa asa a zis\". Agentul i-a spus prin viu grai ca la casa asta cumparatorul nu plateste comision; niciun anunt in afara de cel de pe Facebook al VivoImob nu scrie asta, deci regula din text nu o prinde. Nu e confirmat in scris.",
-      "fc": true
-    },
-    {
-      "id": "IDJkQo",
-      "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul Azura Estate",
-      "mpu": 104,
-      "teren": 300,
-      "curte": 192,
-      "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11). Mihai, 2026-12-11: \"este 0 comision la sergiu celibidache la aceea casa asa a zis\". Agentul i-a spus prin viu grai ca la casa asta cumparatorul nu plateste comision; niciun anunt in afara de cel de pe Facebook al VivoImob nu scrie asta, deci regula din text nu o prinde. Nu e confirmat in scris.",
-      "fc": true
-    },
-    {
-      "id": "IDJibH",
-      "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul Living Vision",
-      "mpu": 104,
-      "teren": 300,
-      "curte": 192,
-      "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11). Mihai, 2026-12-11: \"este 0 comision la sergiu celibidache la aceea casa asa a zis\". Agentul i-a spus prin viu grai ca la casa asta cumparatorul nu plateste comision; niciun anunt in afara de cel de pe Facebook al VivoImob nu scrie asta, deci regula din text nu o prinde. Nu e confirmat in scris.",
-      "fc": true
-    },
-    {
-      "id": "IDJk3x",
-      "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul Atum Imobiliare",
-      "mpu": 104,
-      "teren": 300,
-      "curte": 192,
-      "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11). Mihai, 2026-12-11: \"este 0 comision la sergiu celibidache la aceea casa asa a zis\". Agentul i-a spus prin viu grai ca la casa asta cumparatorul nu plateste comision; niciun anunt in afara de cel de pe Facebook al VivoImob nu scrie asta, deci regula din text nu o prinde. Nu e confirmat in scris.",
-      "fc": true
-    },
-    {
-      "id": "IDJdeG",
-      "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul MAAC Imobiliare",
-      "mpu": 104,
-      "teren": 300,
-      "curte": 192,
-      "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11). Mihai, 2026-12-11: \"este 0 comision la sergiu celibidache la aceea casa asa a zis\". Agentul i-a spus prin viu grai ca la casa asta cumparatorul nu plateste comision; niciun anunt in afara de cel de pe Facebook al VivoImob nu scrie asta, deci regula din text nu o prinde. Nu e confirmat in scris.",
-      "fc": true
-    },
-    {
-      "id": "IDJcXI",
-      "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul preluat de pe OLX",
-      "mpu": 104,
-      "teren": 300,
-      "curte": 192,
-      "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11). Mihai, 2026-12-11: \"este 0 comision la sergiu celibidache la aceea casa asa a zis\". Agentul i-a spus prin viu grai ca la casa asta cumparatorul nu plateste comision; niciun anunt in afara de cel de pe Facebook al VivoImob nu scrie asta, deci regula din text nu o prinde. Nu e confirmat in scris.",
-      "fc": true
-    },
-    {
-      "id": "https://www.olx.ro/d/oferta/casa-de-vanzare-in-sibiu-proprietar-IDl6zzc.html",
-      "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul OLX, cont de persoana fizica",
-      "mpu": 104,
-      "teren": 300,
-      "curte": 192,
-      "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11)."
-    }
-  ]
+ "nota": "Ce stim despre o casa din acte, de la agent sau din masuratori si bate fisa anuntului. tools/azi.js le aplica inainte de filtre si punctaj, tools/verifica.js le arata. Fiecare corectie are sursa si data. Campuri: mpu (mp utili), teren, curte (curtea libera, in mp).",
+ "case": [
+  {
+   "id": "IDFYSP",
+   "ce": "Gusterita, strada Ceaikovski 29, GDN Imobiliare, 145.000 EUR",
+   "mpu": 66,
+   "teren": 183,
+   "curte": 100,
+   "sursa": "contractul din 2011: teren 183 mp in total, construit 82,80 mp, subsol cu pivnita si parter; agentul pe 2026-12-03: curte libera ~100 mp, iar cei 77 mp utili sunt de pe un releveu vechi. Mp utili la parter estimati la 64-70 (82,8 mp minus zidurile), aici 66. Corectat la cererea lui Mihai, 2026-12-11; docs/case/gusterita-ceaikovski-29.md"
+  },
+  {
+   "id": "IDI2JG",
+   "ce": "Gusterita, strada Oltetului, MAAC CP3266320, 199.000 EUR",
+   "mpu": 146,
+   "teren": 326,
+   "curte": 232,
+   "sursa": "releveul si planul de amplasament din 2022-06-08, trimise de agent prin Mihai pe 2026-12-11: teren masurat 326 mp (313 in actul vechi), o singura constructie, casa de 94 mp la sol; 74,09 mp utili la parter + 72,18 la etaj = 146,27. Curtea libera = 326 - 94. docs/case/gusterita-oltetului-vecina.md"
+  },
+  {
+   "id": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-275807197",
+   "ce": "aceeasi casa ca IDI2JG, anuntul MAAC de pe imobiliare.ro",
+   "mpu": 146,
+   "teren": 326,
+   "curte": 232,
+   "sursa": "ca la IDI2JG: releveul si planul de amplasament din 2022-06-08 (Mihai, 2026-12-11)"
+  },
+  {
+   "id": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-mobilata-3-camere-274166061",
+   "ce": "Terezian, casa cu gradina, acces auto si garaj, 219.000 EUR, imobiliare.ro",
+   "teren": 428,
+   "sursa": "fisa casei din Terezian (docs/case/terezian-219k.md): acelasi titlu ca anunturile TABOO, lajumate si Storia ale casei de 219.000 EUR, care scriu teren 428 mp, din care ~300 mp liberi. imobiliare.ro scrie teren 300 mp, adica curtea libera, iar cu 300 anuntul era unit gresit cu casa de pe Celibidache (teren 300, acelasi pret la 2%) si ii dadea pretul de 219.000 (2026-12-11)."
+  },
+  {
+   "id": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-mobilata-3-camere-275767225",
+   "ce": "Terezian, casa cu gradina, acces auto si garaj, 219.000 EUR, imobiliare.ro",
+   "teren": 428,
+   "sursa": "fisa casei din Terezian (docs/case/terezian-219k.md): acelasi titlu ca anunturile TABOO, lajumate si Storia ale casei de 219.000 EUR, care scriu teren 428 mp, din care ~300 mp liberi. imobiliare.ro scrie teren 300 mp, adica curtea libera, iar cu 300 anuntul era unit gresit cu casa de pe Celibidache (teren 300, acelasi pret la 2%) si ii dadea pretul de 219.000 (2026-12-11)."
+  },
+  {
+   "id": "IDJfcc",
+   "ce": "Gusterita, strada Sergiu Celibidache 4, IPRESTIGE, 223.700 EUR",
+   "mpu": 104,
+   "teren": 300,
+   "curte": 192,
+   "sursa": "certificatul energetic inregistrat la auditor pe 2020-04-28, trimis de agent prin Mihai pe 2026-12-11: aria utila 103,64 mp (aria construita desfasurata 151,4 mp). Tabelul de suprafete al agentului da 117,2 mp, cu camerele de la perete la perete; folosim cifra mai mica, din certificat. docs/case/gusterita-celibidache-4.md Teren 300 mp si curte libera 192 mp (300 minus 108 mp teren pentru constructii) din extrasul de carte funciara generat pe 2026-09-08, trimis de agent pe 2026-12-11; garajul nu e trecut in carte, deci curtea reala poate fi mai mica. Mihai, 2026-12-11: \"este 0 comision la sergiu celibidache la aceea casa asa a zis\". Agentul i-a spus prin viu grai ca la casa asta cumparatorul nu plateste comision; niciun anunt in afara de cel de pe Facebook al VivoImob nu scrie asta, deci regula din text nu o prinde. Nu e confirmat in scris.",
+   "fc": true
+  },
+  {
+   "id": "IDIVSB",
+   "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul TABOO",
+   "mpu": 104,
+   "teren": 300,
+   "curte": 192,
+   "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11). Mihai, 2026-12-11: \"este 0 comision la sergiu celibidache la aceea casa asa a zis\". Agentul i-a spus prin viu grai ca la casa asta cumparatorul nu plateste comision; niciun anunt in afara de cel de pe Facebook al VivoImob nu scrie asta, deci regula din text nu o prinde. Nu e confirmat in scris.",
+   "fc": true
+  },
+  {
+   "id": "IDJpRA",
+   "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul TABOO, al doilea anunt",
+   "mpu": 104,
+   "teren": 300,
+   "curte": 192,
+   "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11). Mihai, 2026-12-11: \"este 0 comision la sergiu celibidache la aceea casa asa a zis\". Agentul i-a spus prin viu grai ca la casa asta cumparatorul nu plateste comision; niciun anunt in afara de cel de pe Facebook al VivoImob nu scrie asta, deci regula din text nu o prinde. Nu e confirmat in scris.",
+   "fc": true
+  },
+  {
+   "id": "IDIrXe",
+   "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul I-Imob",
+   "mpu": 104,
+   "teren": 300,
+   "curte": 192,
+   "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11). Mihai, 2026-12-11: \"este 0 comision la sergiu celibidache la aceea casa asa a zis\". Agentul i-a spus prin viu grai ca la casa asta cumparatorul nu plateste comision; niciun anunt in afara de cel de pe Facebook al VivoImob nu scrie asta, deci regula din text nu o prinde. Nu e confirmat in scris.",
+   "fc": true
+  },
+  {
+   "id": "IDJhHW",
+   "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul Caburgan",
+   "mpu": 104,
+   "teren": 300,
+   "curte": 192,
+   "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11). Mihai, 2026-12-11: \"este 0 comision la sergiu celibidache la aceea casa asa a zis\". Agentul i-a spus prin viu grai ca la casa asta cumparatorul nu plateste comision; niciun anunt in afara de cel de pe Facebook al VivoImob nu scrie asta, deci regula din text nu o prinde. Nu e confirmat in scris.",
+   "fc": true
+  },
+  {
+   "id": "IDJhuK",
+   "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul Virtual Imobiliare",
+   "mpu": 104,
+   "teren": 300,
+   "curte": 192,
+   "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11). Mihai, 2026-12-11: \"este 0 comision la sergiu celibidache la aceea casa asa a zis\". Agentul i-a spus prin viu grai ca la casa asta cumparatorul nu plateste comision; niciun anunt in afara de cel de pe Facebook al VivoImob nu scrie asta, deci regula din text nu o prinde. Nu e confirmat in scris.",
+   "fc": true
+  },
+  {
+   "id": "IDJht8",
+   "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul GRN Top Invest",
+   "mpu": 104,
+   "teren": 300,
+   "curte": 192,
+   "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11). Mihai, 2026-12-11: \"este 0 comision la sergiu celibidache la aceea casa asa a zis\". Agentul i-a spus prin viu grai ca la casa asta cumparatorul nu plateste comision; niciun anunt in afara de cel de pe Facebook al VivoImob nu scrie asta, deci regula din text nu o prinde. Nu e confirmat in scris.",
+   "fc": true
+  },
+  {
+   "id": "IDJ2iU",
+   "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul HBS Expert",
+   "mpu": 104,
+   "teren": 300,
+   "curte": 192,
+   "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11). Mihai, 2026-12-11: \"este 0 comision la sergiu celibidache la aceea casa asa a zis\". Agentul i-a spus prin viu grai ca la casa asta cumparatorul nu plateste comision; niciun anunt in afara de cel de pe Facebook al VivoImob nu scrie asta, deci regula din text nu o prinde. Nu e confirmat in scris.",
+   "fc": true
+  },
+  {
+   "id": "IDIRWm",
+   "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul New Concept Living",
+   "mpu": 104,
+   "teren": 300,
+   "curte": 192,
+   "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11). Mihai, 2026-12-11: \"este 0 comision la sergiu celibidache la aceea casa asa a zis\". Agentul i-a spus prin viu grai ca la casa asta cumparatorul nu plateste comision; niciun anunt in afara de cel de pe Facebook al VivoImob nu scrie asta, deci regula din text nu o prinde. Nu e confirmat in scris.",
+   "fc": true
+  },
+  {
+   "id": "IDIRWD",
+   "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul Welhome",
+   "mpu": 104,
+   "teren": 300,
+   "curte": 192,
+   "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11). Mihai, 2026-12-11: \"este 0 comision la sergiu celibidache la aceea casa asa a zis\". Agentul i-a spus prin viu grai ca la casa asta cumparatorul nu plateste comision; niciun anunt in afara de cel de pe Facebook al VivoImob nu scrie asta, deci regula din text nu o prinde. Nu e confirmat in scris.",
+   "fc": true
+  },
+  {
+   "id": "IDJkQo",
+   "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul Azura Estate",
+   "mpu": 104,
+   "teren": 300,
+   "curte": 192,
+   "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11). Mihai, 2026-12-11: \"este 0 comision la sergiu celibidache la aceea casa asa a zis\". Agentul i-a spus prin viu grai ca la casa asta cumparatorul nu plateste comision; niciun anunt in afara de cel de pe Facebook al VivoImob nu scrie asta, deci regula din text nu o prinde. Nu e confirmat in scris.",
+   "fc": true
+  },
+  {
+   "id": "IDJibH",
+   "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul Living Vision",
+   "mpu": 104,
+   "teren": 300,
+   "curte": 192,
+   "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11). Mihai, 2026-12-11: \"este 0 comision la sergiu celibidache la aceea casa asa a zis\". Agentul i-a spus prin viu grai ca la casa asta cumparatorul nu plateste comision; niciun anunt in afara de cel de pe Facebook al VivoImob nu scrie asta, deci regula din text nu o prinde. Nu e confirmat in scris.",
+   "fc": true
+  },
+  {
+   "id": "IDJk3x",
+   "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul Atum Imobiliare",
+   "mpu": 104,
+   "teren": 300,
+   "curte": 192,
+   "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11). Mihai, 2026-12-11: \"este 0 comision la sergiu celibidache la aceea casa asa a zis\". Agentul i-a spus prin viu grai ca la casa asta cumparatorul nu plateste comision; niciun anunt in afara de cel de pe Facebook al VivoImob nu scrie asta, deci regula din text nu o prinde. Nu e confirmat in scris.",
+   "fc": true
+  },
+  {
+   "id": "IDJdeG",
+   "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul MAAC Imobiliare",
+   "mpu": 104,
+   "teren": 300,
+   "curte": 192,
+   "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11). Mihai, 2026-12-11: \"este 0 comision la sergiu celibidache la aceea casa asa a zis\". Agentul i-a spus prin viu grai ca la casa asta cumparatorul nu plateste comision; niciun anunt in afara de cel de pe Facebook al VivoImob nu scrie asta, deci regula din text nu o prinde. Nu e confirmat in scris.",
+   "fc": true
+  },
+  {
+   "id": "IDJcXI",
+   "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul preluat de pe OLX",
+   "mpu": 104,
+   "teren": 300,
+   "curte": 192,
+   "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11). Mihai, 2026-12-11: \"este 0 comision la sergiu celibidache la aceea casa asa a zis\". Agentul i-a spus prin viu grai ca la casa asta cumparatorul nu plateste comision; niciun anunt in afara de cel de pe Facebook al VivoImob nu scrie asta, deci regula din text nu o prinde. Nu e confirmat in scris.",
+   "fc": true
+  },
+  {
+   "id": "https://www.olx.ro/d/oferta/casa-de-vanzare-in-sibiu-proprietar-IDl6zzc.html",
+   "ce": "aceeasi casa ca IDJfcc (Celibidache 4), anuntul OLX, cont de persoana fizica",
+   "mpu": 104,
+   "teren": 300,
+   "curte": 192,
+   "sursa": "ca la IDJfcc: aria utila din certificatul energetic, 103,64 mp (Mihai, 2026-12-11) Teren 300 mp si curte 192 mp din extrasul de carte funciara (Mihai, 2026-12-11)."
+  },
+  {
+   "id": "IDJulN",
+   "ce": "Arhitectilor (Centrul Civic), casa moderna 4 camere, 220.000 EUR, vinde proprietarul",
+   "mpu": 119,
+   "teren": 133,
+   "curte": 90,
+   "sursa": "descrierea anuntului Storia, citita pe 2026-12-12: curte de 133 mp din care aproximativ 90 mp curtea libera, 119 mp utili (90 mp + 33 mp pod mobilat). Anuntul din date.json avea curte libera 133 mp, adica lotul intreg cu casa pe el. Mihai, 2026-12-12: \"eu am vazut ca e direct proprietar deci fara comision si negociabil, dezavantaj ca este in arhitectilor nu ai place lui ralu si nu are gradina, te vad altii in curte\". Vinde proprietarul (Storia: isPrivateOwner=true), pretul scris 220.000 EUR negociabil.",
+   "fc": true
+  }
+ ]
 }

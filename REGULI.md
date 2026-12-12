@@ -253,6 +253,23 @@ e `ALTA_LOCALITATE` în `tools/scan.js`, `tools/curata.js`, `tools/surse-case.js
 `tools/azi.js`. Chirpăr și Ludoș au intrat și în lista de localități din afara orașului,
 pentru anunțurile care nu scriu județul.
 
+**Când vinde proprietarul nu pun comision** (2026-12-12, casa din Arhitecților: „de ce ai pus
+comision 2 ... unde scrie ? eu am vazut ca e direct proprietar deci fara comision si
+negociabil”). Nu scria nicăieri: `tools/azi.js` știa de la Storia că vinde proprietarul
+(`isPrivateOwner`, salvat ca `privat`), dar `tools/piata-case.js`, care scrie costul total pe
+cardul de pe pagină, nu citea câmpul și adăuga 2% din oficiu. Acum îl citește, iar cardul
+spune „vinde proprietarul, fără comision”. Când pun un comision pe un preț, pot arăta de unde
+știu că există; dacă nu pot, nu îl pun.
+
+**Curtea liberă e cifra de după „din care”** (2026-12-12, aceeași casă: „nu are gradina, te vad
+altii in curte”). Anunțul scria „o curte de 133 mp din care aproximativ 90 mp reprezintă curtea
+liberă”; scriptul lua 133, lotul întreg cu casa pe el, și casa trecea de minimul de 100 mp de
+curte cu 90 reali. `curteLibera` din `tools/azi.js` și `curteDinDescriere` din
+`tools/publica.js` iau acum cifra de după „din care”. Ce e deja în `date.json` nu se
+recitește singur, deci casa a primit o corecție cu sursă în `tools/corectii.json`.
+**Cartierul Arhitecților nu îi place Ralucăi** (2026-12-12: „in arhitectilor nu ai place lui
+ralu”). Nu e filtru, e un dezavantaj pe care îl scriu lângă orice casă de acolo.
+
 **Lista de sub top arată o singură dată fiecare casă** (2026-12-12: „in lista de sub cele cu
 top 3 primele sunt ptr aceasi casa de pe sergiu celibidache, de ce sa le vad asa duplicat ce
 lista e asta ?”). Casa de pe Celibidache 4 avea 11 anunțuri în `date.json` și apărea de cinci

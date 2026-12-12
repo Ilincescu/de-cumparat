@@ -105,12 +105,19 @@ const NR = '(?:aproximativ|aprox\\.?|cca\\.?|~)?\\s*(\\d{2,4})\\s*(?:mp|m2|m²)'
 // lotul, cu casa pe el: la Moara de Scoarta amprenta ocupa 70 din cei 133, si
 // eu raportam 133 mp de curte pentru o alee betonata de trei metri latime.
 const GRADINA = new RegExp(`(?:curte|gr[aă]din[aă])\\s*(?:proprie|individual[aă]|liber[aă])?\\s*(?:de|:|,)?\\s*${NR}`, 'i');
+// "o curte de 133 mp din care aproximativ 90 mp reprezinta curtea libera": GRADINA
+// ia 133, adica lotul cu casa pe el, si casa trecea de minimul de 100 mp de curte
+// cu 90 mp reali. Casa din Arhitectilor a stat asa pe locul 1 (Mihai, 2026-12-12:
+// "nu are gradina"). Cifra de dupa "din care" bate cifra dinainte.
+const CURTE_DIN_CARE = new RegExp(`din\\s+care\\s*(?:${NR}\\s*(?:reprezint[aă]|sunt|este|e|ocup[aă])?\\s*(?:o\\s+|a\\s+)?(?:curte[a]?|gr[aă]din[aă])\\s*(?:liber|verde)|(?:curte[a]?|gr[aă]din[aă])\\s*(?:liber[aă]?|verde)\\s*(?:de|:|,)?\\s*${NR})`, 'i');
 const AMPRENTA = new RegExp(`amprent[aă](?:\\s*la\\s*sol)?\\s*(?:de|:|,)?\\s*${NR}`, 'i');
 const TEREN_TEXT = new RegExp(`suprafa[tț][aă]\\s*(?:de\\s*)?teren\\s*(?:de|:|,)?\\s*${NR}`, 'i');
 
 function curteLibera(x) {
   if (x.curteCorectata != null) return { mp: x.curteCorectata, sigur: true };
   const t = (x.titlu || '') + ' ' + (x.descriere || '');
+  const dc = t.match(CURTE_DIN_CARE);
+  if (dc) return { mp: Number(dc[1] || dc[2]), sigur: true };
   const g = t.match(GRADINA);
   if (g) return { mp: Number(g[1]), sigur: true };
 

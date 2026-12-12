@@ -27,6 +27,11 @@ const idAnunt = u => ((String(u).match(/-(ID[A-Za-z0-9]+)(?:\.html)?$/) || [])[1
 function curteDinDescriere(text) {
   if (!text) return null;
   const tipare = [
+    // Prima: cifra de dupa "din care" bate cifra dinainte. "o curte de 133 mp din
+    // care aproximativ 90 mp reprezinta curtea libera" intra in date.json ca
+    // "curte libera 133 mp" si casa trecea de minimul de 100 mp cu 90 mp reali
+    // (Mihai, 2026-12-12, casa din Arhitectilor: "nu are gradina").
+    /din\s+care\s*(?:(?:aproximativ|aprox\.?|cca\.?|circa|~)?\s*(\d{2,4})\s*(?:mp|m2|m²)\s*(?:reprezint[aă]|sunt|este|e|ocup[aă])?\s*(?:o\s+|a\s+)?(?:curte[a]?|gr[aă]din[aă])\s*(?:liber|verde)|(?:curte[a]?|gr[aă]din[aă])\s*(?:liber[aă]?|verde)\s*(?:de|:|,)?\s*(?:aproximativ|aprox\.?|cca\.?|circa|~)?\s*(\d{2,4})\s*(?:mp|m2|m²))/i,
     /(?:teren|curte|gr[aă]din[aă])\s+liber[aă]?\s*(?:de|:)?\s*(\d{2,4})\s*(?:mp|m2|m²)/i,
     /(?:curte|gr[aă]din[aă])\s+(?:proprie\s+)?(?:de|cu)\s*(\d{2,4})\s*(?:mp|m2|m²)/i,
     /(\d{2,4})\s*(?:mp|m2|m²)\s+(?:de\s+)?(?:teren\s+liber|curte|gr[aă]din[aă])/i,
@@ -34,7 +39,8 @@ function curteDinDescriere(text) {
   for (const re of tipare) {
     const m = text.match(re);
     if (m) {
-      const v = parseInt(m[1], 10);
+      // Primul tipar are cifra in grupul 1 sau 2, dupa cum e scrisa fraza
+      const v = parseInt(m[1] || m[2], 10);
       if (v >= 20 && v <= 5000) return v;
     }
   }

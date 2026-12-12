@@ -1,11 +1,12 @@
 # Casele cercetate
 
-Refăcut cu `node tools/case/index.js` pe 2026-12-11. Formatul fișelor: [README.md](README.md).
+Refăcut cu `node tools/case/index.js` pe 2026-12-12. Formatul fișelor: [README.md](README.md).
 
 ## Fișe
 
 | Casa | Stare | Actualizat |
 |---|---|---|
+| [Arhitecților (Centrul Civic), casă modernă, 4 camere, 119 mp utili, 220.000 €](arhitectilor-casa-moderna-220k.md) | de urmărit; ieșită din topul de case pe 2026-12-12 (curte liberă 90 mp, sub minimul de 100 mp). Mihai n-a respins-o: a spus ce dezavantaje are. | 2026-12-12 |
 | [Gușterița, strada Ceaikovski 29, 77 mp (după agenție), 145.000 €](gusterita-ceaikovski-29.md) | de urmărit; ieșită din top pe 2026-12-11, după ce s-au corectat curtea și mp utili. Dacă e respinsă, de confirmat cu Mihai. | 2026-12-11 |
 | [Gușterița, strada Oltețului, vecina casei de pe Celibidache, 146 mp, 199.000 €](gusterita-oltetului-vecina.md) | de urmărit; pe locul 2 în topul de case din 2026-12-11 | 2026-12-11 |
 | [Gușterița, strada Sergiu Celibidache 4, 104 mp utili (certificat), 223.700 €](gusterita-celibidache-4.md) | vizionată 2026-12-09, favorita | 2026-12-11 |
