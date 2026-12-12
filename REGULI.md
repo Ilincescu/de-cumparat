@@ -286,3 +286,24 @@ mari decât cei din acte. Deci:
 Mihai, 2026-12-12: „comparatia corecta nu e cu cei din actul oficial cu cei 103 /104 m ?”
 Scrisesem pe pagina casei că „comparația corectă e pe 117,2”, ceea ce era greșit:
 e corectă doar pentru întrebarea despre poziția față de piață, nu pentru cât plătește el.
+
+## Comparația între case e pe costul până te muți, nu pe prețul cerut
+
+Mihai, 2026-12-12: „sa pui si casele noi si tva-ul sau sa pui tot cat ar cosa cu
+mobila si alte sa compari tot nu e doar asa per metru util”.
+
+Orice tabel de case are o coloană **Cost până te muți**: preț + notar și intabulare
+(1,6%) + comision (2%, sau 0 unde scrie în anunț) + TVA unde chiar vine peste +
+finisaje la cele „la gri” + mobilă și electrocasnice la cele nemobilate.
+Măsuratul și estimatul se despart pe pagină, cu banda și sursa fiecărei estimări.
+
+**TVA-ul nu se citește din cuvinte, se verifică din aritmetică.** „220.000 euro +
+TVA” într-un anunț cu prețul afișat 266.200 € înseamnă că afișatul e deja cu TVA
+(220.000 × 1,21 = 266.200), nu că mai vine 21% peste. Compar afișatul cu suma
+citată: raport ~1,21 → inclus; raport ~1 → vine peste. Fără verificarea asta
+adăugasem 56.000 € inexistenți la o casă.
+
+Estimările curente, cu sursele lor:
+- finisare „la gri” → la cheie: **650 €/mp utili** (banda publicată 450–800 €/mp)
+- mobilare și electrocasnice: **10.000 €** pe casă (20.000–50.000 lei mobilă de
+  apartament + ~8.500 lei electrocasnice de bază → ~7.500–13.000 € pe o casă)
