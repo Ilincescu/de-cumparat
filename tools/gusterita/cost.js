@@ -30,6 +30,7 @@ const fara = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLow
 const nr = n => Math.round(n).toLocaleString('ro-RO');
 
 const snap = JSON.parse(fs.readFileSync(path.join(R, 'tools/snapshots/gusterita-anunturi-2026-12-10.json'), 'utf8')).anunturi;
+const CORECTII = new Map(JSON.parse(fs.readFileSync(path.join(R, 'tools/corectii.json'), 'utf8')).case.map(x => [x.id, x]));
 const anuntul = u => {
   const id = (String(u).match(/-(ID[A-Za-z0-9]+)/) || [])[1];
   return snap.find(s => s.id === id) || null;
@@ -40,7 +41,10 @@ function stare(url) {
   if (!x) return { necunoscut: true };
   const t = fara(x.title + ' ' + x.description);
   return {
-    fc: /comision\s*0|0\s*%\s*comision|fara comision|comision zero/.test(t),
+    // Comisionul spus de agent prin viu grai nu e in niciun anunt: vine din
+    // corectii.json, ca si in azi.js si piata-case.js (Mihai, 2026-12-12).
+    fc: (CORECTII.get(x.id) && CORECTII.get(x.id).fc != null) ? !!CORECTII.get(x.id).fc
+      : /comision\s*0|0\s*%\s*comision|fara comision|comision zero/.test(t),
     // "+TVA" in text NU inseamna ca pretul afisat e fara TVA: de multe ori
     // afisatul e deja cu TVA, iar textul citeaza suma fara. Singurul lucru
     // sigur e aritmetica: daca afisat / citat ~ 1,21, TVA e deja inclus.
@@ -78,12 +82,13 @@ const endAt = html.indexOf('</table>', start);
 let tabel = html.slice(capAt, endAt);
 
 let n = 0;
-const randNou = tabel.replace(/<tr>([\s\S]*?)<\/tr>/g, (intreg, r) => {
+const randNou = tabel.replace(/<tr[^>]*>([\s\S]*?)<\/tr>/g, (intreg, r) => {
   if (/<th>/.test(r)) {
     return intreg.replace('<th>mp utili / teren</th>',
       '<th>mp utili / teren</th><th>Cost până te muți</th>');
   }
   if (/Cost până te muți/.test(r)) return intreg;
+  if ((r.match(/class="num"/g) || []).length >= 3) return intreg;
   const url = (r.match(/href="([^"]+)"/) || [])[1];
   const nums = [...r.matchAll(/<td class="num">([^<]+)<\/td>/g)].map(x => x[1]);
   if (!url || nums.length < 2) return intreg;
@@ -101,7 +106,7 @@ const randNou = tabel.replace(/<tr>([\s\S]*?)<\/tr>/g, (intreg, r) => {
 });
 
 console.log(`randuri cu cost: ${n}`);
-[...randNou.matchAll(/<tr>([\s\S]*?)<\/tr>/g)].slice(1, 5).forEach(m => {
+[...randNou.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/g)].slice(1, 5).forEach(m => {
   const nume = (m[1].match(/">([^<]+)<\/a>/) || [])[1];
   const c = [...m[1].matchAll(/<td class="num">([^<]+)/g)].map(x => x[1]);
   console.log(' ', nume, '|', c.join(' | '));

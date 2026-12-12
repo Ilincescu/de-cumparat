@@ -35,7 +35,7 @@ const anDin = u => {
 };
 
 const gus = [];
-[...bloc.matchAll(/<tr>([\s\S]*?)<\/tr>/g)].slice(1).forEach(m => {
+[...bloc.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/g)].slice(1).forEach(m => {
   const r = m[1];
   const url = (r.match(/href="([^"]+)"/) || [])[1];
   const nume = (r.match(/">([^<]+)<\/a>/) || [])[1];
@@ -51,10 +51,16 @@ const sibiu = date.anunturi
   .filter(o => o.k === 'casa' && !o.mort && !o.dup && !o.af && o.p >= 20000 && o.a >= 40 && o.a <= 300 && !/gusterita/.test(fara(o.z)))
   .map(o => ({ url: o.u, nume: (o.z || 'Sibiu').replace(/,\s*Sibiu$/i, ''), pret: o.p, mpu: o.a }));
 
-const NOU = 2020;
-const vechi = gus.filter(x => x.an && x.an < NOU);
-const noi = gus.filter(x => x.an && x.an >= NOU);
+// Mihai, 2026-12-12: "cele din 1950 e chiar veche, adica ar trebui cele vechi
+// din 1990 pana acum si mai vechi de ata". Trei benzi, nu doua. Anii din
+// Gusterita cad oricum in trei grupuri, cu goluri intre ele: 1900-1985,
+// 2000-2008, 2023-2026. Etichetele spun intervalul real, nu pragul.
+const vechi = gus.filter(x => x.an && x.an < 1990);
+const mijloc = gus.filter(x => x.an && x.an >= 1990 && x.an < 2020);
+const noi = gus.filter(x => x.an && x.an >= 2020);
 const anNespus = gus.filter(x => !x.an);
+const interval = a => { const v = a.map(x => x.an).sort((p, q) => p - q);
+  return v.length ? (v[0] === v[v.length - 1] ? String(v[0]) : v[0] + '–' + v[v.length - 1]) : '–'; };
 
 // --- geometrie ------------------------------------------------------------
 const W = 1180, H = 520, L = 64, Rm = 20, T = 26, B = 52;
@@ -95,6 +101,7 @@ s += `<text class="banda-t" x="${(px(70) + px(160)) / 2}" y="${T + 14}" text-anc
 s += sibiu.map(x => punct(x, 'd-sibiu')).join('');
 s += anNespus.map(x => punct(x, 'd-nespus')).join('');
 s += vechi.map(x => punct(x, 'd-veche')).join('');
+s += mijloc.map(x => punct(x, 'd-mijloc')).join('');
 s += noi.map(x => punct(x, 'd-noua')).join('');
 
 // reperele, cu inel ca sa se vada peste restul
@@ -108,14 +115,15 @@ s += noi.map(x => punct(x, 'd-noua')).join('');
 const svg = `<svg viewBox="0 0 ${W} ${H}" class="g-piata" role="img" aria-label="Preț cerut față de metri utili, casele din Gușterița și din restul Sibiului">${s}</svg>`;
 
 const legenda = `<div class="g-leg">
-  <span><i class="l-veche"></i>Gușterița, din 2019 sau mai vechi (${vechi.length})</span>
-  <span><i class="l-noua"></i>Gușterița, din 2020 încoace (${noi.length})</span>
+  <span><i class="l-veche"></i>Gușterița, vechi: ${interval(vechi)} (${vechi.length})</span>
+  <span><i class="l-mijloc"></i>Gușterița, ${interval(mijloc)} (${mijloc.length})</span>
+  <span><i class="l-noua"></i>Gușterița, noi: ${interval(noi)} (${noi.length})</span>
   <span><i class="l-nespus"></i>Gușterița, an nespus (${anNespus.length})</span>
   <span><i class="l-sibiu"></i>restul Sibiului, an neștiut (${sibiu.length})</span>
 </div>`;
 
 const nota = `<p class="legend">Fiecare punct e o casă: pe orizontală metrii utili, pe verticală prețul cerut. `
-  + `Anul îl am doar la Gușterița, din fișele Storia; casele din restul orașului sunt gri pentru că nu-l știu, nu l-am inventat. `
+  + `Anul îl am doar la Gușterița, din fișele Storia, și se desparte singur în trei: nimic construit între 1986 și 1999, nimic între 2009 și 2022; casele din restul orașului sunt gri pentru că nu-l știu, nu l-am inventat. `
   + `Toate punctele folosesc metrii <b>din anunț</b>, inclusiv casa asta, altfel aș compara cu două rigle — `
   + `Celibidache 4 e pus la 117,2 mp, deși în certificatul energetic are 103,64. `
   + `${peste.length ? `${peste.length} casă peste 450.000 € e desenată pe marginea de sus.` : ''} `
@@ -128,7 +136,7 @@ ${legenda}
 ${nota}
 <!-- GRAFIC:END -->`;
 
-console.log(`Gusterita: ${vechi.length} vechi, ${noi.length} noi, ${anNespus.length} fara an`);
+console.log(`Gusterita: ${vechi.length} vechi (${interval(vechi)}), ${mijloc.length} mijloc (${interval(mijloc)}), ${noi.length} noi (${interval(noi)}), ${anNespus.length} fara an`);
 console.log(`Restul Sibiului: ${sibiu.length}`);
 console.log(`Peste ${nr(Y1)} EUR, desenate pe margine: ${peste.length}`);
 
