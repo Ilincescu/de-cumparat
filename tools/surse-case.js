@@ -26,7 +26,11 @@ const UA = { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKi
 const PRAG = 250000;
 
 // Aceleasi excluderi ca la Storia (scan.js), cautate in titlu si descriere.
-const IN_AFARA = /r[aă][sș]inari|al[tț][aâ]na|tili[sș]ca|p[aă]ltini[sș]|[sș]ura mic|[sș]ura mare|bavaria|cisn[aă]di|[sș]elimb[aă]r|nucet|tropini|sibiel|t[aă]lmaciu|poplaca|ocna sibiului|sadu|ro[sș]ia|cristian|vurp[aă]r|daia|corn[aă][tț]el|slimnic|avrig|medias|media[sș]|(?<!locuin[tț][aă] )de vacan[tț]|\bkm de sibiu|viile sibiului/i;
+const IN_AFARA = /r[aă][sș]inari|al[tț][aâ]na|tili[sș]ca|p[aă]ltini[sș]|[sș]ura mic|[sș]ura mare|bavaria|cisn[aă]di|[sș]elimb[aă]r|nucet|tropini|sibiel|t[aă]lmaciu|poplaca|ocna sibiului|sadu|ro[sș]ia|cristian|vurp[aă]r|daia|corn[aă][tț]el|slimnic|avrig|medias|media[sș]|chirp[aă]r|ludo[sș]|(?<!locuin[tț][aă] )de vacan[tț]|\bkm de sibiu|viile sibiului/i;
+
+// Acelasi semn ca in scan.js: titlul numeste localitatea si apoi judetul (Mihai,
+// 2026-12-12, casa din Chirpar cu pinul pus in oras).
+const ALTA_LOCALITATE = /\b(?!sibiu\b)([a-zăâîșț][a-zăâîșț-]{2,})\s*,?\s*(?:jud\.?|jude[tț]ul)\s*sibiu/i;
 const EXCLUS = [
   ['curte comuna', /curt[eiă][^.!?]{0,40}comun|comun[ăa][^.!?]{0,40}curt|cot[aă]\s+parte|\bcot[aă]\s+(de\s+)?\d+\s*\/\s*\d+|[iî]n\s+indiviziune/i],
   ['doua corpuri', /(dou[aă]|2)\s+(corpuri|case|locuin[tț]e|apartamente|garsoniere)|aceea?(s|ș)i\s+curte/i],
@@ -408,7 +412,7 @@ function noteaza(sursa, ce, date) {
       const text = `${x.titlu} ${x.descriere}`;
       const m = !x.pret ? 'fara pret in EUR' : x.pret > PRAG ? 'peste plafon'
         : x.pret < PRET_MINIM ? 'pret nerealist (chirie sau pe mp)'
-        : IN_AFARA.test(text) ? 'in afara orasului'
+        : IN_AFARA.test(text) || ALTA_LOCALITATE.test(x.titlu || '') ? 'in afara orasului'
         : (EXCLUS.find(([, re]) => re.test(text)) || [])[0];
       if (m) { motive[m] = (motive[m] || 0) + 1; return false; }
       return true;

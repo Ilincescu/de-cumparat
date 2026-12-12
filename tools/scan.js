@@ -35,7 +35,14 @@ const DOSAR_SNAPSHOT = path.join(__dirname, 'snapshots');
 
 // Localitati din judet care nu sunt orasul Sibiu. Anuntul poate avea pinul in
 // oras si proprietatea in alta parte, asa ca se verifica si textul.
-const IN_AFARA = /r[aă][sș]inari|al[tț][aâ]na|tili[sș]ca|p[aă]ltini[sș]|[sș]ura mic[aă]|[sș]ura mare|bavaria|cisn[aă]die|[sș]elimb[aă]r|nucet|dealul sibiului|tropini|sibiel|t[aă]lmaciu|poplaca|ocna sibiului|sadu|ro[sș]ia|cristian|(?<!locuin[tț][aă] )de vacan[tț][aă]|viile sibiului/i;
+const IN_AFARA = /r[aă][sș]inari|al[tț][aâ]na|tili[sș]ca|p[aă]ltini[sș]|[sș]ura mic[aă]|[sș]ura mare|bavaria|cisn[aă]die|[sș]elimb[aă]r|nucet|dealul sibiului|tropini|sibiel|t[aă]lmaciu|poplaca|ocna sibiului|sadu|ro[sș]ia|cristian|chirp[aă]r|ludo[sș]|(?<!locuin[tț][aă] )de vacan[tț][aă]|viile sibiului/i;
+
+// Lista de localitati de mai sus nu se termina niciodata: judetul are 64 de
+// comune. Semnul care nu cere lista e ca titlul numeste o localitate si apoi
+// judetul - o casa din oras nu are nevoie sa scrie "jud. Sibiu". Asa a intrat
+// casa din Chirpar pe 2026-12-12: pinul agentiei cadea in "Zona Industriala
+// Est", deci inOras() o trecea, iar titlul scria "Chirpar, jud. Sibiu".
+const ALTA_LOCALITATE = /\b(?!sibiu\b)([a-zăâîșț][a-zăâîșț-]{2,})\s*,?\s*(?:jud\.?|jude[tț]ul)\s*sibiu/i;
 
 // Motive de excludere scrise in descriere, nu in titlu. Fiecare a costat o
 // recomandare data si apoi retrasa.
@@ -285,7 +292,7 @@ async function scaneazaStoria() {
       const d = fise[idx];
       const text = x.title + ' ' + ((d && d.descriere) || '');
       const motive = [];
-      if (IN_AFARA.test(text)) motive.push('in afara orasului');
+      if (IN_AFARA.test(text) || ALTA_LOCALITATE.test(x.title)) motive.push('in afara orasului');
       EXCLUDERI.forEach(e => { if ((!e.doar || e.doar === tip) && e.re.test(text)) motive.push(e.cheie); });
 
       const locs = (((x.location || {}).reverseGeocoding || {}).locations) || [];

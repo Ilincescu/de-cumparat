@@ -46,7 +46,10 @@ const idAnunt = u => ((String(u).match(/-(ID[A-Za-z0-9]+)(?:\.html)?$/) || [])[1
 
 // ---------- criteriile lui, ca filtre tari ----------
 
-const AFARA = /r[aă][sș]inari|al[tț][aâ]na|tili[sș]ca|p[aă]ltini[sș]|[sș]ura mic|[sș]ura mare|bavaria|cisn[aă]die|[sș]elimb[aă]r|nucet|dealul sibiului|dealul daii|tropini|sibiel|t[aă]lmaciu|poplaca|ocna sibiului|sadu|tocile|ro[sș]ia|cristian|vurp[aă]r|daia|corn[aă][tț]el|hosman|cop[sș]a|ru[sș]ciori|ru[sș]i|slimnic|(?<!locuin[tț][aă] )de vacan[tț]/i;
+const AFARA = /r[aă][sș]inari|al[tț][aâ]na|tili[sș]ca|p[aă]ltini[sș]|[sș]ura mic|[sș]ura mare|bavaria|cisn[aă]die|[sș]elimb[aă]r|nucet|dealul sibiului|dealul daii|tropini|sibiel|t[aă]lmaciu|poplaca|ocna sibiului|sadu|tocile|ro[sș]ia|cristian|vurp[aă]r|daia|corn[aă][tț]el|hosman|cop[sș]a|ru[sș]ciori|ru[sș]i|slimnic|chirp[aă]r|ludo[sș]|(?<!locuin[tț][aă] )de vacan[tț]/i;
+// Titlul care numeste localitatea si apoi judetul o scoate din oras, oricat de
+// bine ar cadea pinul agentiei (Mihai, 2026-12-12: "e din chirpar nu din sibiu").
+const ALTA_LOCALITATE = /\b(?!sibiu\b)([a-zăâîșț][a-zăâîșț-]{2,})\s*,?\s*(?:jud\.?|jude[tț]ul)\s*sibiu/i;
 const COMUNA = /curt[eiă][^.!?]{0,40}comun|comun[ăa][^.!?]{0,40}curt|cot[aă][\s-]+parte|indiviz[aă]|\bcot[aă]\s+(de\s+)?\d+\s*\/\s*\d+|p[aă]r[tț]i\s+comune|[iî]n\s+indiviziune/i;
 // "Compartimentata in doua apartamente a cate 2 camere" e acelasi lucru cu
 // doua corpuri, scris altfel - asa a trecut casa din Moara de Scoarta.
@@ -145,7 +148,7 @@ function motivePicareCasa(x) {
     .sort((a, b) => Math.abs(x.pret - a.pret) - Math.abs(x.pret - b.pret))[0];
   if (r && !m.length) m.push(`respinsa deja, aceeasi proprietate ca ${r.id}`);
   if (x.exclus && x.exclus.length) m.push('exclusa automat: ' + [].concat(x.exclus).join(', '));
-  if (AFARA.test(t)) m.push('in afara orasului');
+  if (AFARA.test(t) || ALTA_LOCALITATE.test(x.titlu || '')) m.push('in afara orasului');
   if (COMUNA.test(t)) m.push('curte comuna');
   // Si in link: titlul duplexului din Gusterita scria doar "Casa cu etaj", linkul scria "duplex".
   if (CORPURI.test(t + ' ' + (x.url || ''))) m.push('doua corpuri sau garsoniera');
@@ -218,7 +221,7 @@ function filtreazaAp(x, marcate) {
   if (IGRASIE.test(t)) return 'igrasie';
   if (RISC_SEISMIC.test(t)) return 'risc seismic, nu se poate inchiria';
   if (x.exclus && x.exclus.length) return 'exclus automat: ' + [].concat(x.exclus).join(', ');
-  if (AFARA.test(t)) return 'in afara orasului';
+  if (AFARA.test(t) || ALTA_LOCALITATE.test(x.titlu || '')) return 'in afara orasului';
   if (x.camere !== 'TWO') return 'nu are 2 camere';
   if (!x.mpu || x.mpu < 30) return 'sub 30 mp, practic garsoniera';
   if (MANSARDA.test(t)) return 'mansarda';

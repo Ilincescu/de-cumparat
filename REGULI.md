@@ -243,6 +243,24 @@ semnul ⚡ cere cel puțin 20% sub mediana anunțurilor asemănătoare, deci cel
 nu sunt la fel. Înainte să propun o mașină, o trec prin aceste reguli.
 **La un anunț de mașină cer întâi VIN-ul și proveniența, apoi merg** (2026-12-11, Sportage din Lugoj): „dacă e înmatriculată în România” și „de când o are”; o diferență mică de kilometraj între poză și anunț nu se ridică („diferența mare de km nu merită asta”). Detalii în `docs/masini-modele.md`, secțiunea 6.
 
+**Localitatea scrisă în titlu bate pinul de pe hartă** (2026-12-12: „ce e cu casa de
+79.000 € din Zona Industriala Est, e din chirpar nu din sibiu !”). Storia dăduse zona
+„Zona Industriala Est, Sibiu”, fiindcă agenția pusese pinul în oraș, iar titlul spunea
+„Chirpăr, jud. Sibiu”. De aceea `inOras()` din `tools/scan.js`, care se uită doar la
+`county_capital`, a lăsat-o să intre. Un titlu care numește altă localitate decât Sibiu
+înainte de „jud.” / „județul Sibiu” scoate anunțul, oricât de bine arată pinul: regula
+e `ALTA_LOCALITATE` în `tools/scan.js`, `tools/curata.js`, `tools/surse-case.js` și
+`tools/azi.js`. Chirpăr și Ludoș au intrat și în lista de localități din afara orașului,
+pentru anunțurile care nu scriu județul.
+
+**Lista de sub top arată o singură dată fiecare casă** (2026-12-12: „in lista de sub cele cu
+top 3 primele sunt ptr aceasi casa de pe sergiu celibidache, de ce sa le vad asa duplicat ce
+lista e asta ?”). Casa de pe Celibidache 4 avea 11 anunțuri în `date.json` și apărea de cinci
+ori: gruparea automată din `tools/marcheaza-dubluri.js` cheie pe cartier, iar agențiile îi dau
+cartiere diferite — „Gușterița”, „Sibiu”, „Centrul Istoric”, „Strand I”. Grupurile dovedite pe
+poze din `tools/aceeasi-casa.json` le citea doar `tools/azi.js`, pentru top. Acum le citește și
+`marcheaza-dubluri.js`, deci ce e dovedit o dată ține și în listă, nu doar în top.
+
 **Ce primesc ca regulă sau feedback se salvează în aceeași sesiune** (2026-12-11, „și
 regulile și feedbackul ce îți dau”): regula în acest fișier, cu data și greșeala din care
 a ieșit; ce am investigat, în `docs/`; nu rămâne doar în conversație, fiindcă nu am istoric

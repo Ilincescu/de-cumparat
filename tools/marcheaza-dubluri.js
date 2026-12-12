@@ -73,6 +73,24 @@ case_.forEach(o => {
   if (altul && altul !== o) cap.set(o, cap.get(altul) || altul);
 });
 
+// Grupurile dovedite pe poze din tools/aceeasi-casa.json le citea doar azi.js,
+// pentru topul de dimineata. Lista de pe pagina are nevoie de ele la fel: cele
+// doua reguli de mai sus cheie pe cartier, iar agentiile dau aceleiasi case
+// cartiere diferite. Casa de pe Celibidache 4 avea 11 anunturi in date.json si
+// aparea de cinci ori in lista, cu zonele "Gusterita", "Sibiu", "Centrul
+// Istoric" si "Strand I" (Mihai, 2026-12-12: "primele sunt ptr aceasi casa de
+// pe sergiu celibidache, de ce sa le vad asa duplicat").
+const aceeasi = JSON.parse(fs.readFileSync(path.join(__dirname, 'aceeasi-casa.json'), 'utf8')).case;
+aceeasi.forEach(c => {
+  // "nu" = anunturi care sunt alta casa, desi gruparea automata le lipeste de ea
+  (c.nu || []).map(id => dupaId.get(idAnunt(id))).filter(Boolean).forEach(o => cap.delete(o));
+  const ale = (c.anunturi || []).map(id => dupaId.get(idAnunt(id))).filter(Boolean)
+    .sort((a, b) => (a.p || 1e9) - (b.p || 1e9));
+  if (ale.length < 2) return;
+  cap.delete(ale[0]);
+  ale.slice(1).forEach(o => cap.set(o, ale[0]));
+});
+
 let marcate = 0;
 const grupuri = new Map();
 case_.forEach(o => {

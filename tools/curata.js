@@ -14,7 +14,12 @@ const SCRIE = process.argv.includes('--scrie');
 
 // Localitati din judetul Sibiu care nu sunt orasul. Se verifica in titlu si in
 // zona, fiindca anuntul poate avea pinul pe oras si casa in alta comuna.
-const IN_AFARA = /r[aă][sș]inari|al[tț][aâ]na|tili[sș]ca|p[aă]ltini[sș]|[sș]ura mic|[sș]ura mare|bavaria|cisn[aă]die|[sș]elimb[aă]r|nucet|dealul sibiului|tropini|sibiel|t[aă]lmaciu|poplaca|ocna sibiului|sadu|ro[sș]ia|cristian|vurp[aă]r|daia|corn[aă][tț]el|hosman|cop[sș]a|ru[sș]i|slimnic|(?<!locuin[tț][aă] )de vacan[tț]/i;
+const IN_AFARA = /r[aă][sș]inari|al[tț][aâ]na|tili[sș]ca|p[aă]ltini[sș]|[sș]ura mic|[sș]ura mare|bavaria|cisn[aă]die|[sș]elimb[aă]r|nucet|dealul sibiului|tropini|sibiel|t[aă]lmaciu|poplaca|ocna sibiului|sadu|ro[sș]ia|cristian|vurp[aă]r|daia|corn[aă][tț]el|hosman|cop[sș]a|ru[sș]i|slimnic|chirp[aă]r|ludo[sș]|(?<!locuin[tț][aă] )de vacan[tț]/i;
+
+// Titlul care numeste o localitate si apoi judetul spune ca nu e in oras, oricat
+// de bine ar cadea pinul: casa din Chirpar avea zona "Zona Industriala Est,
+// Sibiu" si titlul "Chirpar, jud. Sibiu" (Mihai, 2026-12-12).
+const ALTA_LOCALITATE = /\b(?!sibiu\b)([a-zăâîșț][a-zăâîșț-]{2,})\s*,?\s*(?:jud\.?|jude[tț]ul)\s*sibiu/i;
 
 // „Curtea este comună" nu se prinde cu /curte\s+comun/ - intre cele doua cuvinte
 // incap altele. Asa a trecut de filtru casa de pe Eschil, care o scrie explicit.
@@ -46,7 +51,7 @@ j.anunturi = j.anunturi.filter(o => {
   const text = `${o.t || ''} ${o.z || ''} ${o.g || ''}`;
   // Descrierea conteaza: IDFIRm era "Sibiu" in titlu si zona, dar descrierea scria
   // "situata in Daia, la mai putin de 10 minute de Sibiu" - a intrat in top (2026-12-01).
-  if (o.af || IN_AFARA.test(text) || (o.k === 'casa' && IN_AFARA.test(descriere.get(o.u) || ''))) { scoase.afara.push(o); return false; }
+  if (o.af || IN_AFARA.test(text) || ALTA_LOCALITATE.test(o.t || '') || (o.k === 'casa' && IN_AFARA.test(descriere.get(o.u) || ''))) { scoase.afara.push(o); return false; }
   if (o.c === 'comuna' || CURTE_COMUNA.test(text)) { scoase.comuna.push(o); return false; }
   if (o.k === 'casa' && CLADIRE_COMUNA.test(`${o.t || ''} ${descriere.get(o.u) || ''}`)) { scoase.cladire.push(o); return false; }
   if (o.k === 'casa' && SERVITUTE.test(`${o.t || ''} ${o.warn || ''} ${descriere.get(o.u) || ''}`)) { scoase.servitute.push(o); return false; }
