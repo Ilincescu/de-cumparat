@@ -188,6 +188,27 @@
    "curte": 90,
    "sursa": "descrierea anuntului Storia, citita pe 2026-12-12: curte de 133 mp din care aproximativ 90 mp curtea libera, 119 mp utili (90 mp + 33 mp pod mobilat). Anuntul din date.json avea curte libera 133 mp, adica lotul intreg cu casa pe el. Mihai, 2026-12-12: \"eu am vazut ca e direct proprietar deci fara comision si negociabil, dezavantaj ca este in arhitectilor nu ai place lui ralu si nu are gradina, te vad altii in curte\". Vinde proprietarul (Storia: isPrivateOwner=true), pretul scris 220.000 EUR negociabil.",
    "fc": true
+  },
+  {
+   "id": "IDJc6a",
+   "ce": "Iosefin, aproape de Parcul Sub Arini, casa din 1930, Maia Imobiliare, 225.000 EUR",
+   "mpu": 52,
+   "teren": 291,
+   "sursa": "planul parterului (poza 16 a anuntului IDJc6a) si descrierea, citite pe 2026-12-12: parter 52 mp utili; cei 51,81 mp de pod sunt cu podea de scanduri si fara pereti (planul podului, poza 17; pozele 12-14), deci neamenajati. Anuntul si fisa dau 104 mp = 52 + 51,81. Demisolul nu intra in 104 si nu are suprafata scrisa. Mihai, 2026-12-12, la intrebarea daca corectez de la 104 la 52: \"Da, corecteaza\". docs/case/iosefin-parcul-sub-arini-225k.md"
+  },
+  {
+   "id": "IDJrjM",
+   "ce": "Iosefin, aproape de Parcul Sub Arini, casa din 1930, Maia Imobiliare, 225.000 EUR",
+   "mpu": 52,
+   "teren": 291,
+   "sursa": "planul parterului (poza 16 a anuntului IDJc6a) si descrierea, citite pe 2026-12-12: parter 52 mp utili; cei 51,81 mp de pod sunt cu podea de scanduri si fara pereti (planul podului, poza 17; pozele 12-14), deci neamenajati. Anuntul si fisa dau 104 mp = 52 + 51,81. Demisolul nu intra in 104 si nu are suprafata scrisa. Mihai, 2026-12-12, la intrebarea daca corectez de la 104 la 52: \"Da, corecteaza\". docs/case/iosefin-parcul-sub-arini-225k.md"
+  },
+  {
+   "id": "IDJmCl",
+   "ce": "Iosefin, aproape de Parcul Sub Arini, casa din 1930, Maia Imobiliare, 225.000 EUR",
+   "mpu": 52,
+   "teren": 291,
+   "sursa": "planul parterului (poza 16 a anuntului IDJc6a) si descrierea, citite pe 2026-12-12: parter 52 mp utili; cei 51,81 mp de pod sunt cu podea de scanduri si fara pereti (planul podului, poza 17; pozele 12-14), deci neamenajati. Anuntul si fisa dau 104 mp = 52 + 51,81. Demisolul nu intra in 104 si nu are suprafata scrisa. Mihai, 2026-12-12, la intrebarea daca corectez de la 104 la 52: \"Da, corecteaza\". docs/case/iosefin-parcul-sub-arini-225k.md"
   }
  ]
 }

@@ -1,8 +1,8 @@
 # Iosefin, aproape de Parcul Sub Arini, casă din 1930, teren 291 mp, 225.000 €
 
-- **Stare:** de urmărit; scoasă din topul de case pentru demisol (`case_demisol` din `azi.json`). Mihai n-a respins-o.
+- **Stare:** de urmărit; scoasă din topul de case pentru demisol (`case_demisol` din `azi.json`). Mihai n-a respins-o. Mp utili corectați de la 104 la 52 pe 2026-12-12.
 - **Pagina pe site:** - (apare în lista de case, cu încă 2 anunțuri ale ei)
-- **Corecții pentru top:** -
+- **Corecții pentru top:** IDJc6a, IDJrjM, IDJmCl: mpu 52, teren 291
 - **Actualizat:** 2026-12-12
 
 ## Pe scurt
@@ -53,4 +53,5 @@ Același text, același teren, același preț: o singură casă.
 ## Istoric
 | Data | Ce s-a întâmplat |
 |---|---|
+| 2026-12-12 | Mp utili corectați la 52 în `tools/corectii.json`, cu cele trei anunțuri. Costul total din listă: 228.600 € (comision 0 după anunț), 4.396 €/mp. |
 | 2026-12-12 | Mihai întreabă ce e la demisol, dacă mai sunt anunțuri cu poze și unde e dormitorul. Citite descrierea întreagă și toate cele 18 + 17 poze; găsite două anunțuri ale aceleiași case și planurile parterului și podului. |
