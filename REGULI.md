@@ -351,3 +351,21 @@ Estimările curente, cu sursele lor:
 - finisare „la gri” → la cheie: **650 €/mp utili** (banda publicată 450–800 €/mp)
 - mobilare și electrocasnice: **10.000 €** pe casă (20.000–50.000 lei mobilă de
   apartament + ~8.500 lei electrocasnice de bază → ~7.500–13.000 € pe o casă)
+
+## Metri utili la mansardă: legea nu scade fâșiile joase
+
+Mihai, 2026-12-12: „acei metri utili daca sunt legali sau nu, si unde scrie asta”.
+
+- **Suprafața utilă** se definește în **Legea locuinței 114/1996, anexa 1**: suma
+  suprafețelor utile ale încăperilor. Lista excluderilor e închisă — logii,
+  balcoane, praguri de uși, treceri până la 1,00 m, nișe de radiatoare, sobe —
+  și **nu conține niciun prag de înălțime**. Podeaua de sub pantă e suprafață utilă.
+- **Pragul de 1,80 m** e din **STAS 4908-85**, pentru **aria nivelului**, de unde
+  ies suprafața construită desfășurată și coeficientul de utilizare a terenului.
+  Altă mărime, alt scop. Textul zice „încăperi cu înălțime liberă mai mare de
+  1,80 m”, deci o cameră cu coama peste 1,80 m intră întreagă; se taie camerele
+  joase de tot și lucarnele sub 1,80 m.
+- Nu confund cele două când compar prețuri pe metru.
+- Ce rămâne nelămurit: cum tratează un evaluator ANEVAR mansarda joasă la o
+  evaluare pentru bancă. N-am găsit nicio regulă publică. Se întreabă un
+  evaluator, nu se presupune.
