@@ -451,6 +451,9 @@ JS = '''<script>
 s = open(html_path, encoding='utf-8').read()
 
 # 1) CSS (once)
+# Atentie: ramura "else" rescrie tot ce e intre '  .cmp { margin:0 0 14px; }' si
+# </style>. CSS-ul paginii care nu tine de comparatie trebuie sa stea DEASUPRA
+# acelei linii, altfel dispare la rulare (regula .t3tab a fost stearsa asa o data).
 if '.cmp-head' not in s:
     s = s.replace('  .src li { margin-bottom:3px; }\n</style>', '  .src li { margin-bottom:3px; }\n' + CSS + '</style>')
 else:

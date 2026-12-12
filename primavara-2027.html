@@ -41,6 +41,22 @@
   .src { font-size:.85rem; color:var(--muted); }
   .src li { margin-bottom:3px; }
 
+  /* Tabelele de hotarare (planul pe zile, topul de 3): sub 760 px fiecare rand
+     devine un bloc, cu eticheta coloanei in fata. La 4 coloane pe un telefon de
+     390 px cuvintele se rupeau litera cu litera.
+     ATENTIE: regula asta trebuie sa stea DEASUPRA regulilor comparatiei, fiindca
+     tools/primavara-2027/construieste-comparatia.py le rescrie pe toate pana la
+     sfarsitul blocului de stiluri. Nu scrie aici eticheta de inchidere a
+     blocului: scriptul o cauta ca text si taie fisierul in dreptul ei. */
+  @media (max-width:759px) {
+    .t3tab, .t3tab tr, .t3tab td { display:block; width:100%; }
+    .t3tab tr:first-child { display:none; }
+    .t3tab tr { border:1px solid var(--line); border-radius:12px; background:var(--card); padding:10px 14px; margin:0 0 10px; }
+    .t3tab td { border:0; padding:3px 0; }
+    .t3tab td.n { white-space:normal; }
+    .t3tab td[data-l]::before { content:attr(data-l) ": "; color:var(--muted); font-size:.86rem; }
+  }
+
   .cmp { margin:0 0 14px; }
   .cmp-head { display:none; }
   .gh { font-size:.82rem; letter-spacing:.04em; text-transform:uppercase; color:var(--muted); margin:16px 0 6px; }
@@ -74,16 +90,6 @@
     .f i { display:none; }
     .f.t { grid-column:auto; grid-row:auto; }
   }
-  /* Topul de 3: sub 760 px fiecare rand devine un bloc, cu eticheta coloanei in fata.
-     La 4 coloane pe un telefon de 390 px cuvintele se rupeau litera cu litera. */
-  @media (max-width:759px) {
-    .t3tab, .t3tab tr, .t3tab td { display:block; width:100%; }
-    .t3tab tr:first-child { display:none; }
-    .t3tab tr { border:1px solid var(--line); border-radius:12px; background:var(--card); padding:10px 14px; margin:0 0 10px; }
-    .t3tab td { border:0; padding:3px 0; }
-    .t3tab td.n { white-space:normal; }
-    .t3tab td[data-l]::before { content:attr(data-l) ": "; color:var(--muted); font-size:.86rem; }
-  }
   h2[id], h3[id] { scroll-margin-top:60px; }
   @media (max-width:1099px) { nav { flex-wrap:nowrap; overflow-x:auto; -webkit-overflow-scrolling:touch; } nav a { flex:none; } }
   @media (min-width:1100px) {
@@ -110,18 +116,154 @@
 <body>
 <main>
 <h1>Excursia în Asia, primăvara 2027</h1>
-<p class="sub">Mihai și Raluca · cam 4 săptămâni, între 7 februarie și începutul lui aprilie 2027 · sosire într-un oraș din Asia, întoarcere din altul · fără escală în Orientul Mijlociu · traseul nu e ales</p>
-<p class="stamp"><!--stampila-->Actualizat sâmbătă 12 decembrie 2026, 08:50 (ora României)<!--/stampila--></p>
+<p class="sub">Mihai și Raluca · <b>Kuala Lumpur, Raja Ampat și Sabah, 14 martie – 11 aprilie 2027</b> · 28 de nopți · fără escală în Orientul Mijlociu · ales pe 12 decembrie 2026, nimic rezervat încă</p>
+<p class="stamp"><!--stampila-->Actualizat sâmbătă 12 decembrie 2026, 09:37 (ora României)<!--/stampila--></p>
 <p class="stamp">Prețuri de zbor citite ultima dată: <b id="ultima-cautare">vezi „Cele mai ieftine date”</b></p>
 <nav>
-  <a href="#top3">Top 3</a><a href="#verdict">Pe scurt</a><a href="#cost-total">Comparație</a><a href="#date-ieftine">Date ieftine</a><a href="#zone">Feb–mar</a><a href="#thailanda">Thailanda</a><a href="#vietnam">Vietnam</a><a href="#laos">Laos</a><a href="#indochina">Indochina</a><a href="#bali-sabah">Bali–Sabah</a><a href="#martie-kl">Martie cu KL</a><a href="#china">China</a><a href="#craciun-china">China de Crăciun</a><a href="#srilanka">Sri Lanka</a><a href="#bali">Bali</a><a href="#africa-vest">Africa de Vest</a><a href="#dorinte">Greu de ajuns</a><a href="#date">Date de știut</a><a href="#hotarat">De hotărât</a><a href="#surse">Surse</a>
+  <a href="#plan">Planul</a><a href="#top3">Top 3</a><a href="#verdict">Pe scurt</a><a href="#cost-total">Comparație</a><a href="#date-ieftine">Date ieftine</a><a href="#zone">Feb–mar</a><a href="#thailanda">Thailanda</a><a href="#vietnam">Vietnam</a><a href="#laos">Laos</a><a href="#indochina">Indochina</a><a href="#bali-sabah">Bali–Sabah</a><a href="#martie-kl">Martie cu KL</a><a href="#china">China</a><a href="#craciun-china">China de Crăciun</a><a href="#srilanka">Sri Lanka</a><a href="#bali">Bali</a><a href="#africa-vest">Africa de Vest</a><a href="#dorinte">Greu de ajuns</a><a href="#date">Date de știut</a><a href="#hotarat">De hotărât</a><a href="#surse">Surse</a>
 </nav>
 
 <div class="warn">
-  <p><b>Nimic nu e ales sau rezervat.</b> Pagina compară destinațiile. După ce alegem traseul, aici vine planul pe zile, ca la Praga.</p>
+  <p><b>Traseul e ales, dar nimic nu e rezervat.</b> Pe 12 decembrie 2026 ai ales <b>Kuala Lumpur, Raja Ampat și Sabah</b>, pe datele <b>14 martie – 11 aprilie 2027</b>. Planul pe zile e mai jos. Restul paginii rămâne ca istoric al căutării, nu ca variante încă deschise.</p>
   <p>Datele și condițiile zborurilor vin din căutarea din 31 octombrie, de pe <a href="black-friday.html#zboruri">pagina Black Friday</a>. Prețurile le recitește din Google Flights o sarcină programată, la două zile.</p>
   <p>Vremea de aici e <b>media pe mulți ani</b>, nu prognoză: un an anume poate ieși altfel. Sursele dau cifre diferite; unde diferă, scriu intervalul.</p>
   <p>Linkurile vin din căutările de pe 22 noiembrie 2026. Din sesiunea în care am scris pagina nu le-am putut deschide, deci <b>nu sunt verificate</b>: le recitim înainte de orice rezervare.</p>
+</div>
+
+<h2 id="plan">Planul pe zile: 14 martie – 11 aprilie 2027</h2>
+<p class="muted">28 de nopți. Ordinea opririlor e aleasă ca să ocolească trei lucruri: sărbătoarea de la sfârșitul Ramadanului și concediul colectiv din Indonezia (6–15 martie), grupul de sărbători din Sabah de la sfârșitul lui martie, și duminicile, când în Raja Ampat nu ies bărcile. <b>Nimic nu e rezervat.</b></p>
+
+<div class="warn">
+  <p><b>De ce Semporna e la sfârșit, nu la mijloc.</b> În Sabah, Vinerea Mare (26 martie) și ziua guvernatorului (marți 30 martie) sunt zile libere de stat. Împreună cu weekendul de Paște, între 26 și 30 martie e un val de sărbători: insule aglomerate și prețuri în sus. Semporna mutată la 3–10 aprilie prinde și o mare mai bună — sezonul de snorkeling se deschide din martie și se întărește spre aprilie. <span class="s"><a href="https://www.officeholidays.com/countries/malaysia/sabah/2027">officeholidays, Sabah 2027</a> · <a href="https://www.timeanddate.com/holidays/malaysia/2027">timeanddate</a> · <a href="https://www.padi.com/diving-in/semporna/">PADI</a></span></p>
+</div>
+
+<table class="t3tab">
+  <tr><th>Datele</th><th>Unde</th><th>Nopți</th><th>Ce iese în evidență</th></tr>
+  <tr>
+    <td><b>14–16 mar</b><br><span class="muted">dum–marți</span></td>
+    <td data-l="Unde">Drumul: București → Istanbul → Jakarta → Sorong</td>
+    <td class="n" data-l="Nopți">2, în avion</td>
+    <td class="ce" data-l="De reținut">Aterizezi la Sorong marți dimineața la 06:00 și prinzi feribotul de 09:00</td>
+  </tr>
+  <tr>
+    <td><b>16–23 mar</b><br><span class="muted">marți–marți</span></td>
+    <td data-l="Unde"><a href="#plan-raja">Raja Ampat</a>, cu baza pe insula Kri</td>
+    <td class="n" data-l="Nopți">7</td>
+    <td class="ce" data-l="De reținut">Piaynemo, raie manta, recif la ponton. Duminică 21 nu ies bărcile</td>
+  </tr>
+  <tr>
+    <td><b>23–24 mar</b><br><span class="muted">marți–miercuri</span></td>
+    <td data-l="Unde">Makassar, o noapte de drum</td>
+    <td class="n" data-l="Nopți">1</td>
+    <td class="ce" data-l="De reținut">Feribotul de 09:00 din Waisai, apoi zborul de 14:55 din Sorong</td>
+  </tr>
+  <tr>
+    <td><b>24–27 mar</b><br><span class="muted">miercuri–sâmbătă</span></td>
+    <td data-l="Unde"><a href="#plan-kl">Kuala Lumpur</a></td>
+    <td class="n" data-l="Nopți">3</td>
+    <td class="ce" data-l="De reținut">Turnurile Petronas, peșterile Batu, mâncarea din Brickfields</td>
+  </tr>
+  <tr>
+    <td><b>27 mar – 3 apr</b><br><span class="muted">sâmbătă–sâmbătă</span></td>
+    <td data-l="Unde"><a href="#plan-kk">Kota Kinabalu</a></td>
+    <td class="n" data-l="Nopți">7</td>
+    <td class="ce" data-l="De reținut">Parcul Kinabalu fără urcare, Poring, insulele, piața de duminică</td>
+  </tr>
+  <tr>
+    <td><b>3–10 apr</b><br><span class="muted">sâmbătă–sâmbătă</span></td>
+    <td data-l="Unde"><a href="#plan-semporna">Semporna și insulele</a></td>
+    <td class="n" data-l="Nopți">7</td>
+    <td class="ce" data-l="De reținut">Snorkeling la Mabul și Kapalai, urcarea pe Bohey Dulang</td>
+  </tr>
+  <tr>
+    <td><b>10–11 apr</b><br><span class="muted">sâmbătă–duminică</span></td>
+    <td data-l="Unde">Kuala Lumpur, apoi acasă</td>
+    <td class="n" data-l="Nopți">1</td>
+    <td class="ce" data-l="De reținut">O noapte de rezervă înainte de zborul lung</td>
+  </tr>
+</table>
+
+<h3 id="plan-bani">Cât iese, pe bucăți</h3>
+<div class="card">
+  <p>Estimare pentru amândoi, 28 de zile. Fiecare cifră e socotită din prețuri unitare care au sursa lor mai jos; totalul e aritmetica mea, nu un preț citit undeva.</p>
+  <table>
+    <tr><th>Ce</th><th>Pentru doi</th><th>Pe ce se bazează</th></tr>
+    <tr><td>Zborurile, toate opt</td><td class="n">cam 3.400 €</td><td class="ce">1.700 € de persoană. Șase segmente citite din Google Flights în decembrie, dar <b>pe alte date</b>; două (Kuala Lumpur → Kota Kinabalu și Tawau → Kuala Lumpur) nu sunt citite deloc, sunt luate de pe AirAsia</td></tr>
+    <tr><td>Raja Ampat, 7 nopți</td><td class="n">1.050–1.100 €</td><td class="ce">Pensiune cu trei mese 56–58 € pe noapte, taxele de parc 100 € de persoană, feribot, transferul la Kri, cinci ieșiri cu barca</td></tr>
+    <tr><td>Makassar, o noapte</td><td class="n">cam 60 €</td><td class="ce">Hotel de aeroport, estimare</td></tr>
+    <tr><td>Kuala Lumpur, 4 nopți</td><td class="n">cam 550 €</td><td class="ce">Hotel lângă gara KL Sentral 85–95 € pe noapte, mâncare și bilete</td></tr>
+    <tr><td>Kota Kinabalu, 7 nopți</td><td class="n">950–1.100 €</td><td class="ce">Hotel, turul la parcul Kinabalu și Poring 345 ringgit de persoană, insulele, mâncarea</td></tr>
+    <tr><td>Semporna, 7 nopți</td><td class="n">1.700–1.900 €</td><td class="ce">Trei nopți în oraș, patru pe o insulă cu pensiune completă (1.000–1.190 ringgit pe noapte pentru doi), plus pachetul de snorkeling de 1.495 ringgit de persoană</td></tr>
+    <tr><td><b>Total</b></td><td class="n"><b>cam 7.900 €</b></td><td class="ce">Sub plafonul de 9.000 €, dar fără marjă mare</td></tr>
+    <tr><td>Opțional: râul Kinabatangan și urangutanii de la Sepilok, o noapte</td><td class="n">+740 €</td><td class="ce">1.670 ringgit de persoană, pachet de 2 zile cu o noapte; iese cam 8.650 € în total</td></tr>
+  </table>
+  <p class="muted">Nu sunt în total: asigurarea de călătorie, bagajul de cală la AirAsia și Lion Air (se plătește separat), bacșișurile, și scufundările la Sipadan, pe care încă nu le-ai hotărât.</p>
+</div>
+
+<h3 id="plan-raja">Raja Ampat, 16–23 martie (7 nopți)</h3>
+<div class="card">
+  <ul>
+    <li><b>Unde stați.</b> Insula <b>Kri</b>, în nord: are recif bun chiar la ponton, deci în zilele fără barcă intri în apă de la ușă, și e aproape de Manta Point și de Cape Kri. Pensiuni concrete, preț pe noapte pentru amândoi, cu trei mese incluse: <a href="https://www.stayrajaampat.com/accommodation/byuk-beya-homestay/">Byuk Beya</a> de la 56 € (bungalou cu baie proprie 70 €), <a href="https://www.stayrajaampat.com/accommodation/bin-meos-homestay/">Bin Meos</a> de la 58 €. Pe Arborek, unde e curent toată noaptea și semnal bun: <a href="https://www.stayrajaampat.com/accommodation/raja-ampat-kalabia-homestay/">Kalabia</a> de la 47 €, cu 12% reducere peste 7 nopți, și <a href="https://www.stayrajaampat.com/accommodation/stingray-homestay/">Stingray</a> de la 53 €. Rezervarea se face prin formularul de pe pagina fiecărei pensiuni; răspunsul vine în 1–2 ore, cel mult 48 de ore. <b>Plata cu cardul prin site costă cu 10% mai mult.</b></li>
+    <li><b>Zilele.</b> Marți 16 sosire și recif la ponton. Miercuri Cape Kri și bancul de nisip Pasir Timbul (400.000 rupii barca, cam 20 €). Joi raie manta la Manta Point (1.000.000 rupii, cam 50 €). Vineri liber la recif, sau păsări ale paradisului cu <b>plecare la 05:00</b> (150.000 rupii de persoană pe jos, 250.000 cu barcă). Sâmbătă Piaynemo, belvederea cu insulele în formă de ciuperci (5.000.000 rupii barca, cam 250 €, plus 300.000 taxă de sat). <b>Duminică 21 martie bărcile nu ies</b> — e zi de recif și de sat. Luni Arborek sau laguna Kabui. Marți 23 plecare.</li>
+    <li><b>Prețul bărcii se împarte</b> între cei care urcă în ea. Întreabă pensiunea la rezervare dacă mai sunt oaspeți care merg în aceeași zi: la Piaynemo diferența e de 125 € de persoană față de 250 € pentru voi singuri.</li>
+    <li><b>Banii: aici e capcana cea mai scumpă.</b> Pe insule <b>nu există niciun bancomat</b> — cele mai apropiate sunt în Sorong și în Waisai. Scoate numerarul în Sorong <b>cu o zi înainte</b>, nu în ziua feribotului, în tranșe (limita pe tranzacție e 1,5–3 milioane de rupii), cam <b>20 de milioane de rupii</b> (circa 1.000 €) pentru cele 7 nopți, plus o rezervă de 2–3 milioane. Taxele de parc se pot plăti online înainte, pe <a href="https://kkprajaampat.id">kkprajaampat.id</a>, și atunci iei mai puțin numerar. <span class="s"><a href="https://www.stayrajaampat.com/ultimate-raja-ampat-guide/information/money-banks-and-atms/">stayrajaampat</a></span></li>
+    <li><b>Taxele de intrare.</b> Sursele dau 1,0, 1,7 sau 2,0 milioane de rupii de persoană; cele mai noi (august–octombrie 2026) dau <b>2,0 milioane, adică circa 100 €</b>: permisul de parc marin plus biletul de vizitator. Socotește 200 € pentru amândoi și verifică pe site înainte de plecare. <span class="s"><a href="https://www.oceanearthtravels.com/travel-tips/raja-ampat-entry-fees-and-registration-2026">Ocean Earth Travels</a> · <a href="https://www.ttgasia.com/2026/01/20/raja-ampat-raises-tourism-fees-to-support-conservation-and-communities/">TTG Asia</a></span></li>
+    <li><b>Feribotul Sorong → Waisai</b> pleacă la 09:00 și la 14:00, în ambele sensuri, și face cam 2 ore. Biletele se iau doar în ziua plecării, de la ghișeul din port: economic 137.000 rupii, la clasa bună 262.000. Zborul tău aterizează la Sorong la 06:00, deci prinzi cursa de 09:00 — dar dacă întârzie, dormi în Sorong, nu închiria barcă rapidă, costă sute de euro. La întoarcere lasă cel puțin 3 ore și jumătate între feribot și zbor. <span class="s"><a href="https://www.oceanearthtravels.com/travel-tips/sorong-waisai-ferry-schedule-2026">orarul feribotului</a></span></li>
+    <li><b>Cum e de fapt.</b> Curentul merge pe generator, de obicei de la apus până pe la miezul nopții — ia o lanternă frontală. Apa caldă e „extrem de rară”, dușul e cu găleata. Internet doar unde prinde semnal; cartelă Telkomsel. Pe Kri semnalul e sporadic, pe Arborek e bun.</li>
+    <li><b>Pentru Raluca.</b> Mesele sunt incluse și sunt în mare parte pește. Vegetarian se face la cerere, dar <b>se spune la rezervare</b>, nu la fața locului. Se găsesc orez, legume, tofu și tempeh. Recenziile se plâng că porțiile sunt mici și cu mulți carbohidrați: merită luate din Sorong batoane, nuci și unt de arahide. <span class="s"><a href="https://www.stayrajaampat.com/ultimate-raja-ampat-guide/information/raja-ampat-homestays/">stayrajaampat</a></span></li>
+    <li><b>Vremea în martie:</b> musonul bate dinspre nord-vest, cu ploi scurte, mai ales după-amiaza; apa e la 29°C, aerul 25–31°C. O sursă climatică dă 322 mm și 19 zile cu ploaie, alta spune că martie are mult mai puține zile ploioase decât restul anului — nu le pot împăca. Vizibilitatea la snorkeling: 10–20 m ca regulă prudentă. <span class="s"><a href="https://www.stayrajaampat.com/ultimate-raja-ampat-guide/information/raja-ampat-weather/">stayrajaampat</a> · <a href="https://www.seatemperatu.re/southeast-asia/indonesian-papua/raja-ampat-islands/month/march/">seatemperatu.re</a></span></li>
+  </ul>
+</div>
+
+<h3 id="plan-kl">Kuala Lumpur, 24–27 martie (3 nopți) și 10–11 aprilie (1 noapte)</h3>
+<div class="card">
+  <ul>
+    <li><b>Zilele.</b> Miercuri sosire după-amiaza și o seară în Brickfields. Joi dimineața peșterile Batu (peștera mare e gratuită, Cave Villa 15 ringgit), după-amiaza, când plouă, turnurile Petronas cu podul dintre ele. Vineri grădina de păsări (90 ringgit de persoană) și Chinatown. Sâmbătă dimineața zborul spre Kota Kinabalu. <span class="s"><a href="https://www.malaysia-traveller.com/batu-caves.html">Batu</a> · <a href="https://www.klbirdpark.com/?p=1457">grădina de păsări</a></span></li>
+    <li><b>Biletul la Petronas</b> se ia din timp și e pe interval orar, nerambursabil; sursele dau între 25 și 45 $ de persoană. <span class="s"><a href="https://www.pelago.com/en/activity/prwqr-petronas-twin-towers-kuala-lumpur">Pelago</a></span></li>
+    <li><b>Unde stați:</b> lângă gara KL Sentral, de unde pleacă trenul spre aeroport. <a href="https://www.orbitz.com/Kuala-Lumpur-Sentral-Kuala-Lumpur-Hotels.0-n642297067817279488-0.Travel-Guide-Filter-Hotels">Aloft KL Sentral</a> 92–102 $ pe noapte, Le Méridien 105 $. Prețurile sunt instantanee de pe agregatoare, nu pentru martie 2027.</li>
+    <li><b>Trenul spre aeroport</b> face 28 de minute de la KL Sentral, costă 55 ringgit de persoană dus (100 dus-întors), pleacă din 20 în 20 de minute între 05:00 și miezul nopții. Ultima cursă e la miezul nopții: după ea rămâne doar taxiul. <span class="s"><a href="https://www.kliaekspres.com/products-fares/klia-ekspres">KLIA Ekspres</a></span></li>
+    <li><b>Pentru Raluca: Kuala Lumpur e cel mai ușor oraș din tot traseul.</b> Brickfields e cartierul indian, cu cea mai mare concentrare de locuri vegetariene: Sathiyanery, Chat Masala, Saravanaa Bhavan. Sigure peste tot: roti canai fără ou, orez pe frunză de banană, thosai. <span class="s"><a href="https://airasia.com/blog/malaysia/kuala-lumpur/vegetarian-food-in-kuala-lumpur">AirAsia</a></span></li>
+    <li><b>Ploaia</b> vine după-amiaza și seara: vizitele în aer liber se fac dimineața.</li>
+  </ul>
+</div>
+
+<h3 id="plan-kk">Kota Kinabalu, 27 martie – 3 aprilie (7 nopți)</h3>
+<div class="card">
+  <ul>
+    <li><b>Atenție la zilele de sărbătoare.</b> Duminică 28 martie e Paștele catolic și marți 30 martie e ziua guvernatorului Sabahului, zi liberă de stat. În zilele astea insulele se umplu de localnici: <b>ieșirea la insule se pune într-o zi de lucru</b> — miercuri 31 martie, joi 1 sau vineri 2 aprilie.</li>
+    <li><b>Zilele.</b> Sâmbătă sosire și apus la Tanjung Aru. <b>Duminică 28: piața din Gaya Street</b>, care se ține doar duminica dimineața, cam între 6:00 și 13:00 — pică perfect. Luni 29: parcul Kinabalu și izvoarele termale de la Poring, excursie de o zi. Marți 30, zi de sărbătoare: oraș, muzeu, piața de noapte. Miercuri 31 sau joi 1: insulele Tunku Abdul Rahman, cu snorkeling la Mamutik. Vineri 2 și sâmbătă 3 dimineața: liber, sau cele două zile de la Kinabatangan dacă le alegi. <span class="s"><a href="https://www.wonderfulmalaysia.com/attractions/?p=2202">Gaya Street</a></span></li>
+    <li><b>Parcul Kinabalu fără urcare pe vârf,</b> cum ai cerut: grădina botanică și potecile din parc, apoi Poring, cu izvoarele termale și poteca prin coroanele copacilor. Taxe de străin: parcul 50 ringgit, grădina botanică 5, Poring 50, poteca 10. Un tur de o zi cu preluare de la hotel, transport, ghid și taxe costă 345 ringgit de persoană, sau 188 ringgit în grup. La Poring se plătește doar cu cardul, iar poteca prin copaci a fost închisă o perioadă: de confirmat. <span class="s"><a href="https://sabahtravel.com/kinabalu-national-park-rates">tarifele</a> · <a href="https://www.mountkinabalu.com/packages/kinabalu-park-poring-hot-spring-tour">turul de o zi</a></span></li>
+    <li><b>Insulele Tunku Abdul Rahman.</b> Cea mai bună pentru snorkeling e <b>Mamutik</b>: apă limpede, mică, cea mai liniștită. Taxa de parc 25 ringgit de persoană, terminalul 7,20, barca 48. Primul vapor pe la 8:00–8:30, ultimul retur la 16:00. <span class="s"><a href="https://jesseltonpoint.com.my/islands/manukan">Jesselton Point</a> · <a href="https://sabahguide.pages.dev/places/island-hopping/">sabahguide</a></span></li>
+    <li><b>Râul Kinabatangan și urangutanii de la Sepilok — merită, dar doar o noapte.</b> Pachetul de 2 zile cu o noapte costă 1.670 ringgit de persoană și include cazarea, mesele, două ieșiri cu barca pe râu, taxele și ghidul. Se vede urangutan, maimuță proboscis, crocodil, iar cu noroc elefant pitic. Se pleacă din Sandakan, deci îți trebuie un zbor de dimineață din Kota Kinabalu (45–50 de minute) sau 7 ore de autocar. Hrănirile de la Sepilok sunt la 10:00 și 15:00. <b>Prețul pachetului e valabil până pe 31 martie 2027</b> — pentru începutul lui aprilie trebuie confirmat. <span class="s"><a href="https://www.amazingborneo.com/package/2d1n-bilit-adventure-lodge-kinabatangan-river-cruises-sepilok-orangutan-and-bornean-sun-bear">Amazing Borneo</a> · <a href="https://wildlife.sabah.gov.my/index.php/20-protected-areas/50-sepilok-orangutan-rehabilitation-centre">Sepilok</a></span></li>
+    <li><b>Pentru Raluca:</b> mai puține locuri decât în Kuala Lumpur, dar există. Gaya Vegetarian pe strada Gaya, deschis luni–sâmbătă 6:30–14:30 și <b>închis duminica</b>; Beyond Veggie în centrele comerciale Suria și Imago, cam 30 ringgit de persoană; Living Seed la Suria Sabah. <span class="s"><a href="https://www.amazingborneo.com/sabah/food-directory/vegetarian">Amazing Borneo</a></span></li>
+    <li><b>Vremea:</b> 29–31°C ziua, 23–25 noaptea, marea la 28°C. Ploaia: sursele dau între 51 și 218 mm pe lună, cea mai citată 103 mm în 11 zile. E perioada dintre musoni. <span class="s"><a href="https://weather2travel.com/malaysia/kota-kinabalu/march">weather2travel</a></span></li>
+  </ul>
+</div>
+
+<h3 id="plan-semporna">Semporna și insulele, 3–10 aprilie (7 nopți)</h3>
+<div class="card">
+  <ul>
+    <li><b>Citește întâi asta.</b> Ministerul Afacerilor Externe al României recomandă evitarea călătoriilor neesențiale spre insulele de pe coasta de est a Sabahului, între Kudat și Tawau, și le numește: Mabul, Pom Pom, Kapalai, Sipadan, Mataking. Motivul sunt răpirile. Marea Britanie spune același lucru pentru toate insulele și locurile de scufundare de pe acea coastă; Statele Unite au coborât continentul la nivelul 1 în februarie 2026, dar țin insulele la nivelul 2. <b>Ultima răpire de turiști în apele acelea a fost pe 15 ianuarie 2020</b>, iar forțele locale spun că de atunci n-a mai fost niciuna. În practică există patrule, posturi de poliție pe Sipadan, Mabul și Kapalai, și liste de pasageri cerute hotelurilor. <span class="s"><a href="https://www.mae.ro/travel-conditions/3722">MAE</a> · <a href="https://www.gov.uk/foreign-travel-advice/malaysia/regional-risks">Marea Britanie</a> · <a href="https://www.thestar.com.my/news/nation/2026/02/24/us-travel-advisory-says-mainland-eastern-sabah-safe-still-urges-caution-for-islands-maritime-areas">The Star</a> · <a href="https://www.bernama.com/en/news.php?id=2591396">Bernama</a></span></li>
+    <li><b>Asigurarea e partea cea mai slabă.</b> Marea Britanie avertizează că o poliță se poate invalida dacă mergi împotriva recomandării oficiale. Dacă o asigurare românească obișnuită acoperă o zonă pe care Externele o descurajează nu am putut verifica. <b>Trimite întrebarea în scris asigurătorului, cu numele insulelor în ea, și păstrează răspunsul.</b></li>
+    <li><b>Unde stați: trei nopți în orașul Semporna, patru pe o insulă.</b> În oraș, hotel de la 38 $ camera dublă, cu ieșiri zilnice cu barca. Pe insulă, pensiune completă pentru amândoi pe noapte: <a href="https://www.amazingborneo.com/package/doris-mataking-resort">Doris Mataking</a>, cameră standard, cam 1.000 ringgit; <a href="https://www.amazingborneo.com/package/aloha-mabul-scuba-lodge-semporna-diver-and-non-diver">Aloha Mabul</a>, cabană pe apă, cam 1.190 ringgit, cu bufet, băuturi, echipament de snorkeling și trei ieșiri pe zi la Mabul și Kapalai; <a href="https://www.amazingborneo.com/package/pom-pom-island-sipadan-pom-pom-resort">Pom Pom</a>, vilă pe plajă 2.455 sau pe apă 2.695 ringgit. Prețurile sunt de pe pagini de agenție, pe persoană, în grup comun, și nu le-am putut confirma pentru aprilie 2027.</li>
+    <li><b>Zilele.</b> Sâmbătă 3: zbor de dimineață la Tawau și o oră de drum până la Semporna. Duminică 4: Bohey Dulang (urcare de 353 m, cam 45 de minute, taxă de ranger 50 ringgit pe grup, <b>obligatoriu pantofi sport, nu sandale</b>), apoi Mantabuan și Sibuan. Luni 5: Pom Pom, Pandanan și Mataking. Pachetul care le acoperă pe toate costă 1.495 ringgit de persoană și include barca, echipamentul, ghidul, taxele și prânzul. Marți 6: mutarea pe insulă. Miercuri–vineri: snorkeling de la pensiune, o zi liberă pentru vreme proastă. Sâmbătă 10: înapoi la Tawau și zbor. <span class="s"><a href="https://www.amazingborneo.com/package/4d3n-semporna-islands-with-bohey-dulang-hike-budget">pachetul de insule</a></span></li>
+    <li><b>Sipadan, dacă te hotărăști.</b> Se poate și cu snorkeling, fără brevet de scufundări, dar numai cu permis: Sabah Parks dă 250 pe zi, pe rotație între resorturi, iar <b>confirmarea vine abia cu o zi înainte</b>, oricât de devreme ai rezerva. Prețurile pe care le dau sursele se bat cap în cap: între 40 și 450 ringgit de persoană pe zi. Sfatul meu: ia un pachet care are permisul deja confirmat, sau renunță — Mantabuan, Mabul și Kapalai au țestoase și recif destul pentru snorkeling. Un curs de scufundări de început costă cam 1.300 ringgit și ține 3–4 zile, dar <b>pentru Sipadan e nevoie de nivelul următor</b>, deci cursul singur nu te duce acolo. <span class="s"><a href="https://www.amazingborneo.com/travel/latest-guide-of-sipadan-diving-rules">regulile Sipadan</a></span></li>
+    <li><b>Orarele strică ziua mai des decât vremea.</b> Barca ratată costă 200 ringgit, una neprogramată până la 950. Unele resorturi nu te mai preiau în aceeași zi dacă ajungi la Tawau după ora 14:00. De aceea zborul din Kota Kinabalu e de dimineață, iar înainte de zborul lung de întoarcere e o noapte de rezervă la Kuala Lumpur.</li>
+    <li><b>Pentru Raluca:</b> Pom Pom face mâncare vegetariană la cerere, contra unui mic adaos, anunțat la rezervare; alte resorturi o au în listă, dar o recenzie se plânge de alegere limitată. În oraș: Cham Chuan Kee, Borneo Rock Cafe, Secawan Cafe. <b>Cere confirmare scrisă</b> pentru mesele din pachet: paginile excursiilor de o zi nu pomenesc nimic despre vegetarieni. <span class="s"><a href="https://www.happycow.net/asia/malaysia/semporna/print">HappyCow</a></span></li>
+    <li><b>Vremea la început de aprilie:</b> apa la 28°C, 14–16 zile cu ploaie pe lună, cam 173 mm; dimineața apa e limpede, după-amiaza vin averse. Martie–octombrie e perioada bună, deci aprilie e mai sigur decât martie. <span class="s"><a href="https://www.padi.com/diving-in/semporna/">PADI</a></span></li>
+  </ul>
+</div>
+
+<h3 id="plan-urmeaza">Ce urmează, în ordine</h3>
+<div class="card">
+  <ul>
+    <li><b>1. Prețurile zborurilor pe datele astea.</b> Toate cifrele din pagină sunt citite pe alte date, iar două segmente nu sunt citite deloc. Google Flights blochează căutarea automată, deci linkurile de mai jos trebuie deschise din browserul tău: <a href="https://www.google.com/travel/flights?q=One%20way%20flights%20to%20CGK%20from%20OTP%20on%202027-03-14&amp;hl=en&amp;curr=EUR&amp;gl=RO">București → Jakarta, 14 mar</a> · <a href="https://www.google.com/travel/flights?q=One%20way%20flights%20to%20Sorong%20from%20CGK%20on%202027-03-15&amp;hl=en&amp;curr=EUR&amp;gl=RO">Jakarta → Sorong, 15 mar</a> · <a href="https://www.google.com/travel/flights?q=One%20way%20flights%20to%20Makassar%20from%20Sorong%20on%202027-03-23&amp;hl=en&amp;curr=EUR&amp;gl=RO">Sorong → Makassar, 23 mar</a> · <a href="https://www.google.com/travel/flights?q=One%20way%20flights%20to%20KUL%20from%20Makassar%20on%202027-03-24&amp;hl=en&amp;curr=EUR&amp;gl=RO">Makassar → Kuala Lumpur, 24 mar</a> · <a href="https://www.google.com/travel/flights?q=One%20way%20flights%20to%20Kota%20Kinabalu%20from%20KUL%20on%202027-03-27&amp;hl=en&amp;curr=EUR&amp;gl=RO">Kuala Lumpur → Kota Kinabalu, 27 mar</a> · <a href="https://www.google.com/travel/flights?q=One%20way%20flights%20to%20Tawau%20from%20Kota%20Kinabalu%20on%202027-04-03&amp;hl=en&amp;curr=EUR&amp;gl=RO">Kota Kinabalu → Tawau, 3 apr</a> · <a href="https://www.google.com/travel/flights?q=One%20way%20flights%20to%20KUL%20from%20Tawau%20on%202027-04-10&amp;hl=en&amp;curr=EUR&amp;gl=RO">Tawau → Kuala Lumpur, 10 apr</a> · <a href="https://www.google.com/travel/flights?q=One%20way%20flights%20to%20OTP%20from%20KUL%20on%202027-04-11&amp;hl=en&amp;curr=EUR&amp;gl=RO">Kuala Lumpur → București, 11 apr</a></li>
+    <li><b>2. Pensiunea din Raja Ampat.</b> E singura rezervare care chiar se umple: se cere cu cel puțin o lună înainte, iar răspunsul vine pe e-mail sau WhatsApp. Acolo se spune și de mâncarea vegetariană.</li>
+    <li><b>3. Întrebarea scrisă la asigurare,</b> despre insulele din estul Sabahului.</li>
+    <li><b>4. Sipadan: nimic de făcut acum.</b> Permisul se confirmă oricum cu o zi înainte, deci nu se pierde nimic dacă hotărăști mai târziu.</li>
+    <li><b>5. Urcarea pe muntele Kinabalu nu e în plan,</b> fiindcă ai zis fără munte de urcat. Nici n-ar fi fost o grabă: rezervările care se deschid pe 15 decembrie 2026 sunt pentru urcări între 8 ianuarie și 31 martie 2027, iar săptămâna voastră la Kota Kinabalu e după aceea.</li>
+    <li><b>Ce nu e verificat:</b> prețurile zborurilor pe datele de mai sus; prețul oficial al taxelor din Raja Ampat pentru 2027; tarifele hotelurilor pentru martie–aprilie 2027 (cele din pagină sunt instantanee din alte luni); dacă pachetul de la Kinabatangan își ține prețul după 31 martie 2027; dacă poteca prin coroanele copacilor de la Poring e deschisă.</li>
+  </ul>
 </div>
 
 <h2 id="top3">Top 3, ca să alegi</h2>
@@ -609,7 +751,7 @@
 <h2 id="hotarat">De hotărât</h2>
 <div class="card">
   <ul>
-    <li><b>Traseul:</b> unul din cele trei de la <a href="#top3">Top 3</a>, sau altul din tabelul de zboruri.</li>
+    <li><b>Traseul: hotărât pe 12 decembrie 2026</b> — Kuala Lumpur, Raja Ampat și Sabah, 14 martie – 11 aprilie 2027. Ce a mai rămas de făcut e la <a href="#plan-urmeaza">Ce urmează</a>.</li>
     <li><b>Când cumpărăm biletele:</b> până pe 30 noiembrie, după planul de pe pagina Black Friday; pentru Austrian, dacă oferta de 40 € se aplică, până pe 2 decembrie. Înainte de plată, se verifică pe site-urile Austrian/Lufthansa pentru România și pe pagina de campanii Turkish. Prețurile de aici se recitesc în Google Flights.</li>
     <li><b>Ce vrem acolo:</b> doar plajă, sau și orașe, temple, plimbări? De aici ies orașele dintre sosire și plecare și zborurile interne.</li>
   </ul>
