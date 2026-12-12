@@ -1,5 +1,5 @@
 {
- "generat": "2026-12-11 21:32",
+ "generat": "2026-12-12 08:27",
  "de_la": "2026-12-09",
  "pana_la": "2026-12-10",
  "case_noi": 0,
@@ -116,8 +116,8 @@
    "ce": "case și apartamente în orașul Sibiu, sub 250.000 €",
    "gasite": 1462,
    "potrivite": 258,
-   "stare": "ieri",
-   "veche": false
+   "stare": "acum 2 zile",
+   "veche": true
   },
   {
    "nume": "Autovit",
@@ -126,20 +126,20 @@
    "ce": "2020+, sub 17500 €, sub 100000 km, toată țara",
    "gasite": 2565,
    "potrivite": 428,
-   "stare": "ieri",
-   "veche": false
+   "stare": "acum 2 zile",
+   "veche": true
   }
  ],
  "nu_am_cautat": [
   {
    "nume": "Storia",
    "pentru": "case",
-   "motiv": "ultima căutare: ieri"
+   "motiv": "ultima căutare: acum 2 zile"
   },
   {
    "nume": "Autovit",
    "pentru": "masini",
-   "motiv": "ultima căutare: ieri"
+   "motiv": "ultima căutare: acum 2 zile"
   },
   {
    "nume": "OLX",
@@ -177,7 +177,7 @@
   "https://www.azura-estate.ro/casa-vila-3-camere-de-vanzare-tiglari-sibiu-cp3236391/"
  ],
  "punctaje": {
-  "din": 15,
+  "din": 14,
   "case": {
    "IDJ2iU": {
     "s": 82,
@@ -334,19 +334,9 @@
      "170 mp utili, peste 160 (−15 puncte)"
     ]
    },
-   "IDFYSP": {
-    "s": 55,
-    "loc": 7,
-    "top": null,
-    "m": [
-     "curte ~100 mp, sub 150 (−18 puncte)",
-     "66 mp utili, sub 70 (−11 puncte)",
-     "preț pe metru, cu comision, mai mare: 2.241 €/mp (−1 punct)"
-    ]
-   },
    "https://lajumate.ro/ad/casa-individuala-si-curte-de-480-mp-zona-piata-cluj-16888998": {
     "s": 52,
-    "loc": 8,
+    "loc": 7,
     "top": null,
     "m": [
      "curte ~480 mp, peste 450 (−12 puncte)",
@@ -355,7 +345,7 @@
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-4-camere-276165171": {
     "s": 48,
-    "loc": 9,
+    "loc": 8,
     "top": null,
     "m": [
      "curte ~135 mp, sub 150 (−18 puncte)",
@@ -365,7 +355,7 @@
    },
    "https://lajumate.ro/ad/casa-individuala-3-camere-pivnita-235-mp-teren-zona-veterani-16608999": {
     "s": 46,
-    "loc": 10,
+    "loc": 9,
     "top": null,
     "m": [
      "curte ~130 mp, sub 150 (−18 puncte)"
@@ -373,7 +363,7 @@
    },
    "IDEpQI": {
     "s": 44,
-    "loc": 11,
+    "loc": 10,
     "top": null,
     "m": [
      "50 mp utili, sub 70 (−11 puncte)",
@@ -383,7 +373,7 @@
    },
    "https://www.maac.ro/casa-vila-2-camere-de-vanzare-piata-cluj-sibiu-cp2650412/": {
     "s": 44,
-    "loc": 12,
+    "loc": 11,
     "top": null,
     "m": [
      "50 mp utili, sub 70 (−11 puncte)",
@@ -393,7 +383,7 @@
    },
    "IDFPwD": {
     "s": 31,
-    "loc": 13,
+    "loc": 12,
     "top": null,
     "m": [
      "curte ~112 mp, sub 150 (−18 puncte)",
@@ -403,7 +393,7 @@
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-ultracentral-2-camere-276015430": {
     "s": 31,
-    "loc": 14,
+    "loc": 13,
     "top": null,
     "m": [
      "curte ~112 mp, sub 150 (−18 puncte)",
@@ -413,7 +403,7 @@
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-piata-cluj-mobilata-2-camere-275973027": {
     "s": 30,
-    "loc": 15,
+    "loc": 14,
     "top": null,
     "m": [
      "curte ~107 mp, sub 150 (−18 puncte)",
@@ -1828,6 +1818,13 @@
     "scoasa": true,
     "m": [
      "are demisol"
+    ]
+   },
+   "IDFYSP": {
+    "s": 55,
+    "scoasa": true,
+    "m": [
+     "e în lista ta de respinse"
     ]
    },
    "IDFVv0": {
