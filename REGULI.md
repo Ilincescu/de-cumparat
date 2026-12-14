@@ -212,6 +212,7 @@ sau parterul unei vile, chiar cu intrare separată și curte „delimitată” �
 ăsta vreau să fiu singur în curte”. Regula e în `tools/cladire-comuna.js`.
 **Demisolul e de evitat** (frig, lumină puțină, risc de mucegai — 2026-11-22). Din
 2026-12-09 („scoate demisol”) casa cu demisol nu mai intră deloc în top, la niciun preț.
+**Șelimbărul intră în top** (2026-12-14: „include si Selimbar in top”). Până atunci comuna era scoasă ca „în afara orașului”; acum casele din Șelimbăr trec prin aceleași filtre ca cele din Sibiu (curte proprie de minim 100 mp, singur în clădire, fără demisol, plafon). Scoasă din `IN_AFARA` / `AFARA` în `tools/scan.js`, `tools/azi.js`, `tools/curata.js`, `tools/surse-case.js`. Scanerul Storia caută încă doar „Sibiu”, deci Șelimbărul vine din `node tools/selimbar.js` și din anunțurile adăugate de mână în `date.json`; celelalte comune rămân în afară.
 **Plafonul casei e 230.000 €** (2026-12-09, înainte 200.000). Casa cu mansardă e ok;
 nu vrea doar apartament la mansardă (filtrul de la apartamente rămâne).
 **Punctajul caselor** (2026-12-10): casele de 70–160 mp primesc punctaj întreg (înainte doar

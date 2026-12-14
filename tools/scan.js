@@ -35,7 +35,7 @@ const DOSAR_SNAPSHOT = path.join(__dirname, 'snapshots');
 
 // Localitati din judet care nu sunt orasul Sibiu. Anuntul poate avea pinul in
 // oras si proprietatea in alta parte, asa ca se verifica si textul.
-const IN_AFARA = /r[aă][sș]inari|al[tț][aâ]na|tili[sș]ca|p[aă]ltini[sș]|[sș]ura mic[aă]|[sș]ura mare|bavaria|cisn[aă]die|[sș]elimb[aă]r|nucet|dealul sibiului|tropini|sibiel|t[aă]lmaciu|poplaca|ocna sibiului|sadu|ro[sș]ia|cristian|chirp[aă]r|ludo[sș]|(?<!locuin[tț][aă] )de vacan[tț][aă]|viile sibiului/i;
+const IN_AFARA = /r[aă][sș]inari|al[tț][aâ]na|tili[sș]ca|p[aă]ltini[sș]|[sș]ura mic[aă]|[sș]ura mare|bavaria|cisn[aă]die|nucet|dealul sibiului|tropini|sibiel|t[aă]lmaciu|poplaca|ocna sibiului|sadu|ro[sș]ia|cristian|chirp[aă]r|ludo[sș]|(?<!locuin[tț][aă] )de vacan[tț][aă]|viile sibiului/i;
 
 // Lista de localitati de mai sus nu se termina niciodata: judetul are 64 de
 // comune. Semnul care nu cere lista e ca titlul numeste o localitate si apoi

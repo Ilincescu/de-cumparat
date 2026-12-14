@@ -14,7 +14,7 @@ const SCRIE = process.argv.includes('--scrie');
 
 // Localitati din judetul Sibiu care nu sunt orasul. Se verifica in titlu si in
 // zona, fiindca anuntul poate avea pinul pe oras si casa in alta comuna.
-const IN_AFARA = /r[aă][sș]inari|al[tț][aâ]na|tili[sș]ca|p[aă]ltini[sș]|[sș]ura mic|[sș]ura mare|bavaria|cisn[aă]die|[sș]elimb[aă]r|nucet|dealul sibiului|tropini|sibiel|t[aă]lmaciu|poplaca|ocna sibiului|sadu|ro[sș]ia|cristian|vurp[aă]r|daia|corn[aă][tț]el|hosman|cop[sș]a|ru[sș]i|slimnic|chirp[aă]r|ludo[sș]|(?<!locuin[tț][aă] )de vacan[tț]/i;
+const IN_AFARA = /r[aă][sș]inari|al[tț][aâ]na|tili[sș]ca|p[aă]ltini[sș]|[sș]ura mic|[sș]ura mare|bavaria|cisn[aă]die|nucet|dealul sibiului|tropini|sibiel|t[aă]lmaciu|poplaca|ocna sibiului|sadu|ro[sș]ia|cristian|vurp[aă]r|daia|corn[aă][tț]el|hosman|cop[sș]a|ru[sș]i|slimnic|chirp[aă]r|ludo[sș]|(?<!locuin[tț][aă] )de vacan[tț]/i;
 
 // Titlul care numeste o localitate si apoi judetul spune ca nu e in oras, oricat
 // de bine ar cadea pinul: casa din Chirpar avea zona "Zona Industriala Est,

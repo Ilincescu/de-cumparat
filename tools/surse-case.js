@@ -26,7 +26,7 @@ const UA = { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKi
 const PRAG = 250000;
 
 // Aceleasi excluderi ca la Storia (scan.js), cautate in titlu si descriere.
-const IN_AFARA = /r[aă][sș]inari|al[tț][aâ]na|tili[sș]ca|p[aă]ltini[sș]|[sș]ura mic|[sș]ura mare|bavaria|cisn[aă]di|[sș]elimb[aă]r|nucet|tropini|sibiel|t[aă]lmaciu|poplaca|ocna sibiului|sadu|ro[sș]ia|cristian|vurp[aă]r|daia|corn[aă][tț]el|slimnic|avrig|medias|media[sș]|chirp[aă]r|ludo[sș]|(?<!locuin[tț][aă] )de vacan[tț]|\bkm de sibiu|viile sibiului/i;
+const IN_AFARA = /r[aă][sș]inari|al[tț][aâ]na|tili[sș]ca|p[aă]ltini[sș]|[sș]ura mic|[sș]ura mare|bavaria|cisn[aă]di|nucet|tropini|sibiel|t[aă]lmaciu|poplaca|ocna sibiului|sadu|ro[sș]ia|cristian|vurp[aă]r|daia|corn[aă][tț]el|slimnic|avrig|medias|media[sș]|chirp[aă]r|ludo[sș]|(?<!locuin[tț][aă] )de vacan[tț]|\bkm de sibiu|viile sibiului/i;
 
 // Acelasi semn ca in scan.js: titlul numeste localitatea si apoi judetul (Mihai,
 // 2026-12-12, casa din Chirpar cu pinul pus in oras).
