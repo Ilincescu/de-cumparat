@@ -124,6 +124,7 @@ Faptele vin din fișă și din actele primite; nu am verificat nimic la fața lo
 ## Istoric
 | Data | Ce s-a întâmplat |
 |---|---|
+| 2026-12-14 | Mihai: „de pe oltetului o sa fie vandauta cu tot ce are inauntru, in afara de televizor, zicea si cuptor”. Casa se vinde cu mobila și dotările din ea, fără televizor; la cuptor propoziția e neclară (rămâne sau nu), de întrebat. Calcul cost: teren 32.600–39.100 €, casă ca nouă 65.700–116.800 €, mobilă second-hand 2.250–6.500 € (total 100.550–162.400 €), toate detaliile pe pagina Oltețului, secțiunea „Cât costă fiecare lucru”. |
 | 2026-12-14 | Mihai, după vizită: „comisionul zicea ca merge negociat si ca lasa la 1.5 %, si ca pretul e usor negociabil, ca nu mai lasa mult”. Deci agentul coboară comisionul la **1,5%** (în loc de 2%, adică 2.985 € în loc de 3.980 €) și spune că prețul se negociază puțin. Cost cu 1,5% comision și notar 1,6% la 199.000 €: ~205.169 € (cu 2%: 206.164 €). |
 | 2026-12-14 | Mihai a vizitat-o: „nu are umezeala e din 2012 este oltetului nr 20”. Deci: **număr 20, construită în 2012 (nu 2000), fără umezeală văzută**. Rămân de aflat comisionul, extrasul de carte funciară și cât din curte e verde. |
 | 2026-12-11 | Mihai: „poti compara cea de pe primul loc, ce are fiecare sau de ce sa aleg una sau alta ?” și „sa salvezi asta undeva”. Comparația cu Celibidache 4 e în secțiunea de mai sus, cu „Când alegi una sau alta”. |
