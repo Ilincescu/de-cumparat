@@ -25,4 +25,4 @@ Mihai, 2026-12-14: „tu cauți case și de prin Selimbar?”. Șelimbărul e co
 | [Triplex 86 mp, zona Trifoiului, 189.900 €](https://www.storia.ro/ro/oferta/casa-triplex-de-vanzare-86mp-curte-terasa-acoperita-elimbar-sibiu-IDJk3U) | Casă înșiruită (triplex), curte proprie de ~77 mp, sub minimul de 100 mp. Din 2020, mobilată, P+E+pod |
 | [Bujorului 8, 166 mp, 223.900 €](https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-cu-5-camere-pe-strada-bujorului-selimbar-IDJpKM) | **Are demisol** (pivniță și bucătărie), iar regula din 2026-12-09 scoate casele cu demisol la orice preț. Teren total 250 mp, din 2006, renovată în 2023, comision 0 |
 
-Restul de 9 sunt peste plafon (254.900–299.978 €); patru sunt duplexuri sau case lipite, deci nu „singur în clădire”.
+Restul de 9 sunt peste plafon (254.900–299.978 €). Trei sunt duplexuri, după titlu sau descriere, deci nu „singur în clădire”; la celelalte șase n-am citit descrierea.
