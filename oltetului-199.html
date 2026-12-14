@@ -10,18 +10,15 @@
   @media (prefers-color-scheme:dark){:root{--bg:#141a16;--surface:#1c2420;--ink:#e8efe9;--muted:#9fb0a5;--line:#2c372f;--accent:#6fbf92;--accent-soft:#22322a;--warn:#e0a16a;--warn-soft:#33281e}}
   *{box-sizing:border-box}
   body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;padding:0 0 60px;-webkit-text-size-adjust:100%}
-  .wrap{max-width:760px;margin:0 auto;padding:0 16px}
+  .wrap{max-width:none;margin:0;padding:0 24px}
   h1{font-size:22px;margin:22px 0 4px}
   h2{font-size:18px;margin:26px 0 8px}
   .sub{color:var(--muted);margin:0 0 14px}
   .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;margin:10px 0}
   ul{margin:6px 0 6px 20px;padding:0} li{margin:4px 0}
   .bun li::marker{color:var(--accent)} .rau li::marker{color:var(--warn)}
-  pre{white-space:pre-wrap;word-wrap:break-word;font:inherit;background:var(--accent-soft);border-radius:10px;padding:12px 14px;margin:8px 0;user-select:all}
-  button{font:inherit;font-weight:600;background:var(--accent);color:#fff;border:0;border-radius:10px;padding:10px 16px;cursor:pointer;min-height:44px}
-  button.ok{background:#555}
   .nota{background:var(--warn-soft);border-radius:10px;padding:10px 14px;margin:10px 0}
-  table{border-collapse:collapse;width:100%} td,th{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top} th{color:var(--muted);font-weight:600}
+  table{border-collapse:collapse;width:100%} td:first-child{white-space:nowrap;font-weight:600} td,th{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top} th{color:var(--muted);font-weight:600}
   a{color:var(--accent)} .mic{font-size:13px;color:var(--muted)}
 </style>
 </head>
@@ -87,19 +84,28 @@
 <h2 id="comparatie">Comparație cu Celibidache 4</h2>
 <div class="card">
 <table>
-<tr><th></th><th>Celibidache 4</th><th>Oltețului 20</th></tr>
-<tr><td>Preț</td><td>215.000 € (spus de agent; anunțul: 223.700 €)</td><td>199.000 €, „nu mai lasă mult”</td></tr>
-<tr><td>Comision</td><td>nedovedit</td><td>1,5% (2.985 €)</td></tr>
-<tr><td>Cost cu notar 1,6%</td><td>~218.440 € + comision</td><td>~205.170 €</td></tr>
-<tr><td>mp utili</td><td>104 (certificat energetic)</td><td>146,27 (releveu 2022)</td></tr>
-<tr><td>€/mp la cost</td><td>~2.100</td><td>~1.400</td></tr>
-<tr><td>Teren / curte</td><td>300 mp compact, curte ~192 mp</td><td>326 mp fâșie, curte ~232 mp pe hârtie</td></tr>
-<tr><td>An</td><td>2007, cumpărată în 2020</td><td>2012</td></tr>
-<tr><td>Acte</td><td>extras de carte funciară primit</td><td>releveu și plan; extras încă nu</td></tr>
+<tr><th>Criteriu</th><th>Celibidache 4</th><th>Oltețului 20</th><th>Care e mai bună</th></tr>
+<tr><td>Preț cerut</td><td>215.000 € (spus de agent; anunțul: 223.700 €)</td><td>199.000 €, „nu mai lasă mult”</td><td>Oltețului</td></tr>
+<tr><td>Preț realist de ofertă</td><td>nu știu cât coboară</td><td>195.000 € (deschidere 190.000 €)</td><td>Oltețului</td></tr>
+<tr><td>Comision</td><td>nedovedit</td><td>1,5% (2.985 € la 199.000 €)</td><td>Oltețului</td></tr>
+<tr><td>Cost cu notar 1,6%</td><td>~218.440 € + comision</td><td>~205.170 € la 199.000 €; ~201.045 € la 195.000 €</td><td>Oltețului</td></tr>
+<tr><td>Metri utili</td><td>104 (certificat energetic; agentul scrie 117,2)</td><td>146,27 (releveu 2022)</td><td>Oltețului</td></tr>
+<tr><td>Preț pe mp util, la cost</td><td>~2.100 €/mp</td><td>~1.400 €/mp</td><td>Oltețului</td></tr>
+<tr><td>Etaj sau mansardă</td><td>mansardă: o parte din metri sunt sub pantă</td><td>etaj adevărat, nu are fâșii sub pantă</td><td>Oltețului</td></tr>
+<tr><td>An</td><td>construită 2007, cumpărată în 2020</td><td>2012 (văzut de tine)</td><td>Oltețului</td></tr>
+<tr><td>Teren</td><td>300 mp, în extras apare „arabil”</td><td>326 mp (313 în actul vechi)</td><td>Oltețului, cu semn de întrebare</td></tr>
+<tr><td>Forma terenului</td><td>lat și compact</td><td>fâșie de 7,5–9,6 m lățime și ~38 m lungime</td><td>Celibidache 4</td></tr>
+<tr><td>Curte liberă</td><td>~192 mp</td><td>~232 mp pe hârtie (185 în față, 29 în spate, 20 pe lângă casă)</td><td>Oltețului pe hârtie</td></tr>
+<tr><td>Cât e verde</td><td>gazon în spate</td><td>nu se știe (în poze: pietriș și un șopron din OSB)</td><td>Celibidache 4</td></tr>
+<tr><td>Garaj</td><td>da, dar neintabulat și neterminat pe dinăuntru</td><td>nu apare în plan (doar șopronul)</td><td>Celibidache 4</td></tr>
+<tr><td>Băi</td><td>una la mansardă, lângă dormitoare, plus WC la parter</td><td>una singură, la parter; dormitoarele sunt la etaj</td><td>Celibidache 4</td></tr>
+<tr><td>Finisaje și dotări</td><td>finisată și mobilată; polistiren 10 cm, centrală și hidroizolație din 2025</td><td>se vinde cu mobila din ea, fără televizor; finisajele nu le știu</td><td>Celibidache 4 (certă); Oltețului necunoscută</td></tr>
+<tr><td>Tâmplărie și parchet</td><td>termopane vechi, parchetul scârțâie</td><td>nu știu</td><td>necunoscut</td></tr>
+<tr><td>Umezeală</td><td>hidroizolație pe interior din 2025</td><td>la vizită nu ai văzut; casa e lângă pârâu</td><td>egal</td></tr>
+<tr><td>Acte</td><td>extras de carte funciară primit, fără sarcini; releveul nu există</td><td>releveu și plan de amplasament din 2022; extrasul nu e primit</td><td>egal, fiecare lipsește altceva</td></tr>
+<tr><td>Văzută</td><td>9 decembrie</td><td>14 decembrie</td><td>egal</td></tr>
 </table>
-<p><b>Celibidache 4 are în plus:</b> curte lată și compactă, garaj (neintabulat), finisată și mobilată, polistiren, centrală și hidroizolație din 2025, baie la mansardă. <b>Are în minus:</b> mai puțin spațiu (și o parte sub pantă), terenul „arabil” în extras, tâmplărie veche, parchet care scârțâie, ~13.300 € mai mult.</p>
-<p><b>Oltețului 20 are în plus:</b> ~40% mai mult spațiu, mai nouă, fără umezeală la vizită, mai ieftină, releveu oficial. <b>Are în minus:</b> teren îngust cu casa lângă pârâu, o singură baie, șopron din OSB, nu știm cât e verde, fără extras de carte funciară, finisajele nu sunt cunoscute.</p>
-<p class="mic">Dacă Oltețului nu are bucătărie, baie și dotări la nivelul de la Celibidache (estimat 6.300–15.600 €), diferența de preț dispare.</p>
+<p><b>Pe scurt:</b> Oltețului câștigă la preț, spațiu, an și etaj. Celibidache 4 câștigă la forma terenului, garaj, a doua baie și finisaje cunoscute. Dacă Oltețului nu are bucătărie, baie și dotări la nivelul de la Celibidache (estimat 6.300–15.600 €), diferența de preț dispare.</p>
 </div>
 
 <h2 id="oferta">Oferta: 195.000 € e realist?</h2>
@@ -123,51 +129,7 @@
 <p><b>Plan:</b> deschide la 190.000 € cash, cu promisiunea că închizi repede. 195.000 € e pragul de sus. Peste el nu urca fără extrasul de carte funciară și fără să știi dotările.</p>
 </div>
 
-<h2>Mesaj pentru agent (copiază în WhatsApp)</h2>
-<div class="card">
-<pre id="msg1">Buna ziua! Merg azi sa vad casa de 199.000 € din Gusterita (146 mp, teren 326 mp). Va rog sa imi spuneti:
-
-1. Ce numar are casa si pe ce strada exact?
-2. Cartea funciara scrie 326 mp sau 313 mp? Imi puteti trimite extrasul de carte funciara?
-3. In ce an a fost construita, 2000 sau 2012?
-4. Cat comision cereti de la cumparator?
-5. Soproanul din OSB din curte este in acte sau trebuie daramat?
-6. De ce se vinde, de cand este pe piata, a avut oferte?
-7. Cand se poate preda? Locuieste cineva in ea acum?
-8. Aveti certificatul energetic?
-9. Ce ramane in casa: lista cu mobila si electrocasnicele. Cuptorul ramane sau nu?
-
-Multumesc!</pre>
-<button data-t="msg1">Copiază mesajul</button>
-</div>
-
-<h2>De verificat la fața locului (pentru tine)</h2>
-<div class="card">
-<pre id="msg2">DE VERIFICAT LA CASA DE 199.000 €
-- Spatele casei, langa parau: igrasie, mucegai, miros. A intrat apa vreodata?
-- Mansarda/etajul: masoara cu ruleta, tavanul sub 1,80 m cati metri are
-- O singura baie, la parter: unde ar incapea a doua?
-- Curtea din fata (~185 mp): cat e verde, cat e pavat
-- Gardul spre Celibidache 4: unde e limita fata de plan
-- Incalzirea, izolatia exterioara, tamplaria: an si stare
-- Acoperis si pod: pete de infiltratii
-- Apa, canal, gaz, curent: racordate? contoare pe numele cui?
-- Acces: drum propriu sau servitute?
-- Compara releveul cu ce vezi: pereti, scara, deschideri</pre>
-<button data-t="msg2">Copiază lista</button>
-</div>
-
 <p class="mic">Cifrele sunt din fișa casei și din actele primite (releveu și plan de amplasament, 2022-06-08), nu din vizionare. Fișa: <code>docs/case/gusterita-oltetului-vecina.md</code>.</p>
 </div>
-<script>
-document.querySelectorAll('button[data-t]').forEach(function(b){
-  b.addEventListener('click',function(){
-    var t=document.getElementById(b.dataset.t).innerText, v=b.textContent;
-    function ok(){b.textContent='Copiat';b.className='ok';setTimeout(function(){b.textContent=v;b.className=''},1800)}
-    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,function(){sel()})}else sel();
-    function sel(){var r=document.createRange();r.selectNodeContents(document.getElementById(b.dataset.t));var s=getSelection();s.removeAllRanges();s.addRange(r);try{document.execCommand('copy');ok()}catch(e){}}
-  });
-});
-</script>
 </body>
 </html>
