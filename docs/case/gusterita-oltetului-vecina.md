@@ -1,7 +1,7 @@
 # Gușterița, strada Oltețului, vecina casei de pe Celibidache, 146 mp, 199.000 €
 
 - **Stare:** de urmărit; pe locul 2 în topul de case din 2026-12-11
-- **Pagina pe site:** - (rând pe https://ilincescu.github.io/de-cumparat/casa-gusterita.html#alternative)
+- **Pagina pe site:** https://ilincescu.github.io/de-cumparat/oltetului-199.html (rezumat și mesaje de copiat, 2026-12-14); rând și pe https://ilincescu.github.io/de-cumparat/casa-gusterita.html#alternative
 - **Corecții pentru top:** IDI2JG și anunțul MAAC de pe imobiliare.ro: mpu 146, teren 326, curte 232
 - **Actualizat:** 2026-12-11
 
