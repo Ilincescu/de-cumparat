@@ -89,7 +89,7 @@ Mihai, 2026-12-11: „vreau mai degraba cand sunt la egalitate sa compar sa vad,
 - Șopronul din OSB e în acte sau trebuie dărâmat?
 - ~~Anul construcției: 2000 sau 2012?~~ **2012** (Mihai, vizită 2026-12-14)
 - ~~Ce număr are casa?~~ **Oltețului nr. 20** (Mihai, vizită 2026-12-14)
-- Cât comision cere Casa Invest de la cumpărător? Anunțul lor nu scrie.
+- ~~Cât comision cere?~~ MAAC: **1,5%**, negociabil (Mihai, 2026-12-14). Casa Invest tot nu scrie.
 - Ai semnat ceva la MAAC când ai văzut casa (o fișă de vizionare)? Dacă da, vezi ce scrie despre comision dacă cumperi direct.
 
 ## Lista pentru vizionare (2026-12-14, când Mihai merge la casă)
@@ -124,6 +124,7 @@ Faptele vin din fișă și din actele primite; nu am verificat nimic la fața lo
 ## Istoric
 | Data | Ce s-a întâmplat |
 |---|---|
+| 2026-12-14 | Mihai, după vizită: „comisionul zicea ca merge negociat si ca lasa la 1.5 %, si ca pretul e usor negociabil, ca nu mai lasa mult”. Deci agentul coboară comisionul la **1,5%** (în loc de 2%, adică 2.985 € în loc de 3.980 €) și spune că prețul se negociază puțin. Cost cu 1,5% comision și notar 1,6% la 199.000 €: ~205.169 € (cu 2%: 206.164 €). |
 | 2026-12-14 | Mihai a vizitat-o: „nu are umezeala e din 2012 este oltetului nr 20”. Deci: **număr 20, construită în 2012 (nu 2000), fără umezeală văzută**. Rămân de aflat comisionul, extrasul de carte funciară și cât din curte e verde. |
 | 2026-12-11 | Mihai: „poti compara cea de pe primul loc, ce are fiecare sau de ce sa aleg una sau alta ?” și „sa salvezi asta undeva”. Comparația cu Celibidache 4 e în secțiunea de mai sus, cu „Când alegi una sau alta”. |
 | 2026-12-11 | Mihai: „Eu cu cei de la mac am vb”: a vorbit deja cu MAAC despre casă. Comisionul intră acum în prețul din punctaj („pune comisionul în punctaj, sau calculează prețul ținând cont și de asta”). |
