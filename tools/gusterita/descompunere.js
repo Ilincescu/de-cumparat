@@ -118,7 +118,7 @@ const deFacut = set.filter(c => c.gri || c.derenovat);
 console.log('Case in tabel:', case_.length, '| folosite la comparatii:', set.length, '(fara casa lui, fara cele peste 500.000 €)');
 console.log('Cu mansarda in text:', case_.filter(c => c.mansarda).length, '| cu teren credibil:', set.filter(c => c.teren).length);
 console.log('');
-console.log('PE GRUPE DE VARSTA (metri din anunt, aceeasi rigla peste tot)');
+console.log('PE GRUPE DE VARSTA (metri din anunt peste tot, ca sa se compare corect)');
 benzi.forEach(b => console.log('  ' + b.nume.padEnd(28), String(b.n).padStart(2) + ' case |',
   'pret median ' + nr(b.pret).padStart(8) + ' € |', '€/mp ' + nr(b.mp).padStart(6), '| mp median ' + nr(b.mpu)));
 console.log('');

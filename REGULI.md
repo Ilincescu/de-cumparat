@@ -321,7 +321,7 @@ Ce a hotărât Mihai pe 2026-11-22. Pagina și sarcina de prețuri la două zile
 - **Budapesta și Belgradul: verificate, nu aduc nimic (2026-12-14).** Mihai: „am inteles de la cineva ca sunt zboruri ieftine si din Budapesta sau Serbia”. Citit pe 17 martie și 14 aprilie: Turkish cere 611 € din București, 679 € din Budapesta și 905 € din Belgrad; Lufthansa cere același preț la întoarcere spre toate trei (468 € spre București și Belgrad, 459–468 € spre Budapesta). Ce e într-adevăr mai ieftin de acolo sunt Emirates și Etihad, prin Dubai și Abu Dhabi, pe care le-a scos. Plus 6–8 ore de condus dus-întors și parcarea. De nu mai verificat până nu cere el din nou.
 - **Scufundările la Sipadan: nehotărât (2026-12-12).** Mihai: „nu stiu”. Nu sunt scafandri brevetați, deci ar cere un curs pe loc. Planul se scrie pe varianta cu snorkeling, iar Sipadan rămâne o opțiune cu termenul ei de rezervare scris lângă ea. Nu i-o propun a doua oară până nu întreabă el sau nu se apropie termenul.
 
-## Preț pe metru pătrat: aceeași riglă pe ambele părți
+## Preț pe metru pătrat: măsurat la fel pe ambele părți
 
 Când compar prețul unei case cu piața, numărătorul și numitorul trebuie măsurate la fel.
 Mediana din Gușterița e făcută din metrii **scriși în anunțuri**, care peste tot sunt mai
@@ -329,7 +329,7 @@ mari decât cei din acte. Deci:
 
 - **Cât plătesc pe metru adevărat** se socotește pe metrii din actul oficial (certificat
   energetic, releveu). Ăla e răspunsul la „ce iau pe banii mei”.
-- **Scumpă sau ieftină față de piață** se socotește cu aceeași riglă pe ambele părți: sau
+- **Scumpă sau ieftină față de piață** se socotește măsurând la fel pe ambele părți: sau
   metri de anunț la amândouă, sau metri oficiali la amândouă, umflând mediana cu același
   raport. Nu pun metrii oficiali ai unei case față de mediana făcută din metri de anunț:
   casa pare cu 13% peste piață fără să fie.
