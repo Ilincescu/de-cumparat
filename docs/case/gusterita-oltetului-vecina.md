@@ -92,6 +92,35 @@ Mihai, 2026-12-11: „vreau mai degraba cand sunt la egalitate sa compar sa vad,
 - Cât comision cere Casa Invest de la cumpărător? Anunțul lor nu scrie.
 - Ai semnat ceva la MAAC când ai văzut casa (o fișă de vizionare)? Dacă da, vezi ce scrie despre comision dacă cumperi direct.
 
+## Lista pentru vizionare (2026-12-14, când Mihai merge la casă)
+Mihai, 2026-12-14: „azi ma duc sa vizitez cade de 199 din gusterita la ce sa ma uit ce sa intreb”.
+
+**De întrebat agentul**
+- Ce număr are casa, pe care din cele două loturi e?
+- Cartea funciară: 326 mp (măsurat în 2022) sau 313 mp (actul vechi)? Poți primi extrasul?
+- Anul construcției: 2000 sau 2012?
+- Comisionul de la cumpărător: cât, și ce scrie în fișa de vizionare, dacă ai semnat una?
+- Șopronul din OSB: e în acte sau trebuie dărâmat?
+- De ce se vinde, de când e pe piață, a mai avut oferte?
+- Cine stă acum în ea, când se poate preda?
+
+**De văzut la fața locului**
+- Spatele casei, lângă pârâu: pete de igrasie, mucegai, pereți umezi, miros; întreabă dacă a intrat apa vreodată.
+- Cele 146 mp utili stau pe 94 mp la sol: ia ruleta și măsoară mansarda. Câți metri au tavanul sub 1,80 m? (la Celibidache 4 ai văzut cât contează)
+- O singură baie, la parter: unde ar încăpea a doua?
+- Curtea din față (~185 mp): cât e verde, cât e pavat; cât sunt cei ~29 mp din spate.
+- Gardul și vecinul dinspre Celibidache 4: unde e limita reală față de plan.
+- Încălzirea (centrală, pardoseală sau calorifere), izolația exterioară, tâmplăria: an și stare.
+- Acoperișul și podul: infiltrații, pete pe tavan.
+- Utilitățile: apă, canal, gaz, curent racordate? Contoare pe numele cui?
+- Accesul: drum propriu, nu servitute.
+
+**De cerut**
+- Releveul și planul de amplasament din 2022 (le ai), extrasul de carte funciară, certificatul energetic.
+- Compară planul cu ce vezi: pereții, deschiderile, scara.
+
+Faptele vin din fișă și din actele primite; nu am verificat nimic la fața locului.
+
 ## Istoric
 | Data | Ce s-a întâmplat |
 |---|---|
