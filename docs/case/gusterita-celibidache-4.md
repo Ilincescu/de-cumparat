@@ -177,6 +177,7 @@
 ## Istoric
 | Data | Ce s-a întâmplat |
 |---|---|
+| 2026-12-14 | Mihai, după ce a văzut și casa de pe Oltețului: „ne mai place o idee mai mult cea de pe sergiu celibidache, dar are un pret mai mare fata de ofera in comparatie cu celibidache, dar vreau sa incercam sa negociem la un pret mai mic”. Celibidache 4 e acum prima alegere a lui; vrea să negocieze prețul în jos de la 215.000 €. Oltețului: fără gazon (pietriș în spate), cu izolație de grosime necunoscută. |
 | 2026-12-14 | Mihai: „legat de casa de pe sergiu celibidache ziceau ca un ultim pret ar fi 215.000 dar stie ca poate ar mai cobori”. Prețul din anunț rămâne 223.700 € (222.900 € la TABOO); 215.000 € e ce a spus agentul, nu un anunț, deci topul nu s-a schimbat. La 215.000 €, diferența față de Oltețului (199.000 €) e de 16.000 €, nu 24.700 €. |
 | 2026-12-12 | Mihai observă pe extrasul de carte funciară că terenul e „arabil” și că casa pare cumpărată în 2020. **Confirmat:** extrasul din 08.09.2026, citit în întregime, arată cumpărarea pe 12.08.2020. Extrasul e salvat în memoria proiectului. |
 | 2026-12-12 | Mihai a trimis mesajul („mersi pentru certificat si pentru CF… exista cumva un releveu cu semnatura si un act cu metri de curte?”). Agentul a răspuns la 09:17 cu explicația pentru 103/117 („cred”), a spus că „curtea are 300 mp, apare in cf” (e terenul întreg) și că „sunteti mai multi interesati”. Releveul cu semnătură: fără răspuns. |
