@@ -3,7 +3,7 @@
 - **Stare:** de urmărit; pe locul 2 în topul de case din 2026-12-11
 - **Pagina pe site:** https://ilincescu.github.io/de-cumparat/oltetului-199.html (rezumat și mesaje de copiat, 2026-12-14); rând și pe https://ilincescu.github.io/de-cumparat/casa-gusterita.html#alternative
 - **Corecții pentru top:** IDI2JG și anunțul MAAC de pe imobiliare.ro: mpu 146, teren 326, curte 232
-- **Actualizat:** 2026-12-11
+- **Actualizat:** 2026-12-14 (vizitată: nr. 20, din 2012, fără umezeală)
 
 ## Pe scurt
 - E mai mare decât Celibidache 4 și mai ieftină cu 24.700 € la prețul din anunț. MAAC cere 2% comision (3.980 €). La Celibidache, anunțul OLX „PROPRIETAR” nu e dovedit că e al proprietarului; cu 2% comision la amândouă, diferența e ~24.400 € (227.358 € față de 202.980 €), iar la prețul din anunț 24.700 €.
@@ -87,8 +87,8 @@ Mihai, 2026-12-11: „vreau mai degraba cand sunt la egalitate sa compar sa vad,
 - Cartea funciară scrie 326 mp (măsurat în 2022) sau 313 mp (din actul vechi)? Cere extrasul de carte funciară.
 - Cât din curte e verde?
 - Șopronul din OSB e în acte sau trebuie dărâmat?
-- Anul construcției: 2000 sau 2012?
-- Ce număr are casa? Confirmă care din cele două loturi e.
+- ~~Anul construcției: 2000 sau 2012?~~ **2012** (Mihai, vizită 2026-12-14)
+- ~~Ce număr are casa?~~ **Oltețului nr. 20** (Mihai, vizită 2026-12-14)
 - Cât comision cere Casa Invest de la cumpărător? Anunțul lor nu scrie.
 - Ai semnat ceva la MAAC când ai văzut casa (o fișă de vizionare)? Dacă da, vezi ce scrie despre comision dacă cumperi direct.
 
@@ -124,6 +124,7 @@ Faptele vin din fișă și din actele primite; nu am verificat nimic la fața lo
 ## Istoric
 | Data | Ce s-a întâmplat |
 |---|---|
+| 2026-12-14 | Mihai a vizitat-o: „nu are umezeala e din 2012 este oltetului nr 20”. Deci: **număr 20, construită în 2012 (nu 2000), fără umezeală văzută**. Rămân de aflat comisionul, extrasul de carte funciară și cât din curte e verde. |
 | 2026-12-11 | Mihai: „poti compara cea de pe primul loc, ce are fiecare sau de ce sa aleg una sau alta ?” și „sa salvezi asta undeva”. Comparația cu Celibidache 4 e în secțiunea de mai sus, cu „Când alegi una sau alta”. |
 | 2026-12-11 | Mihai: „Eu cu cei de la mac am vb”: a vorbit deja cu MAAC despre casă. Comisionul intră acum în prețul din punctaj („pune comisionul în punctaj, sau calculează prețul ținând cont și de asta”). |
 | 2026-12-11 | Mihai: „Și 2 este comision de 2 %, poți găsi proprietarul sau alta agenție cu 0 ?” și „Contează la preț”. Toate cele 5 anunțuri găsite sunt de agenție: 4 de la MAAC și 1 de la Casa Invest, care nu scrie comisionul. Nu am găsit niciun anunț de la proprietar. Cu comisionul de 2% inclus, casa rămâne pe locul 2: costul total de 206.164 € (cu notarul) îi dă aceleași 82 de puncte. |
