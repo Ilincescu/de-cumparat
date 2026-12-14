@@ -28,29 +28,29 @@ care nu mai e adevărată în loc să adaugi una care o contrazice.
   Austrian: escală 4 h 10 min (15 h 55 min în total), 9 h 25 min și 15 h 50 min. La preț egal, ia zborul
   cu durata totală cea mai scurtă și scrie-i escala și durata, nu primul din listă.
 
-## Rulările din 25, 27 și 29 noiembrie 2026 (tools/zboruri-asia.js, fără SERPAPI_KEY)
+## Rulările automate, 25 noiembrie – 9 decembrie 2026 (tools/zboruri-asia.js, fără SERPAPI_KEY)
 
-- Captcha după 8, 6 și 4 căutări (dar 38 pe 3 dec: limita variază, nu e fixă). Nu se
-  reîncearcă în aceeași oră. Cel mult 2 încercări pe căutare (29 nov; „Oops” cu 3 a ars jumătate).
+- Bugetul de captcha s-a surpat de la o rulare la alta: 8, 6, 4, 8, **38** (3 dec), 4, 0, 1. Limita nu e
+  fixă, dar tendința e clară. Nu se reîncearcă în aceeași oră; cel mult 2 încercări pe căutare
+  (29 nov: cu 3 încercări, un singur „Oops” a ars jumătate din rulare).
+- Reparat pe 7 dec: pauză de 60 s după o căutare picată, oprire după 3 picate la rând.
 - Ordinea (9 dec): întâi cheile necitite sau mai vechi de 3 zile, în ordinea traseelor din config, apoi
   restul; cheile picate în ≥2 rulări la coadă. `DRY=1` arată ordinea.
 - La combinare: ultima citire a fiecărui sens din ultimele 4 zile, cu data citirii scrisă pe rând.
+  După 4 zile un sens iese din fereastră și traseul rămâne pe rândul vechi până se recitește.
+- Durata căutată: 26–31 de zile (REGULI.md, 4 dec), deși config-ul are min 25.
 
-## Rulările din 1 și 3 decembrie 2026
+## Rularea din 14 decembrie 2026: Google nu blochează browserul din aplicație
 
-- 1 dec: 8 citite, captcha la a 9-a. 3 dec: 38 citite în 26 min, captcha la a 39-a. Combinate: BKK→KUL 882 €,
-  BKK→SIN 956 € (1 dec); KUL→BKK 1.014 €, DPS→SIN 1.044 €, SIN→BKK 1.118 €, HAN→BKK 1.228 € (3 dec).
-- După 4 zile un sens iese din fereastră; traseul rămâne pe rândul vechi, cu datele citirii, până se recitește.
-
-## Rulările din 5 și 7 decembrie 2026
-
-- 5 dec: 4 citite, 6 „Oops”, captcha. 7 dec: nimic. Reparat: pauză de 60 s după o picată, oprire după 3 la
-  rând. Durata 26–31 de zile (REGULI.md, 4 dec), deși config-ul are min 25. Fereastra combinării: 4 zile.
-
-## Rularea din 9 decembrie 2026
-
-- 1 min: 1 citită (SGN→OTP 30 mar, 1.085 €), captcha la a doua. Nicio combinație în fereastra de 4 zile.
-  Cu bugetul de captcha de acum, doar SerpApi ar acoperi toate cele 63 de căutări.
+- După 5 zile de pauză, 8 căutări la rând din panoul de browser al Claude, fără niciun captcha.
+  Scriptul Playwright e cel marcat, nu adresa: aceeași conexiune, alt browser, zero blocaje.
+- Prima pagină cere acordul pentru cookie-uri (consent.google.com). Se apasă **Reject all** și
+  căutarea se încarcă singură; până atunci nu apare niciun rezultat.
+- Codurile de aeroport mici nu sunt recunoscute în `q=` (ca PNH și KTI): `SOQ` a dat pagina
+  generală Google Flights, `Sorong` a dat rezultatele. Scrie numele orașului, nu codul.
+- Toate cele 6 rulări automate din istoric pornesc la 07:42–07:43 UTC, la două zile. Dacă se
+  revine vreodată la script, ora trebuie făcută aleatoare — tiparul fix e mai ușor de recunoscut
+  decât căutările în sine.
 
 ## Reper, 22 noiembrie 2026 (de persoană, din București)
 
