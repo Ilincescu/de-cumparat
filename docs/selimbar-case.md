@@ -1,28 +1,36 @@
 # Case din Șelimbăr, căutate pe 2026-12-14
 
-Mihai, 2026-12-14: „tu cauți case și de prin Selimbar?”. Șelimbărul e comună lângă Sibiu, nu orașul Sibiu. Criteriile lui spun „în orașul Sibiu” (REGULI.md, „Ce caută Mihai”), iar scanerul scoate Șelimbărul prin `IN_AFARA` din `tools/scan.js`. Căutarea de azi e deci în afara criteriilor și nu schimbă nimic în top. Dacă hotărăște să-l includă, e o schimbare de criteriu, cu cuvintele lui și data, în `REGULI.md` și în `tools/scan.js`.
+Mihai, 2026-12-14: „tu cauți case și de prin Selimbar?”, apoi „vreau să continui să cauți pentru selimbar din toate sursele”. Șelimbărul e comună lângă Sibiu, nu orașul Sibiu. Criteriile lui spun „în orașul Sibiu” (`REGULI.md`, „Ce caută Mihai”), iar scanerul scoate Șelimbărul prin `IN_AFARA` din `tools/scan.js`. Căutarea de aici e deci în afara criteriilor și nu schimbă topul. Dacă hotărăște să-l includă, e o schimbare de criteriu: cuvintele lui și data în `REGULI.md` și în `tools/scan.js`.
 
-**Ce s-a căutat:** Storia, case, preț până la 300.000 €, pe tot județul: 296 de anunțuri citite, 11 din Șelimbăr. **Doar Storia.** OLX, imobiliare.ro, Publi24 și Lajumate nu au fost căutate pentru Șelimbăr, deci lista nu e completă. Datele brute: `tools/snapshots/selimbar-case-2026-12-14.json`.
+**Se reface cu** `node tools/selimbar.js --scrie`. Datele brute: `tools/snapshots/selimbar-surse-2026-12-14.json`.
 
-## Toate cele 11, după preț
-| Anunț | Preț | mp utili | Agenție | Pus |
-|---|---|---|---|---|
-| [Casa triplex de vanzare 86mp curte terasa acoperita Șelimbar](https://www.storia.ro/ro/oferta/casa-triplex-de-vanzare-86mp-curte-terasa-acoperita-elimbar-sibiu-IDJk3U) | 189.900 € | 86 | Living Vision | 2026-11-23 |
-| [Casa individuala de vanzare cu 5 camere pe strada Bujorului ](https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-cu-5-camere-pe-strada-bujorului-selimbar-IDJpKM) | 223.900 € | 166 | TABOO.ro | 2026-12-02 |
-| [Casa de vanzare mobilata 120 mpu teren 244 mp in Arhitectilo](https://www.storia.ro/ro/oferta/casa-de-vanzare-mobilata-120-mpu-teren-244-mp-in-arhitectilor-sibiu-IDJuhY) | 254.900 € | 120 | TABOO.ro | 2026-12-09 |
-| [Duplex de vanzare din 2 apartamente separate 101mp si 52 mp ](https://www.storia.ro/ro/oferta/duplex-de-vanzare-din-2-apartamente-separate-101mp-si-52-mp-selimbar-IDJpJC) | 265.000 € | 153 | TABOO.ro | 2026-12-02 |
-| [Casa Duplex de vanzare 4 camere Sibiu Selimbar Triajului](https://www.storia.ro/ro/oferta/casa-duplex-de-vanzare-4-camere-sibiu-selimbar-triajului-IDJcn8) | 265.000 € | 194 | Inovativ Imob Concept | 2026-11-11 |
-| [Casa 4 camere si terasa / Shopping City Selimbar / teren 215](https://www.storia.ro/ro/oferta/casa-4-camere-si-terasa-shopping-city-selimbar-teren-215-mp-vide-IDJkTO) | 279.900 € | 114 | LUANA IMOBILIARE S.R.L. | 2026-11-24 |
-| [Casa Selimbar 4 camere, 2 bai](https://www.storia.ro/ro/oferta/casa-selimbar-4-camere-2-bai-IDJ4cM) | 279.990 € | 116 | Sibiu Estate | 2026-10-30 |
-| [Casa moderna, 215mp teren, 114mp utili, mobilata, utilata, a](https://www.storia.ro/ro/oferta/casa-moderna-215mp-teren-114mp-utili-mobilata-utilata-acces-auto-IDJqKp) | 280.000 € | 114 | HBS EXPERT SRL | 2026-12-03 |
-| [Casa cu 4 camere, 142 mp curte - Selimbar, str.O.Goga](https://www.storia.ro/ro/oferta/casa-cu-4-camere-142-mp-curte-selimbar-str-o-goga-IDJ4bS) | 280.000 € | 114 | Agentia New Concept Living | 2026-10-30 |
-| [Casă individuală modernă cu 4 camere în Selimbar](https://www.storia.ro/ro/oferta/cas-individual-modern-cu-4-camere-n-selimbar-IDJ2Rj) | 280.001 € | 113 | Tower Imob Sibiu | 2026-10-28 |
-| [Casa moderna de vanzare 4 camere 3 bai curte parcare strada ](https://www.storia.ro/ro/oferta/casa-moderna-de-vanzare-4-camere-3-bai-curte-parcare-strada-privata-IDJtEv) | 299.978 € | 126 | TABOO.ro | 2026-12-09 |
-
-## Cele două sub plafonul de 230.000 €, și de ce nu trec
-| Casa | De ce pică |
+## Ce s-a căutat
+| Sursă | Rezultat |
 |---|---|
-| [Triplex 86 mp, zona Trifoiului, 189.900 €](https://www.storia.ro/ro/oferta/casa-triplex-de-vanzare-86mp-curte-terasa-acoperita-elimbar-sibiu-IDJk3U) | Casă înșiruită (triplex), curte proprie de ~77 mp, sub minimul de 100 mp. Din 2020, mobilată, P+E+pod |
-| [Bujorului 8, 166 mp, 223.900 €](https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-cu-5-camere-pe-strada-bujorului-selimbar-IDJpKM) | **Are demisol** (pivniță și bucătărie), iar regula din 2026-12-09 scoate casele cu demisol la orice preț. Teren total 250 mp, din 2006, renovată în 2023, comision 0 |
+| Storia | citit, 11 anunțuri din Șelimbăr |
+| OLX | citit, 249 de anunțuri din Șelimbăr (OLX declară 252) |
+| Lajumate | citit, 30 de anunțuri din Șelimbăr, din 425 de case din județ |
+| imobiliare.ro, Publi24, Facebook, site-urile agențiilor | **necitite**: dau 403 la cerere directă sau cer login, iar browserul a cerut aprobare pentru imobiliare.ro |
 
-Restul de 9 sunt peste plafon (254.900–299.978 €). Trei sunt duplexuri, după titlu sau descriere, deci nu „singur în clădire”; la celelalte șase n-am citit descrierea.
+## Pâlnia, la plafon de 235.000 €
+86 de anunțuri sub plafon. Scoase cu regulile proiectului: 54 duplex / triplex / înșiruit, 4 cu demisol, 6 peste 160 mp utili, 1 sub 70 mp. Au rămas 21, adică 15 după unirea copiilor (aceeași casă postată de mai multe agenții).
+
+## Cele care trec filtrele, citite pe text
+| Casa | Preț | mp utili | Curte | Ce se știe / ce lipsește |
+|---|---|---|---|---|
+| [Individuală 5 camere, P+1, Living Vision](https://www.olx.ro/d/oferta/casa-individuala-5-camere-si-470-mp-teren-in-selimbar-sibiu-IDjR5UM.html) | 197.000 € | 160 | teren 473, liberă 305, deschidere 15 m, 2 parcări | Pe OLX din 2025-09-29, reîmprospătat 2026-10-24. Nu scrie anul, finisajul, strada, comisionul. Cost cu notar și 2% comision: ~204.100 € |
+| [Pe un singur nivel, Tineretului, TABOO](https://www.olx.ro/d/oferta/casa-pe-un-singur-nivel-de-vanzare-liniste-calmitate-armonie-IDl9D1h.html) și [MAAC](https://www.olx.ro/d/oferta/casa-4-camere-individuala-546mp-teren-selimbar-IDkaJkj.html) | 174.900 € / 175.000 € | 135 / 138 | teren 546, liberă 366 | **Semifinisată: la interior e la gri, la exterior fără izolație, curte și gard** (anunțul TABOO). Probabil aceeași casă în ambele anunțuri (același teren de 546 mp), dar neverificat: terasa e 18 mp la unul și 31,7 la celălalt. Finisarea ar urca prețul mult peste cel cerut |
+| [Strada Zorilor, 2012, MAAC](https://www.olx.ro/d/oferta/black-friday-casa-4-camere-selimbar-125-mp-IDkGWyM.html) | 175.000 € (de la 185.000, reducere „Black Friday” până pe 31.01.2027) | 110 | teren 150 în total | Finisată, la cheie, 2 băi, 2 locuri de parcare. Curtea liberă e sub 100 mp |
+| [124 mp, zona Lidl, Azura Estate](https://www.olx.ro/d/oferta/casa-124-mp-utili-4-camere-2-bai-teren-si-terasa-48-mp-in-selimbar-lid-IDl7q4R.html) | 208.900 € | 124 | **nu scrie** (doar terasă de 47,9 mp) | Tâmplărie Veka tripan, centrală Viessmann în condensare, încălzire în pardoseală, gard și poartă auto |
+| [Casa „SMART”, 2020, zona Triajului](https://www.olx.ro/d/oferta/casa-smart-de-vanzare-in-selimbar-mobilata-gradina-si-carport-IDl2NIq.html) | 199.000 € | 85–89 | teren 193 | Mobilată, izolație cu polistiren, carport, 3 camere |
+| [Piața Cluj, cu pivniță](https://www.olx.ro/d/oferta/casa-individuala-i-4-camere-i-acces-2-starzi-i-pivnita-i-piata-cluj-IDkSVTZ.html) | 195.000 € | 95 | „nu e foarte mare” | **E în orașul Sibiu**, nu în Șelimbăr; necesită renovare |
+| [Vestem, comuna Șelimbăr](https://lajumate.ro/ad/casa-sat-vestemcomselimbaraproape-de-sibiucomision-0-16553106) | 100.000 € | 71 | teren 800 | Sat, casă veche (bucătărie de vară, șură), comision 0, 1 baie |
+
+**Puțin peste plafon (235.000 €):** [148 mp, teren 230 mp, de pe 2025-07-02](https://www.olx.ro/d/oferta/casa-cu-4-camere-2-bai-si-teren-de-230-mp-selimbar-IDjAxuV.html); [110 mp, teren 250 mp, direct de la dezvoltator, comision 0](https://www.olx.ro/d/oferta/casa-4-camere-3-bai-selimbar-zona-mihai-viteazu-IDl5fQf.html); [120 mp, teren 150 mp](https://www.olx.ro/d/oferta/casa-moderna-4-camere-120mp-zona-promenada-brana-in-selimbar-IDl8ggD.html).
+
+## Scoase la citire, deși regexul le lăsase
+- [Mohu, 215.000 €, 122 mp, teren 278 mp](https://www.olx.ro/d/oferta/casa-cu-4-camere-si-teren-propriu-de-260-mp-localizat-in-selimbar-mohu-IDkqX6U.html): parte dintr-un complex de 28 de case identice, cu „zidărie dublă între case de 70 cm”, deci case lipite, predate la alb în interior.
+
+## Ce rămâne de făcut
+- imobiliare.ro, Publi24, Facebook și site-urile agențiilor (Living Vision, MAAC, TABOO, Vivo) pentru Șelimbăr.
+- La orice casă din listă: anul, strada, finisajul, comisionul și curtea liberă din acte; toate sunt cifre din anunțuri, nu din acte.
