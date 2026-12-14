@@ -10,7 +10,9 @@ Mihai, 2026-12-14: „tu cauți case și de prin Selimbar?”, apoi „vreau să
 | Storia | citit, 11 anunțuri din Șelimbăr |
 | OLX | citit, 249 de anunțuri din Șelimbăr (OLX declară 252) |
 | Lajumate | citit, 30 de anunțuri din Șelimbăr, din 425 de case din județ |
-| imobiliare.ro, Publi24, Facebook, site-urile agențiilor | **necitite**: dau 403 la cerere directă sau cer login, iar browserul a cerut aprobare pentru imobiliare.ro |
+| imobiliare.ro | citit pe 14 decembrie, 211 anunțuri (8 pagini), 58 sub 235.000 €; aproape toate duplexuri și triplexuri. Nimic nou care să treacă: Octavian Goga 209.000 € are teren de 124 mp cu amprentă de ~70 mp (curte ~54 mp); casa din 2020 de 220.000 € are 35 mp liberi; cea de 199.000 € cu 110 mp are „intrare comună” |
+| Publi24 | citit, 22 de anunțuri; casele individuale noi sunt la 240.000–285.000 € (peste plafon), iar cea de 240.000 € are demisol |
+| Facebook, site-urile agențiilor | **necitite**: Facebook cere login, agențiile au site propriu |
 
 ## Pâlnia, la plafon de 235.000 €
 86 de anunțuri sub plafon. Scoase cu regulile proiectului: 54 duplex / triplex / înșiruit, 4 cu demisol, 6 peste 160 mp utili, 1 sub 70 mp. Au rămas 21, adică 15 după unirea copiilor (aceeași casă postată de mai multe agenții).
@@ -32,5 +34,5 @@ Mihai, 2026-12-14: „tu cauți case și de prin Selimbar?”, apoi „vreau să
 - [Mohu, 215.000 €, 122 mp, teren 278 mp](https://www.olx.ro/d/oferta/casa-cu-4-camere-si-teren-propriu-de-260-mp-localizat-in-selimbar-mohu-IDkqX6U.html): parte dintr-un complex de 28 de case identice, cu „zidărie dublă între case de 70 cm”, deci case lipite, predate la alb în interior.
 
 ## Ce rămâne de făcut
-- imobiliare.ro, Publi24, Facebook și site-urile agențiilor (Living Vision, MAAC, TABOO, Vivo) pentru Șelimbăr.
+- Facebook și site-urile agențiilor (Living Vision, MAAC, TABOO) pentru Șelimbăr; imobiliare.ro și Publi24 sunt citite, dar doar listele, nu descrierile tuturor anunțurilor.
 - La orice casă din listă: anul, strada, finisajul, comisionul și curtea liberă din acte; toate sunt cifre din anunțuri, nu din acte.
