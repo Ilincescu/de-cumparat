@@ -12,12 +12,14 @@ Stairs seen from above: casainvest-07, maac-05
 Kitchen: casainvest-10, casainvest-11, maac-02
 Ground floor bathroom: maac-08
 Big bedroom upstairs (6.5 x 4.1 m): maac-03, maac-07
-Medium bedroom upstairs (3.2 m wide, 5.1 m long, with a balcony door): 5-dormitor-mediu.webp (also maac-04, maac-06 show a bedroom upstairs)
+Medium bedroom upstairs (3.2 m wide, 5.1 m long, with a balcony door): 5-dormitor-mediu.webp if it is in the folder, otherwise maac-04 or maac-06 (both show a bedroom upstairs)
 Back yard: casainvest-15, casainvest-14, maac-09
 Front yard seen from the street: 7-curte-fata.jpeg (the real yard is completely paved; casainvest-13 shows the gate)
 Floor plan upstairs, reference only, do not edit: 8-releveu-etaj.jpeg
 Floor plan ground floor, reference only, do not edit: 9-releveu-parter.jpeg
 Satellite view of the lot, reference only, do not edit: 10-vedere-de-sus-oltetului.png
+
+The folder also contains a subfolder named "incercare de data trecuta dar care nu e realistica nu respecta dimensiu". It holds old attempts that were wrong (the rooms were too wide and did not respect the real sizes). Do NOT use those as references and do not copy their style. Look at them only to understand which mistakes to avoid.
 
 RULES FOR EVERY EDIT
 Edit one photo at a time. Keep the room exactly as it is in the photo: the walls, the windows, the doors, the ceiling, the staircase, the camera angle and the size of the room. Do not make the room bigger or wider. Do not change the outside of the house. Change only the furniture, the finishes and the decor.
