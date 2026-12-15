@@ -32,6 +32,32 @@ Scris 2026-12-15, după prima rundă cu Gemini (dosarul `Desktop\design`). Casa:
 - Dimensiunile le spui în cuvinte simple (cât o ușă, cât o mașină), nu doar cifre.
 - Dacă iese greșit, spui o singură schimbare („dulapul pe peretele din stânga”), nu refaci promptul.
 
+## Pozele de atașat (sursele originale)
+
+Dosarul cu toate pozele anunțurilor: `C:\Visma\case-sibiu\.claude\worktrees\gusterita-address-78b806\poze-pentru-gemini\oltetului-20\` (harta lor e în `..\CITESTE.txt`). Pozele tale de la vizită și releveul sunt în `C:\Users\mihai.ilincescu\Desktop\design\`.
+
+| Camera | Poza de atașat | Dosar |
+|---|---|---|
+| Living | `casainvest-01.jpg` | oltetului-20 |
+| Bucătărie | `casainvest-10.jpg` | oltetului-20 |
+| Baia de jos | `maac-08.jpg` | oltetului-20 |
+| Dormitor mare (27 mp) | `maac-03.jpg` | oltetului-20 |
+| Dormitor mediu | `maac-04.jpg` | oltetului-20 |
+| Curtea din față | `1.jpeg` (sau `2.jpeg`) | Desktop\design |
+| Curtea din spate | `casainvest-15.jpg` | oltetului-20 |
+| Releveul (nu se editează, doar îl arăți) | `3.jpeg`, `4.jpeg`, `5.jpeg` | Desktop\design |
+| Hol de sus, al doilea dormitor mediu | nu există în anunțuri: pozele tale de la vizită | telefon |
+
+## Mai multe poze deodată
+
+Se poate, dar mai slab: Gemini a amestecat pozele când i-ai dat două odată. Compromisul: câte un grup de camere de același fel, cu un prompt care le cere separat.
+
+```text
+I attach 3 photos of 3 different rooms. Edit each photo on its own, one edited image per photo, in the same order. Do not mix the rooms. Keep each room exactly as it is (walls, windows, doors, ceiling, camera angle, size). Use the style from my first message. Photo 1 is the kitchen, photo 2 is the bathroom, photo 3 is a bedroom (3.2 m wide, the balcony door must stay a real door, bed 160 x 200 cm with its headboard on the short wall). Return 3 images.
+```
+
+Dacă iese amestecat, treci pe câte una. Limita zilnică de imagini contează la fel: 3 poze într-un mesaj consumă 3 imagini.
+
 ## 1. Cartea de stil (o lipești prima în chat)
 
 ```text
