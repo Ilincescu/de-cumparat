@@ -1,12 +1,12 @@
 {
- "actualizat": "2026-12-12",
+ "actualizat": "2026-12-16",
  "grupuri": [
   {
    "id": "ford-verde",
    "nume": "Ford SUV verde",
    "nota": "Urmarit din 4 noiembrie (\"Ford verde, daca vezi ceva sa imi zici\"). Puma si Kuga: motoarele 1.0 si 1.5 EcoBoost au cureaua in baie de ulei.",
    "reper": null,
-   "total": 19,
+   "total": 21,
    "anunturi": [
     {
      "m": "Ford Kuga 1.5 Ecoboost A8 FWD Titanium",
@@ -22,13 +22,24 @@
     {
      "m": "Ford Kuga",
      "an": 2024,
-     "km": 29128,
+     "km": 74865,
      "cp": 150,
      "f": "Benzina",
-     "p": 21000,
+     "p": 19200,
+     "z": "Otopeni",
+     "u": "https://www.autovit.ro/autoturisme/anunt/ford-kuga-ID7HOqx1.html",
+     "d": "2026-12-14"
+    },
+    {
+     "m": "Ford Kuga",
+     "an": 2025,
+     "km": 31281,
+     "cp": 186,
+     "f": "Benzina",
+     "p": 21500,
      "z": "Bucuresti",
-     "u": "https://www.autovit.ro/autoturisme/anunt/ford-kuga-ID7HR0aN.html",
-     "d": "2026-12-03"
+     "u": "https://www.autovit.ro/autoturisme/anunt/ford-kuga-ID7HQSvP.html",
+     "d": "2026-12-14"
     },
     {
      "m": "Ford Kuga",
@@ -51,17 +62,6 @@
      "z": "Cluj-Napoca",
      "u": "https://www.autovit.ro/autoturisme/anunt/ford-kuga-ID7HrAXc.html",
      "d": "2026-12-11"
-    },
-    {
-     "m": "Ford Kuga 1.5 EcoBoost A8 FWD Titanium",
-     "an": 2026,
-     "km": 1,
-     "cp": 186,
-     "f": "Benzina",
-     "p": 24999,
-     "z": "Bucuresti",
-     "u": "https://www.autovit.ro/autoturisme/anunt/ford-kuga-ver-1-5-ecoboost-a8-fwd-titanium-ID7HLVRj.html",
-     "d": "2026-12-09"
     }
    ]
   },
@@ -77,7 +77,7 @@
     "p": 14500,
     "nota": "50-60 km pe electric, motor 1.5 benzina"
    },
-   "total": 27,
+   "total": 25,
    "anunturi": [
     {
      "m": "MG EHS 1.5T-GDI Comfort",
@@ -113,15 +113,15 @@
      "d": "2026-12-11"
     },
     {
-     "m": "MG EHS",
-     "an": 2021,
-     "km": 138000,
+     "m": "MG EHS 1.5T-GDI Luxury",
+     "an": 2022,
+     "km": 145787,
      "cp": 258,
      "f": "Hibrid Plug-In",
-     "p": 16490,
-     "z": "Oradea",
-     "u": "https://www.autovit.ro/autoturisme/anunt/mg-ehs-ID7HQUM1.html",
-     "d": "2026-11-14"
+     "p": 16100,
+     "z": "Satu Mare",
+     "u": "https://www.autovit.ro/autoturisme/anunt/mg-ehs-ver-1-5t-gdi-luxury-ID7HRbhF.html",
+     "d": "2026-12-12"
     },
     {
      "m": "MG EHS Luxury",
