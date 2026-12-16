@@ -1,11 +1,11 @@
 {
- "generat": "2026-12-16 08:27",
+ "generat": "2026-12-16 08:37",
  "de_la": "2026-12-12",
  "pana_la": "2026-12-16",
  "case_noi": 16,
- "case_trec": 4,
- "din_rezerva": false,
- "din_tot_lista": false,
+ "case_trec": 1,
+ "din_rezerva": true,
+ "din_tot_lista": true,
  "masini_din_rezerva": false,
  "ap_noi": 26,
  "ap_trec": 5,
@@ -122,316 +122,278 @@
   }
  ],
  "nu_am_cautat": [],
- "case_demisol": [],
+ "case_demisol": [
+  "https://lajumate.ro/ad/casa-individuala-de-vanzare-cu-5-camere-pe-strada-bujorului-17072484",
+  "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-3-camere-275767795",
+  "https://www.storia.ro/ro/oferta/casa-individuala-d-p-pod-teren-252-mp-baie-cu-geam-si-curte-in-sibiu-IDHW8J",
+  "https://www.storia.ro/ro/oferta/casa-individuala-90-mp-utili-4-camere-si-teren-252-mp-in-sibiu-tiglari-IDIcpW",
+  "https://www.storia.ro/ro/oferta/cas-individuala-aproape-de-parcul-sub-ariniteren-291-mp-comision-0-IDJrjM",
+  "https://www.storia.ro/ro/oferta/cas-individual-zona-centralateren-291-mp-comision-0-IDJmCl",
+  "https://www.storia.ro/ro/oferta/cas-individual-aproape-de-parcul-sub-ariniteren-291-mp-comision-0-IDJc6a",
+  "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-cu-5-camere-pe-strada-bujorului-selimbar-IDJpKM",
+  "https://www.storia.ro/ro/oferta/casa-indiviuala-5-camere-250-mp-teren-zona-gusterita-din-sibiu-IDIUei",
+  "https://www.storia.ro/ro/oferta/casa-individuala-cu-5-camere-de-vanzare-in-sibiu-IDJgGU",
+  "https://www.storia.ro/ro/oferta/cas-3-camere-decomandate-garaj-cartier-reia-IDIzJj",
+  "https://www.storia.ro/ro/oferta/cas-individual-p-1-137-mp-utili-4-camere-acces-auto-zona-lac-IDHZPP",
+  "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-in-sibiu-teren-428-mp-IDHW2K",
+  "https://www.azura-estate.ro/casa-vila-3-camere-de-vanzare-tiglari-sibiu-cp3236391/"
+ ],
  "punctaje": {
-  "din": 19,
+  "din": 16,
   "case": {
    "IDJfcc": {
     "s": 82,
     "loc": 1,
-    "top": null,
-    "m": [
-     "punctaj cât locul 3, dar topul ia întâi casele postate de curând"
-    ]
+    "top": 2,
+    "m": []
    },
    "IDIVSB": {
     "s": 82,
     "loc": 1,
-    "top": null,
-    "m": [
-     "punctaj cât locul 3, dar topul ia întâi casele postate de curând"
-    ],
+    "top": 2,
+    "m": [],
     "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
    },
    "IDJpRA": {
     "s": 82,
     "loc": 1,
-    "top": null,
-    "m": [
-     "punctaj cât locul 3, dar topul ia întâi casele postate de curând"
-    ],
+    "top": 2,
+    "m": [],
     "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
    },
    "IDIrXe": {
     "s": 82,
     "loc": 1,
-    "top": null,
-    "m": [
-     "punctaj cât locul 3, dar topul ia întâi casele postate de curând"
-    ],
+    "top": 2,
+    "m": [],
     "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
    },
    "IDJkQo": {
     "s": 82,
     "loc": 1,
-    "top": null,
-    "m": [
-     "punctaj cât locul 3, dar topul ia întâi casele postate de curând"
-    ],
+    "top": 2,
+    "m": [],
     "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
    },
    "IDJhHW": {
     "s": 82,
     "loc": 1,
-    "top": null,
-    "m": [
-     "punctaj cât locul 3, dar topul ia întâi casele postate de curând"
-    ],
+    "top": 2,
+    "m": [],
     "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
    },
    "IDIRWD": {
     "s": 82,
     "loc": 1,
-    "top": null,
-    "m": [
-     "punctaj cât locul 3, dar topul ia întâi casele postate de curând"
-    ],
+    "top": 2,
+    "m": [],
     "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
    },
    "IDIRWm": {
     "s": 82,
     "loc": 1,
-    "top": null,
-    "m": [
-     "punctaj cât locul 3, dar topul ia întâi casele postate de curând"
-    ],
+    "top": 2,
+    "m": [],
     "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
    },
    "IDJ2iU": {
     "s": 82,
     "loc": 1,
-    "top": null,
-    "m": [
-     "punctaj cât locul 3, dar topul ia întâi casele postate de curând"
-    ],
+    "top": 2,
+    "m": [],
     "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
    },
    "IDJht8": {
     "s": 82,
     "loc": 1,
-    "top": null,
-    "m": [
-     "punctaj cât locul 3, dar topul ia întâi casele postate de curând"
-    ],
+    "top": 2,
+    "m": [],
     "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
    },
    "IDJhuK": {
     "s": 82,
     "loc": 1,
-    "top": null,
-    "m": [
-     "punctaj cât locul 3, dar topul ia întâi casele postate de curând"
-    ],
+    "top": 2,
+    "m": [],
     "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
    },
    "IDJibH": {
     "s": 82,
     "loc": 1,
-    "top": null,
-    "m": [
-     "punctaj cât locul 3, dar topul ia întâi casele postate de curând"
-    ],
+    "top": 2,
+    "m": [],
     "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
    },
    "IDJcXI": {
     "s": 82,
     "loc": 1,
-    "top": null,
-    "m": [
-     "punctaj cât locul 3, dar topul ia întâi casele postate de curând"
-    ],
+    "top": 2,
+    "m": [],
     "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
    },
    "IDJdeG": {
     "s": 82,
     "loc": 1,
-    "top": null,
-    "m": [
-     "punctaj cât locul 3, dar topul ia întâi casele postate de curând"
-    ],
+    "top": 2,
+    "m": [],
     "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
    },
    "IDJk3x": {
     "s": 82,
     "loc": 1,
-    "top": null,
-    "m": [
-     "punctaj cât locul 3, dar topul ia întâi casele postate de curând"
-    ],
+    "top": 2,
+    "m": [],
     "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
    },
    "IDIXgH": {
     "s": 82,
     "loc": 1,
-    "top": null,
-    "m": [
-     "punctaj cât locul 3, dar topul ia întâi casele postate de curând"
-    ],
+    "top": 2,
+    "m": [],
     "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
    },
    "IDI2JG": {
     "s": 82,
     "loc": 2,
-    "top": null,
-    "m": [
-     "punctaj cât locul 3, dar topul ia întâi casele postate de curând"
-    ]
+    "top": 3,
+    "m": []
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-275807197": {
     "s": 82,
     "loc": 2,
-    "top": null,
-    "m": [
-     "punctaj cât locul 3, dar topul ia întâi casele postate de curând"
-    ],
+    "top": 3,
+    "m": [],
     "aceeasi": "https://www.storia.ro/ro/oferta/cas-4-camere-guteria-sibiu-146-mp-teren-326-mp-IDI2JG"
    },
-   "IDJvh9": {
+   "IDjR5UM": {
     "s": 72,
     "loc": 3,
     "top": 1,
     "m": []
    },
-   "IDjR5UM": {
-    "s": 72,
-    "loc": 4,
-    "top": 2,
-    "m": []
-   },
-   "https://lajumate.ro/ad/casa-individuala-de-vanzare-in-sibiu-la-pret-de-apartament-17307715": {
-    "s": 72,
-    "loc": 5,
-    "top": 3,
-    "m": []
-   },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-3-camere-275493759": {
     "s": 62,
-    "loc": 6,
+    "loc": 4,
     "top": null,
     "m": [
-     "preț pe metru, cu comision, mai mare: 2.168 €/mp (−10 puncte)"
+     "nu e dată gata de locuit (−12 puncte)",
+     "preț pe metru, cu comision, mai mare: 2.168 €/mp (−9 puncte)"
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-5-camere-275994859": {
     "s": 61,
-    "loc": 7,
+    "loc": 5,
     "top": null,
     "m": [
      "240 mp utili, peste 160 (−15 puncte)",
-     "preț cu comision mai mare (−1 punct)"
+     "nu e dată gata de locuit (−12 puncte)"
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-arhitectilor-calea-cisnadiei-3-camere-271267604": {
     "s": 60,
-    "loc": 8,
+    "loc": 6,
     "top": null,
     "m": [
-     "170 mp utili, peste 160 (−15 puncte)"
+     "170 mp utili, peste 160 (−15 puncte)",
+     "nu e dată gata de locuit (−12 puncte)"
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-arhitectilor-calea-cisnadiei-3-camere-273002167": {
     "s": 60,
-    "loc": 9,
+    "loc": 7,
     "top": null,
     "m": [
-     "170 mp utili, peste 160 (−15 puncte)"
+     "170 mp utili, peste 160 (−15 puncte)",
+     "nu e dată gata de locuit (−12 puncte)"
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-4-camere-275857217": {
     "s": 54,
-    "loc": 10,
+    "loc": 8,
     "top": null,
     "m": [
-     "curte ~102 mp, sub 150 (−18 puncte)"
+     "curte ~102 mp, sub 150 (−18 puncte)",
+     "nu e dată gata de locuit (−12 puncte)"
     ]
    },
    "https://lajumate.ro/ad/casa-individuala-si-curte-de-480-mp-zona-piata-cluj-16888998": {
     "s": 52,
-    "loc": 11,
+    "loc": 9,
     "top": null,
     "m": [
      "curte ~480 mp, peste 450 (−12 puncte)",
-     "preț pe metru, cu comision, mai mare: 1.885 €/mp (−7 puncte)",
-     "preț cu comision mai mare (−1 punct)"
+     "nu e dată gata de locuit (−12 puncte)",
+     "preț pe metru, cu comision, mai mare: 1.885 €/mp (−6 puncte)"
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-4-camere-276165171": {
     "s": 48,
-    "loc": 12,
+    "loc": 10,
     "top": null,
     "m": [
      "curte ~135 mp, sub 150 (−18 puncte)",
      "450 mp utili, peste 160 (−15 puncte)",
-     "preț cu comision mai mare (−1 punct)"
+     "nu e dată gata de locuit (−12 puncte)"
     ]
    },
    "https://lajumate.ro/ad/casa-individuala-3-camere-pivnita-235-mp-teren-zona-veterani-16608999": {
     "s": 46,
-    "loc": 13,
+    "loc": 11,
     "top": null,
     "m": [
      "curte ~130 mp, sub 150 (−18 puncte)",
-     "preț pe metru, cu comision, mai mare: 2.028 €/mp (−8 puncte)"
+     "nu e dată gata de locuit (−12 puncte)",
+     "preț pe metru, cu comision, mai mare: 2.028 €/mp (−7 puncte)"
     ]
    },
    "IDEpQI": {
     "s": 44,
-    "loc": 14,
+    "loc": 12,
     "top": null,
     "m": [
-     "preț pe metru, cu comision, mai mare: 4.590 €/mp (−15 puncte)",
-     "50 mp utili, sub 70 (−11 puncte)",
-     "preț cu comision mai mare (−2 puncte)"
+     "preț pe metru, cu comision, mai mare: 4.590 €/mp (−14 puncte)",
+     "nu e dată gata de locuit (−12 puncte)",
+     "50 mp utili, sub 70 (−11 puncte)"
     ]
    },
    "https://www.maac.ro/casa-vila-2-camere-de-vanzare-piata-cluj-sibiu-cp2650412/": {
     "s": 44,
-    "loc": 15,
+    "loc": 13,
     "top": null,
     "m": [
-     "preț pe metru, cu comision, mai mare: 4.590 €/mp (−15 puncte)",
-     "50 mp utili, sub 70 (−11 puncte)",
-     "preț cu comision mai mare (−2 puncte)"
-    ]
-   },
-   "https://lajumate.ro/ad/casa-individuala-de-vanzare-cu-5-camere-pe-strada-bujorului-17072484": {
-    "s": 36,
-    "loc": 16,
-    "top": null,
-    "m": [
-     "curte ~132 mp, sub 150 (−18 puncte)",
-     "166 mp utili, peste 160 (−15 puncte)",
-     "preț cu comision mai mare (−2 puncte)"
+     "preț pe metru, cu comision, mai mare: 4.590 €/mp (−14 puncte)",
+     "nu e dată gata de locuit (−12 puncte)",
+     "50 mp utili, sub 70 (−11 puncte)"
     ]
    },
    "IDFPwD": {
     "s": 31,
-    "loc": 17,
+    "loc": 14,
     "top": null,
     "m": [
      "curte ~112 mp, sub 150 (−18 puncte)",
-     "preț pe metru, cu comision, mai mare: 2.392 €/mp (−13 puncte)",
-     "55 mp utili, sub 70 (−11 puncte)"
+     "nu e dată gata de locuit (−12 puncte)",
+     "preț pe metru, cu comision, mai mare: 2.392 €/mp (−12 puncte)"
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-ultracentral-2-camere-276015430": {
     "s": 31,
-    "loc": 18,
+    "loc": 15,
     "top": null,
     "m": [
      "curte ~112 mp, sub 150 (−18 puncte)",
-     "preț pe metru, cu comision, mai mare: 2.392 €/mp (−13 puncte)",
-     "55 mp utili, sub 70 (−11 puncte)"
+     "nu e dată gata de locuit (−12 puncte)",
+     "preț pe metru, cu comision, mai mare: 2.392 €/mp (−12 puncte)"
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-piata-cluj-mobilata-2-camere-275973027": {
     "s": 30,
-    "loc": 19,
+    "loc": 16,
     "top": null,
     "m": [
      "curte ~107 mp, sub 150 (−18 puncte)",
-     "preț pe metru, cu comision, mai mare: 2.550 €/mp (−14 puncte)",
-     "60 mp utili, sub 70 (−11 puncte)"
+     "preț pe metru, cu comision, mai mare: 2.550 €/mp (−13 puncte)",
+     "nu e dată gata de locuit (−12 puncte)"
     ]
    },
    "IDJxhJ": {
@@ -456,6 +418,13 @@
      "nefinisată",
      "două corpuri, duplex sau garsonieră",
      "peste 230.000 €"
+    ]
+   },
+   "IDJvh9": {
+    "s": 72,
+    "scoasa": true,
+    "m": [
+     "e în lista ta de respinse"
     ]
    },
    "IDHW8J": {
@@ -3568,6 +3537,13 @@
      "anunțul nu scrie terenul"
     ]
    },
+   "https://lajumate.ro/ad/casa-individuala-de-vanzare-in-sibiu-la-pret-de-apartament-17307715": {
+    "s": 72,
+    "scoasa": true,
+    "m": [
+     "e în lista ta de respinse"
+    ]
+   },
    "https://lajumate.ro/ad/casa-de-vanzare-cu-6-camere-2-parcari-curte-libera-200-mp-in-17072389": {
     "s": 58,
     "scoasa": true,
@@ -3580,6 +3556,13 @@
     "scoasa": true,
     "m": [
      "două corpuri, duplex sau garsonieră"
+    ]
+   },
+   "https://lajumate.ro/ad/casa-individuala-de-vanzare-cu-5-camere-pe-strada-bujorului-17072484": {
+    "s": 36,
+    "scoasa": true,
+    "m": [
+     "are demisol"
     ]
    },
    "https://lajumate.ro/ad/casa-tip-duplex-de-vanzare-cu-acces-auto-in-curte-zona-selim-17296817": {
@@ -3650,24 +3633,6 @@
  },
  "case": [
   {
-   "pret": 165000,
-   "mpu": 133,
-   "curte": 420,
-   "curte_sigura": true,
-   "teren": 500,
-   "demisol": false,
-   "zona": "Veteranilor De Razboi, Sibiu",
-   "an": "2021",
-   "stare": "to_renovation",
-   "creat": "2026-12-14",
-   "sursa": "storia",
-   "repostat": false,
-   "alte": [],
-   "titlu": "Casa individuala de vanzare in Sibiu la pret de apartament",
-   "url": "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-in-sibiu-la-pret-de-apartament-IDJvh9",
-   "scor": 72
-  },
-  {
    "pret": 197000,
    "mpu": 160,
    "curte": 305,
@@ -3684,20 +3649,122 @@
    "scor": 72
   },
   {
-   "pret": 165000,
-   "mpu": 133,
-   "curte": 407,
-   "curte_sigura": false,
-   "teren": 500,
+   "pret": 223300,
+   "mpu": 104,
+   "curte": 192,
+   "curte_sigura": true,
+   "teren": 300,
    "demisol": false,
-   "zona": "Veterani",
-   "creat": "2026-12-16",
-   "sursa": "lajumate",
-   "repostat": false,
-   "alte": [],
-   "titlu": "Casa individuala de vanzare in Sibiu la pret de apartament",
-   "url": "https://lajumate.ro/ad/casa-individuala-de-vanzare-in-sibiu-la-pret-de-apartament-17307715",
-   "scor": 72
+   "zona": "Gusterita, Sibiu",
+   "an": "2010",
+   "stare": "ready_to_use",
+   "creat": "2026-11-16",
+   "sursa": "storia",
+   "repostat": true,
+   "alte": [
+    {
+     "pret": 222900,
+     "url": "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-4-camere-117mpu-si-curte-libera-de-230mp-IDIVSB",
+     "creat": "2026-10-20"
+    },
+    {
+     "pret": 222900,
+     "url": "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-4-camere-117mpu-si-curte-libera-de-230mp-IDJpRA",
+     "creat": "2026-12-02"
+    },
+    {
+     "pret": 222990,
+     "url": "https://www.storia.ro/ro/oferta/casa-individuala-mobilata-cu-4-camere-2-bai-si-garaj-in-gusterita-IDIrXe",
+     "creat": "2026-09-07"
+    },
+    {
+     "pret": 223300,
+     "url": "https://www.storia.ro/ro/oferta/cas-individual-recent-renovat-guteria-4-camereteren-300-mp-IDJkQo",
+     "creat": "2026-11-24"
+    },
+    {
+     "pret": 223600,
+     "url": "https://www.storia.ro/ro/oferta/casa-individuala-cu-4-camere-300-mp-teren-110-mp-utili-gusterita-IDJhHW",
+     "creat": "2026-11-18"
+    },
+    {
+     "pret": 223700,
+     "url": "https://www.storia.ro/ro/oferta/casa-cu-4-camere-teren-325-mp-si-garaj-sibiu-gusterita-IDIRWD",
+     "creat": "2026-10-13"
+    },
+    {
+     "pret": 223700,
+     "url": "https://www.storia.ro/ro/oferta/casa-individuala-noua-117-2-mp-utili-garaj-si-gradina-gusterita-IDIRWm",
+     "creat": "2026-10-13"
+    },
+    {
+     "pret": 223700,
+     "url": "https://www.storia.ro/ro/oferta/casa-individuala-in-sibiu-110-mpu-teren-325-mp-4-camere-garaj-IDJ2iU",
+     "creat": "2026-10-28"
+    },
+    {
+     "pret": 223700,
+     "url": "https://www.storia.ro/ro/oferta/casa-individuala-renovata-4-camere-garaj-si-curte-proprie-gusterita-IDJht8",
+     "creat": "2026-11-18"
+    },
+    {
+     "pret": 223700,
+     "url": "https://www.storia.ro/ro/oferta/casa-individuala-cu-4-camere-300-mp-teren-117-mp-utili-gusterita-IDJhuK",
+     "creat": "2026-11-18"
+    },
+    {
+     "pret": 223700,
+     "url": "https://www.storia.ro/ro/oferta/casa-individuala-cu-4-camere-si-teren-300-mp-gusterita-sibiu-IDJibH",
+     "creat": "2026-11-19"
+    },
+    {
+     "pret": 229500,
+     "url": "https://www.storia.ro/ro/oferta/casa-de-vanzare-in-sibiu-proprietar-IDJcXI",
+     "creat": "2026-11-12"
+    },
+    {
+     "pret": 229900,
+     "url": "https://www.storia.ro/ro/oferta/cas-4-camere-de-vnzare-sibiu-guteria-120-mp-IDJdeG",
+     "creat": "2026-11-12"
+    },
+    {
+     "pret": 229900,
+     "url": "https://www.storia.ro/ro/oferta/casa-individuala-4-camere-teren-300-de-mp-zona-gusterita-sibiu-IDJk3x",
+     "creat": "2026-11-23"
+    },
+    {
+     "pret": 234900,
+     "url": "https://www.storia.ro/ro/oferta/casa-individuala-3-dormitoare-2-bai-in-sibiu-gusterita-IDIXgH",
+     "creat": "2026-10-21"
+    }
+   ],
+   "titlu": "CASĂ DE VÂNZARE ÎN GUȘTERIȚA | 4 CAMERE | CURTE | GRĂDINĂ | GARAJ",
+   "url": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc",
+   "scor": 82
+  },
+  {
+   "pret": 199000,
+   "mpu": 146,
+   "curte": 232,
+   "curte_sigura": true,
+   "teren": 326,
+   "demisol": false,
+   "zona": "Gusterita, Sibiu",
+   "an": "2000",
+   "stare": "ready_to_use",
+   "creat": "2026-07-29",
+   "sursa": "storia",
+   "repostat": true,
+   "alte": [
+    {
+     "pret": 199000,
+     "url": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-mobilata-4-camere-275807197",
+     "creat": "2026-10-17"
+    }
+   ],
+   "titlu": "Casă 4 camere | Gușterița, Sibiu | 146 mp, teren 326 mp",
+   "url": "https://www.storia.ro/ro/oferta/cas-4-camere-guteria-sibiu-146-mp-teren-326-mp-IDI2JG",
+   "scor": 82
   }
  ],
  "masini": [

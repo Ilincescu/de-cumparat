@@ -1,51 +1,36 @@
-# Raport 10 dec 2026
+# Raport 16 dec 2026
 
-**Rulare din cloud** (sarcina programata, fara laptop). Au lipsit **imobiliare.ro** (403 din cloud) si **Facebook Marketplace** (cere login din cloud), adica pasii b), c), e) si f), case si chirii. Verificarea VPN cu ipinfo.io a fost sarita: iesirea e prin Google Cloud.
+**Rulare completa de pe laptop (RELUARE).** Rularea din 15 dec a picat la push: intre timp se publicasera pe main commit-urile cu prompturile Gemini, iar push-ul nu mai era fast-forward. Azi HEAD era la zi cu GitHub, push-ul a mers. Iesire prin Digi (VPN oprit). Ultimul snapshot Storia inainte de azi e din 12 dec: in 13-15 dec n-a rulat nicio actualizare completa (nici sarcina din cloud).
 
-Prima rulare cu regulile noi de ieri (9 dec): plafonul casei 230.000 € si nicio casa cu demisol in top.
-
-**Surse citite:** Storia (case, apartamente, chirii; buildId nou luat cu GET), Autovit (plus dorintele si hibride.js), publi24, lajumate/homezz, agentiile, licitatiile si ANAF fara browser; OLX case si OLX chirii cu Playwright (script Node, rulate pe rand, nu in paralel ca ieri). Linkurile moarte au fost verificate. `update.js` a mers cap-coada fara erori, inclusiv push-ul.
+**Surse citite:** Storia, Autovit, publi24, lajumate/homezz, agentiile, licitatiile, ANAF (fara browser), plus toate cele sase fisiere din browser. `update.js` fara pasi esuati, `lipsa_browser` goala.
 
 **Din browser:**
-- OLX case: 17 anunturi OLX, toate deschise. 16 in oras, 5 trec filtrele, 0 noi.
-- OLX chirii: 111 (110 deschise), 73 intrate in chirii-externe.
+- OLX case: 15 anunturi OLX, toate deschise; 3 trec filtrele, 0 noi.
+- imobiliare.ro chirii 2 camere: 21 de pagini, 619 anunturi, 3 fara pret (un loc de parcare si doua fara suma pe card).
+- imobiliare.ro case: 25 de pagini, 734 de anunturi, 275 pana in 250.000 €. Deschise 2 (Turnisor 85.000 €, Central 170.000 €), apoi 403.
+- OLX chirii 2 camere: 99 (19 pagini), 18 fara suprafata scrisa.
+- Facebook case (cu cont): 242 de carduri, 156 de la parteneri sarite; 24 de descrieri citite. 4 trec filtrele, 0 noi.
+- Facebook chirii: 78 pastrate, 20 cu descriere.
 
-**Liste:** case 452 -> 450, apartamente 569 -> 560, masini 1.315 -> 1.342, biciclete 25.
-- publica.js: 22 de anunturi moarte scoase, 141 noi; curata.js a scos apoi 130 (date.json 1.140 -> 1.010).
-- Linkuri: date.json 645 vii, 22 moarte, 354 incerte (lasate in lista); masini.json 672 vii, 654 moarte, 16 incerte.
-- Surse fara browser: publi24 36 trec filtrele, lajumate 25, agentii 8, toate 0 noi; licitatii si ANAF 0 case.
-- Dorinte: Ford SUV verde 22 de anunturi (cel mai ieftin 19.850 €), MG EHS plug-in 26 (cel mai ieftin 14.790 €).
-- Oferte rare la masini: Peugeot 2008 1.2 PureTech, 8.540 € (34% sub mediana); Peugeot 2008 1.5 BlueHDI, 10.600 €; Kia Sportage, 11.950 €.
+**Liste:** case 447 -> 460, apartamente 532 -> 522, masini 1.450, biciclete 25.
 
-**Storia, 9 -> 10 dec:** 30 de anunturi noi, 48 disparute, 7 preturi schimbate (snapshot 1.462).
-- case noi: Terezian/Marmelada, str. Parului, 5 camere, 119 mp, teren 479 mp, 210.000 € (https://www.storia.ro/ro/oferta/casa-de-vanzare-5-camere-teren-479-mp-str-parului-cartier-terezian-IDJtMR) - n-a intrat in top; o vila la Tropinii Noi (in afara orasului); o casa noua la intrarea in Sura Mare (250.000 €); un duplex in Piata Cibin (245.000 €). Casa din Gusterita de pe Celibidache apare acum si ca anunt OLX preluat pe Storia (IDJcXI, 229.500 €).
-- disparute: printre ele casa din Gusterita de 129.000 € vizitata de Mihai (IDJguC, era deja respinsa) si casa de 5 camere din Terezian de 230.000 €.
-- Casa din Gusterita discutata ieri (P+M, 4 camere): fara schimbare de pret, 223.600 € la I-Imob, 223.700 € la proprietar pe OLX.
+**Storia, 12 -> 16 dec:** 85 de anunturi noi, 127 disparute, 29 de preturi schimbate.
 
-**Respinse azi: 1.**
-- **Lazaret, "proprietate cu 2 constructii si teren 568 mp", 200.000 €** (IDJubt, DECENT Real Estate) - urcase pe locul 1 la case. Descrierea spune ca sunt doua corpuri de cladire din 1970 (S+P 95,6 mp la sol si P 40 mp), ambele de demolat (proprietarul are acord de demolare), corpul 1 cu subsol: e teren de constructie, nu casa. Adaugata in tools/respinse.json, apoi `node tools/azi.js --scrie`.
-- Observatie (fara modificare de cod): descrierea are diacriticele ca entitati HTML (`dou&#259; corpuri`, `cl&#259;diri`), asa ca filtrele pe "doua corpuri" si "subsol" din azi.js n-au prins-o. Acelasi lucru apare si la alte anunturi GRN/DECENT; merita decodate entitatile inainte de filtre.
+**Respinse azi: 1 casa (3 anunturi).**
+- **Veteranilor de Razboi, 133 mp, teren 500 mp, 165.000 €** (https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-in-sibiu-la-pret-de-apartament-IDJvh9, aceeasi pe lajumate si imobiliare.ro) - urcase pe locul 1. Toate cele 6 poze din interior arata casa la rosu: caramida fara tencuiala, fara sapa, fara instalatii. E aceeasi casa care a stat pe Storia la 250.000 € cu "interior la rosu" in titlu (IDIia1). Trecuta in tools/respinse.json.
 
-**Top case dupa respingere:**
-1. Gusterita, 2 camere, 77 mp, 145.000 € - https://www.storia.ro/ro/oferta/casa-la-pret-de-apartament-in-gusterita-oportunitate-rara-IDFYSP (13 poze, aceleasi)
-2. Terezian/Marmelada, 2 camere, 90 mp, 180.000 € - https://www.storia.ro/ro/oferta/cas-2-camere-de-vnzare-sibiu-terezian-90-mp-IDBsmy (5 poze, aceleasi)
-3. Gusterita, P+M, 110-124 mp, 223.700 € - https://www.storia.ro/ro/oferta/casa-individuala-in-sibiu-110-mpu-teren-325-mp-4-camere-garaj-IDJ2iU (8 poze, vazute pe 9 dec: renovata, gradina verde in spate, scara interioara spre mansarda, fara igrasie vizibila). E aceeasi casa ca IDIrXe (223.600 €) si ca anuntul de proprietar de pe OLX (223.700 €, fara comision).
+**Capcana prinsa si reparata:** casa din Selimbar de pe strada Bujorului (https://lajumate.ro/ad/casa-individuala-de-vanzare-cu-5-camere-pe-strada-bujorului-17072484, 223.900 €) a intrat pe locul 2, desi descrierea scrie "Demisol + Parter + Mansarda". Casele din alte surse ajung in top doar cu titlul, iar regula "fara demisol" (9 dec) citea doar textul. Acum surse-case.js pune semnul `dm` in date.json din descrierea intreaga (si pe anunturile deja intrate), iar azi.js il citeste. 12 case cu demisol marcate; Bujorului a iesit din top.
 
-**Top apartamente:** neschimbat - Tiglari 30 mp 49.990 € (IDJejJ), Lazaret 36 mp 54.000 € (IDBcBD), Lacul lui Binder 40 mp 65.000 € (IDIp0J). Toate active, aceleasi poze.
+**Top case (doar 2 trec de toate criteriile):**
+1. Selimbar, P+1, 5 camere, 160 mp, curte libera 305 mp, 197.000 € - https://www.olx.ro/d/oferta/casa-individuala-5-camere-si-470-mp-teren-in-selimbar-sibiu-IDjR5UM.html (17 poze vazute: locuita, o singura intrare, fara igrasie vizibila; nu scrie anul si strada).
+2. Gusterita, Celibidache 4, 104 mp, curte 192 mp, 223.300 € - https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc (casa vizionata pe 9 dec; pretul a scazut de la 223.700 la 223.300 €).
 
-**Masini, top:** pe locul 1 e tot Toyota C-HR 2026 la 5.257 € (preluat de pe OLX, pret nerealist, de ignorat). Sandero-ul de 14.900 € din Selimbar nu mai e (anunt sters). Urmeaza VW T-Cross 2026, Corunca, 16.100 €; Sandero Stepway ECO-G 120 Extreme 2026, Sfantu Gheorghe, 16.900 €.
+**Top apartamente:** neschimbat, toate trei verificate in poze, fara igrasie, scara interioara sau subsol:
+1. Tiglari / Lacul lui Binder, 38 mp, parter, 58.400 € - https://www.storia.ro/ro/oferta/apartament-2-camere-zona-lacul-lui-binder-IDIp0Z (6 poze, renovat, doua camere)
+2. Tiglari / Lacul lui Binder, 40 mp, parter, 65.000 € - https://www.storia.ro/ro/oferta/apartament-2-camere-zona-lacul-lui-binder-IDIp0J (8 poze; alt apartament decat cel de sus: alta baie, alta mobila)
+3. Lazaret, 36 mp, 54.000 € - https://www.storia.ro/ro/oferta/apartament-2-camere-zona-lazaret-IDBcBD (8 poze)
+
+**Masini, noi in top:** Audi Q2 2020, 60.000 km, 9.800 €, Timisoara (https://www.autovit.ro/autoturisme/anunt/audi-q2-ID7HRbv8.html); doua Peugeot 2008 PureTech 2021 (curea in ulei).
 
 **Ce a picat:**
-- Nimic din update.js.
-- imobiliare.ro si Facebook n-au fost citite (raman "DE RELUAT" in arhiva.js si lipsa_browser in ultima-rulare.json).
-
-## Completare de pe laptop (2026-12-10, 08:19)
-
-Iesire prin Digi (VPN oprit). `node tools/update.js --doar-browser`: nimic esuat, lipsa_browser goala.
-
-- **imobiliare.ro case:** 25 de pagini, 732 de anunturi, 271 pana in 250.000 €. Dupa filtre raman 132, toate deja in lista: 0 case noi. Descrieri deschise: 2 (casa din Turnisor de 85.000 € si casa din Bavaria Stadt de 193.900 €), apoi 403 la a treia cerere.
-- **imobiliare.ro chirii 2 camere:** 21 de pagini, 624 de anunturi, 3 fara pret. 580 intra in calculul chiriei.
-- **Facebook case:** 1.351 de carduri; dupa derulare lunga apar case din toata tara, deci am pastrat 50 (titlu de casa, primele carduri sau Sibiu/cartier in titlu), toate cu descriere. Dupa filtre raman 2, deja in lista: 0 noi.
-- **Facebook chirii:** 28 de anunturi cu descriere, 8 intra in calculul chiriei.
-- **OLX:** 17 case (0 noi) si 112 chirii de 2 camere (73 intra in calculul chiriei).
-- **Top:** neschimbat fata de dimineata la case si apartamente, deci n-a fost nevoie de verificat poze noi.
+- publi24: romimo.ro da 403 (`https://www.romimo.ro/case/vanzare/sibiu/sibiu/`). Ultima citire reusita e din 10 dec (tools/cautari.json), deci de 6 zile anunturile publi24 nu mai intra. Neinvestigat azi.

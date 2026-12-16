@@ -2,6 +2,30 @@
  "nota": "Ce a respins Mihai explicit. tools/azi.js nu i le mai arata. Cand respinge ceva nou, se adauga aici, nu in cod.",
  "case": [
   {
+   "id": "IDJvh9",
+   "ce": "Veteranilor de Razboi, casa P+E+M din 2021, 133 mp utili, teren 500 mp, garaj; aceeasi casa ca IDIia1 (250.000 EUR, 263 mp cu garajul, 'interior la rosu')",
+   "pret": 165000,
+   "zona": "Veterani",
+   "mpu": 133,
+   "motiv": "nefinisata in poze: interior la rosu - caramida fara tencuiala, fara sapa, fara instalatii, toate cele 6 poze din interior (regula 'la rosu / semifinisat' din criterii, 2026-12-16)"
+  },
+  {
+   "id": "https://lajumate.ro/ad/casa-individuala-de-vanzare-in-sibiu-la-pret-de-apartament-17307715",
+   "ce": "Veterani, aceeasi casa ca IDJvh9 (acelasi titlu, 165.000 EUR, 133 mp, teren 500 mp), pe lajumate",
+   "pret": 165000,
+   "zona": "Veterani",
+   "mpu": 133,
+   "motiv": "aceeasi casa ca IDJvh9: interior la rosu in poze (2026-12-16)"
+  },
+  {
+   "id": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-veterani-5-camere-276307985",
+   "ce": "Veterani, aceeasi casa ca IDJvh9 (acelasi titlu, 165.000 EUR, 133 mp, teren 500 mp), pe imobiliare.ro",
+   "pret": 165000,
+   "zona": "Veterani",
+   "mpu": 133,
+   "motiv": "aceeasi casa ca IDJvh9: interior la rosu in poze (2026-12-16)"
+  },
+  {
    "id": "IDIx6O",
    "ce": "Calea Surii Mici, 75 mp, curte 227 mp, de renovat",
    "pret": 135000,

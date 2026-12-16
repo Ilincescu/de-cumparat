@@ -772,7 +772,8 @@ function caseExterne() {
   return JSON.parse(fs.readFileSync(path.join(RADACINA, 'date.json'), 'utf8')).anunturi
     .filter(o => o.k === 'casa' && o.src && o.src !== 'storia' && !o.mort && !o.dup && !o.af && o.p && o.u)
     .map(o => ({
-      tip: 'casa', sursa: o.src, titlu: o.t, descriere: o.g || '', pret: o.p, mpu: o.a || null,
+      // dm = demisol in textul intreg, citit de surse-case.js (Selimbar, Bujorului, 2026-12-16)
+      tip: 'casa', sursa: o.src, titlu: o.t, descriere: (o.g || '') + (o.dm ? ' demisol' : ''), pret: o.p, mpu: o.a || null,
       camere: o.r || null, zona: o.z, url: o.u, creat: o.d,
       // d2 = duplex sau case insiruite, din textul intreg citit de surse-case.js. Fara el,
       // duplexul din Gusterita (imobiliare 275785753) a stat pe locul 5 (2026-12-11).

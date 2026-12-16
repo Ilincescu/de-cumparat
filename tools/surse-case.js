@@ -41,6 +41,11 @@ const EXCLUS = [
   ['nu e casa', /^apartament(?!\s+(la|de)\s+cas)|\bteren\s+intravilan\b(?!.*\bcas)|spa[tț]iu\s+comercial|\bhal[aă]\b|capsul|cas[aă]\s+mobil|glamping|c[aă]su[tț][aăe]|modular|container/i],
   ['alt judet', /v[aâ]lcea|\bbran\b|bra[sș]ov|bruiu|[sș]omartin|\bcomuna\b|\bcom\.|\bsat(ul|ului)?\b|[sș]eica|mic[aă]sasa|\bla\s+[tț]ar[aă]\b|\bjud(e[tț]ul)?\.?\s+(?!sibiu)[a-zăâîșț]{3,}|\bloc\.\s*(?!sibiu)[a-zăâîșț]{3,}/i],
 ];
+// Acelasi DEMISOL ca in azi.js. In date.json ajunge doar titlul, nu descrierea, deci
+// regula "fara demisol" (Mihai, 2026-12-09) nu vedea demisolul caselor din alte surse:
+// casa din Selimbar, str. Bujorului (lajumate, "Demisol + Parter + Mansarda") a intrat
+// pe locul 2 in top pe 2026-12-16. Semnul dm il duce in date.json, ca d2 la duplex.
+const DEMISOL = /(?<!(f[aă]r[aă]|nu\s+are)\s+)demisol|\bD\s*\+\s*P\b/i;
 // Sub 20.000 € nu e pretul unei case din oras: e chirie, pret pe mp sau avans.
 const PRET_MINIM = 20000;
 
@@ -74,6 +79,7 @@ function inFormaListei(x, zone) {
     gm: curte || null,
     c: /singur[aă]?\s+[iî]n\s+curte|curte\s+proprie/i.test(text) ? 'proprie' : null,
     d2: /duplex|triplex|cvadruplex|[iî]n[sș]iruit/i.test(text) || undefined,
+    dm: DEMISOL.test(text) || undefined,
     fc: FARA_COMISION.test(text) || undefined,
     src: x.src,
     u: x.url,
@@ -428,6 +434,9 @@ function noteaza(sursa, ce, date) {
     Object.entries(motive).forEach(([m, n]) => console.log(`  ${n} scoase: ${m}`));
     noi.sort((a, b) => a.p - b.p).forEach(o => console.log(`  + ${String(o.p).padStart(7)} € · ${o.t.slice(0, 60)} · ${o.u}`));
     if (SCRIE) {
+      // Si cele deja in date.json, intrate inainte de semnul dm
+      const dupaUrl = new Map(date.anunturi.map(o => [o.u, o]));
+      bune.forEach(x => { const o = dupaUrl.get(x.url); if (o && !o.dm && DEMISOL.test(`${x.titlu} ${x.descriere}`)) o.dm = true; });
       date.anunturi.push(...noi);
       noi.forEach(o => existente.add(o.u));
       noteaza(nume, 'case in orasul Sibiu', { gasite: lista.length, noi: noi.length });
