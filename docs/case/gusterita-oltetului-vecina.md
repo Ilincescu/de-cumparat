@@ -125,6 +125,7 @@ Faptele vin din fișă și din actele primite; nu am verificat nimic la fața lo
 ## Istoric
 | Data | Ce s-a întâmplat |
 |---|---|
+| 2026-12-17 | "nu merge o structura pentru ceva plante, sau vita pentru intimitate in loc de acei arbusti ?" → "inlocuieste randul de tuia cu structura cu vita dar sa fie cum ar arata la maturitate cand vreau sa am intimitate". Pe schiță: structură cu viță de 3,5 m la 2,5 m de zidul de nord, desenată la maturitate; tuia lipită de zid rămâne. |
 | 2026-12-17 | "eu vreau plantele de la zid sa fie mult mai inalte ca zidul le vreau tocmai sa pot inalta gardul cumva sa cresc intimitatea nu e suficient asa si vreau casa alta culoare mai buna". Pe schiță: rând de tuia de 3,5–4 m lipit de zid (răzor 0,7 m), în loc de cățărătoare; aleea de pe lungimea gazonului scade la 1 m. Culoarea casei: de ales. |
 | 2026-12-17 | "nu merge facut ceva pe langa aceste garduri sa arate mai bine dar sa fie pastrati ?" → "da, adaugă pe schiță răzorul cu cățărătoare pe zid". Adăugat răzor de 0,4 m cu cățărătoare pe zidul de nord, pe lungimea gazonului. Cine deține zidul: neștiut. Adresa vecinului din dreapta: neconfirmată (probabil nr. 22 după Google, interpolat). |
 | 2026-12-17 | "pe gardul din dreapta nu e nici o diferenta pentru a face intimitate de cate ori am zis asta ?" Adăugat pe schiță un rând de tuia de 3,5–4 m la 2,5 m de zidul de nord (calcul cu ochii vecinului la ~4,5 m, nemăsurat); gazonul scade la ~54 mp. Întrebare deschisă: "poate sa pun eu ceva vita sau deasupra la curte ?" |
