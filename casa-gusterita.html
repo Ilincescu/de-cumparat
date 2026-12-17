@@ -115,6 +115,20 @@
     .g-piata .rep{stroke:#191919}
     .g-leg .l-veche{background:#1b64be}.g-leg .l-mijloc{background:#519ced}
   }
+
+  /* schite mansarda */
+  .pl{width:100%;max-width:640px;height:auto;display:block;margin:8px 0}
+  .pl .perete{fill:var(--surface-2);stroke:var(--ink);stroke-width:4}
+  .pl .panta{fill:url(#hasura)}
+  .pl .mob{fill:var(--accent-soft);stroke:var(--accent);stroke-width:2}
+  .pl .cap{fill:var(--accent)}
+  .pl .mobtxt{fill:var(--ink);font-size:13px;text-anchor:middle}
+  .pl .mic{font-size:10px}
+  .pl .cota{stroke:var(--muted);stroke-width:1.2;fill:none}
+  .pl .cotat{fill:var(--muted);font-size:13px;text-anchor:middle}
+  .pl .liber{stroke:var(--warn);stroke-width:1.5;stroke-dasharray:4 3;fill:none}
+  .pl .libert{fill:var(--warn);font-size:12px;text-anchor:middle;font-weight:600}
+  .pl .gri{fill:var(--faint);font-size:12px}
 </style>
 </head>
 <body>
@@ -258,6 +272,98 @@
   </tbody>
 </table></div>
 <p class="legend">Textele de lege au fost citite pe 12 decembrie 2026. Prețurile evaluărilor vin din site-uri comerciale, nu din tarife oficiale. Curs 1 € = 5,3491 lei, 11 decembrie 2026.</p>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <marker id="sg" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a9890"/></marker>
+  <pattern id="hasura" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#a8521f" stroke-width="2" opacity=".45"/></pattern>
+</defs></svg>
+
+<h2 id="schite-mansarda">Mansarda: încap paturile? Schițe la scară, cu dimensiuni</h2>
+<p><b>Pe scurt:</b> da, încap. Patul de 200 × 200 cm în dormitorul mare are loc larg. Patul de 160 × 200 cm în camera de 13,6 mp încape, dar strâns: dulapul trebuie să stea lângă ușă, nu lângă pat. Biroul intră în camera de 9,2 mp. Schițele sunt desenate la scară (1 m = 100 de unități), cu planul agentului pentru lungimile pereților și cu cifrele tale pentru pantă.</p>
+<p class="legend">Zona hașurată e sub pantă. Linia portocalie punctată e podea liberă. Ușile și ferestrele nu sunt desenate: nu le am poziționate sigur. Mobila e dimensiune de magazin, nu măsurată în casă.</p>
+
+<h3 style="font-size:14px;margin:18px 0 6px">1. Dormitorul mare, 5,20 × 3,35 m (17,4 mp), pat 200 × 200</h3>
+<svg class="pl" viewBox="0 0 640 430" role="img" aria-label="Dormitorul mare de 5,20 pe 3,35 metri cu pat de 200 pe 200, două noptiere și dulap de 240 pe 50">
+  <rect class="perete" x="60" y="50" width="520" height="335"/>
+  <line class="cota" x1="60" y1="30" x2="580" y2="30" marker-start="url(#sg)" marker-end="url(#sg)"/><text class="cotat" x="320" y="22">520 cm</text>
+  <line class="cota" x1="34" y1="50" x2="34" y2="385" marker-start="url(#sg)" marker-end="url(#sg)"/><text class="cotat" transform="translate(22 218) rotate(-90)">335 cm</text>
+  <rect class="mob" x="60" y="117.5" width="200" height="200"/><rect class="cap" x="60" y="117.5" width="8" height="200"/>
+  <text class="mobtxt" x="165" y="222">pat 200 × 200</text>
+  <rect class="mob" x="60" y="77.5" width="40" height="40"/><text class="mobtxt mic" x="80" y="101">40×40</text>
+  <rect class="mob" x="60" y="317.5" width="40" height="40"/><text class="mobtxt mic" x="80" y="341">40×40</text>
+  <rect class="mob" x="530" y="97.5" width="50" height="240"/><text class="mobtxt" transform="translate(560 217) rotate(-90)">dulap 240 × 50</text>
+  <line class="liber" x1="262" y1="217" x2="528" y2="217" marker-start="url(#sg)" marker-end="url(#sg)"/><text class="libert" x="395" y="207">270 cm liber</text>
+  <line class="liber" x1="160" y1="50" x2="160" y2="117.5" marker-start="url(#sg)" marker-end="url(#sg)"/><text class="libert" x="197" y="88">67 cm</text>
+  <line class="liber" x1="160" y1="317.5" x2="160" y2="385" marker-start="url(#sg)" marker-end="url(#sg)"/><text class="libert" x="197" y="356">67 cm</text>
+  <text class="gri" x="60" y="415">Panta, geamul din acoperiș și ușa nu sunt desenate: nu le-am măsurat.</text>
+</svg>
+<ul>
+  <li><b>Patul cu capul pe peretele scurt:</b> 67 cm liberi de fiecare parte (335 − 200 = 135, împărțit la doi). Noptierele de 40 cm intră în acești 67.</li>
+  <li><b>Dulapul de 240 × 50 pe peretele din față:</b> între piciorul patului și dulap rămân 270 cm.</li>
+  <li><b>Neștiut:</b> unde coboară panta în camera asta. Dacă ea trece pe lângă un perete lung, partea de lângă acel perete e joasă și noptiera de acolo poate să nu încapă. Se vede la măsurat.</li>
+</ul>
+
+<h3 style="font-size:14px;margin:18px 0 6px">2. Camera mică, 2,95 × 4,60 m (13,6 mp), pat 160 × 200</h3>
+<svg class="pl" viewBox="0 0 420 530" role="img" aria-label="Camera de 2,95 pe 4,60 metri cu pat de 160 pe 200, două noptiere și dulap de 100 pe 50 lângă ușă">
+  <rect class="perete" x="60" y="50" width="295" height="460"/>
+  <rect class="panta" x="60" y="50" width="295" height="85"/>
+  <line class="cota" x1="60" y1="30" x2="355" y2="30" marker-start="url(#sg)" marker-end="url(#sg)"/><text class="cotat" x="207" y="22">295 cm</text>
+  <line class="cota" x1="34" y1="50" x2="34" y2="510" marker-start="url(#sg)" marker-end="url(#sg)"/><text class="cotat" transform="translate(22 280) rotate(-90)">460 cm</text>
+  <line class="cota" x1="380" y1="50" x2="380" y2="135" marker-start="url(#sg)" marker-end="url(#sg)"/><text class="cotat" x="400" y="96">85 cm</text>
+  <rect class="mob" x="127.5" y="50" width="160" height="200"/><rect class="cap" x="127.5" y="50" width="160" height="8"/>
+  <text class="mobtxt" x="207.5" y="160">pat 160 × 200</text>
+  <rect class="mob" x="87.5" y="50" width="40" height="40"/><text class="mobtxt mic" x="107.5" y="74">40×40</text>
+  <rect class="mob" x="287.5" y="50" width="40" height="40"/><text class="mobtxt mic" x="307.5" y="74">40×40</text>
+  <rect class="mob" x="60" y="330" width="50" height="100"/><text class="mobtxt" transform="translate(90 380) rotate(-90)">dulap 100 × 50</text>
+  <line class="liber" x1="60" y1="190" x2="127.5" y2="190" marker-start="url(#sg)" marker-end="url(#sg)"/><text class="libert" x="94" y="182">67 cm</text>
+  <line class="liber" x1="287.5" y1="190" x2="355" y2="190" marker-start="url(#sg)" marker-end="url(#sg)"/><text class="libert" x="321" y="182">67 cm</text>
+  <line class="liber" x1="207" y1="252" x2="207" y2="508" marker-start="url(#sg)" marker-end="url(#sg)"/><text class="libert" x="262" y="385">260 cm liber</text>
+</svg>
+<ul>
+  <li><b>Pat 160 × 200 cu capul pe peretele din spate:</b> 67 cm liberi pe fiecare parte, deci și două noptiere de 40 cm.</li>
+  <li><b>Dulapul nu poate sta lângă pat:</b> 67 − 50 = 17 cm între pat și dulap, nu se trece. Pus lângă ușă, pe peretele stâng, rămân 80 cm între piciorul patului și dulap.</li>
+  <li><b>Comoda nu mai are loc lângă pat.</b> Pe lungimea camerei rămân 260 cm liberi de la piciorul patului până la peretele din față; unde ar sta comoda se hotărăște la fața locului, fiindcă peretele din dreapta are fereastră.</li>
+  <li><b>Pantă:</b> am desenat banda de 85 cm pe peretele din spate, sub capul patului. Peretele cu panta nu e verificat. Capul patului e sub pantă pe primii 85 cm, deci contează cât de sus e tavanul lângă perete: se măsoară.</li>
+</ul>
+
+<h3 style="font-size:14px;margin:18px 0 6px">3. Camera de birou, 3,20 × ~2,88 m (9,2 mp)</h3>
+<svg class="pl" viewBox="0 0 440 410" role="img" aria-label="Camera de 3,20 pe aproximativ 2,88 metri cu birou de 160 pe 70, dulap și poliță joasă sub pantă">
+  <rect class="perete" x="60" y="70" width="320" height="288"/>
+  <rect class="panta" x="210" y="70" width="170" height="288"/>
+  <line class="cota" x1="60" y1="12" x2="380" y2="12" marker-start="url(#sg)" marker-end="url(#sg)"/><text class="cotat" x="220" y="8" style="font-weight:600">320 cm</text>
+  <line class="cota" x1="60" y1="40" x2="210" y2="40" marker-start="url(#sg)" marker-end="url(#sg)"/><text class="cotat" x="135" y="34">150 cm, tavan 210</text>
+  <line class="cota" x1="210" y1="40" x2="380" y2="40" marker-start="url(#sg)" marker-end="url(#sg)"/><text class="cotat" x="295" y="34">170 cm sub pantă</text>
+  <line class="cota" x1="34" y1="70" x2="34" y2="358" marker-start="url(#sg)" marker-end="url(#sg)"/><text class="cotat" transform="translate(22 214) rotate(-90)">~288 cm</text>
+  <rect class="mob" x="60" y="70" width="160" height="70"/><text class="mobtxt" x="140" y="110">birou 160 × 70</text>
+  <circle class="mob" cx="140" cy="178" r="22"/><text class="mobtxt mic" x="140" y="182">scaun</text>
+  <rect class="mob" x="60" y="240" width="50" height="118"/><text class="mobtxt" transform="translate(90 300) rotate(-90)">dulap 118 × 50</text>
+  <rect class="mob" x="345" y="160" width="35" height="180"/><text class="mobtxt" transform="translate(367 250) rotate(-90)">poliță joasă</text>
+  <line class="liber" x1="112" y1="305" x2="343" y2="305" marker-start="url(#sg)" marker-end="url(#sg)"/><text class="libert" x="227" y="295">235 cm liber</text>
+</svg>
+<ul>
+  <li><b>Birou de 160 × 70 la peretele de la capăt</b> (acolo e fereastra, după poze; poziția exactă n-am verificat-o). Scaunul se trage 90 cm în față și mai rămân ~130 cm până la peretele din față.</li>
+  <li><b>Dulap de 50 cm adâncime pe partea cu tavan de 210 cm.</b> Biroul iese 10 cm în zona de sub pantă; la înălțimea unui birou, de 75 cm, nu deranjează.</li>
+  <li><b>Poliță joasă sub pantă</b>, 35 cm adâncime. Cât de sus poate fi, depinde de înălțimea tavanului la 35 cm de perete, pe care nu o știu.</li>
+  <li><b>Lungimea de 288 cm e calculată</b>: 9,2 mp împărțit la 3,2 m. Dacă lungimea reală e alta, se schimbă doar spațiul liber de pe lungime.</li>
+</ul>
+
+<h3 style="font-size:14px;margin:18px 0 6px">De măsurat la a doua vizionare</h3>
+<ul>
+  <li>Înălțimea tavanului la baza pantei, în toate cele trei camere, și pe ce perete coboară panta.</li>
+  <li>Lungimea reală a camerei de birou și a dormitorului mare, lățimea ușilor.</li>
+  <li>Poziția ușii și a ferestrei în camera mică, ca să mut dulapul unde trebuie.</li>
+</ul>
+
+<div class="scroller"><table>
+  <thead><tr><th>Cifră din schițe</th><th>De unde vine</th></tr></thead>
+  <tbody>
+    <tr><td>5,20 × 3,35 m (dormitorul mare), 2,95 × 4,60 m (camera de 13,6 mp), 9,2 mp (a treia cameră)</td><td>planul trimis de agent, camere cotate de la perete la perete; fișa casei, <code>docs/case/gusterita-celibidache-4.md</code></td></tr>
+    <tr><td>Camera mică: 210 cm maxim, bandă înclinată de 85 cm</td><td>Mihai, în conversație, 17 decembrie 2026</td></tr>
+    <tr><td>Camera de birou: 3,20 m lățime, din care 150 cm cu tavan de 210 cm și 170 cm înclinat</td><td>Mihai, în conversație, 17 decembrie 2026</td></tr>
+    <tr><td>~288 cm lungimea camerei de birou</td><td>calcul: 9,2 mp ÷ 3,2 m, neverificat</td></tr>
+    <tr><td>Pat 200 × 200 și 160 × 200, noptiere 40 × 40, dulapuri de 50 adâncime, birou 160 × 70</td><td>dimensiuni obișnuite de mobilă, alese de noi, nu măsurate în casă</td></tr>
+  </tbody>
+</table></div>
 
 <h2 id="pret">E sub prețul pieței? Nu: pe metru pătrat e la mijlocul pieței din Gușterița</h2>
 <p><b>Cât plătești pe metru pătrat adevărat:</b> ~2.158 €/mp, socotit pe cei 103,64 mp din certificatul energetic, singura măsurătoare oficială pe care o ai. Pe cei 117,2 mp din tabelul agentului iese ~1.909 €/mp, dar ăla e un document nesemnat.</p>
