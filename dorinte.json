@@ -1,12 +1,12 @@
 {
- "actualizat": "2026-12-16",
+ "actualizat": "2026-12-18",
  "grupuri": [
   {
    "id": "ford-verde",
    "nume": "Ford SUV verde",
    "nota": "Urmarit din 4 noiembrie (\"Ford verde, daca vezi ceva sa imi zici\"). Puma si Kuga: motoarele 1.0 si 1.5 EcoBoost au cureaua in baie de ulei.",
    "reper": null,
-   "total": 21,
+   "total": 23,
    "anunturi": [
     {
      "m": "Ford Kuga 1.5 Ecoboost A8 FWD Titanium",
@@ -17,7 +17,7 @@
      "p": 19000,
      "z": "Pitesti",
      "u": "https://www.autovit.ro/autoturisme/anunt/ford-kuga-ver-1-5-ecoboost-a8-fwd-titanium-ID7HQtnk.html",
-     "d": "2026-11-17"
+     "d": "2026-12-16"
     },
     {
      "m": "Ford Kuga",
@@ -77,7 +77,7 @@
     "p": 14500,
     "nota": "50-60 km pe electric, motor 1.5 benzina"
    },
-   "total": 25,
+   "total": 22,
    "anunturi": [
     {
      "m": "MG EHS 1.5T-GDI Comfort",

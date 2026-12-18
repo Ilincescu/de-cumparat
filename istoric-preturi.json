@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-16",
+ "actualizat": "2026-12-18",
  "note": "Istoric de preturi. Cheia e ID-ul de la capatul linkului. Fiecare intrare are linkul, titlul si lista de preturi observate, cu data. Se scrie o valoare noua doar cand pretul se schimba.",
  "anunturi": {
   "IDIFiL": {
@@ -5897,6 +5897,10 @@
     {
      "d": "2026-11-20",
      "p": 71900
+    },
+    {
+     "d": "2026-12-18",
+     "p": 74900
     }
    ]
   },
@@ -15473,6 +15477,10 @@
     {
      "d": "2026-10-04",
      "p": 74001
+    },
+    {
+     "d": "2026-12-18",
+     "p": 76990
     }
    ]
   },
@@ -16043,6 +16051,10 @@
     {
      "d": "2026-10-04",
      "p": 77000
+    },
+    {
+     "d": "2026-12-18",
+     "p": 74500
     }
    ]
   },
@@ -16833,6 +16845,10 @@
     {
      "d": "2026-10-04",
      "p": 27500
+    },
+    {
+     "d": "2026-12-18",
+     "p": 31000
     }
    ]
   },
@@ -19295,6 +19311,10 @@
     {
      "d": "2026-10-04",
      "p": 77000
+    },
+    {
+     "d": "2026-12-18",
+     "p": 74500
     }
    ]
   },
@@ -23839,6 +23859,10 @@
     {
      "d": "2026-11-17",
      "p": 74900
+    },
+    {
+     "d": "2026-12-18",
+     "p": 75000
     }
    ]
   },
@@ -30755,6 +30779,10 @@
     {
      "d": "2026-11-21",
      "p": 107000
+    },
+    {
+     "d": "2026-12-18",
+     "p": 99900
     }
    ]
   },
@@ -31331,6 +31359,10 @@
     {
      "d": "2026-12-12",
      "p": 88900
+    },
+    {
+     "d": "2026-12-18",
+     "p": 87900
     }
    ]
   },
@@ -35737,6 +35769,10 @@
     {
      "d": "2026-11-28",
      "p": 76990
+    },
+    {
+     "d": "2026-12-18",
+     "p": 74490
     }
    ]
   },
@@ -37211,6 +37247,10 @@
     {
      "d": "2026-12-08",
      "p": 85000
+    },
+    {
+     "d": "2026-12-18",
+     "p": 79000
     }
    ]
   },
@@ -37409,6 +37449,10 @@
     {
      "d": "2026-12-02",
      "p": 69900
+    },
+    {
+     "d": "2026-12-18",
+     "p": 75000
     }
    ]
   },
@@ -45147,6 +45191,10 @@
     {
      "d": "2026-12-04",
      "p": 65800
+    },
+    {
+     "d": "2026-12-18",
+     "p": 65500
     }
    ]
   },
@@ -47511,6 +47559,10 @@
     {
      "d": "2026-12-02",
      "p": 101000
+    },
+    {
+     "d": "2026-12-18",
+     "p": 99000
     }
    ]
   },
@@ -47879,6 +47931,10 @@
     {
      "d": "2026-12-08",
      "p": 75000
+    },
+    {
+     "d": "2026-12-18",
+     "p": 74000
     }
    ]
   },
@@ -49579,6 +49635,10 @@
     {
      "d": "2026-12-09",
      "p": 93900
+    },
+    {
+     "d": "2026-12-18",
+     "p": 89900
     }
    ]
   },
@@ -51001,6 +51061,10 @@
     {
      "d": "2026-12-12",
      "p": 220000
+    },
+    {
+     "d": "2026-12-18",
+     "p": 210000
     }
    ]
   },
@@ -51141,6 +51205,10 @@
     {
      "d": "2026-12-12",
      "p": 64000
+    },
+    {
+     "d": "2026-12-18",
+     "p": 62000
     }
    ]
   },
@@ -51915,6 +51983,10 @@
     {
      "d": "2026-12-16",
      "p": 88900
+    },
+    {
+     "d": "2026-12-18",
+     "p": 87900
     }
    ]
   },
@@ -52095,6 +52167,10 @@
     {
      "d": "2026-12-16",
      "p": 92900
+    },
+    {
+     "d": "2026-12-18",
+     "p": 91900
     }
    ]
   },
@@ -52165,6 +52241,1156 @@
     {
      "d": "2026-12-14",
      "p": 197000
+    }
+   ]
+  },
+  "IDJyaD": {
+   "u": "https://www.storia.ro/ro/oferta/cas-modern-cu-4-camere-complet-mobilat-i-utilat-cartierul-arhi-IDJyaD",
+   "t": "Casă modernă cu 4 camere, complet mobilată și utilată – Cartierul Arhi",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 209990
+    }
+   ]
+  },
+  "IDJxSY": {
+   "u": "https://www.storia.ro/ro/oferta/casa-de-vanzare-79-mp-camere-in-curte-comuna-si-574-mp-teren-gusterita-IDJxSY",
+   "t": "Casa de vanzare 79 mp camere in curte comuna si 574 mp teren Gusterita",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 115000
+    }
+   ]
+  },
+  "IDJxCi": {
+   "u": "https://www.storia.ro/ro/oferta/comision-0-casa-de-vanzare-75-mp-si-curte-256-mp-tiglari-sibiu-IDJxCi",
+   "t": "COMISION 0 Casa de vanzare 75 mp si curte 256 mp Tiglari Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 239000
+    }
+   ]
+  },
+  "IDJxuF": {
+   "u": "https://www.storia.ro/ro/oferta/casa-si-teren-sibiu-jud-sibiu-IDJxuF",
+   "t": "Casa si teren, Sibiu, Jud Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 262680
+    }
+   ]
+  },
+  "IDJxtz": {
+   "u": "https://www.storia.ro/ro/oferta/proiect-autorizat-de-reabilitare-casa-individuala-in-centrul-sibiului-IDJxtz",
+   "t": "Proiect autorizat de reabilitare casa individuala in centrul Sibiului",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 199000
+    }
+   ]
+  },
+  "IDJxqj": {
+   "u": "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-4-camere-117mpu-si-curte-libera-de-230mp-IDJxqj",
+   "t": "Casa individuala de vanzare 4 camere 117mpu si curte libera de 230mp",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 222900
+    }
+   ]
+  },
+  "IDJyqv": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-3-camere-de-vnzare-sibiu-turnior-57-mp-IDJyqv",
+   "t": "Apartament 3 camere de vânzare | Sibiu, Turnișor | 57 mp",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 106990
+    }
+   ]
+  },
+  "IDJynw": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-IDJynw",
+   "t": "apartament 2 camere",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 85000
+    }
+   ]
+  },
+  "IDJygR": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-3-camere-de-vanzare-mobilat-utilat-in-zona-lupeni-din-sibiu-IDJygR",
+   "t": "Apartament 3 camere de vanzare mobilat utilat in zona Lupeni din Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 65000
+    }
+   ]
+  },
+  "IDJyeE": {
+   "u": "https://www.storia.ro/ro/oferta/garsoniera-12-mp-etaj-7-vedere-panoramica-hipodrom-1-sibiu-IDJyeE",
+   "t": "Garsoniera 12 mp | Etaj 7 | Vedere panoramica | Hipodrom 1 | Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 19990
+    }
+   ]
+  },
+  "IDJydZ": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-3-camere-de-vnzare-sibiu-hipodrom-1-64-mp-IDJydZ",
+   "t": "Apartament 3 camere de vânzare | Sibiu | Hipodrom 1 | 64 mp",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 109999
+    }
+   ]
+  },
+  "IDJy8B": {
+   "u": "https://www.storia.ro/ro/oferta/vnd-apartament-cu-2-camere-decomandat-situat-ntr-un-ansamblu-nou-IDJy8B",
+   "t": "Vând apartament cu 2 camere, decomandat, situat într-un ansamblu nou",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 109410
+    }
+   ]
+  },
+  "IDJy5y": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-de-vnzare-sibiu-turnior-50-mp-IDJy5y",
+   "t": "Apartament 2 camere de vânzare | Sibiu, Turnișor | 50 mp",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 100000
+    }
+   ]
+  },
+  "IDJy4F": {
+   "u": "https://www.storia.ro/ro/oferta/garsoniera-decomandata-balcon-zona-mihai-viteazul-IDJy4F",
+   "t": "Garsoniera decomandata balcon zona Mihai Viteazul",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 63000
+    }
+   ]
+  },
+  "IDJy33": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-cu-4-camere-de-vanzare-in-zona-rahovei-sibiu-IDJy33",
+   "t": "Apartament cu 4 camere de vanzare in zona Rahovei Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 58000
+    }
+   ]
+  },
+  "IDJy1W": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-balcon-zona-tilisca-IDJy1W",
+   "t": "Apartament 2 camere balcon zona Tilisca",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 89000
+    }
+   ]
+  },
+  "IDJy1c": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-decomandate-si-balcon-zona-calea-dumbravii-sibiu-IDJy1c",
+   "t": "Apartament 2 camere decomandate si balcon zona Calea Dumbravii Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 109900
+    }
+   ]
+  },
+  "IDJy04": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-3-camere-decomandat-de-vnzare-sibiu-turnior-IDJy04",
+   "t": "Apartament 3 camere decomandat de vânzare | Sibiu, Turnișor",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 107000
+    }
+   ]
+  },
+  "IDJxZo": {
+   "u": "https://www.storia.ro/ro/oferta/garsonier-de-vnzare-sibiu-iglari-38-mp-parcare-IDJxZo",
+   "t": "Garsonieră de vânzare | Sibiu, Țiglari | 38 mp | parcare",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 65000
+    }
+   ]
+  },
+  "IDJxTV": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-de-vnzare-sibiu-cedonia-47-mp-IDJxTV",
+   "t": "Apartament 2 camere de vânzare | Sibiu, Cedonia | 47 mp",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 95000
+    }
+   ]
+  },
+  "IDJxSF": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-de-vnzare-sibiu-turnior-54-mp-IDJxSF",
+   "t": "Apartament 2 camere de vânzare | Sibiu, Turnișor | 54 mp",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 109000
+    }
+   ]
+  },
+  "IDJxSE": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-de-vnzare-sibiu-turnior-intabulat-IDJxSE",
+   "t": "Apartament 2 camere de vânzare | Sibiu, Turnișor | intabulat",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 109000
+    }
+   ]
+  },
+  "IDJxRE": {
+   "u": "https://www.storia.ro/ro/oferta/comision-0-3-camere-decomandate-vasile-aaron-83-000-eur-negociabil-IDJxRE",
+   "t": "Comision 0%, 3 camere decomandate, Vasile Aaron, 83.000 EUR negociabil",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 83000
+    }
+   ]
+  },
+  "IDJxOQ": {
+   "u": "https://www.storia.ro/ro/oferta/garsoniera-la-cheie-intabulata-balcon-incalzire-pardoseala-IDJxOQ",
+   "t": "Garsoniera la cheie, intabulata, balcon  - incalzire pardoseala",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 80700
+    }
+   ]
+  },
+  "IDJxNL": {
+   "u": "https://www.storia.ro/ro/oferta/garsoniera-renovata-cu-parcare-privata-in-fata-balconului-magnolia-IDJxNL",
+   "t": "Garsoniera renovata, cu parcare privata in fata balconului – Magnolia",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 65000
+    }
+   ]
+  },
+  "IDJxM6": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-de-vnzare-sibiu-cedonia-45-mp-IDJxM6",
+   "t": "Apartament 2 camere de vânzare | Sibiu, Cedonia | 45 mp",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 89990
+    }
+   ]
+  },
+  "IDJxJ0": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-de-vanzare-49-renovat-complet-rahovei-sibiu-IDJxJ0",
+   "t": "Apartament 2 camere de vanzare 49 renovat complet Rahovei Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 94990
+    }
+   ]
+  },
+  "IDJxF5": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-de-vnzare-sibiu-iglari-lacul-lui-binder-IDJxF5",
+   "t": "Apartament 2 camere de vânzare | Sibiu, Țiglari | Lacul lui Binder",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 86000
+    }
+   ]
+  },
+  "IDJxB2": {
+   "u": "https://www.storia.ro/ro/oferta/garsonier-de-vnzare-sibiu-lazaret-21-mp-IDJxB2",
+   "t": "Garsonieră de vânzare | Sibiu, Lazaret | 21 mp",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 37000
+    }
+   ]
+  },
+  "IDJxyg": {
+   "u": "https://www.storia.ro/ro/oferta/garsoniera-20mp-etaj-intermediar-1-pretabil-investitie-vasile-aa-IDJxyg",
+   "t": "Garsoniera 20mp | etaj intermediar 1 | pretabil investitie | Vasile Aa",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 38000
+    }
+   ]
+  },
+  "IDJxxR": {
+   "u": "https://www.storia.ro/ro/oferta/garsoniera-decomandata-bulevardul-mihai-viteazu-IDJxxR",
+   "t": "Garsoniera decomandata Bulevardul Mihai Viteazu",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 67000
+    }
+   ]
+  },
+  "IDJxxt": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-de-vanzare-etaj-2-tiglari-sibiu-comision-0-IDJxxt",
+   "t": "Apartament 2 camere de vanzare etaj 2 Tiglari Sibiu Comision 0",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 60000
+    }
+   ]
+  },
+  "IDJxwa": {
+   "u": "https://www.storia.ro/ro/oferta/garsoniera-renovata-cu-parcare-in-fata-balconului-magnolia-comisi-IDJxwa",
+   "t": "Garsoniera renovata, cu parcare in fata balconului – Magnolia - Comisi",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 65000
+    }
+   ]
+  },
+  "IDJxup": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-decomandat-strand-IDJxup",
+   "t": "Apartament 2 camere - decomandat - Strand",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 105000
+    }
+   ]
+  },
+  "IDJxtD": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-renovat-cu-gradina-proprie-ultracentral-sibiu-comision-IDJxtD",
+   "t": "Apartament renovat, cu gradina proprie – Ultracentral Sibiu - Comision",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 98000
+    }
+   ]
+  },
+  "IDJxsd": {
+   "u": "https://www.storia.ro/ro/oferta/garsoniera-decomandata-mihai-viteazu-IDJxsd",
+   "t": "Garsoniera decomandata Mihai Viteazu",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 63000
+    }
+   ]
+  },
+  "IDJxpL": {
+   "u": "https://www.storia.ro/ro/oferta/garsoniera-cu-balcon-si-pivnita-etaj-3-zona-compa-IDJxpL",
+   "t": "Garsoniera cu balcon si pivnita etaj 3 zona Compa",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 54500
+    }
+   ]
+  },
+  "IDJxpu": {
+   "u": "https://www.storia.ro/ro/oferta/garsoniera-moderna-renovata-integral-cu-balcon-etaj-1-vasile-aaron-IDJxpu",
+   "t": "Garsoniera moderna renovata integral cu balcon etaj 1 Vasile Aaron",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 62500
+    }
+   ]
+  },
+  "IDJxpk": {
+   "u": "https://www.storia.ro/ro/oferta/garsoniera-renovata-recent-cu-parcare-in-fata-balconului-magnolia-IDJxpk",
+   "t": "Garsoniera renovata recent, cu parcare in fata balconului – Magnolia,",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 65000
+    }
+   ]
+  },
+  "IDJxnY": {
+   "u": "https://www.storia.ro/ro/oferta/aparatament-decomandat-2-camere-cu-pivnita-zona-centrala-sibiu-IDJxnY",
+   "t": "Aparatament decomandat 2 camere cu pivnita zona Centrala Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 104900
+    }
+   ]
+  },
+  "IDJtF1": {
+   "u": "https://www.storia.ro/ro/oferta/garsoniera-la-cheie-intabulata-balcon-6-mp-etaj-12-disponibila-im-IDJtF1",
+   "t": "Garsoniera la cheie, intabulata, balcon 6 mp - etaj 12, disponibila im",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 80700
+    }
+   ]
+  },
+  "IDI0Ka": {
+   "u": "https://www.storia.ro/ro/oferta/garsoniera-17-mp-zona-ipas-IDI0Ka",
+   "t": "Garsoniera 17 mp zona Ipas",
+   "preturi": [
+    {
+     "d": "2026-12-18",
+     "p": 27900
+    }
+   ]
+  },
+  "https://lajumate.ro/ad/casa-individuala-de-vanzare-in-sibiu-la-pret-de-apartament-17307715": {
+   "u": "https://lajumate.ro/ad/casa-individuala-de-vanzare-in-sibiu-la-pret-de-apartament-17307715",
+   "t": "Casa individuala de vanzare in Sibiu la pret de apartament",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 165000
+    }
+   ]
+  },
+  "https://lajumate.ro/ad/casa-de-vanzare-cu-6-camere-2-parcari-curte-libera-200-mp-in-17072389": {
+   "u": "https://lajumate.ro/ad/casa-de-vanzare-cu-6-camere-2-parcari-curte-libera-200-mp-in-17072389",
+   "t": "Casa de vanzare cu 6 camere 2 parcari curte libera 200 mp in",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 189990
+    }
+   ]
+  },
+  "https://lajumate.ro/ad/casa-intabulata-5-camere-3-bai-pivnita-terasa-comision-17072433": {
+   "u": "https://lajumate.ro/ad/casa-intabulata-5-camere-3-bai-pivnita-terasa-comision-17072433",
+   "t": "Casa intabulata 5 camere 3 bai - pivnita - terasa - COMISION",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 205000
+    }
+   ]
+  },
+  "https://lajumate.ro/ad/casa-individuala-de-vanzare-cu-5-camere-pe-strada-bujorului-17072484": {
+   "u": "https://lajumate.ro/ad/casa-individuala-de-vanzare-cu-5-camere-pe-strada-bujorului-17072484",
+   "t": "Casa individuala de vanzare cu 5 camere pe strada Bujorului",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 223900
+    }
+   ]
+  },
+  "https://lajumate.ro/ad/casa-tip-duplex-de-vanzare-cu-acces-auto-in-curte-zona-selim-17296817": {
+   "u": "https://lajumate.ro/ad/casa-tip-duplex-de-vanzare-cu-acces-auto-in-curte-zona-selim-17296817",
+   "t": "Casa tip duplex de vanzare cu acces auto in curte zona Selim",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 235000
+    }
+   ]
+  },
+  "https://lajumate.ro/ad/casa-individuala-cu-teren-250-mp-selimbar-16985759": {
+   "u": "https://lajumate.ro/ad/casa-individuala-cu-teren-250-mp-selimbar-16985759",
+   "t": "Casa individuala cu teren 250 mp Selimbar",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 235000
+    }
+   ]
+  },
+  "https://lajumate.ro/ad/de-vanzare-casa-cu-4-camere-si-curte-libera-de-380mp-zona-17072510": {
+   "u": "https://lajumate.ro/ad/de-vanzare-casa-cu-4-camere-si-curte-libera-de-380mp-zona-17072510",
+   "t": "Casa de vanzare cu 4 camere si curte libera de 380mp zona Se",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 238900
+    }
+   ]
+  },
+  "https://lajumate.ro/ad/casa-individuala-cu-teren-250-mp-selimbar-16985757": {
+   "u": "https://lajumate.ro/ad/casa-individuala-cu-teren-250-mp-selimbar-16985757",
+   "t": "Casa individuala cu teren 250 mp Selimbar",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 240000
+    }
+   ]
+  },
+  "https://www.maac.ro/casa-vila-4-camere-de-vanzare-turnisor-sibiu-cp3311123/": {
+   "u": "https://www.maac.ro/casa-vila-4-camere-de-vanzare-turnisor-sibiu-cp3311123/",
+   "t": "Casă 4 camere de vânzare | Sibiu, Turnișor | 140 mp",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 180000
+    }
+   ]
+  },
+  "https://www.maac.ro/casa-vila-5-camere-de-vanzare-turnisor-sibiu-cp3314416/": {
+   "u": "https://www.maac.ro/casa-vila-5-camere-de-vanzare-turnisor-sibiu-cp3314416/",
+   "t": "Casă 5 camere de vânzare | Sibiu, Turnișor | 240 mp",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 200000
+    }
+   ]
+  },
+  "https://www.facebook.com/marketplace/item/1003995122386018/": {
+   "u": "https://www.facebook.com/marketplace/item/1003995122386018/",
+   "t": "APARTANENT LA CASA TURNSIRO SIBIU",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 169000
+    }
+   ]
+  },
+  "https://www.facebook.com/marketplace/item/29911025035161484/": {
+   "u": "https://www.facebook.com/marketplace/item/29911025035161484/",
+   "t": "Casa triplex mobilată 3 camere, 2 băi și curte de vânzare în Selimbar Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 189900
+    }
+   ]
+  },
+  "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-3-camere-276305870": {
+   "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-3-camere-276305870",
+   "t": "Comision 0% Casa Individuala cu Curte si Gradina 232 mp - str. Varului Tiglari",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 125000
+    }
+   ]
+  },
+  "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-veterani-5-camere-276307985": {
+   "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-veterani-5-camere-276307985",
+   "t": "Casa individuala de vanzare in Sibiu la pret de apartament",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 165000
+    }
+   ]
+  },
+  "https://www.imobiliare.ro/oferta/duplex-de-vanzare-sibiu-trei-stejari-2-camere-276308049": {
+   "u": "https://www.imobiliare.ro/oferta/duplex-de-vanzare-sibiu-trei-stejari-2-camere-276308049",
+   "t": "Casa tip duplex | Teren 335 mp | Acces auto | Trei Stejari",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 190000
+    }
+   ]
+  },
+  "https://www.imobiliare.ro/oferta/duplex-de-vanzare-sibiu-hipodrom-1-mobilat-4-camere-276301569": {
+   "u": "https://www.imobiliare.ro/oferta/duplex-de-vanzare-sibiu-hipodrom-1-mobilat-4-camere-276301569",
+   "t": "Casa moderna cu 4 camere 2 bai si curte proprie in zona Arhitectilor",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 220000
+    }
+   ]
+  },
+  "https://www.imobiliare.ro/oferta/duplex-de-vanzare-sibiu-exterior-sud-4-camere-274740840": {
+   "u": "https://www.imobiliare.ro/oferta/duplex-de-vanzare-sibiu-exterior-sud-4-camere-274740840",
+   "t": "Casa 4 camere 3 bai zona Selimbar",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 230000
+    }
+   ]
+  },
+  "https://www.imobiliare.ro/oferta/duplex-de-vanzare-sibiu-exterior-sud-4-camere-275858461": {
+   "u": "https://www.imobiliare.ro/oferta/duplex-de-vanzare-sibiu-exterior-sud-4-camere-275858461",
+   "t": "Casa 4 camere 3 bai zona Selimbar",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 230000
+    }
+   ]
+  },
+  "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-exterior-est-mobilata-5-camere-276220254": {
+   "u": "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-exterior-est-mobilata-5-camere-276220254",
+   "t": "Casa cu 5 camere 160mp utili + curte 110 mp | Selimbar",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 238800
+    }
+   ]
+  },
+  "ID7HRbQa": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/ford-ecosport-ID7HRbQa.html",
+   "t": "Ford EcoSport",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 7500
+    }
+   ]
+  },
+  "ID7HR4y5": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-ver-tce-100-comfort-ID7HR4y5.html",
+   "t": "Dacia Duster TCe 100 Comfort",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 8990
+    }
+   ]
+  },
+  "ID7HRcbB": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/opel-crossland-x-ver-1-5-ultimate-ID7HRcbB.html",
+   "t": "Opel Crossland X 1.5 Ultimate",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 9449
+    }
+   ]
+  },
+  "ID7HRbjS": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/opel-crossland-x-ver-1-2-start-stop-2020-ID7HRbjS.html",
+   "t": "Opel Crossland X 1.2 Start/Stop 2020",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 9500
+    }
+   ]
+  },
+  "ID7HRbv8": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/audi-q2-ID7HRbv8.html",
+   "t": "Audi Q2",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 9800
+    }
+   ]
+  },
+  "ID7HRc7g": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-ver-tce-90-mt6-comfort-ID7HRc7g.html",
+   "t": "Dacia Sandero Stepway TCe 90 MT6 Comfort",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 9922
+    }
+   ]
+  },
+  "ID7HRbOi": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-ver-eco-g-100-mt6-expression-ID7HRbOi.html",
+   "t": "Dacia Sandero Stepway ECO-G 100 MT6 Expression",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 10990
+    }
+   ]
+  },
+  "https://www.autovit.ro/autoturisme/anunt/ford-ecosport-OLX_ID7HRbf0.html": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/ford-ecosport-OLX_ID7HRbf0.html",
+   "t": "Ford EcoSport",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 11200
+    }
+   ]
+  },
+  "ID7HRc96": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/ford-ecosport-ver-1-0-ecoboost-active-ID7HRc96.html",
+   "t": "Ford EcoSport 1.0 EcoBoost Active",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 11500
+    }
+   ]
+  },
+  "ID7HRbaK": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/ford-puma-ID7HRbaK.html",
+   "t": "Ford Puma",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 11990
+    }
+   ]
+  },
+  "https://www.autovit.ro/autoturisme/anunt/dacia-duster-OLX_ID7HRbVt.html": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-OLX_ID7HRbVt.html",
+   "t": "Dacia Duster",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 11999
+    }
+   ]
+  },
+  "ID7HRbiy": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/hyundai-kona-ver-1-0-t-gdi-2wd-comfort-ID7HRbiy.html",
+   "t": "Hyundai KONA 1.0 T-GDI 2WD Comfort",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 12000
+    }
+   ]
+  },
+  "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-OLX_ID7HRbhN.html": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-OLX_ID7HRbhN.html",
+   "t": "Dacia Sandero Stepway",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 12099
+    }
+   ]
+  },
+  "ID7HRbpQ": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/peugeot-2008-ver-puretech-130-eat8-allure-ID7HRbpQ.html",
+   "t": "Peugeot 2008 PureTech 130 EAT8 Allure",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 12200
+    }
+   ]
+  },
+  "ID7HRbud": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-ver-tce-100-2wd-prestige-ID7HRbud.html",
+   "t": "Dacia Duster TCe 100 2WD Prestige",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 12350
+    }
+   ]
+  },
+  "ID7HRbIA": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/peugeot-3008-ID7HRbIA.html",
+   "t": "Peugeot 3008",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 12490
+    }
+   ]
+  },
+  "ID7HRb27": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-ver-tce-150-2wd-gpf-sondermodell-adventure-ID7HRb27.html",
+   "t": "Dacia Duster TCe 150 2WD GPF Sondermodell Adventure",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 12650
+    }
+   ]
+  },
+  "ID7HRbIo": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/renault-captur-ver-tce-90-zen-ID7HRbIo.html",
+   "t": "Renault Captur TCe 90 Zen",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 12704
+    }
+   ]
+  },
+  "ID7HRcf7": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/nissan-juke-ver-dig-t-117-acenta-ID7HRcf7.html",
+   "t": "Nissan Juke DIG-T 117 Acenta",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 12900
+    }
+   ]
+  },
+  "ID7HRbcg": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/citroen-c5-aircross-ver-1-2-puretech-s-s-bvm6-live-pack-ID7HRbcg.html",
+   "t": "Citroën C5 Aircross 1.2 PureTech S&S BVM6 Live Pack",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 12900
+    }
+   ]
+  },
+  "ID7HRbaJ": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/ford-puma-ID7HRbaJ.html",
+   "t": "Ford Puma",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 12990
+    }
+   ]
+  },
+  "ID7HRbDy": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/ford-puma-ID7HRbDy.html",
+   "t": "Ford Puma",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 13370
+    }
+   ]
+  },
+  "ID7HRbaI": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/ford-puma-ID7HRbaI.html",
+   "t": "Ford Puma",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 13470
+    }
+   ]
+  },
+  "ID7HRc92": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/peugeot-2008-ver-puretech-130-eat8-gt-ID7HRc92.html",
+   "t": "Peugeot 2008 PureTech 130 EAT8 GT",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 13499
+    }
+   ]
+  },
+  "ID7HRc4B": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-ver-eco-g-100-comfort-ID7HRc4B.html",
+   "t": "Dacia Duster ECO-G 100 Comfort",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 13500
+    }
+   ]
+  },
+  "https://www.autovit.ro/autoturisme/anunt/dacia-duster-OLX_ID7HRbL9.html": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-OLX_ID7HRbL9.html",
+   "t": "Dacia Duster",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 13950
+    }
+   ]
+  },
+  "ID7HR9uv": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/renault-arkana-ver-e-tech-145-evolution-ID7HR9uv.html",
+   "t": "Renault Arkana E-Tech 145 Evolution",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 13989
+    }
+   ]
+  },
+  "ID7HRbbr": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/ford-puma-ver-1-0-ecoboost-mhev-aut-st-line-ID7HRbbr.html",
+   "t": "Ford Puma 1.0 EcoBoost MHEV Aut. ST Line",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 14450
+    }
+   ]
+  },
+  "ID7HRbsD": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-ver-blue-dci-115-4x4-expression-ID7HRbsD.html",
+   "t": "Dacia Duster Blue dCi 115 4X4 Expression",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 14650
+    }
+   ]
+  },
+  "ID7HRbyV": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/opel-mokka-ID7HRbyV.html",
+   "t": "Opel Mokka",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 14999
+    }
+   ]
+  },
+  "ID7HRbnI": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/volkswagen-t-roc-ver-1-0-tsi-advanced-ID7HRbnI.html",
+   "t": "Volkswagen T-Roc 1.0 TSI Advanced",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 15200
+    }
+   ]
+  },
+  "ID7HRbYi": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/renault-arkana-ID7HRbYi.html",
+   "t": "Renault Arkana",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 15400
+    }
+   ]
+  },
+  "ID7HRcce": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/hyundai-kona-ver-1-0-t-gdi-120-cp-7-dct-2wd-highway-ID7HRcce.html",
+   "t": "Hyundai KONA 1.0 T-GDI 120 CP 7 DCT 2WD Highway",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 15450
+    }
+   ]
+  },
+  "ID7HRbb1": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/citroen-c5-aircross-ver-1-5-bluehdi-s-s-eat8-feel-ID7HRbb1.html",
+   "t": "Citroën C5 Aircross 1.5 BlueHDi S&S EAT8 Feel",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 15499
+    }
+   ]
+  },
+  "ID7HRc0A": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-ver-blue-dci-115-prestige-ID7HRc0A.html",
+   "t": "Dacia Duster Blue dCi 115 Prestige",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 15700
+    }
+   ]
+  },
+  "ID7HRbLP": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/ssangyong-tivoli-ver-1-5-t-gdi-2wd-automatik-amber-ID7HRbLP.html",
+   "t": "SsangYong Tivoli 1.5 T-GDi 2WD Automatik Amber",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 15850
+    }
+   ]
+  },
+  "ID7HRc4s": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/jeep-renegade-ver-1-5-gse-t4-48v-e-hybrid-automatik-s-edition-ID7HRc4s.html",
+   "t": "Jeep Renegade 1.5 GSE T4 48V e-Hybrid Automatik S-Edition",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 15900
+    }
+   ]
+  },
+  "ID7HRbIQ": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-ver-tce-150-edc-extreme-ID7HRbIQ.html",
+   "t": "Dacia Duster TCe 150 EDC Extreme",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 15999
+    }
+   ]
+  },
+  "https://www.autovit.ro/autoturisme/anunt/dacia-duster-OLX_ID7HRbdE.html": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-OLX_ID7HRbdE.html",
+   "t": "Dacia Duster",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 15999
+    }
+   ]
+  },
+  "https://www.autovit.ro/autoturisme/anunt/dacia-duster-OLX_ID7HRbPZ.html": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-OLX_ID7HRbPZ.html",
+   "t": "Dacia Duster",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 16000
+    }
+   ]
+  },
+  "ID7HRbgB": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-ver-blue-dci-115-4wd-sondermodell-extreme-ID7HRbgB.html",
+   "t": "Dacia Duster Blue dCi 115 4WD Sondermodell Extreme",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 16250
+    }
+   ]
+  },
+  "ID7HRbQo": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/renault-captur-ver-tce-115-evolution-ID7HRbQo.html",
+   "t": "Renault Captur TCe 115 Evolution",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 16400
+    }
+   ]
+  },
+  "ID7HRc73": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-ver-tce-150-edc-expression-ID7HRc73.html",
+   "t": "Dacia Duster TCe 150 EDC Expression",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 16490
+    }
+   ]
+  },
+  "ID7HRc1d": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/mg-hs-ver-1-5-t-gdi-7dct-exclusive-ID7HRc1d.html",
+   "t": "MG HS 1.5 T-GDi 7DCT Exclusive",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 16700
+    }
+   ]
+  },
+  "ID7HRbGs": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-ID7HRbGs.html",
+   "t": "Dacia Duster",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 16790
+    }
+   ]
+  },
+  "ID7HRbpz": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/volkswagen-t-cross-ver-1-0-tsi-advanced-ID7HRbpz.html",
+   "t": "Volkswagen T-Cross 1.0 TSI Advanced",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 16800
+    }
+   ]
+  },
+  "ID7HRbgV": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/ford-kuga-ver-2-5-duratec-fhev-awd-titanium-ID7HRbgV.html",
+   "t": "Ford Kuga 2.5 Duratec FHEV AWD Titanium",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 16990
+    }
+   ]
+  },
+  "ID7HR91e": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-ver-eco-g-100-journeyplus-ID7HR91e.html",
+   "t": "Dacia Duster ECO-G 100 Journey+",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 17000
+    }
+   ]
+  },
+  "ID7HR4Qk": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/citroen-c5-aircross-ver-1-5-bluehdi-130-s-s-eat8-shine-ID7HR4Qk.html",
+   "t": "Citroën C5 Aircross 1.5 BlueHDi 130 S&S EAT8 Shine",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 17250
+    }
+   ]
+  },
+  "ID7HRbgl": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/hyundai-tucson-ver-1-6-l-150-cp-2wd-6mt-styleplus-ID7HRbgl.html",
+   "t": "Hyundai Tucson 1.6 l 150 CP 2WD 6MT Style+",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 17499
+    }
+   ]
+  },
+  "ID7HR5i2": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-ver-140-mhev-expression-ID7HR5i2.html",
+   "t": "Dacia Duster 140 MHEV Expression",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 17499
+    }
+   ]
+  },
+  "ID7HRbvJ": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-ver-tce-130-journey-ID7HRbvJ.html",
+   "t": "Dacia Duster TCe 130 Journey",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 17500
+    }
+   ]
+  },
+  "ID7HRbjp": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/renault-arkana-ver-e-tech-145-e-tech-engineered-ID7HRbjp.html",
+   "t": "Renault Arkana E-Tech 145 E-Tech Engineered",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 17500
+    }
+   ]
+  },
+  "https://elicitatii.anaf.ro/publicitate/produs/12600023292000000051114-autoturism-marca-dacia-model-logan": {
+   "u": "https://elicitatii.anaf.ro/publicitate/produs/12600023292000000051114-autoturism-marca-dacia-model-logan",
+   "t": "Dacia Logan",
+   "preturi": [
+    {
+     "d": "2026-12-16",
+     "p": 428
     }
    ]
   }
