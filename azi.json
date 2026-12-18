@@ -1,5 +1,5 @@
 {
- "generat": "2026-12-18 08:51",
+ "generat": "2026-12-18 08:57",
  "de_la": "2026-12-16",
  "pana_la": "2026-12-18",
  "case_noi": 3,
@@ -42,35 +42,6 @@
   },
   {
    "alte": [],
-   "pret": 110000,
-   "mpu": 87,
-   "zona": "Terezian, Sibiu",
-   "creat": "2025-11-11",
-   "stare": "ready_to_use",
-   "chirie": 600,
-   "chirie_din": "oras",
-   "chirie_n": 6,
-   "chirie_mp": [
-    74,
-    100
-   ],
-   "ani": 22.9,
-   "net": 4972,
-   "luni_goale": 1,
-   "cost_total": 113960,
-   "fara_comision": false,
-   "riscuri": [
-    "parter",
-    "nu scrie de centrală proprie"
-   ],
-   "la_casa": true,
-   "nou": false,
-   "titlu": "Apartament 2 camere la casa pivnita teren Zona Cibin",
-   "url": "https://www.storia.ro/ro/oferta/apartament-2-camere-la-casa-pivnita-teren-zona-cibin-IDFyxF",
-   "scor": 22.920353982300885
-  },
-  {
-   "alte": [],
    "pret": 60000,
    "mpu": 32,
    "zona": "Tiglari, Sibiu",
@@ -96,6 +67,40 @@
    "titlu": "Apartament 2 camere de vanzare etaj 2 Tiglari Sibiu Comision 0",
    "url": "https://www.storia.ro/ro/oferta/apartament-2-camere-de-vanzare-etaj-2-tiglari-sibiu-comision-0-IDJxxt",
    "scor": 23.267175572519083
+  },
+  {
+   "alte": [
+    {
+     "pret": 65500,
+     "url": "https://www.storia.ro/ro/oferta/apartament-2-camere-i-pretabil-investitie-i-lacul-lui-binder-IDB86s"
+    }
+   ],
+   "pret": 65000,
+   "mpu": 40,
+   "zona": "Tiglari, Sibiu",
+   "creat": "2026-09-02",
+   "chirie": 350,
+   "chirie_din": "oras",
+   "chirie_n": 53,
+   "chirie_mp": [
+    34,
+    46
+   ],
+   "ani": 23.3,
+   "net": 2892,
+   "luni_goale": 1,
+   "cost_total": 67340,
+   "fara_comision": false,
+   "riscuri": [
+    "zona din anunț Tiglari, pinul Storia Terezian",
+    "parter",
+    "bloc din 1977"
+   ],
+   "la_casa": false,
+   "nou": false,
+   "titlu": "Apartament 2 camere zona Lacul lui Binder",
+   "url": "https://www.storia.ro/ro/oferta/apartament-2-camere-zona-lacul-lui-binder-IDIp0J",
+   "scor": 23.284923928077454
   }
  ],
  "surse": [
