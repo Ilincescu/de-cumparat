@@ -24,6 +24,7 @@ let n = 0;
 date.anunturi.forEach(o => {
   const c = corectii.get(idAnunt(o.u));
   if (!c) return;
+  if (!c.mpu && c.curte == null && !c.teren) return;
   const ce = [];
   // O corectie se poate schimba a doua oara (casa de pe Celibidache: mpu 117 din tabelul
   // agentului, apoi 104 din certificatul energetic, apoi curtea din extrasul de carte

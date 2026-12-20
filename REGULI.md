@@ -272,6 +272,10 @@ curte cu 90 reali. `curteLibera` din `tools/azi.js` și `curteDinDescriere` din
 recitește singur, deci casa a primit o corecție cu sursă în `tools/corectii.json`.
 **Cartierul Arhitecților nu îi place Ralucăi** (2026-12-12: „in arhitectilor nu ai place lui
 ralu”). Nu e filtru, e un dezavantaj pe care îl scriu lângă orice casă de acolo.
+2026-12-20, la casa de 210.000 € (Storia IDJyVW, pusă la „Valea Aurie” de pinul Storia deși
+titlul zice Arhitecților): „nu e in valea aurie este in arhitectilor ... scrie in titlu” și
+„si noi nu prea vrem acolo”. Zona din titlu bate pinul; zona celor două anunțuri ale casei
+(IDJyVW, IDJyDD) e acum „Cartierul Arhitectilor” în `date.json`.
 
 **Lista de sub top arată o singură dată fiecare casă** (2026-12-12: „in lista de sub cele cu
 top 3 primele sunt ptr aceasi casa de pe sergiu celibidache, de ce sa le vad asa duplicat ce
