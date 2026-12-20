@@ -1,32 +1,29 @@
-# Raport 18 dec 2026
+# Raport 20 dec 2026
 
-**Rulare completa de pe laptop, fara pasii din browser.** Iesire prin Digi (AS8708, VPN oprit). Playwright nu s-a conectat la pornirea sesiunii (o singura incercare, apoi mai departe, cum cere regula), deci OLX, imobiliare.ro si Facebook (case si chirii) n-au fost citite azi. Pe 17 dec n-a rulat nicio actualizare (nici sarcina din cloud), deci diferentele sunt fata de 16 dec.
+**Reluare completa de pe laptop, cu pasii din browser.** Iesire prin Digi (AS8708, VPN oprit). Pe 19 dec n-a rulat nicio actualizare, deci diferentele sunt fata de 18 dec. In aceeasi dimineata au mai rulat, in paralel, sarcina din cloud si o completare de pe laptop (commiturile de la 08:41-08:57); toate sunt in `main`.
 
-**Surse citite:** Storia (1.294 de anunturi, 277 excluse automat), Autovit, lajumate/homezz (2 noi), agentiile (0 noi), licitatiile si ANAF (0 case in oras). `update.js` a mers pana la push.
+**Surse citite:** Storia (1.269 de anunturi, 271 excluse automat), Autovit, lajumate/homezz (162 de case in oras, 0 noi), agentiile (164 de case, 0 noi), licitatiile si ANAF (0 case in oras). Din browser:
+- OLX case: 16 anunturi OLX, toate cu descriere; 15 in oras, 4 trec filtrele, 0 noi.
+- OLX chirii 2 camere: 91 de anunturi (72 cu mp); 55 intra la chirii, 20 cu cartier.
+- Facebook case (cu cont): 697 de carduri, 51 de case din Sibiu pastrate, 51 cu descriere (4 au ramas taiate la "Vezi mai multe"); 22 in oras, 3 trec filtrele, 0 noi.
+- Facebook chirii: 92 de carduri pastrate din 591; doar 3 intra la chirii (restul n-au mp scris).
 
 **Ce a picat:**
+- imobiliare.ro: Cloudflare "Sorry, you have been blocked" de la prima cerere, si la case si la chirii, si la a doua incercare (09:03). 0 cereri reusite. `imobiliare-raw.json` si `imobiliare-chirii.json` raman in `lipsa_browser`.
 - publi24: romimo.ro da tot 403 (`https://www.romimo.ro/case/vanzare/sibiu/sibiu/`). Ultima citire reusita ramane 10 dec.
-- Toate cele sase fisiere din browser lipsesc azi (`lipsa_browser`): de reluat la urmatoarea rulare.
 
-**Liste:** case 460 -> 466, apartamente 522 -> 507, masini 1.481, biciclete 25.
+**Liste:** case 467, apartamente 506, masini 1.517, biciclete 25.
 
-**Storia, 16 -> 18 dec:** 64 de anunturi noi, 110 disparute, 17 preturi schimbate.
+**Linkuri moarte:** 831 de masini si 18 biciclete marcate moarte (410). La case, 393 de raspunsuri neclare (lasate in lista).
 
-**Linkuri moarte:** 18 biciclete si 804 masini marcate moarte (410).
+**Top case:**
+1. Arhitectilor, casa insiruita, 117 mp, teren 133 mp, 210.000 € - https://www.storia.ro/ro/oferta/casa-mobilata-117-mp-utili-curte-proprie-arhitectilor-IDJyVW (noua, pusa pe 19 dec). **20 de poze vazute:** fara igrasie, fara subsol. Trei niveluri: parter cu living, bucatarie si baie mica; etaj cu doua dormitoare si baie cu cada; mansarda deschisa cu pat, urcata pe o scara in spirala (poza 15). Calorifere in pozele 06, 12 si 14; descrierea scrie de centrala proprie pe gaz. "Insiruita" vine din fisa Storia (tipul cladirii "ribbon"). Curte mica, pavata pe jumatate, cu gratar si o fasie de iarba (pozele 19-20). Zona corectata azi de Mihai in `tools/corectii.json` (Arhitectilor, nu Valea Aurie).
+2. Gusterita, 104 mp, curte 192 mp, 222.900 € - https://www.storia.ro/ro/oferta/cas-individual-recent-renovat-guteria-4-camereteren-300-mp-IDJkQo. Printre anunturile ei e si IDJfcc, Celibidache 4, vizionata pe 9 dec (are fisa).
+3. Gusterita, langa Oltetului, 146 mp, teren 326 mp, 199.000 € - https://www.storia.ro/ro/oferta/cas-4-camere-guteria-sibiu-146-mp-teren-326-mp-IDI2JG (are fisa in docs/case).
 
-**Respins azi: 1 apartament.**
-- **Terezian / zona Cibin, apartament la casa, 87 mp, 110.000 €** (https://www.storia.ro/ro/oferta/apartament-2-camere-la-casa-pivnita-teren-zona-cibin-IDFyxF) - urcase pe locul 2. In poze: pivnita boltita cu varul cazut de pe bolta (poza 13) si bucataria cu fereastra sus, sub tavan, pe jumatate sub nivelul curtii (poza 9). Subsol/demisol e blocker la apartamente. Se incalzeste cu sobe de teracota. Trecut in tools/respinse.json.
+**Top apartamente (neschimbat fata de 18 dec, toate trei vazute atunci in poze):**
+1. Lazaret, 36 mp, 54.000 € - https://www.storia.ro/ro/oferta/apartament-2-camere-zona-lazaret-IDBcBD
+2. Tiglari, etaj 2, 32 mp, 60.000 €, comision 0 - https://www.storia.ro/ro/oferta/apartament-2-camere-de-vanzare-etaj-2-tiglari-sibiu-comision-0-IDJxxt
+3. Tiglari / Lacul lui Binder, 40 mp, 65.000 € - https://www.storia.ro/ro/oferta/apartament-2-camere-zona-lacul-lui-binder-IDIp0J
 
-**Top case (neschimbat fata de 16 dec):**
-1. Gusterita, Celibidache 4, 104 mp, curte 192 mp, 223.300 € - https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc (vizionata pe 9 dec, are fisa).
-2. Gusterita, langa Oltetului, 146 mp, teren 326 mp, 199.000 € - https://www.storia.ro/ro/oferta/cas-4-camere-guteria-sibiu-146-mp-teren-326-mp-IDI2JG (are fisa in docs/case).
-3. Lazaret, 80 mp, teren 320 mp, 170.000 € - https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-3-camere-275493759 - **poze nevazute azi**: imobiliare.ro da 403 si din laptop, nu are poze arhivate, iar anuntul ei de pe Storia (IDH24t) a disparut. E aceeasi casa analizata pe pagina Berzelor: in pozele de atunci, sobe de teracota, baie foarte veche, o camera cu moloz si tavanul deteriorat.
-
-Casa de pe locul 1 din 16 dec (Selimbar, OLX, 197.000 €) nu mai e in top: anunturile OLX n-au fost citite azi.
-
-**Top apartamente, toate trei vazute in poze, fara igrasie, scara interioara sau subsol:**
-1. Lazaret, 36 mp, 54.000 € - https://www.storia.ro/ro/oferta/apartament-2-camere-zona-lazaret-IDBcBD (verificat pe 16 dec).
-2. Tiglari, etaj 2, 32 mp, 60.000 €, comision 0 - https://www.storia.ro/ro/oferta/apartament-2-camere-de-vanzare-etaj-2-tiglari-sibiu-comision-0-IDJxxt (nou, 15 poze vazute: doua camere de locuit, bucatarie separata cu centrala noua, baie veche; parchet uzat, de renovat cum scrie anuntul; fara releveu, deci cei 32 mp sunt din fisa).
-3. Tiglari / Lacul lui Binder, 40 mp, parter, 65.000 € - https://www.storia.ro/ro/oferta/apartament-2-camere-zona-lacul-lui-binder-IDIp0J (verificat pe 16 dec).
-
-Apartamentul de pe locul 1 din 16 dec (Lacul lui Binder, 38 mp, IDIp0Z) a disparut de pe Storia.
+**Respins azi:** nimic.
