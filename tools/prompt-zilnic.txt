@@ -23,6 +23,10 @@ singur pe cele salvate azi:
     - pastreaza doar linkurile /d/oferta/ (restul sunt de pe Storia)
     - pentru fiecare: {u, t: titlul, p: textul pretului, loc: localitatea din
       [data-testid="location-date"] inainte de " - "}
+      Pe un document din DOMParser, textContent pe [data-testid="ad-price"]
+      lipeste si CSS-ul din <style> ("380 €.css-o2j8v0{color:..."): taie de la
+      ".css-" (2026-12-20, la case si la chiriile de la d). Verifica un pret
+      inainte de filename.
     - deschide fiecare anunt cu fetch, cate 6 odata, si adauga desc
       ([data-cy="ad_description"]) si params ([data-testid="ad-parameters-container"] p)
     - intoarce {n, out}
