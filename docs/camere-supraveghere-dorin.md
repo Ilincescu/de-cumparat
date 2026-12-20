@@ -31,3 +31,20 @@
 - Autonomia: toate trei se alimenteaza la priza. Nu merg pe terenul fara curent din cercetarea din noiembrie, doar langa casa.
 
 Date brute: `tools/snapshots/camere-dorin-2026-12-20.json`.
+
+## Camere pentru parinti (cautat 2026-12-20)
+
+**Cerinta lui Mihai (2026-12-20):** „cea mai buna camera pret calitate pentru inauntru, cu soft okay sa o pot muta, sa inregistreze, vreau sa imi monitorizez parintii care nu se mai descurca singuri si sa vad ca sunt okay, iar cea pentru exterior sa vad cand pleaca de acasa, poate ceva cu senzor”.
+
+Preturi citite pe price.ro si pe paginile Vexio, 2026-12-20.
+
+| Rol | Produs | Pret | Link |
+|---|---|---|---|
+| Interior, aleasa | TP-Link Tapo C220, 2K 4 MP, rotire 360°, card pana la 512 GB | 182,99 lei (Vexio) | https://www.vexio.ro/camere-de-supraveghere/tp-link/2446264-cube-wireless-pt-interior-dist-ir-9-m-tip-lentila-fixa-4-mm-4-mpx-rezolutie-2k-microfon-carcasa-plastic-slot-sd-card/ |
+| Interior, mai ieftina | TP-Link Tapo C210, 3 MP, pan-tilt | 168,99 lei (Vexio) | https://www.vexio.ro/camere-de-supraveghere/tp-link/618457-camera-de-supraveghere-interior-tp-link-tapo-c210-3-mp-pan-tilt-wi-fi/ |
+| Interior, mai scumpa | Reolink E1 Pro E330, 4 MP | 292,99 lei (Spy-Shop, singurul magazin pe price.ro) | - |
+| Exterior, la priza | TP-Link Tapo C320WS, 2K | 184,99 lei (Vexio) | https://www.vexio.ro/camere-de-supraveghere/tp-link/773629-tapo-c320ws-outdoor-security-wi-fi-camera-2k-qhd/ |
+| Exterior, pe baterie | Reolink Argus B340, 5 MP, WiFi 2,4/5 GHz | 149,99 lei (Vexio, 158,99 pe 3 nov) | https://www.vexio.ro/camere-de-supraveghere/reolink/2621236-argus-series-b340-5-mp-wi-fi-dual-band/ |
+| Senzor de usa | Tapo T110 (cere hub Tapo H100; pretul hubului neprecizat) | de la 71,99 lei | - |
+
+Nu s-a verificat: senzorul PIR la B340 (pagina Vexio nu il numeste), detectia de persoane la C320WS, pretul hubului H100, cat tine bateria B340. Sursele pentru comparatia C210/C220/E1 Pro sunt articole in engleza si pagini de comparatie, nu teste facute de mine.
