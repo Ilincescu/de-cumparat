@@ -1,5 +1,5 @@
 {
- "generat": "2026-12-20 09:07",
+ "generat": "2026-12-20 09:10",
  "de_la": "2026-12-18",
  "pana_la": "2026-12-20",
  "case_noi": 4,
@@ -285,27 +285,9 @@
     ],
     "aceeasi": "https://www.storia.ro/ro/oferta/cas-5-camere-de-vnzare-sibiu-turnior-240-mp-IDIcCf"
    },
-   "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-arhitectilor-calea-cisnadiei-3-camere-271267604": {
-    "s": 60,
-    "loc": 5,
-    "top": null,
-    "m": [
-     "170 mp utili, peste 160 (−15 puncte)",
-     "nu e dată gata de locuit (−12 puncte)"
-    ]
-   },
-   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-arhitectilor-calea-cisnadiei-3-camere-273002167": {
-    "s": 60,
-    "loc": 6,
-    "top": null,
-    "m": [
-     "170 mp utili, peste 160 (−15 puncte)",
-     "nu e dată gata de locuit (−12 puncte)"
-    ]
-   },
    "https://lajumate.ro/ad/casa-individuala-si-curte-de-480-mp-zona-piata-cluj-16888998": {
     "s": 52,
-    "loc": 7,
+    "loc": 5,
     "top": null,
     "m": [
      "curte ~480 mp, peste 450 (−12 puncte)",
@@ -315,7 +297,7 @@
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-4-camere-276165171": {
     "s": 48,
-    "loc": 8,
+    "loc": 6,
     "top": null,
     "m": [
      "curte ~135 mp, sub 150 (−18 puncte)",
@@ -323,22 +305,9 @@
      "nu e dată gata de locuit (−12 puncte)"
     ]
    },
-   "IDJyVW": {
-    "s": 47,
-    "loc": 9,
-    "top": 1,
-    "m": []
-   },
-   "IDJyDD": {
-    "s": 47,
-    "loc": 9,
-    "top": 1,
-    "m": [],
-    "aceeasi": "https://www.storia.ro/ro/oferta/casa-mobilata-117-mp-utili-curte-proprie-arhitectilor-IDJyVW"
-   },
    "https://lajumate.ro/ad/casa-individuala-3-camere-pivnita-235-mp-teren-zona-veterani-16608999": {
     "s": 46,
-    "loc": 10,
+    "loc": 7,
     "top": null,
     "m": [
      "curte ~130 mp, sub 150 (−18 puncte)",
@@ -346,9 +315,29 @@
      "preț pe metru, cu comision, mai mare: 2.028 €/mp (−7 puncte)"
     ]
    },
+   "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-arhitectilor-calea-cisnadiei-3-camere-271267604": {
+    "s": 45,
+    "loc": 8,
+    "top": null,
+    "m": [
+     "170 mp utili, peste 160 (−15 puncte)",
+     "Cartierul Arhitecților: trafic și aglomerație (−15 puncte)",
+     "nu e dată gata de locuit (−12 puncte)"
+    ]
+   },
+   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-arhitectilor-calea-cisnadiei-3-camere-273002167": {
+    "s": 45,
+    "loc": 9,
+    "top": null,
+    "m": [
+     "170 mp utili, peste 160 (−15 puncte)",
+     "Cartierul Arhitecților: trafic și aglomerație (−15 puncte)",
+     "nu e dată gata de locuit (−12 puncte)"
+    ]
+   },
    "IDEpQI": {
     "s": 44,
-    "loc": 11,
+    "loc": 10,
     "top": null,
     "m": [
      "preț pe metru, cu comision, mai mare: 4.590 €/mp (−14 puncte)",
@@ -358,13 +347,26 @@
    },
    "https://www.maac.ro/casa-vila-2-camere-de-vanzare-piata-cluj-sibiu-cp2650412/": {
     "s": 44,
-    "loc": 12,
+    "loc": 11,
     "top": null,
     "m": [
      "preț pe metru, cu comision, mai mare: 4.590 €/mp (−14 puncte)",
      "nu e dată gata de locuit (−12 puncte)",
      "50 mp utili, sub 70 (−11 puncte)"
     ]
+   },
+   "IDJyVW": {
+    "s": 32,
+    "loc": 12,
+    "top": 1,
+    "m": []
+   },
+   "IDJyDD": {
+    "s": 32,
+    "loc": 12,
+    "top": 1,
+    "m": [],
+    "aceeasi": "https://www.storia.ro/ro/oferta/casa-mobilata-117-mp-utili-curte-proprie-arhitectilor-IDJyVW"
    },
    "IDFPwD": {
     "s": 31,
@@ -481,7 +483,7 @@
     ]
    },
    "IDJwf2": {
-    "s": 63,
+    "s": 48,
     "scoasa": true,
     "m": [
      "două corpuri, duplex sau garsonieră",
@@ -773,7 +775,7 @@
     ]
    },
    "IDJjHD": {
-    "s": 64,
+    "s": 49,
     "scoasa": true,
     "m": [
      "în afara orașului",
@@ -1211,7 +1213,7 @@
     ]
    },
    "IDIacj": {
-    "s": 74,
+    "s": 59,
     "scoasa": true,
     "m": [
      "nefinisată",
@@ -1344,7 +1346,7 @@
     ]
    },
    "IDHHdi": {
-    "s": 54,
+    "s": 39,
     "scoasa": true,
     "m": [
      "nefinisată",
@@ -1986,7 +1988,7 @@
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-arhitectilor-calea-cisnadiei-mobilata-4-camere-275247675": {
-    "s": 46,
+    "s": 31,
     "scoasa": true,
     "m": [
      "curte ~54 mp, sub 100"
@@ -2773,7 +2775,7 @@
     ]
    },
    "https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/case-vile/anunt/casa-tip-duplex-spatioasa-cartierul-arhitectilor-str-paul-smarandescu/5e3fi60757937g27e46g44768g6fe078.html": {
-    "s": 25,
+    "s": 10,
     "scoasa": true,
     "m": [
      "două corpuri, duplex sau garsonieră",
@@ -2813,7 +2815,7 @@
     ]
    },
    "https://lajumate.ro/ad/casa-tip-cvadruplex-82-mp-teren-170mp-cartier-arhitectilor-16985517": {
-    "s": 50,
+    "s": 35,
     "scoasa": true,
     "m": [
      "două corpuri, duplex sau garsonieră"
@@ -2827,7 +2829,7 @@
     ]
    },
    "https://lajumate.ro/ad/casa-tip-cvadruplex-110-mp-teren-60mp-cartier-arhitectilor-16981074": {
-    "s": 54,
+    "s": 39,
     "scoasa": true,
     "m": [
      "două corpuri, duplex sau garsonieră",
@@ -3143,7 +3145,7 @@
     ]
    },
    "https://www.facebook.com/marketplace/item/1413503584281553/": {
-    "s": 27,
+    "s": 12,
     "scoasa": true,
     "m": [
      "anunțul nu scrie mp utili",
@@ -3220,7 +3222,7 @@
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-arhitectilor-calea-cisnadiei-4-camere-275493905": {
-    "s": 51,
+    "s": 36,
     "scoasa": true,
     "m": [
      "două corpuri, duplex sau garsonieră",
@@ -3228,7 +3230,7 @@
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-arhitectilor-calea-cisnadiei-4-camere-271268214": {
-    "s": 28,
+    "s": 13,
     "scoasa": true,
     "m": [
      "curte ~60 mp, sub 100"
@@ -3551,7 +3553,7 @@
     ]
    },
    "https://www.imobiliare.ro/oferta/duplex-de-vanzare-sibiu-hipodrom-1-mobilat-4-camere-276301569": {
-    "s": 45,
+    "s": 30,
     "scoasa": true,
     "m": [
      "două corpuri, duplex sau garsonieră",
@@ -3612,7 +3614,7 @@
    ],
    "titlu": "Casa mobilata, 117 mp utili, curte proprie, Arhitectilor",
    "url": "https://www.storia.ro/ro/oferta/casa-mobilata-117-mp-utili-curte-proprie-arhitectilor-IDJyVW",
-   "scor": 47
+   "scor": 32
   },
   {
    "pret": 222900,

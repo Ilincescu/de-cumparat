@@ -183,6 +183,7 @@ const DOAR_ANUNTUL = /^(peste buget|pret nerealist|anuntul nu scrie mp utili|nu 
 
 // Punctajul pe bucati, ca pagina sa poata spune unde pierde o casa fata de top.
 // e = ce scrie pe pagina cand casa pierde puncte la bucata aia.
+const ARHITECTILOR = /arhitec/i;
 function componenteCasa(x) {
   const c = curteLibera(x);
   const t = (x.titlu || '') + ' ' + (x.descriere || '');
@@ -203,6 +204,8 @@ function componenteCasa(x) {
       e: `preț pe metru, cu comision, mai mare: ${pmp == null ? '?' : pmp.toLocaleString('ro-RO')} €/mp` },
     { p: Math.round((BUGET_CASA - pc) / BUGET_CASA * 8), e: 'preț cu comision mai mare' },
     { p: VERDE.test(t) ? 10 : 0, e: BETON.test(t) ? 'curte pavată, fără grădină sau iarbă în anunț' : 'anunțul nu pomenește grădină sau iarbă' },
+    // Mihai, 2026-12-20: "sau sa reduci sa pui ceva minus la cele din arhitectilor pentru trafic, aglomeratie"
+    { p: ARHITECTILOR.test((x.zona || "") + " " + (x.titlu || "")) ? -15 : 0, e: "Cartierul Arhitecților: trafic și aglomerație" },
   ];
 }
 

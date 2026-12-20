@@ -276,6 +276,10 @@ ralu”). Nu e filtru, e un dezavantaj pe care îl scriu lângă orice casă de 
 titlul zice Arhitecților): „nu e in valea aurie este in arhitectilor ... scrie in titlu” și
 „si noi nu prea vrem acolo”. Zona din titlu bate pinul; zona celor două anunțuri ale casei
 (IDJyVW, IDJyDD) e acum „Cartierul Arhitectilor” în `date.json`.
+La „cu nota de dezavantaj” și „sau sa reduci sa pui ceva minus la cele din arhitectilor pentru
+trafic, aglomeratie” (2026-12-20): casele din Arhitecți primesc nota „Dezavantaj” pe card și −15 puncte
+în `componenteCasa` din `tools/azi.js`. Minusul schimbă punctajul, nu locul din top: casele postate de
+curând intră în top înaintea celorlalte, oricât ar avea punctaj.
 
 **Lista de sub top arată o singură dată fiecare casă** (2026-12-12: „in lista de sub cele cu
 top 3 primele sunt ptr aceasi casa de pe sergiu celibidache, de ce sa le vad asa duplicat ce

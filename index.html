@@ -1303,6 +1303,7 @@
           +(c.curte_min?"≥":c.curte_sigura?"":"~")+c.curte+' mp · postat '+esc(c.creat)
           +(c.stare==="ready_to_use"?' · dat ca gata de locuit':'')+'</span>');
         if(c.demisol) h.push('<span class="alte">Are demisol.</span>');
+        if(/arhitec/i.test(c.zona||'')) h.push('<span class="alte">Dezavantaj: Cartierul Arhitecților nu îi place Ralucăi (Mihai, 12.12).</span>');
         if(c.o) h.push(infoCasa(c.o));
         if(c.alte&&c.alte.length){
           var max=c.alte[c.alte.length-1].pret;
