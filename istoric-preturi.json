@@ -13531,6 +13531,10 @@
     {
      "d": "2026-11-03",
      "p": 83000
+    },
+    {
+     "d": "2026-12-20",
+     "p": 82000
     }
    ]
   },
@@ -18137,6 +18141,10 @@
     {
      "d": "2026-10-04",
      "p": 78990
+    },
+    {
+     "d": "2026-12-20",
+     "p": 76000
     }
    ]
   },
@@ -21387,6 +21395,10 @@
     {
      "d": "2026-10-26",
      "p": 98999
+    },
+    {
+     "d": "2026-12-20",
+     "p": 98990
     }
    ]
   },
@@ -33015,6 +33027,10 @@
     {
      "d": "2026-10-26",
      "p": 89999
+    },
+    {
+     "d": "2026-12-20",
+     "p": 89900
     }
    ]
   },
@@ -43933,6 +43949,10 @@
     {
      "d": "2026-12-16",
      "p": 223300
+    },
+    {
+     "d": "2026-12-20",
+     "p": 222900
     }
    ]
   },
@@ -48079,6 +48099,10 @@
     {
      "d": "2026-12-09",
      "p": 101000
+    },
+    {
+     "d": "2026-12-20",
+     "p": 98999
     }
    ]
   },
@@ -54031,6 +54055,346 @@
     {
      "d": "2026-12-20",
      "p": 78500
+    }
+   ]
+  },
+  "https://www.autovit.ro/autoturisme/anunt/mg-zs-OLX_ID7HRd8Y.html": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/mg-zs-OLX_ID7HRd8Y.html",
+   "t": "MG ZS",
+   "preturi": [
+    {
+     "d": "2026-12-20",
+     "p": 7000
+    }
+   ]
+  },
+  "ID7HRdfE": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/citroen-c3-aircross-ver-puretech-110-stop-start-opf-shine-ID7HRdfE.html",
+   "t": "Citroën C3 AIRCROSS PureTech 110 Stop & Start OPF SHINE",
+   "preturi": [
+    {
+     "d": "2026-12-20",
+     "p": 8800
+    }
+   ]
+  },
+  "ID7HRdbT": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-ver-tce-100-2wd-prestige-ID7HRdbT.html",
+   "t": "Dacia Duster TCe 100 2WD Prestige",
+   "preturi": [
+    {
+     "d": "2026-12-20",
+     "p": 8990
+    }
+   ]
+  },
+  "https://www.autovit.ro/autoturisme/anunt/dacia-dokker-OLX_ID7HRd4D.html": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-dokker-OLX_ID7HRd4D.html",
+   "t": "Dacia Dokker",
+   "preturi": [
+    {
+     "d": "2026-12-20",
+     "p": 9499
+    }
+   ]
+  },
+  "https://www.autovit.ro/autoturisme/anunt/dacia-duster-OLX_ID7HRd7k.html": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-OLX_ID7HRd7k.html",
+   "t": "Dacia Duster",
+   "preturi": [
+    {
+     "d": "2026-12-20",
+     "p": 10299
+    }
+   ]
+  },
+  "ID7HRdbb": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-ver-tce-90-mt6-comfort-ID7HRdbb.html",
+   "t": "Dacia Sandero Stepway TCe 90 MT6 Comfort",
+   "preturi": [
+    {
+     "d": "2026-12-20",
+     "p": 10390
+    }
+   ]
+  },
+  "https://www.autovit.ro/autoturisme/anunt/dacia-duster-OLX_ID7HRcZQ.html": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-OLX_ID7HRcZQ.html",
+   "t": "Dacia Duster",
+   "preturi": [
+    {
+     "d": "2026-12-20",
+     "p": 11500
+    }
+   ]
+  },
+  "ID7HRcYZ": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/ford-puma-ver-1-0-ecoboost-mhev-st-line-x-ID7HRcYZ.html",
+   "t": "Ford Puma 1.0 EcoBoost MHEV ST Line X",
+   "preturi": [
+    {
+     "d": "2026-12-20",
+     "p": 11500
+    }
+   ]
+  },
+  "ID7HRcZc": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-ver-tce-90-cvt-expression-ID7HRcZc.html",
+   "t": "Dacia Sandero Stepway TCe 90 CVT Expression",
+   "preturi": [
+    {
+     "d": "2026-12-20",
+     "p": 11550
+    }
+   ]
+  },
+  "ID7HRddz": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-ver-tce-130-4wd-gpf-prestige-ID7HRddz.html",
+   "t": "Dacia Duster TCe 130 4WD GPF Prestige",
+   "preturi": [
+    {
+     "d": "2026-12-20",
+     "p": 11850
+    }
+   ]
+  },
+  "ID7HRdhz": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/skoda-kamiq-ver-1-0-tsi-ambition-ID7HRdhz.html",
+   "t": "Skoda Kamiq 1.0 TSI Ambition",
+   "preturi": [
+    {
+     "d": "2026-12-20",
+     "p": 12270
+    }
+   ]
+  },
+  "ID7HRdol": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/hyundai-kona-ver-1-0-t-gdi-120-cp-6mt-2wd-comfort-ID7HRdol.html",
+   "t": "Hyundai KONA 1.0 T-GDI 120 CP 6MT 2WD Comfort",
+   "preturi": [
+    {
+     "d": "2026-12-20",
+     "p": 12990
+    }
+   ]
+  },
+  "ID7HRd1g": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-ver-1-5-blue-dci-4wd-comfort-ID7HRd1g.html",
+   "t": "Dacia Duster 1.5 Blue dCi 4WD Comfort",
+   "preturi": [
+    {
+     "d": "2026-12-20",
+     "p": 12990
+    }
+   ]
+  },
+  "ID7HRd0H": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-ver-blue-dci-115-comfort-ID7HRd0H.html",
+   "t": "Dacia Duster Blue dCi 115 Comfort",
+   "preturi": [
+    {
+     "d": "2026-12-20",
+     "p": 12990
+    }
+   ]
+  },
+  "ID7HRcX8": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/ford-puma-ID7HRcX8.html",
+   "t": "Ford Puma",
+   "preturi": [
+    {
+     "d": "2026-12-20",
+     "p": 12990
+    }
+   ]
+  },
+  "ID7HRdfR": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/volkswagen-t-cross-ver-1-0-tsi-opf-style-ID7HRdfR.html",
+   "t": "Volkswagen T-Cross 1.0 TSI OPF Style",
+   "preturi": [
+    {
+     "d": "2026-12-20",
+     "p": 13794
+    }
+   ]
+  },
+  "https://www.autovit.ro/autoturisme/anunt/volkswagen-t-cross-OLX_ID7HRdjS.html": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/volkswagen-t-cross-OLX_ID7HRdjS.html",
+   "t": "Volkswagen T-Cross",
+   "preturi": [
+    {
+     "d": "2026-12-20",
+     "p": 13800
+    }
+   ]
+  },
+  "ID7HRcZG": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-ver-eco-g-100-mt6-extremeplus-ID7HRcZG.html",
+   "t": "Dacia Sandero Stepway ECO-G 100 MT6 Extreme+",
+   "preturi": [
+    {
+     "d": "2026-12-20",
+     "p": 14450
+    }
+   ]
+  },
+  "ID7HRdcV": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/skoda-kamiq-ver-1-0-tsi-dsg-style-ID7HRdcV.html",
+   "t": "Skoda Kamiq 1.0 TSI DSG Style",
+   "preturi": [
+    {
+     "d": "2026-12-20",
+     "p": 14460
+    }
+   ]
+  },
+  "ID7HRcE7": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-ver-eco-g-100-prestige-ID7HRcE7.html",
+   "t": "Dacia Duster ECO-G 100 Prestige",
+   "preturi": [
+    {
+     "d": "2026-12-20",
+     "p": 14900
+    }
+   ]
+  },
+  "ID7HRdih": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/hyundai-tucson-ver-1-6-gdi-2wd-6mt-comfort-ID7HRdih.html",
+   "t": "Hyundai Tucson 1.6 GDI 2WD 6MT Comfort",
+   "preturi": [
+    {
+     "d": "2026-12-20",
+     "p": 14990
+    }
+   ]
+  },
+  "ID7HRdnz": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/hyundai-kona-ID7HRdnz.html",
+   "t": "Hyundai KONA",
+   "preturi": [
+    {
+     "d": "2026-12-20",
+     "p": 14999
+    }
+   ]
+  },
+  "ID7HRcYl": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-ver-tce-150-edc-2wd-prestige-ID7HRcYl.html",
+   "t": "Dacia Duster TCe 150 EDC 2WD Prestige",
+   "preturi": [
+    {
+     "d": "2026-12-20",
+     "p": 15400
+    }
+   ]
+  },
+  "ID7HRcYd": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/hyundai-tucson-ver-1-6-l-150-cp-2wd-6mt-comfort-ID7HRcYd.html",
+   "t": "Hyundai Tucson 1.6 l 150 CP 2WD 6MT Comfort",
+   "preturi": [
+    {
+     "d": "2026-12-20",
+     "p": 15900
+    }
+   ]
+  },
+  "ID7HRdi3": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-ver-blue-dci-115-4wd-prestige-ID7HRdi3.html",
+   "t": "Dacia Duster Blue dCi 115 4WD Prestige",
+   "preturi": [
+    {
+     "d": "2026-12-20",
+     "p": 15990
+    }
+   ]
+  },
+  "ID7HRd4c": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-ver-blue-dci-115-2wd-prestigeplus-ID7HRd4c.html",
+   "t": "Dacia Duster Blue dCi 115 2WD Prestige+",
+   "preturi": [
+    {
+     "d": "2026-12-20",
+     "p": 16000
+    }
+   ]
+  },
+  "ID7HR2Ic": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/peugeot-2008-ver-e-2008-allure-pack-ID7HR2Ic.html",
+   "t": "Peugeot 2008 e-2008 Allure Pack",
+   "preturi": [
+    {
+     "d": "2026-12-20",
+     "p": 16250
+    }
+   ]
+  },
+  "ID7HRcY3": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/suzuki-vitara-ver-1-4-boosterjet-hybrid-allgrip-automatik-comfortplus-ID7HRcY3.html",
+   "t": "Suzuki Vitara 1.4 Boosterjet Hybrid Allgrip Automatik Comfort+",
+   "preturi": [
+    {
+     "d": "2026-12-20",
+     "p": 16850
+    }
+   ]
+  },
+  "ID7HRb5L": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/citroen-c5-aircross-ver-1-5-bluehdi-s-s-eat8-feel-ID7HRb5L.html",
+   "t": "Citroën C5 Aircross 1.5 BlueHDi S&S EAT8 Feel",
+   "preturi": [
+    {
+     "d": "2026-12-20",
+     "p": 16900
+    }
+   ]
+  },
+  "ID7HR25F": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-ver-eco-g-120-extreme-ID7HR25F.html",
+   "t": "Dacia Sandero Stepway ECO-G 120 Extreme",
+   "preturi": [
+    {
+     "d": "2026-12-20",
+     "p": 16990
+    }
+   ]
+  },
+  "ID7HRcXT": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-ID7HRcXT.html",
+   "t": "Dacia Duster",
+   "preturi": [
+    {
+     "d": "2026-12-20",
+     "p": 17201
+    }
+   ]
+  },
+  "ID7HR7K4": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-ver-eco-g-100-journeyplus-ID7HR7K4.html",
+   "t": "Dacia Duster ECO-G 100 Journey+",
+   "preturi": [
+    {
+     "d": "2026-12-20",
+     "p": 17450
+    }
+   ]
+  },
+  "ID7HRd5v": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/renault-arkana-ID7HRd5v.html",
+   "t": "Renault Arkana",
+   "preturi": [
+    {
+     "d": "2026-12-20",
+     "p": 17500
+    }
+   ]
+  },
+  "https://elicitatii.anaf.ro/publicitate/produs/12600042725000000052325-autoturism-marca-opel-model-astra": {
+   "u": "https://elicitatii.anaf.ro/publicitate/produs/12600042725000000052325-autoturism-marca-opel-model-astra",
+   "t": "Opel Astra",
+   "preturi": [
+    {
+     "d": "2026-12-20",
+     "p": 460
     }
    ]
   }
