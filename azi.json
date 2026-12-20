@@ -1,8 +1,8 @@
 {
- "generat": "2026-12-18 08:57",
+ "generat": "2026-12-20 08:41",
  "de_la": "2026-12-16",
  "pana_la": "2026-12-18",
- "case_noi": 3,
+ "case_noi": 4,
  "case_trec": 0,
  "din_rezerva": true,
  "din_tot_lista": true,
@@ -20,7 +20,7 @@
    "creat": "2024-08-22",
    "chirie": 340,
    "chirie_din": "oras",
-   "chirie_n": 26,
+   "chirie_n": 32,
    "chirie_mp": [
     31,
     41
@@ -81,7 +81,7 @@
    "creat": "2026-09-02",
    "chirie": 350,
    "chirie_din": "oras",
-   "chirie_n": 53,
+   "chirie_n": 60,
    "chirie_mp": [
     34,
     46
@@ -111,8 +111,8 @@
    "ce": "case și apartamente în orașul Sibiu, sub 250.000 €",
    "gasite": 1294,
    "potrivite": 230,
-   "stare": "azi",
-   "veche": false
+   "stare": "acum 2 zile",
+   "veche": true
   },
   {
    "nume": "Autovit",
@@ -121,28 +121,30 @@
    "ce": "2020+, sub 17500 €, sub 100000 km, toată țara",
    "gasite": 2613,
    "potrivite": 392,
-   "stare": "azi",
-   "veche": false
+   "stare": "acum 2 zile",
+   "veche": true
   }
  ],
  "nu_am_cautat": [
   {
-   "nume": "OLX",
+   "nume": "Storia",
    "pentru": "case",
-   "motiv": "nu le-am citit azi"
+   "motiv": "ultima căutare: acum 2 zile"
+  },
+  {
+   "nume": "Autovit",
+   "pentru": "masini",
+   "motiv": "ultima căutare: acum 2 zile"
   },
   {
    "nume": "imobiliare.ro",
    "pentru": "case",
    "motiv": "nu le-am citit azi"
-  },
-  {
-   "nume": "Facebook",
-   "pentru": "case",
-   "motiv": "nu le-am citit azi"
   }
  ],
  "case_demisol": [
+  "https://www.olx.ro/d/oferta/casa-4-camere-individuala-cu-etaj-tiglari-IDiU322.html",
+  "https://www.storia.ro/ro/oferta/cas-individual-p-1-137-mp-utili-4-camere-acces-auto-zona-lac-IDHZPP",
   "https://lajumate.ro/ad/casa-individuala-de-vanzare-cu-5-camere-pe-strada-bujorului-17072484",
   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-3-camere-275767795",
   "https://www.storia.ro/ro/oferta/casa-individuala-d-p-pod-teren-252-mp-baie-cu-geam-si-curte-in-sibiu-IDHW8J",
@@ -155,7 +157,6 @@
   "https://www.storia.ro/ro/oferta/casa-indiviuala-5-camere-250-mp-teren-zona-gusterita-din-sibiu-IDIUei",
   "https://www.storia.ro/ro/oferta/cas-4-camere-de-vnzare-sibiu-turnior-140-mp-IDIbVt",
   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-4-camere-275857217",
-  "https://www.storia.ro/ro/oferta/cas-individual-p-1-137-mp-utili-4-camere-acces-auto-zona-lac-IDHZPP",
   "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-in-sibiu-teren-428-mp-IDHW2K",
   "https://www.azura-estate.ro/casa-vila-3-camere-de-vanzare-tiglari-sibiu-cp3236391/"
  ],
@@ -1317,7 +1318,7 @@
     ]
    },
    "IDHZPP": {
-    "s": 63,
+    "s": 64,
     "scoasa": true,
     "m": [
      "are demisol"
@@ -3634,6 +3635,13 @@
     "m": [
      "anunțul nu scrie terenul"
     ]
+   },
+   "IDiU322": {
+    "s": 52,
+    "scoasa": true,
+    "m": [
+     "are demisol"
+    ]
    }
   }
  },
@@ -3796,17 +3804,6 @@
    "nou": true
   },
   {
-   "pret": 13600,
-   "model": "MG ZS",
-   "an": 2023,
-   "km": 15500,
-   "zona": "Dobroesti",
-   "warn": null,
-   "url": "https://www.autovit.ro/autoturisme/anunt/mg-zs-OLX_ID7HR7P4.html",
-   "scor": 63,
-   "nou": false
-  },
-  {
    "pret": 15499,
    "model": "MG HS 1.5T-GDI Aut. Comfort",
    "an": 2024,
@@ -3814,6 +3811,17 @@
    "zona": "Satu Mare",
    "warn": null,
    "url": "https://www.autovit.ro/autoturisme/anunt/mg-hs-ver-1-5t-gdi-aut-comfort-ID7HR8NW.html",
+   "scor": 56,
+   "nou": false
+  },
+  {
+   "pret": 16251,
+   "model": "Mitsubishi ASX",
+   "an": 2023,
+   "km": 26223,
+   "zona": "Pitesti",
+   "warn": null,
+   "url": "https://www.autovit.ro/autoturisme/anunt/mitsubishi-asx-ID7HRcph.html",
    "scor": 56,
    "nou": false
   }
