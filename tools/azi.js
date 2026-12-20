@@ -828,10 +828,14 @@ let dinRezerva = false;
 // Multe dimineti nu aduc nimic. In loc de o pagina goala, arat cele mai bune
 // din ultima saptamana - dar spun pe fata ca nu sunt de azi.
 const SAPT = new Date(Date.now() - 7 * 86400000).toISOString().slice(0, 10);
-let topCase = await primeleVii(trec, 3, g => g.x.url);
+// Mihai, 2026-12-20: "Da, schimb regula" - casele postate de curand intra inainte de celelalte
+// doar cu punctaj bun. Casa de 210.000 € din Cartierul Arhitectilor avea 32 de puncte si ramanea
+// pe locul 1 pentru ca era singura noua. Sub prag, ea cade in lista intreaga, la locul ei dupa punctaj.
+const PRAG_NOU = 60;
+let topCase = await primeleVii(trec.filter(g => g.p >= PRAG_NOU), 3, g => g.x.url);
 if (!topCase.length) {
   const r = alege(toateCasele.filter(x => x.creat > SAPT && !caseNoi.includes(x)), index);
-  topCase = await primeleVii(r.trec, 3, g => g.x.url);
+  topCase = await primeleVii(r.trec.filter(g => g.p >= PRAG_NOU), 3, g => g.x.url);
   dinRezerva = topCase.length > 0;
 }
 // Vrea mereu trei optiuni in top, nu o caseta goala: completez din toata lista,
