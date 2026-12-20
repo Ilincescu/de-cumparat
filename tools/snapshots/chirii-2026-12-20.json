@@ -1,0 +1,167 @@
+[
+ {
+  "cartier": "Tiglari",
+  "nv": 5,
+  "nc": 11,
+  "pret": 86000,
+  "ppm": 2050,
+  "chirie": 420,
+  "ani": 17.1,
+  "linkVanzare": "https://www.storia.ro/ro/rezultate/vanzare/apartament/sibiu/sibiu/tiglari",
+  "linkChirie": "https://www.storia.ro/ro/rezultate/inchiriere/apartament/sibiu/sibiu/tiglari"
+ },
+ {
+  "cartier": "Tilisca",
+  "nv": 3,
+  "nc": 4,
+  "pret": 87000,
+  "ppm": 1642,
+  "chirie": 350,
+  "ani": 20.7,
+  "linkVanzare": "https://www.storia.ro/ro/rezultate/vanzare/apartament/sibiu/sibiu/tilisca",
+  "linkChirie": "https://www.storia.ro/ro/rezultate/inchiriere/apartament/sibiu/sibiu/tilisca"
+ },
+ {
+  "cartier": "Hipodrom II",
+  "nv": 9,
+  "nc": 22,
+  "pret": 86999,
+  "ppm": 2181,
+  "chirie": 350,
+  "ani": 20.7,
+  "linkVanzare": "https://www.storia.ro/ro/rezultate/vanzare/apartament/sibiu/sibiu/hipodrom-ii",
+  "linkChirie": "https://www.storia.ro/ro/rezultate/inchiriere/apartament/sibiu/sibiu/hipodrom-ii"
+ },
+ {
+  "cartier": "Trei Stejari",
+  "nv": 3,
+  "nc": 13,
+  "pret": 99500,
+  "ppm": 2314,
+  "chirie": 399,
+  "ani": 20.8,
+  "linkVanzare": "https://www.storia.ro/ro/rezultate/vanzare/apartament/sibiu/sibiu/trei-stejari",
+  "linkChirie": "https://www.storia.ro/ro/rezultate/inchiriere/apartament/sibiu/sibiu/trei-stejari"
+ },
+ {
+  "cartier": "Hipodrom III",
+  "nv": 27,
+  "nc": 25,
+  "pret": 103960,
+  "ppm": 2140,
+  "chirie": 399,
+  "ani": 21.7,
+  "linkVanzare": "https://www.storia.ro/ro/rezultate/vanzare/apartament/sibiu/sibiu/hipodrom-iii",
+  "linkChirie": "https://www.storia.ro/ro/rezultate/inchiriere/apartament/sibiu/sibiu/hipodrom-iii"
+ },
+ {
+  "cartier": "Vasile Aaron",
+  "nv": 5,
+  "nc": 10,
+  "pret": 96000,
+  "ppm": 1778,
+  "chirie": 365,
+  "ani": 21.9,
+  "linkVanzare": "https://www.storia.ro/ro/rezultate/vanzare/apartament/sibiu/sibiu/vasile-aaron",
+  "linkChirie": "https://www.storia.ro/ro/rezultate/inchiriere/apartament/sibiu/sibiu/vasile-aaron"
+ },
+ {
+  "cartier": "Centrul Istoric",
+  "nv": 26,
+  "nc": 16,
+  "pret": 110000,
+  "ppm": 2380,
+  "chirie": 400,
+  "ani": 22.9,
+  "linkVanzare": "https://www.storia.ro/ro/rezultate/vanzare/apartament/sibiu/sibiu/centrul-istoric",
+  "linkChirie": "https://www.storia.ro/ro/rezultate/inchiriere/apartament/sibiu/sibiu/centrul-istoric"
+ },
+ {
+  "cartier": "Terezian",
+  "nv": 13,
+  "nc": 13,
+  "pret": 121000,
+  "ppm": 2500,
+  "chirie": 430,
+  "ani": 23.4,
+  "linkVanzare": "https://www.storia.ro/ro/rezultate/vanzare/apartament/sibiu/sibiu/terezian",
+  "linkChirie": "https://www.storia.ro/ro/rezultate/inchiriere/apartament/sibiu/sibiu/terezian"
+ },
+ {
+  "cartier": "Turnisor",
+  "nv": 12,
+  "nc": 20,
+  "pret": 115750,
+  "ppm": 2019,
+  "chirie": 390,
+  "ani": 24.7,
+  "linkVanzare": "https://www.storia.ro/ro/rezultate/vanzare/apartament/sibiu/sibiu/turnisor",
+  "linkChirie": "https://www.storia.ro/ro/rezultate/inchiriere/apartament/sibiu/sibiu/turnisor"
+ },
+ {
+  "cartier": "Hipodrom I",
+  "nv": 16,
+  "nc": 6,
+  "pret": 101000,
+  "ppm": 2061,
+  "chirie": 340,
+  "ani": 24.8,
+  "linkVanzare": "https://www.storia.ro/ro/rezultate/vanzare/apartament/sibiu/sibiu/hipodrom-i",
+  "linkChirie": "https://www.storia.ro/ro/rezultate/inchiriere/apartament/sibiu/sibiu/hipodrom-i"
+ },
+ {
+  "cartier": "Lazaret",
+  "nv": 9,
+  "nc": 5,
+  "pret": 119240,
+  "ppm": 2116,
+  "chirie": 380,
+  "ani": 26.1,
+  "linkVanzare": "https://www.storia.ro/ro/rezultate/vanzare/apartament/sibiu/sibiu/lazaret",
+  "linkChirie": "https://www.storia.ro/ro/rezultate/inchiriere/apartament/sibiu/sibiu/lazaret"
+ },
+ {
+  "cartier": "Zona Industriala Est",
+  "nv": 3,
+  "nc": 3,
+  "pret": 109250,
+  "ppm": 1951,
+  "chirie": 340,
+  "ani": 26.8,
+  "linkVanzare": "https://www.storia.ro/ro/rezultate/vanzare/apartament/sibiu/sibiu/zona-industriala-est",
+  "linkChirie": "https://www.storia.ro/ro/rezultate/inchiriere/apartament/sibiu/sibiu/zona-industriala-est"
+ },
+ {
+  "cartier": "Strand I",
+  "nv": 8,
+  "nc": 8,
+  "pret": 116000,
+  "ppm": 2138,
+  "chirie": 350,
+  "ani": 27.6,
+  "linkVanzare": "https://www.storia.ro/ro/rezultate/vanzare/apartament/sibiu/sibiu/strand-i",
+  "linkChirie": "https://www.storia.ro/ro/rezultate/inchiriere/apartament/sibiu/sibiu/strand-i"
+ },
+ {
+  "cartier": "Valea Aurie",
+  "nv": 7,
+  "nc": 3,
+  "pret": 118000,
+  "ppm": 2269,
+  "chirie": 350,
+  "ani": 28.1,
+  "linkVanzare": "https://www.storia.ro/ro/rezultate/vanzare/apartament/sibiu/sibiu/valea-aurie",
+  "linkChirie": "https://www.storia.ro/ro/rezultate/inchiriere/apartament/sibiu/sibiu/valea-aurie"
+ },
+ {
+  "cartier": "Fara cartier",
+  "nv": 10,
+  "nc": 21,
+  "pret": 134995,
+  "ppm": 2500,
+  "chirie": 380,
+  "ani": 29.6,
+  "linkVanzare": null,
+  "linkChirie": null
+ }
+]
