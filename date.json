@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-20 08:56",
+ "actualizat": "2026-12-20 09:05",
  "buget_total": 250000,
  "note": "Editeaza fisierul asta ca sa adaugi/stergi anunturi. Campuri: k = casa|ap, p = pret EUR, t = titlu, z = zona, r = camere, a = mp utili (null daca nu se stie), g = curte/teren (null daca nu se stie), c = proprie|comuna|null, af = true daca e in afara orasului Sibiu, src = storia|olx|facebook|publi24, u = link, d = data la care anuntul a fost vazut ultima oara. Criterii fixe: casa cu curte proprie si minim 50 mp utili; apartament de 2 camere, fara mansarda, fara apartamente de la dezvoltator (ansambluri noi, la alb, Magnolia/Residence si similare).",
  "observatii_casa": [
@@ -7265,6 +7265,7 @@
    "warn": "Din azura-estate; detalii neverificate in descriere.",
    "d": "2026-10-17",
    "dup": "https://www.azura-estate.ro/casa-vila-3-camere-de-vanzare-tiglari-sibiu-cp3236391/",
+   "dm": true,
    "ct": 185444,
    "pmp": 2084,
    "pm": 1753,
@@ -12888,6 +12889,7 @@
    "d": "2026-11-27",
    "alte": 1,
    "fc": true,
+   "dm": true,
    "ct": 253898,
    "pmp": 2539,
    "pm": 2003,
