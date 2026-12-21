@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-20",
+ "actualizat": "2026-12-21",
  "note": "Istoric de preturi. Cheia e ID-ul de la capatul linkului. Fiecare intrare are linkul, titlul si lista de preturi observate, cu data. Se scrie o valoare noua doar cand pretul se schimba.",
  "anunturi": {
   "IDIFiL": {
@@ -43215,6 +43215,10 @@
     {
      "d": "2026-11-22",
      "p": 49600
+    },
+    {
+     "d": "2026-12-21",
+     "p": 40000
     }
    ]
   },
@@ -54395,6 +54399,96 @@
     {
      "d": "2026-12-20",
      "p": 460
+    }
+   ]
+  },
+  "IDJzhO": {
+   "u": "https://www.storia.ro/ro/oferta/casa-cu-gradina-de-vanzare-si-curte-pivnita-zona-terezian-sibiu-IDJzhO",
+   "t": "Casa  cu gradina de vanzare  si curte + pivnita zona Terezian Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-21",
+     "p": 110000
+    }
+   ]
+  },
+  "IDJzhF": {
+   "u": "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-3-camere-teren-300-mp-zona-turnisor-IDJzhF",
+   "t": "Casa individuala de vanzare 3 camere teren 300 mp zona Turnisor",
+   "preturi": [
+    {
+     "d": "2026-12-21",
+     "p": 108000
+    }
+   ]
+  },
+  "IDJz9k": {
+   "u": "https://www.storia.ro/ro/oferta/cas-de-vnzare-137-mp-grdin-241-mp-3-dormitoare-IDJz9k",
+   "t": "Casă de vânzare – 137 mp, grădină 241 mp, 3 dormitoare",
+   "preturi": [
+    {
+     "d": "2026-12-21",
+     "p": 225000
+    }
+   ]
+  },
+  "IDJziY": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-cu-2-camere-decomandat-renovat-mobilat-de-inchiriat-IDJziY",
+   "t": "Apartament cu 2 camere, decomandat, renovat, mobilat – de inchiriat",
+   "preturi": [
+    {
+     "d": "2026-12-21",
+     "p": 400
+    }
+   ]
+  },
+  "IDJzi3": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-de-vanzare-la-prima-afisare-2-camere-55-mpu-balcon-4-mp-IDJzi3",
+   "t": "Apartament de vanzare la prima afisare 2 camere 55 mpu+balcon 4 mp",
+   "preturi": [
+    {
+     "d": "2026-12-21",
+     "p": 110000
+    }
+   ]
+  },
+  "IDJzhC": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-de-vanzare-cu-balcon-in-zona-ciresica-din-sibiu-IDJzhC",
+   "t": "Apartament 2 camere de vanzare cu balcon in zona Ciresica din Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-21",
+     "p": 68000
+    }
+   ]
+  },
+  "IDJzhk": {
+   "u": "https://www.storia.ro/ro/oferta/garsoniera-de-vanzare-41-mpu-in-zona-terezian-balcon-3-mp-IDJzhk",
+   "t": "Garsoniera de vanzare 41 mpu in zona Terezian balcon 3 mp",
+   "preturi": [
+    {
+     "d": "2026-12-21",
+     "p": 91990
+    }
+   ]
+  },
+  "IDJzhg": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-intabulat-3-camere-65-mp-cu-balcon-zona-linistita-IDJzhg",
+   "t": "Apartament intabulat 3 camere 65 mp cu balcon zona linistita",
+   "preturi": [
+    {
+     "d": "2026-12-21",
+     "p": 86990
+    }
+   ]
+  },
+  "IDJxqh": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-de-vanzare-cu-2-camere-si-parcare-doamna-stanca-IDJxqh",
+   "t": "Apartament de vanzare cu 2 camere si parcare Doamna Stanca",
+   "preturi": [
+    {
+     "d": "2026-12-21",
+     "p": 87999
     }
    ]
   }
