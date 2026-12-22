@@ -1,0 +1,145 @@
+[
+ {
+  "cartier": "Tilisca",
+  "nv": 3,
+  "nc": 6,
+  "pret": 87000,
+  "ppm": 1642,
+  "chirie": 350,
+  "ani": 20.7,
+  "linkVanzare": "https://www.storia.ro/ro/rezultate/vanzare/apartament/sibiu/sibiu/tilisca",
+  "linkChirie": "https://www.storia.ro/ro/rezultate/inchiriere/apartament/sibiu/sibiu/tilisca"
+ },
+ {
+  "cartier": "Hipodrom II",
+  "nv": 9,
+  "nc": 21,
+  "pret": 86999,
+  "ppm": 2181,
+  "chirie": 350,
+  "ani": 20.7,
+  "linkVanzare": "https://www.storia.ro/ro/rezultate/vanzare/apartament/sibiu/sibiu/hipodrom-ii",
+  "linkChirie": "https://www.storia.ro/ro/rezultate/inchiriere/apartament/sibiu/sibiu/hipodrom-ii"
+ },
+ {
+  "cartier": "Tiglari",
+  "nv": 6,
+  "nc": 12,
+  "pret": 110495,
+  "ppm": 2402,
+  "chirie": 435,
+  "ani": 21.2,
+  "linkVanzare": "https://www.storia.ro/ro/rezultate/vanzare/apartament/sibiu/sibiu/tiglari",
+  "linkChirie": "https://www.storia.ro/ro/rezultate/inchiriere/apartament/sibiu/sibiu/tiglari"
+ },
+ {
+  "cartier": "Hipodrom III",
+  "nv": 26,
+  "nc": 24,
+  "pret": 101000,
+  "ppm": 2107,
+  "chirie": 390,
+  "ani": 21.6,
+  "linkVanzare": "https://www.storia.ro/ro/rezultate/vanzare/apartament/sibiu/sibiu/hipodrom-iii",
+  "linkChirie": "https://www.storia.ro/ro/rezultate/inchiriere/apartament/sibiu/sibiu/hipodrom-iii"
+ },
+ {
+  "cartier": "Centrul Istoric",
+  "nv": 22,
+  "nc": 16,
+  "pret": 105450,
+  "ppm": 2117,
+  "chirie": 400,
+  "ani": 22,
+  "linkVanzare": "https://www.storia.ro/ro/rezultate/vanzare/apartament/sibiu/sibiu/centrul-istoric",
+  "linkChirie": "https://www.storia.ro/ro/rezultate/inchiriere/apartament/sibiu/sibiu/centrul-istoric"
+ },
+ {
+  "cartier": "Centrul Civic",
+  "nv": 3,
+  "nc": 12,
+  "pret": 110000,
+  "ppm": 1746,
+  "chirie": 415,
+  "ani": 22.1,
+  "linkVanzare": "https://www.storia.ro/ro/rezultate/vanzare/apartament/sibiu/sibiu/centrul-civic",
+  "linkChirie": "https://www.storia.ro/ro/rezultate/inchiriere/apartament/sibiu/sibiu/centrul-civic"
+ },
+ {
+  "cartier": "Terezian",
+  "nv": 11,
+  "nc": 15,
+  "pret": 121000,
+  "ppm": 2500,
+  "chirie": 450,
+  "ani": 22.4,
+  "linkVanzare": "https://www.storia.ro/ro/rezultate/vanzare/apartament/sibiu/sibiu/terezian",
+  "linkChirie": "https://www.storia.ro/ro/rezultate/inchiriere/apartament/sibiu/sibiu/terezian"
+ },
+ {
+  "cartier": "Turnisor",
+  "nv": 12,
+  "nc": 18,
+  "pret": 111750,
+  "ppm": 2019,
+  "chirie": 410,
+  "ani": 22.7,
+  "linkVanzare": "https://www.storia.ro/ro/rezultate/vanzare/apartament/sibiu/sibiu/turnisor",
+  "linkChirie": "https://www.storia.ro/ro/rezultate/inchiriere/apartament/sibiu/sibiu/turnisor"
+ },
+ {
+  "cartier": "Vasile Aaron",
+  "nv": 8,
+  "nc": 10,
+  "pret": 99500,
+  "ppm": 1889,
+  "chirie": 350,
+  "ani": 23.7,
+  "linkVanzare": "https://www.storia.ro/ro/rezultate/vanzare/apartament/sibiu/sibiu/vasile-aaron",
+  "linkChirie": "https://www.storia.ro/ro/rezultate/inchiriere/apartament/sibiu/sibiu/vasile-aaron"
+ },
+ {
+  "cartier": "Lazaret",
+  "nv": 10,
+  "nc": 6,
+  "pret": 119240,
+  "ppm": 2119,
+  "chirie": 415,
+  "ani": 23.9,
+  "linkVanzare": "https://www.storia.ro/ro/rezultate/vanzare/apartament/sibiu/sibiu/lazaret",
+  "linkChirie": "https://www.storia.ro/ro/rezultate/inchiriere/apartament/sibiu/sibiu/lazaret"
+ },
+ {
+  "cartier": "Hipodrom I",
+  "nv": 16,
+  "nc": 6,
+  "pret": 101000,
+  "ppm": 2041,
+  "chirie": 340,
+  "ani": 24.8,
+  "linkVanzare": "https://www.storia.ro/ro/rezultate/vanzare/apartament/sibiu/sibiu/hipodrom-i",
+  "linkChirie": "https://www.storia.ro/ro/rezultate/inchiriere/apartament/sibiu/sibiu/hipodrom-i"
+ },
+ {
+  "cartier": "Strand I",
+  "nv": 8,
+  "nc": 10,
+  "pret": 116000,
+  "ppm": 2138,
+  "chirie": 375,
+  "ani": 25.8,
+  "linkVanzare": "https://www.storia.ro/ro/rezultate/vanzare/apartament/sibiu/sibiu/strand-i",
+  "linkChirie": "https://www.storia.ro/ro/rezultate/inchiriere/apartament/sibiu/sibiu/strand-i"
+ },
+ {
+  "cartier": "Fara cartier",
+  "nv": 14,
+  "nc": 20,
+  "pret": 132495,
+  "ppm": 2359,
+  "chirie": 380,
+  "ani": 29.1,
+  "linkVanzare": null,
+  "linkChirie": null
+ }
+]

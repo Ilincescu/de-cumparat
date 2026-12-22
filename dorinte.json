@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-21",
+ "actualizat": "2026-12-22",
  "grupuri": [
   {
    "id": "ford-verde",
@@ -77,7 +77,7 @@
     "p": 14500,
     "nota": "50-60 km pe electric, motor 1.5 benzina"
    },
-   "total": 23,
+   "total": 21,
    "anunturi": [
     {
      "m": "MG EHS 1.5T-GDI Comfort",
@@ -113,17 +113,6 @@
      "d": "2026-12-11"
     },
     {
-     "m": "MG EHS Luxury",
-     "an": 2022,
-     "km": 107000,
-     "cp": 258,
-     "f": "Hibrid Plug-In",
-     "p": 15990,
-     "z": "Bors",
-     "u": "https://www.autovit.ro/autoturisme/anunt/mg-ehs-ver-luxury-ID7HP4BV.html",
-     "d": "2026-11-21"
-    },
-    {
      "m": "MG EHS 1.5T-GDI Luxury",
      "an": 2022,
      "km": 145787,
@@ -132,7 +121,18 @@
      "p": 16100,
      "z": "Satu Mare",
      "u": "https://www.autovit.ro/autoturisme/anunt/mg-ehs-ver-1-5t-gdi-luxury-ID7HRbhF.html",
-     "d": "2026-12-12"
+     "d": "2026-12-21"
+    },
+    {
+     "m": "MG EHS 1.5T-GDI Luxury",
+     "an": 2021,
+     "km": 92701,
+     "cp": 258,
+     "f": "Hibrid Plug-In",
+     "p": 16990,
+     "z": "Satu Mare",
+     "u": "https://www.autovit.ro/autoturisme/anunt/mg-ehs-ver-1-5t-gdi-luxury-ID7HQZs5.html",
+     "d": "2026-12-02"
     }
    ]
   }
