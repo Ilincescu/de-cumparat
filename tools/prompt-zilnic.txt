@@ -121,8 +121,12 @@ singur pe cele salvate azi:
     browser_navigate la
     https://www.olx.ro/imobiliare/apartamente-garsoniere-de-inchiriat/2-camere/sibiu/?currency=EUR
     browser_evaluate (cu filename): ia paginile &page=1,2... pana cand pagina
-    n-are carduri sau e identica cu cea dinainte (OLX repeta ultima pagina,
-    ~27). NU te opri la o pagina fara linkuri /d/oferta/ noi: 2026-11-27
+    e identica cu PAGINA 1 (dupa ultima pagina reala OLX intoarce iar prima,
+    2026-12-22: de la pagina 19). O pagina fara carduri NU e sfarsitul: OLX
+    intoarce uneori 0 carduri la o pagina din mijloc (2026-12-22: pagina 6
+    goala, pagina 7 cu 39 de carduri; oprirea acolo a dat 21 de chirii in loc
+    de 85). Reincearca pagina goala de 3 ori, cu 1,5 s pauza, si treci mai
+    departe; opreste-te doar dupa 2 pagini goale. Acelasi lucru la a). NU te opri la o pagina fara linkuri /d/oferta/ noi: 2026-11-27
     pagina 7 avea 0 anunturi OLX si pagina 8 avea 6; oprirea la 7 a dat 27 de
     chirii in loc de 88 (si in cloud). Opreste-te abia dupa 4 pagini la rand
     fara noi. Din fiecare card {u fara ?query, t, p, ld: textul
