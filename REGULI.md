@@ -414,9 +414,24 @@ Mihai, 2026-12-12: „acei metri utili daca sunt legali sau nu, si unde scrie as
   mekong delta”. Tunelurile de la Cu Chi, piața Ben Thanh cu piața de noapte care se
   deschide în jurul ei seara, și o zi în Delta Mekong. Toate trei intră în plan și sunt
   marcate pe pagină ca încercate de el, nu ca recomandări din ghiduri.
-- **Datele presupuse:** sosire marți 29 decembrie 2026, cinci zile în Ho Chi Minh (29
-  decembrie – 2 ianuarie), patru zile în Phu Quoc (2–6 ianuarie). Anul și zborul de
-  întoarcere nu au fost spuse de el; sunt scrise pe pagină ca presupuneri, de confirmat.
+- **Datele sunt confirmate: 29 decembrie 2026 – 7 ianuarie 2027 (2026-12-22).** Mihai:
+  „datele sunt confirmate”. Saigon 29 decembrie – 3 ianuarie, Phu Quoc 3–7 ianuarie. Nu
+  se mai scrie nicăieri pe pagină că datele ar fi presupuse.
+- **Toate biletele de avion sunt deja cumpărate (2026-12-22).** Mihai: „avioanele sunt
+  luate eu vreau doar recomandari de cazare si ce sa fac atunci”. Deci de pe pagină ies
+  compararea prețurilor de zbor, îndemnul „rezervați zborul intern acum” și bugetul lui;
+  rămân doar lucrurile care le folosesc la aeroport (din ce terminal pleacă fiecare
+  companie, regula de bagaj la Vietjet). Ce vrea el de la pagină de acum încolo e
+  **cazarea și ce e de făcut**, nu logistica de cumpărat.
 - **Revelionul cade în mijlocul șederii din Saigon**, deci 31 decembrie se planifică
   altfel (mulțime pe Nguyễn Huệ, trafic, Grab greu de prins), iar 1 ianuarie e sărbătoare
   legală în Vietnam și unele obiective sunt închise.
+- **Sunt doi prieteni și de Revelion vor distracție (2026-12-22).** Mihai: „de revelion
+  vor la distractie sunt 2 prieteni”. Deci ziua de 31 decembrie se scrie în jurul
+  petrecerii — baruri de pe acoperiș cu countdown, cluburi, Bùi Viện, unde se merge după
+  artificii și cum se ajunge acasă când zona e închisă — nu în jurul unei cine liniștite.
+  Prețurile se dau și pentru amândoi, nu doar de persoană.
+- **Nu vor masă de Revelion la restaurant (2026-12-22).** Mihai: „nu la restaurant”. Deci
+  tabelul cu meniurile fixe de Revelion (Social Club, Propeller, The Reverie, Hilton) iese
+  de pe pagină. Rămâne o cină scurtă și ieftină devreme, cât să nu plece pe stomacul gol,
+  și restul serii e petrecere.
