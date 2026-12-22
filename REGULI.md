@@ -402,3 +402,21 @@ Mihai, 2026-12-12: „acei metri utili daca sunt legali sau nu, si unde scrie as
 - Ce rămâne nelămurit: cum tratează un evaluator ANEVAR mansarda joasă la o
   evaluare pentru bancă. N-am găsit nicio regulă publică. Se întreabă un
   evaluator, nu se presupune.
+
+## Itinerariul pentru prieteni: Ho Chi Minh și Phu Quoc (ho-chi-minh-phu-quoc.html)
+
+- **Cererea (2026-12-22).** Mihai: „ptr niste prieteni cauta ce sa faca 5 zile in ho chi
+  min in vietnam si apoi 4 zile in phu qoc, ei aung pe 29 in ho chi min”. Deci nu merge
+  el, ci niște prieteni: pagina e scrisă pentru ei, la persoana a doua plural, și nu
+  conține nimic din planurile lui Mihai și ale Ralucăi.
+- **Mihai a fost deja în Ho Chi Minh și recomandă trei lucruri (2026-12-22):** „stiu ca
+  am fost la tuneluri in ho chi min, la ceva piata faina care noapte se transforma, in
+  mekong delta”. Tunelurile de la Cu Chi, piața Ben Thanh cu piața de noapte care se
+  deschide în jurul ei seara, și o zi în Delta Mekong. Toate trei intră în plan și sunt
+  marcate pe pagină ca încercate de el, nu ca recomandări din ghiduri.
+- **Datele presupuse:** sosire marți 29 decembrie 2026, cinci zile în Ho Chi Minh (29
+  decembrie – 2 ianuarie), patru zile în Phu Quoc (2–6 ianuarie). Anul și zborul de
+  întoarcere nu au fost spuse de el; sunt scrise pe pagină ca presupuneri, de confirmat.
+- **Revelionul cade în mijlocul șederii din Saigon**, deci 31 decembrie se planifică
+  altfel (mulțime pe Nguyễn Huệ, trafic, Grab greu de prins), iar 1 ianuarie e sărbătoare
+  legală în Vietnam și unele obiective sunt închise.
