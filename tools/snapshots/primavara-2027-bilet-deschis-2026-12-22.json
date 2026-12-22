@@ -1,0 +1,18 @@
+{
+  "citit": "2026-12-22",
+  "sursa": "Google Flights, cautare Multi-city, curr=EUR, gl=RO, 1 adult, economy",
+  "traseu": "OTP -> CGK (dus), DPS -> OTP (intors)",
+  "nopti": 28,
+  "nota": "Pret pentru tot biletul (entire trip), de persoana. Golful (Etihad, Qatar, Emirates/flydubai) e scos din recomandare, dar trecut aici ca reper.",
+  "rezultate": [
+    { "dus": "2027-02-01", "intors": "2027-03-01", "turkish": 904, "golf_cel_mai_ieftin": { "pret": 825, "companie": "Etihad", "escala": "AUH" } },
+    { "dus": "2027-02-04", "intors": "2027-03-04", "turkish": 819, "golf_cel_mai_ieftin": { "pret": 948, "companie": "Qatar Airways", "escala": "DOH" }, "nota": "Kayak, 21 decembrie: 875 USD" },
+    { "dus": "2027-02-08", "intors": "2027-03-08", "turkish": null, "turkish_nota": "Turkish direct nu apare; Turkish + Korean Air + TAROM 1.468, doua escale", "golf_cel_mai_ieftin": { "pret": 803, "companie": "Etihad", "escala": "AUH" } },
+    { "dus": "2027-02-11", "intors": "2027-03-11", "turkish": 924, "alte_fara_golf": [{ "pret": 953, "companie": "TAROM, KLM", "escale": 2 }], "golf_cel_mai_ieftin": { "pret": 870, "companie": "Qatar Airways", "escala": "DOH" } },
+    { "dus": "2027-02-15", "intors": "2027-03-15", "turkish": 1083, "alte_fara_golf": [{ "pret": 953, "companie": "TAROM, KLM", "escale": 2 }, { "pret": 982, "companie": "KLM", "escale": 2 }], "golf_cel_mai_ieftin": { "pret": 905, "companie": "Etihad", "escala": "AUH" } },
+    { "dus": "2027-02-18", "intors": "2027-03-18", "turkish": 1004, "turkish_escala_lunga": { "pret": 924, "escala": "8 h 15 min IST" }, "alte_fara_golf": [{ "pret": 988, "companie": "TAROM, KLM", "escale": 2 }] },
+    { "dus": "2027-02-22", "intors": "2027-03-22", "turkish": 808, "golf_cel_mai_ieftin": { "pret": 803, "companie": "Etihad", "escala": "AUH" } },
+    { "dus": "2027-02-25", "intors": "2027-03-25", "turkish": 818, "golf_cel_mai_ieftin": { "pret": 949, "companie": "Qatar Airways", "escala": "DOH" } },
+    { "dus": "2027-03-01", "intors": "2027-03-29", "turkish": 808, "golf_cel_mai_ieftin": { "pret": 1012, "companie": "Qatar Airways", "escala": "DOH" } }
+  ]
+}
