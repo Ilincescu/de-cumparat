@@ -15,7 +15,7 @@ excursii si alte lucruri de cumparat. Totul in romana.
 | Ce | Unde |
 |---|---|
 | Regulile, criteriile, hotararile lui Mihai cu data | `REGULI.md` |
-| Pagina principala, paginile tematice | `index.html`, `oltetului-199.html`, `oltetului-amenajare.html`, `casa-tiglari.html`, `berzelor.html`, `top-masini.html`, `weekend-nasi.html`, `primavara-2027.html`, `praga.html`, `black-friday.html`, `comparatie.html`, `istoric.html`, `poze.html` |
+| Pagina principala, paginile tematice | `index.html`, `oltetului-199.html`, `oltetului-amenajare.html`, `casa-tiglari.html`, `berzelor.html`, `top-masini.html`, `weekend-nasi.html`, `primavara-2027.html` (cautarea), `raja-ampat-bali-2027.html` (excursia hotarata), `praga.html`, `black-friday.html`, `comparatie.html`, `istoric.html`, `poze.html` |
 | Date publicate pe site | `date.json`, `masini.json`, `azi.json`, `dorinte.json`, `favorite.json`, `biciclete.json`, `arhiva.json`, `istoric-*.json` |
 | Scripturi (scanare, publicare, verificare) | `tools/` |
 | Instantanee de date brute, cu data in nume | `tools/snapshots/` |
