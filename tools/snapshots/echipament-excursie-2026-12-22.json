@@ -1,0 +1,191 @@
+{
+  "subiect": "Rucsac de calatorie pentru Raluca, carcasa GoPro Hero 3 si restul echipamentului pentru Raja Ampat si Bali 2027",
+  "citit": "2026-12-22",
+  "cum": "browser local (pagina pane) pe emag.ro si decathlon.ro; Temu si Shein in Chrome-ul lui Mihai",
+  "blocaje": {
+    "shein": "ro.shein.com a redirectionat catre /risk/challenge (captcha). Nu am citit niciun pret.",
+    "temu": "cautarea merge doar logat; paginile de produs nu expun href-uri, deci nu am link direct la produs, doar titlul si pretul"
+  },
+  "rucsacuri": [
+    {
+      "magazin": "Decathlon",
+      "produs": "FORCLAZ Rucsac de voiaj 50+6L Travel 900 gri dama",
+      "pret_lei": 499.99,
+      "nota": 4.77,
+      "recenzii": 222,
+      "greutate_kg": 2.3,
+      "dimensiuni": "65 x 32 x 30 cm",
+      "stoc": "InStock",
+      "link": "https://www.decathlon.ro/p/rucsac-de-voiaj-50-6l-travel-900-gri-dama/324164/c33m8616394",
+      "caracteristici": "deschidere tip valiza, geanta detasabila 6L, centura lombara si bretele pe conformatie feminina, fermoar blocabil, compartiment incaltaminte, garantie 10 ani, retur 2 ani",
+      "recenzie_relevanta": "Ioana, Romania, cumparator verificat: 'Nu cumpara daca aveti sub 1,65. Eu am 1,58 (...) aparent nu pentru persoanele sub 1,65 aproximativ'. Anne Costa, Portugalia: l-a dus intr-o excursie in Asia, rucsacul mic de 6 L a fost foarte util, iar husa impermeabila se transforma in sac de transport si a protejat rucsacul in cala."
+    },
+    {
+      "magazin": "Decathlon",
+      "produs": "FORCLAZ Rucsac de voiaj deschidere tip valiza 60+6L, Travel 900 maro Dama",
+      "pret_lei": 549.99,
+      "nota": 4.76,
+      "recenzii": 318,
+      "greutate_kg": 2.4,
+      "dimensiuni": "70 x 35 x 30 cm",
+      "stoc": "InStock",
+      "link": "https://www.decathlon.ro/p/rucsac-de-voiaj-deschidere-tip-valiza-60-6l-travel-900-maro-dama/324138/c372m8580010"
+    },
+    {
+      "magazin": "Decathlon",
+      "produs": "FORCLAZ Rucsac de calatorie 40L, Travel 500 Organizer Negru",
+      "pret_lei": 379.99,
+      "nota": 4.79,
+      "recenzii": 3132,
+      "greutate_kg": 1.3,
+      "stoc": "InStock",
+      "link": "https://www.decathlon.ro/p/rucsac-de-calatorie-40l-travel-500-organizer-negru/338564/c382c382m8735937"
+    },
+    {
+      "magazin": "Decathlon",
+      "produs": "FORCLAZ Rucsac de buzunar pliabil 10L, Travel 100 negru",
+      "pret_lei": 14.99,
+      "nota": 4.8,
+      "recenzii": 6201,
+      "link": "https://www.decathlon.ro/p/rucsac-de-buzunar-pliabil-10l-travel-100-negru/309861/c382c382m8560403"
+    },
+    {
+      "magazin": "Decathlon",
+      "produs": "FORCLAZ Rucsac de buzunar pliabil si impermeabil 20L, Travel negru",
+      "pret_lei": 59.99,
+      "nota": 4.6,
+      "recenzii": 1130,
+      "link": "https://www.decathlon.ro/p/rucsac-de-buzunar-pliabil-si-impermeabil-20l-travel-negru/309854/c382c382m8560418"
+    },
+    {
+      "magazin": "eMAG",
+      "produs": "Rucsac Calatorie erucsac, 40 L, 45x30x20 cm, port USB",
+      "pret_lei": 199.99,
+      "nota": 4.98,
+      "link": "https://www.emag.ro/rucsac-calatorie-erucsacr-port-incarcare-usb-multifunctional-impermeabil-bagaj-de-mana-business-si-casual-anti-transpiratie-ghiozdan-voiaj-laptop-15-6-inch-45x30x20-cm-haine-accesorii-capacitate-mare-/pd/DY3R9Z2BM/"
+    },
+    {
+      "magazin": "eMAG",
+      "produs": "Rucsac calatorie Zagatto ZG1108, 40x30x20 cm, 24L",
+      "pret_lei": 224.9,
+      "nota": 4.46,
+      "link": "https://www.emag.ro/rucsac-calatorie-zagatto-40x30x20-cm-bagaj-mana-avion-wizzair-ryanair-10-kg-compartiment-laptop-curele-compresie-impermeabil-atasare-troler-24l-ideal-pentru-city-break-si-deplasari-business-negru-zg11/pd/DKT9LM2BM/"
+    },
+    {
+      "magazin": "eMAG",
+      "produs": "Rucsac turistic EVI SPORT EXPLORERPACK 40L, cu husa de ploaie, spate ventilat, curele piept si sold",
+      "pret_lei": 192.99,
+      "nota": null,
+      "link": "https://www.emag.ro/rucsac-turistic-drumetie-munte-si-calatorie-evi-sport-explorerpack-40l-unisex-impermeabil-cu-husa-ploaie-spate-ventilat-compartiment-laptop-curele-piept-si-sold-nylon-titan-core-negru-portocaliu-shado/pd/DCBTXQ3BM/"
+    },
+    {
+      "magazin": "eMAG",
+      "produs": "Rucsac Osprey Nebula (cel mai ieftin Osprey gasit pe eMAG; nu e model de calatorie)",
+      "pret_lei": 544.5,
+      "link": "https://www.emag.ro/rucsac-osprey-nebula-tungsten-soundwave-gri-10006252/pd/DQ3XD03BM/"
+    },
+    {
+      "magazin": "Temu",
+      "produs": "Rucsac multifunctional 40L (fara marca), 9,7 mii vandute, 1.313 recenzii",
+      "pret_lei": 99.82,
+      "link": null,
+      "nota_link": "fara link direct: Temu nu expune adresa produsului in pagina de cautare"
+    },
+    {
+      "magazin": "Temu",
+      "produs": "Rucsac de calatorie 40 L pentru laptop 17.3 inch, bagaj de mana",
+      "pret_lei": 247.48,
+      "recenzii": 61,
+      "link": null,
+      "nota_link": "fara link direct"
+    },
+    {
+      "magazin": "Osprey Fairview 55 dama",
+      "produs": "reperul scump; nu l-am gasit la niciun magazin din Romania cu pret in lei",
+      "pret_lei": null,
+      "pret_eu": "139-170 EUR in magazine europene (varuste.net, markenkoffer.de, alpinstore.com)",
+      "link": null,
+      "nota_link": "fara link direct in Romania"
+    }
+  ],
+  "carcasa_gopro": [
+    {
+      "magazin": "eMAG",
+      "produs": "Carcasa de protectie subacvatica pt Gopro Hero 3, Hero 3+, Hero 4",
+      "pret_lei": 69.9,
+      "adancime": "max 35 m, dupa descrierea vanzatorului",
+      "vanzator": "Sport Expert Mountain",
+      "stoc": "ultimele 2 produse la 22 decembrie 2026",
+      "recenzii": 1,
+      "link": "https://www.emag.ro/carcasa-de-protectie-subacvatica-pt-gopro-hero-3-hero-3-hero-4-waterproof-frame-rezistenta-la-soc-ch4/pd/DCWW35BBM/"
+    },
+    {
+      "magazin": "eMAG",
+      "produs": "Carcasa de protectie subacvatica pentru GoPro Hero 3+, GoPro Hero 4",
+      "pret_lei": 89.9,
+      "adancime": "max 35 m",
+      "vanzator": "Sport Expert Mountain",
+      "stoc": "ultimele 3 produse la 22 decembrie 2026",
+      "link": "https://www.emag.ro/carcasa-de-protectie-subacvatica-pentru-gopro-hero-3-gopro-hero-4-x-ch4/pd/DNDF6FYBM/"
+    },
+    {
+      "magazin": "eMAG",
+      "produs": "Carcasa de protectie pt Gopro Hero 3/3+/4, cu lacas pentru cablu USB",
+      "pret_lei": 79.9,
+      "adancime": "NU scrie impermeabil in specificatii, doar rezistenta la soc si zgarieturi",
+      "link": "https://www.emag.ro/carcasa-de-protectie-pt-gopro-hero-3-hero-3-hero-4-cu-lucas-special-pt-cablu-usb-rezistenta-la-soc-ch4b/pd/DKHHPF3BM/"
+    },
+    {
+      "magazin": "eMAG",
+      "produs": "Rama de protectie (sistem de prindere) pentru GoPro Hero 3/3+/4 - cadru deschis, NU tine apa",
+      "pret_lei": 31.9,
+      "link": "https://www.emag.ro/rama-protectie-sistemul-de-prindere-pentru-gopro-hero-3-3-4-carcasa-rh3/pd/DSWW35BBM/"
+    },
+    {
+      "magazin": "Temu",
+      "produs": "Husa Standard de Protectie pentru Scufundari, compatibila cu Gopro Hero 3/3+/4, 40 metri",
+      "pret_lei": 77.18,
+      "recenzii": 2,
+      "vandute": 40,
+      "link": null,
+      "nota_link": "fara link direct"
+    }
+  ],
+  "restul_echipamentului": [
+    {
+      "produs": "TRIBORD Geanta etansa 2 puncte (IPX6) 10L",
+      "magazin": "Decathlon",
+      "pret_lei": 79.99,
+      "nota": 4.75,
+      "recenzii": 831,
+      "link": "https://www.decathlon.ro/p/geanta-etansa-2-puncte-ipx6-10l-kaki/349371/c241m9002201"
+    },
+    {
+      "produs": "FORCLAZ Lanterna frontala reincarcabila 120 lumeni HL100 USB",
+      "magazin": "Decathlon",
+      "pret_lei": 69.99,
+      "nota": 4.75,
+      "recenzii": 6372,
+      "link": "https://www.decathlon.ro/p/lanterna-frontala-reincarcabila-120-lumeni-hl100-usb/302568/c195c443m8505682"
+    },
+    {
+      "produs": "Baterie externa Anker A110E, 20.000 mAh, 22,5 W",
+      "magazin": "eMAG",
+      "pret_lei": 151.25,
+      "nota": 5,
+      "link": "https://www.emag.ro/baterie-externa-anker-a110e-20000-mah-22-5w-usb-c-usb-a-negru-14-07x7-17x2-77cm-a110eh11/pd/DDG3GG3BM/"
+    },
+    {
+      "produs": "Acumulator extern Anker Powercore 20000 mAh 87W cu cablu USB-C",
+      "magazin": "eMAG",
+      "pret_lei": 220,
+      "nota": 4.93,
+      "link": "https://www.emag.ro/acumulator-extern-anker-powercore-20000-mah-87w-cablu-usb-c-negru-a1383h11/pd/DWGP3GYBM/"
+    }
+  ],
+  "de_stiut": {
+    "hero3_vs_hero3plus": "Corpul original Hero 3 e mai goliat decat Hero 3+; carcasa subtire facuta pentru Hero 3+ si Hero 4 nu intra pe Hero 3, dar Hero 3+ incape in carcasa veche, mai mare. Carcasa veche Hero 3 (vanduta azi ca 'Dive') e data 60 m, cea de Hero 3+ 40 m. Surse: provideocoalition.com (hands on review gopro hero3), scubaboard.com, cined.com, backcountry.com.",
+    "bagaj": "Garuda da 23 kg de persoana pe Jakarta - Sorong si pe Sorong - Bali; de asta incap labele si mastile.",
+    "curent_pe_kri": "La pensiunile de pe Kri curentul merge de la apus pana la miezul noptii (pagina excursiei, sectiunea Cazare)."
+  }
+}
