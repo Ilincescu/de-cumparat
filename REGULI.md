@@ -439,3 +439,20 @@ Mihai, 2026-12-12: „acei metri utili daca sunt legali sau nu, si unde scrie as
   tabelul cu meniurile fixe de Revelion (Social Club, Propeller, The Reverie, Hilton) iese
   de pe pagină. Rămâne o cină scurtă și ieftină devreme, cât să nu plece pe stomacul gol,
   și restul serii e petrecere.
+
+## Cadoul Ralucăi: echipamentul nu se publică (2026-12-23)
+
+Mihai: „si scoate din pagina aceasta investigatie ca vreau sa fie cadou sa nu o vada raluca,
+pune altundeva”. Rucsacul, carcasa de GoPro și restul echipamentului sunt cadou, iar Raluca
+citește paginile publicate.
+
+- **Nimic despre echipament pe `raja-ampat-bali-2027.html` sau pe orice altă pagină publicată.**
+  Secțiunea „Echipament” și linkul ei din meniu au fost scoase pe 23 decembrie 2026.
+- **Cercetarea stă doar pe laptop,** în `docs/rucsac-si-echipament-excursie.md`, cu datele în
+  `tools/snapshots/echipament-excursie-*.json` și secțiunea tăiată din pagină în
+  `docs/rucsac-si-echipament-sectiune-pagina.html`. Toate patru sunt în `.gitignore`, deci nu
+  ajung în repo-ul public și nu le vede o sesiune din cloud.
+- **După ce primește cadoul**, secțiunea se poate lipi la loc din fișierul de mai sus, înainte
+  de `<h2 id="de-rezervat">`, împreună cu linkul din meniu.
+- Versiunile vechi ale paginii rămân în istoricul commit-urilor de pe GitHub. Nu se rescrie
+  istoria pentru asta; pe site nu se mai vede.
