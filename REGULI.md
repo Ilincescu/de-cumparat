@@ -454,5 +454,9 @@ citește paginile publicate.
   ajung în repo-ul public și nu le vede o sesiune din cloud.
 - **După ce primește cadoul**, secțiunea se poate lipi la loc din fișierul de mai sus, înainte
   de `<h2 id="de-rezervat">`, împreună cu linkul din meniu.
+- **Dacă fișierele lipsesc de pe disc, se scot din commit-ul `b50ae70`** (ultimul care le mai avea în
+  git): `git show b50ae70:docs/rucsac-si-echipament-excursie.md > docs/rucsac-si-echipament-excursie.md`,
+  la fel pentru cele două snapshot-uri. Un `git rebase` sau `git checkout` le șterge de pe disc, fiindcă
+  un commit le scoate din git, iar `.gitignore` nu le mai aduce înapoi. S-a întâmplat pe 23 decembrie 2026.
 - Versiunile vechi ale paginii rămân în istoricul commit-urilor de pe GitHub. Nu se rescrie
   istoria pentru asta; pe site nu se mai vede.
