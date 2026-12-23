@@ -120,6 +120,16 @@ async function stare(url) {
       const slug = x => ((x.match(/\/anunt\/(.+)-ID\w+\.html/) || [])[1] || '').split('-').slice(0, 2).join('-');
       const l = r.headers.get('location') || '';
       if (slug(l) && slug(url) && slug(l) !== slug(url)) return 410;
+      // lajumate trimite un anunt sters la /anunt-dezactivat/<slug> cu 307. 2026-12-23:
+      // o casa din Veterani (16608999) dezactivata urcase pe locul 3 in top.
+      if (/\/anunt-dezactivat\//.test(l)) return 410;
+    }
+    // MAAC lasa pagina unui anunt vandut sau retras cu 200 si scrie doar in text
+    // "Această proprietate nu mai este activă". 2026-12-23: 5 din 29 de case MAAC
+    // erau asa, iar una (Gusterita, 205.000 EUR) urcase pe locul 2 in top.
+    if (r.status === 200 && /maac\.ro\//.test(url)) {
+      const g = await fetch(url, { headers: UA, signal: AbortSignal.timeout(15000) });
+      if (/nu mai este activ/i.test(await g.text())) return 410;
     }
     return r.status;
   } catch (e) { return 0; }

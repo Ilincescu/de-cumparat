@@ -437,9 +437,34 @@ function noteaza(sursa, ce, date) {
       // Si cele deja in date.json, intrate inainte de semnul dm
       const dupaUrl = new Map(date.anunturi.map(o => [o.u, o]));
       bune.forEach(x => { const o = dupaUrl.get(x.url); if (o && !o.dm && DEMISOL.test(`${x.titlu} ${x.descriere}`)) o.dm = true; });
+      // Suprafata de pe cardul imobiliare.ro de azi bate cifra intrata la prima
+      // citire: pana pe 2026-11-26 se lua primul "N mp" din titlu, adica des curtea
+      // sau terenul (Arhitectilor 271267604: 170 mp curte in loc de 82 mp utili,
+      // pe locul 3 in top pe 2026-12-23).
+      if (nume === 'imobiliare') lista.forEach(x => { const o = dupaUrl.get(x.url); if (o && x.mpu && o.a !== x.mpu) o.a = x.mpu; });
       date.anunturi.push(...noi);
       noi.forEach(o => existente.add(o.u));
       noteaza(nume, 'case in orasul Sibiu', { gasite: lista.length, noi: noi.length });
+    }
+  }
+  // imobiliare.ro da 403 la HEAD, deci scan.js linkuri nu-i prinde anunturile
+  // sterse: raman in date.json pentru totdeauna. 2026-12-23: o casa din Lazaret
+  // (276165171, cu terenul de 450 mp trecut ca mp utili) a urcat pe locul 3,
+  // desi lipsea din toate cele 728 de anunturi citite in ziua aceea. Cand
+  // browserul a citit TOATE paginile (complet: true, toate = toate linkurile,
+  // si peste plafon), ce lipseste din lista e sters de pe site.
+  if (CE === 'fisier' && path.basename(process.argv[3]) === 'imobiliare-raw.json') {
+    let raw = JSON.parse(fs.readFileSync(process.argv[3], 'utf8'));
+    if (typeof raw === 'string') raw = JSON.parse(raw);
+    const toate = raw && raw.complet === true && Array.isArray(raw.toate) ? new Set(raw.toate) : null;
+    if (!toate) console.log('imobiliare: lista nu e marcata completa, nu scot nimic');
+    else if (raw.total && toate.size < raw.total * 0.95) console.log(`imobiliare: ${toate.size} din ${raw.total}, prea putine ca sa scot ceva`);
+    else {
+      // Doar casele: lista citita e cautarea de case, apartamentele imobiliare.ro nu sunt in ea
+      const disparute = date.anunturi.filter(o => o.src === 'imobiliare' && o.k === 'casa' && !toate.has(o.u));
+      disparute.forEach(o => console.log(`  - ${String(o.p).padStart(7)} € · ${String(o.t).slice(0, 60)} · ${o.u}`));
+      console.log(`imobiliare: ${disparute.length} disparute de pe site, de scos`);
+      if (SCRIE) date.anunturi = date.anunturi.filter(o => !disparute.includes(o));
     }
   }
   if (SCRIE) fs.writeFileSync(cale, JSON.stringify(date, null, 1) + '\n');

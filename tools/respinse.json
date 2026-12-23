@@ -2,6 +2,22 @@
  "nota": "Ce a respins Mihai explicit. tools/azi.js nu i le mai arata. Cand respinge ceva nou, se adauga aici, nu in cod.",
  "case": [
   {
+   "id": "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-arhitectilor-calea-cisnadiei-3-camere-271267604",
+   "ce": "Arhitectilor - Calea Cisnadiei, casa 3 camere P+E, 82 mp utili, teren 225 mp, curte 170 mp, 172.000 EUR pe imobiliare.ro",
+   "pret": 172000,
+   "zona": "Arhitectilor",
+   "mpu": 82,
+   "motiv": "cladire comuna: cardul scrie \"Casa 3 camere de tip Quadruplex\", patru locuinte in aceeasi cladire; regula \"singur in cladire si in curte\" din criterii (2026-12-23)"
+  },
+  {
+   "id": "https://lajumate.ro/ad/casa-individuala-si-curte-de-480-mp-zona-piata-cluj-16888998",
+   "ce": "Piata Cluj, casa din 1977, 112 mp utili, 130 mp construiti, teren 480 mp (total, nu curte libera), 207.000 EUR pe lajumate (217.000 in descriere)",
+   "pret": 207000,
+   "zona": "Piata Cluj",
+   "mpu": 112,
+   "motiv": "igrasie in poze: pete negre de mucegai pe perete si tavan in baie, deasupra faiantei (poza 07); in plus doua camere amenajate ca birou (pozele 02, 03) si rampa spre un nivel sub casa (pozele 08, 10) (2026-12-23)"
+  },
+  {
    "id": "IDJvh9",
    "ce": "Veteranilor de Razboi, casa P+E+M din 2021, 133 mp utili, teren 500 mp, garaj; aceeasi casa ca IDIia1 (250.000 EUR, 263 mp cu garajul, 'interior la rosu')",
    "pret": 165000,
@@ -120,6 +136,14 @@
    "zona": "Terezian",
    "mpu": 79,
    "motiv": "igrasie in poze: baza peretilor in camere si bucatarie, tencuiala cazuta; sobe (2026-11-11)"
+  },
+  {
+   "id": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-piata-cluj-2-camere-275994813",
+   "ce": "Piata Cluj - Kogalniceanu, 79 mp, teren 320 mp, deschidere 9 ml, 129.900 EUR pe imobiliare.ro: aceeasi casa ca IDGPlk",
+   "pret": 129900,
+   "zona": "Piata Cluj",
+   "mpu": 79,
+   "motiv": "aceeasi casa ca IDGPlk (Kogalniceanu, 79 mp, teren 320 mp, 129.900 EUR): igrasie in poze (2026-11-11); aici zona e scrisa Piata Cluj, nu Terezian, si n-a fost recunoscuta (2026-12-23)"
   },
   {
    "id": "IDFsCl",
