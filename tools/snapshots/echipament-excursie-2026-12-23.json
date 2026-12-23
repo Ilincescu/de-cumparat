@@ -1,0 +1,96 @@
+{
+  "subiect": "A doua rundă de căutat rucsacul, după ce Mihai a zis că 500 de lei i se pare mult",
+  "citit": "2026-12-23",
+  "intrebarea": "Mihai, 2026-12-23: 'mi se pare destul de mult 500 de lei sigur ai incercat pe mai multe site-uri ?'",
+  "raspuns_scurt": "Prima runda acoperise doar Decathlon, eMAG, Temu si Shein. Acum s-au adaugat Sportisimo, Altex, Intersport, Hervis si OLX. Cea mai buna varianta mai ieftina e tot la Decathlon: MT100 Easyfit 50L dama, 379,99 lei, cu spate reglabil (deci dispare si problema inaltimii), sau MT100 50L la 249,99 lei.",
+  "magazine_verificate": [
+    { "magazin": "Decathlon", "stare": "citit", "ce_a_iesit": "MT100 50L 249,99 lei si MT100 Easyfit 50L dama 379,99 lei, amandoua sub Travel 900" },
+    { "magazin": "eMAG", "stare": "citit", "ce_a_iesit": "nimic nou peste prima runda; Columbia Landroamer Travel de 270,99 lei e de 32 L, nu de 50 L" },
+    { "magazin": "Sportisimo", "stare": "citit", "ce_a_iesit": "Columbia Landroamer Travel 50L 499,99 lei; rucsacuri de trekking LOAP si Crossroad intre 224,99 si 364,99 lei" },
+    { "magazin": "Altex", "stare": "citit", "ce_a_iesit": "doar rucsacuri de cabina tip valiza (Vogart, Diplomat, GladiatoR), 89-500 lei, fara centura de sold" },
+    { "magazin": "OLX", "stare": "citit", "ce_a_iesit": "niciun rucsac de calatorie de 50-60 L de dama; ce e, e mai scump decat Decathlon nou" },
+    { "magazin": "Hervis", "stare": "nu mai exista", "ce_a_iesit": "hervis.ro redirectioneaza catre sportsdirect.ro" },
+    { "magazin": "Intersport", "stare": "nu am putut citi", "ce_a_iesit": "orice adresa de cautare sau de categorie duce inapoi in pagina principala" },
+    { "magazin": "Shein", "stare": "blocat", "ce_a_iesit": "captcha, la fel ca ieri; niciun pret" },
+    { "magazin": "Temu", "stare": "citit ieri", "ce_a_iesit": "40 L intre 86 si 247 lei, acelasi interval ca marfa fara marca de pe eMAG" }
+  ],
+  "gasite_nou": [
+    {
+      "produs": "SIMOND Rucsac Trekking la munte cu husa ploaie MT100 EASYFIT 50L Bordo Dama",
+      "magazin": "Decathlon",
+      "pret_lei": 379.99,
+      "nota": 4.8,
+      "recenzii": 747,
+      "greutate_kg": 1.6,
+      "link": "https://www.decathlon.ro/p/rucsac-trekking-la-munte-cu-husa-ploaie-mt100-easyfit-50l-bordo-dama/309825/c361c106m8731062",
+      "caracteristici_de_pe_pagina": "adaptat la conformatia feminina; posibilitate de reglare automata a spatelui; husa de protectie la ploaie; bare de aluminiu pentru ventilarea spatelui; 5 buzunare; suport bidon si bete; loc de rezervor de apa",
+      "ce_nu_scrie_pe_pagina": "nu scrie 'deschidere tip valiza' si nu are geanta detasabila de 6 L, spre deosebire de Travel 900"
+    },
+    {
+      "produs": "SIMOND Rucsac Trekking MT100 50L Negru",
+      "magazin": "Decathlon",
+      "pret_lei": 249.99,
+      "nota": 4.78,
+      "recenzii": 3253,
+      "greutate_kg": 1.4,
+      "link": "https://www.decathlon.ro/p/rucsac-trekking-mt100-50l-negru/6561/c382c382m8735043"
+    },
+    {
+      "produs": "Columbia LANDROAMER TRAVEL BACKPACK, 50 L",
+      "magazin": "Sportisimo",
+      "pret_lei": 499.99,
+      "link": "https://www.sportisimo.ro/columbia/landroamer%E2%84%A2-travel-backpack/1635391/",
+      "nota_text": "acelasi pret ca Travel 900, dar fara centura de sold: pagina listeaza doar curea sternala"
+    },
+    {
+      "produs": "Columbia Landroamer Travel, 32 L (NU e acelasi cu cel de 50 L)",
+      "magazin": "eMAG",
+      "pret_lei": 270.99,
+      "link": "https://www.emag.ro/rucsac-drumetie-columbia-landroamer-travel-albastru-inchis-2121591-478/pd/DQ13943BM/",
+      "nota_text": "parea chilipir fata de cei 499,99 lei de la Sportisimo, dar specificatiile zic 32 litri"
+    },
+    {
+      "produs": "LOAP FALCON 55",
+      "magazin": "Sportisimo",
+      "pret_lei": 224.99,
+      "link": "https://www.sportisimo.ro/loap/falcon-55/582901/"
+    },
+    {
+      "produs": "Crossroad HAWKER 50",
+      "magazin": "Sportisimo",
+      "pret_lei": 254.99,
+      "pret_vechi_lei": 319.99,
+      "link": "https://www.sportisimo.ro/crossroad/hawker-50/848795/"
+    },
+    {
+      "produs": "LOAP HOTROCK 65",
+      "magazin": "Sportisimo",
+      "pret_lei": 364.99,
+      "link": "https://www.sportisimo.ro/loap/hotrock-65/1409612/"
+    },
+    {
+      "produs": "Rucsac de calatorie Vogart Nitro, 48x33x20 cm",
+      "magazin": "Altex",
+      "pret_lei": 299.99,
+      "link": "https://altex.ro/rucsac-de-calatorie-vogart-nitro-48x33x20cm-laptop-17-bej/cpd/6B05A711AE7CE/"
+    },
+    {
+      "produs": "Rucsac Calatorie Vogart Camper MV 24454, extensibil",
+      "magazin": "Altex",
+      "pret_lei": 464.99,
+      "pret_vechi_lei": 610.08,
+      "link": "https://altex.ro/rucsac-calatorie-vogart-camper-mv-24454-extensibil-turcoaz/cpd/67D847AA8C482/"
+    }
+  ],
+  "second_hand_olx": {
+    "cautat": ["rucsac osprey", "rucsac quechua", "rucsac calatorie forclaz"],
+    "concluzie": "Nimic de calatorie, 50-60 L, de dama, mai ieftin decat Decathlon nou. 'rucsac calatorie forclaz' nu a dat niciun rezultat potrivit.",
+    "ce_era": [
+      { "produs": "Osprey Aura AG 65 (modelul de dama)", "pret_lei": 800, "unde": "Drobeta-Turnu Severin", "link": "https://www.olx.ro/d/oferta/osprey-aura-ag-65-IDl8orf.html" },
+      { "produs": "Rucsac Osprey Atmos AG 65, stare foarte buna", "pret_lei": 900, "unde": "Bucuresti", "link": "https://www.olx.ro/d/oferta/rucsac-osprey-atmos-ag-65-abyss-grey-m-stare-foarte-buna-IDl9OQh.html" },
+      { "produs": "Rucsac Osprey Rook 50L", "pret_lei": 550, "unde": "Iasi", "link": "https://www.olx.ro/d/oferta/rucsac-osprey-rook-50l-IDla4lE.html" },
+      { "produs": "Quechua Symbium Access 70+10L", "pret_lei": 650, "unde": "Bucuresti", "link": "https://www.olx.ro/d/oferta/quechua-symbium-access-70-10l-IDkIgDo.html" },
+      { "produs": "Rucsac turistic Quechua", "pret_lei": 200, "unde": "Bucuresti", "link": "https://www.olx.ro/d/oferta/rucsac-turistic-quechua-IDl7v21.html" }
+    ]
+  }
+}
