@@ -20,6 +20,19 @@ Pe boardwalk-uri de lemn, nisip și bărci mici, troler nu are ce căuta. De ast
 
 ## Rucsacul
 
+**Ce au deja, din pozele din Koh Lipe (15 martie 2026), trimise de Mihai pe 23 decembrie 2026:**
+„eu am rucsacul albastru si ea cel negru, cauta aceste modele sa pot compara, sunt modele mai vechi”.
+
+| Al cui | Marcă | Ce se vede | Ce nu se poate citi |
+|---|---|---|---|
+| Mihai | **The North Face** | Sigla albă în formă de arc, pe compartimentul de jos. Încărcare pe sus, capac, compartiment separat jos, buzunar frontal cu șnur elastic | Modelul și câți litri — scrie pe eticheta de pe spate sau pe dosul capacului |
+| Raluca | **Kilimanjaro** (marca proprie a lanțului Hervis) | „KILIMANJARO OUTDOOR ADVENTURE” cu auriu pe capac, imprimeu floral pe panoul din față, compartiment jos cu fermoar | Modelul și litrii. Pe OLX România apar doar modele mici din marca asta: Hiker 25, Annapurna 38 și 40 |
+
+Amândouă par de 60–75 L (estimat din poză, nu citit de pe etichetă). **Consecință:** MT100 e același tip de
+rucsac pe care Raluca îl are deja. Singurul lucru pe care nu-l are niciunul e deschiderea ca o valiză plus
+rucsacul detașabil de 6 L, adică exact ce aduce Travel 900. Kilimanjaro nu se mai vinde în România —
+Hervis a plecat, `hervis.ro` duce la SportsDirect; marca e încă vie la [Hervis Austria](https://www.hervis.at/shop/clp/kilimanjaro).
+
 **A doua rundă, 23 decembrie 2026.** Mihai: „mi se pare destul de mult 500 de lei sigur ai incercat pe
 mai multe site-uri ?”. Avea dreptate: prima rundă acoperise doar Decathlon, eMAG, Temu și Shein. Acum
 s-au adăugat Sportisimo, Altex, Intersport, Hervis și OLX. **Răspunsul mai ieftin e tot la Decathlon:**
