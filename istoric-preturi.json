@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-22",
+ "actualizat": "2026-12-23",
  "note": "Istoric de preturi. Cheia e ID-ul de la capatul linkului. Fiecare intrare are linkul, titlul si lista de preturi observate, cu data. Se scrie o valoare noua doar cand pretul se schimba.",
  "anunturi": {
   "IDIFiL": {
@@ -12175,6 +12175,10 @@
     {
      "d": "2026-11-24",
      "p": 108800
+    },
+    {
+     "d": "2026-12-23",
+     "p": 108799
     }
    ]
   },
@@ -37015,6 +37019,10 @@
     {
      "d": "2026-11-09",
      "p": 97999
+    },
+    {
+     "d": "2026-12-23",
+     "p": 97990
     }
    ]
   },
@@ -42745,6 +42753,10 @@
     {
      "d": "2026-11-21",
      "p": 40700
+    },
+    {
+     "d": "2026-12-23",
+     "p": 39900
     }
    ]
   },
@@ -54791,6 +54803,286 @@
     {
      "d": "2026-12-21",
      "p": 1705
+    }
+   ]
+  },
+  "IDJA2n": {
+   "u": "https://www.storia.ro/ro/oferta/casa-4-cam-117-mp-curte-133-mp-terasa-si-gratar-arhitectilor-IDJA2n",
+   "t": "Casa 4 cam 117 mp, curte 133 mp, terasa si gratar, Arhitectilor",
+   "preturi": [
+    {
+     "d": "2026-12-23",
+     "p": 210000
+    }
+   ]
+  },
+  "IDIMbe": {
+   "u": "https://www.storia.ro/ro/oferta/casa-moderna-cu-4-camere-3-bai-si-teren-propriu-de-350-mp-in-sura-mica-IDIMbe",
+   "t": "Casa moderna cu 4 camere 3 bai si teren propriu de 350 mp in Sura Mica",
+   "preturi": [
+    {
+     "d": "2026-12-23",
+     "p": 199990
+    }
+   ]
+  },
+  "IDzTAq": {
+   "u": "https://www.storia.ro/ro/oferta/imobil-de-vnzare-ultracentral-sibiu-pre-negociabil-IDzTAq",
+   "t": "Imobil de vânzare ultracentral Sibiu – Preț negociabil!",
+   "preturi": [
+    {
+     "d": "2026-12-23",
+     "p": 130000
+    }
+   ]
+  },
+  "IDJA12": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-de-vanzare-la-casa-2-camere-zona-orasul-de-jos-sibiu-IDJA12",
+   "t": "Apartament de vanzare la casa 2 camere zona Orasul de Jos Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-23",
+     "p": 89990
+    }
+   ]
+  },
+  "IDJzZb": {
+   "u": "https://www.storia.ro/ro/oferta/garsoniera-decomandata-de-vanzare-balcon-parcare-magnolia-sibiu-IDJzZb",
+   "t": "Garsoniera decomandata de vanzare balcon parcare Magnolia Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-23",
+     "p": 74900
+    }
+   ]
+  },
+  "IDJzXU": {
+   "u": "https://www.storia.ro/ro/oferta/proprietar-apartament-2-camere-mobilat-magnolia-residence-sibiu-IDJzXU",
+   "t": "Proprietar | Apartament 2 camere, mobilat, Magnolia Residence Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-23",
+     "p": 84900
+    }
+   ]
+  },
+  "IDJzY1": {
+   "u": "https://www.storia.ro/ro/oferta/ap-2-camere-de-vnzare-i-parcre-inclusa-i-lacul-lui-binder-i-IDJzY1",
+   "t": "Ap 2 camere de vânzare I Parcre inclusa I lacul lui binder I",
+   "preturi": [
+    {
+     "d": "2026-12-23",
+     "p": 86000
+    }
+   ]
+  },
+  "IDJzVK": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-tip-duplex-studio-62-mp-utili-2-bi-pretabil-regim-hot-IDJzVK",
+   "t": "Apartament tip duplex + studio, 62 mp utili, 2 băi, pretabil regim hot",
+   "preturi": [
+    {
+     "d": "2026-12-23",
+     "p": 110000
+    }
+   ]
+  },
+  "IDJzVv": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-modern-2-camere-2-balcoane-inchise-parcare-arhitectilor-IDJzVv",
+   "t": "Apartament modern 2 camere, 2 balcoane inchise, parcare – Arhitectilor",
+   "preturi": [
+    {
+     "d": "2026-12-23",
+     "p": 88000
+    }
+   ]
+  },
+  "IDJzWS": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-de-vanzare-50-mp-etaj-3-balcon-lift-turnisor-sibiu-IDJzWS",
+   "t": "Apartament 2 camere de vanzare 50 mp etaj 3 balcon lift Turnisor Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-23",
+     "p": 94000
+    }
+   ]
+  },
+  "IDJzTq": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-rahovei-47-mp-utili-complet-renovat-IDJzTq",
+   "t": "Apartament 2 camere - Rahovei - 47 mp utili, complet renovat",
+   "preturi": [
+    {
+     "d": "2026-12-23",
+     "p": 95000
+    }
+   ]
+  },
+  "IDJg2Y": {
+   "u": "https://www.storia.ro/ro/oferta/ap-la-cheie-cu-3-camere-cu-terasa-si-aer-conditionat-jaluzele-elctr-IDJg2Y",
+   "t": "Ap. la cheie cu 3 camere cu terasa si aer conditionat - jaluzele elctr",
+   "preturi": [
+    {
+     "d": "2026-12-23",
+     "p": 95500
+    }
+   ]
+  },
+  "IDJfSm": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-3-camere-2-terase-si-parcare-inclusa-clasa-energetica-a-IDJfSm",
+   "t": "Apartament 3 camere, 2 terase si parcare inclusa - clasa energetica A",
+   "preturi": [
+    {
+     "d": "2026-12-23",
+     "p": 105500
+    }
+   ]
+  },
+  "IDJenz": {
+   "u": "https://www.storia.ro/ro/oferta/garsoniera-37-54mpu-intabulata-la-cheie-etaj-1-disponibila-imediat-IDJenz",
+   "t": "Garsoniera 37.54mpu, intabulata, la cheie, etaj 1, disponibila imediat",
+   "preturi": [
+    {
+     "d": "2026-12-23",
+     "p": 80700
+    }
+   ]
+  },
+  "https://lajumate.ro/ad/casa-de-vanzare-mobilata-120-mpu-teren-244-mp-in-arhitectilo-17072554": {
+   "u": "https://lajumate.ro/ad/casa-de-vanzare-mobilata-120-mpu-teren-244-mp-in-arhitectilo-17072554",
+   "t": "Casa de vanzare mobilata 120 mpu teren 244 mp in Arhitectilo",
+   "preturi": [
+    {
+     "d": "2026-12-22",
+     "p": 249990
+    }
+   ]
+  },
+  "ID7HRdKx": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/seat-arona-ID7HRdKx.html",
+   "t": "Seat Arona",
+   "preturi": [
+    {
+     "d": "2026-12-22",
+     "p": 9450
+    }
+   ]
+  },
+  "ID7HRdJ1": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-ver-tce-90-mt6-comfort-ID7HRdJ1.html",
+   "t": "Dacia Sandero Stepway TCe 90 MT6 Comfort",
+   "preturi": [
+    {
+     "d": "2026-12-22",
+     "p": 9922
+    }
+   ]
+  },
+  "ID7HRdFF": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-ID7HRdFF.html",
+   "t": "Dacia Duster",
+   "preturi": [
+    {
+     "d": "2026-12-22",
+     "p": 13250
+    }
+   ]
+  },
+  "ID7HRdCD": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-ver-blue-dci-115-comfort-ID7HRdCD.html",
+   "t": "Dacia Duster Blue dCi 115 Comfort",
+   "preturi": [
+    {
+     "d": "2026-12-22",
+     "p": 13801
+    }
+   ]
+  },
+  "ID7HRdI4": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/volkswagen-t-roc-ID7HRdI4.html",
+   "t": "Volkswagen T-Roc",
+   "preturi": [
+    {
+     "d": "2026-12-22",
+     "p": 13915
+    }
+   ]
+  },
+  "ID7HRdPp": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/nissan-qashqai-ver-1-3-157cp-2wd-dct-n-connecta-ID7HRdPp.html",
+   "t": "Nissan Qashqai 1.3 157CP 2WD DCT N-Connecta",
+   "preturi": [
+    {
+     "d": "2026-12-22",
+     "p": 14000
+    }
+   ]
+  },
+  "ID7HRdCG": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/opel-mokka-ID7HRdCG.html",
+   "t": "Opel Mokka",
+   "preturi": [
+    {
+     "d": "2026-12-22",
+     "p": 14000
+    }
+   ]
+  },
+  "ID7HRdH2": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/peugeot-3008-ver-puretech-130-stop-start-eat6-active-ID7HRdH2.html",
+   "t": "Peugeot 3008 PureTech 130 Stop & Start EAT6 Active",
+   "preturi": [
+    {
+     "d": "2026-12-22",
+     "p": 14390
+    }
+   ]
+  },
+  "ID7HRdKt": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/renault-arkana-ver-e-tech-intens-ID7HRdKt.html",
+   "t": "Renault Arkana E-Tech Intens",
+   "preturi": [
+    {
+     "d": "2026-12-22",
+     "p": 15500
+    }
+   ]
+  },
+  "ID7HRdD5": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/mazda-cx-30-ver-e-skyactiv-g150-awd-mhev-plus-ID7HRdD5.html",
+   "t": "Mazda CX-30 e-SKYACTIV G150 AWD MHEV Plus",
+   "preturi": [
+    {
+     "d": "2026-12-22",
+     "p": 15990
+    }
+   ]
+  },
+  "ID7HRcYU": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-ver-blue-dci-115-2wd-expression-ID7HRcYU.html",
+   "t": "Dacia Duster Blue dCi 115 2WD Expression",
+   "preturi": [
+    {
+     "d": "2026-12-22",
+     "p": 16300
+    }
+   ]
+  },
+  "ID7HRdRa": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/mazda-cx-30-ver-e-skyactiv-g122-mhev-ID7HRdRa.html",
+   "t": "Mazda CX-30 e-SKYACTIV G122 MHEV",
+   "preturi": [
+    {
+     "d": "2026-12-22",
+     "p": 16500
+    }
+   ]
+  },
+  "ID7HRb97": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/renault-koleos-ver-blue-dci-190-4wd-x-tronic-initiale-paris-ID7HRb97.html",
+   "t": "Renault Koleos BLUE dCi 190 4WD X-tronic INITIALE PARIS",
+   "preturi": [
+    {
+     "d": "2026-12-22",
+     "p": 16999
     }
    ]
   }
