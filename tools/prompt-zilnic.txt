@@ -38,7 +38,12 @@ singur pe cele salvate azi:
     camere si mp se iau din blocul de DUPA pret ("4 camere 120 mp 300 mp
     teren"), nu primul "N mp" din text: titlul are des "Teren 300 mp"
     (2026-11-26: trei case intrate cu terenul pe post de mp utili).
-    Pastreaza doar cele cu pret pana in 250.000 €. NU deschide toate
+    Pastreaza doar cele cu pret pana in 250.000 €, dar salveaza si
+    toate: [linkurile TUTUROR cardurilor, si peste plafon], total: numarul
+    din titlul paginii ("728 anunturi") si complet: true DOAR daca ai citit
+    toate paginile pana la 404 si toate.length == total. Din ele
+    surse-case.js scoate casele imobiliare.ro sterse de pe site, pe care
+    HEAD-ul nu le prinde (403): 2026-12-23 erau 73, una pe locul 3. NU deschide toate
     anunturile: dupa ~100 de cereri imobiliare.ro da 403 si pe pagina din
     browser. Fa pasul e) (chiriile imobiliare.ro, ~22 de cereri) INAINTE de
     b): limita e pe toata sesiunea, nu pe pagina (2026-11-03: 24 de pagini +
