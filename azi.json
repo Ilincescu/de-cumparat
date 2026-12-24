@@ -1,16 +1,16 @@
 {
- "generat": "2026-12-23 08:53",
+ "generat": "2026-12-24 08:23",
  "de_la": "2026-12-22",
  "pana_la": "2026-12-23",
  "case_noi": 3,
  "case_trec": 0,
  "din_rezerva": true,
  "din_tot_lista": true,
- "masini_din_rezerva": true,
+ "masini_din_rezerva": false,
  "ap_noi": 0,
  "ap_trec": 0,
  "ap_din_rezerva": false,
- "chirii_din": "2026-12-23",
+ "chirii_din": "2026-12-24",
  "apartamente": [
   {
    "alte": [
@@ -55,7 +55,7 @@
    "stare": "to_renovation",
    "chirie": 350,
    "chirie_din": "oras",
-   "chirie_n": 79,
+   "chirie_n": 76,
    "chirie_mp": [
     31,
     43
@@ -84,7 +84,7 @@
    "creat": "2024-08-22",
    "chirie": 350,
    "chirie_din": "oras",
-   "chirie_n": 66,
+   "chirie_n": 64,
    "chirie_mp": [
     31,
     41
@@ -113,21 +113,27 @@
    "ce": "case și apartamente în orașul Sibiu, sub 250.000 €",
    "gasite": 1291,
    "potrivite": 233,
-   "stare": "azi",
+   "stare": "ieri",
    "veche": false
   },
   {
    "nume": "Autovit",
    "pentru": "mașini",
-   "cand": "2026-12-23 08:31",
+   "cand": "2026-12-24 08:16",
    "ce": "2020+, sub 17500 €, sub 100000 km, toată țara",
-   "gasite": 2608,
-   "potrivite": 392,
+   "gasite": 2594,
+   "potrivite": 386,
    "stare": "azi",
    "veche": false
   }
  ],
- "nu_am_cautat": [],
+ "nu_am_cautat": [
+  {
+   "nume": "Storia",
+   "pentru": "case",
+   "motiv": "ultima căutare: ieri"
+  }
+ ],
  "case_demisol": [
   "https://www.olx.ro/d/oferta/casa-4-camere-individuala-cu-etaj-tiglari-IDiU322.html",
   "https://www.storia.ro/ro/oferta/cas-individual-p-1-137-mp-utili-4-camere-acces-auto-zona-lac-IDHZPP",
@@ -228,12 +234,12 @@
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-arhitectilor-calea-cisnadiei-3-camere-273002167": {
-    "s": 48,
+    "s": 47,
     "loc": 10,
     "top": null,
     "m": [
      "Cartierul Arhitecților: trafic și aglomerație (−15 puncte)",
-     "preț pe metru, cu comision, mai mare: 2.114 €/mp (−5 puncte)"
+     "preț pe metru, cu comision, mai mare: 2.125 €/mp (−6 puncte)"
     ]
    },
    "IDEpQI": {
@@ -2654,7 +2660,6 @@
     "s": 60,
     "scoasa": true,
     "m": [
-     "e în lista ta de respinse",
      "anunțul nu scrie terenul"
     ]
    },
@@ -2706,13 +2711,6 @@
     "scoasa": true,
     "m": [
      "curte ~79 mp, sub 100"
-    ]
-   },
-   "https://www.maac.ro/casa-vila-4-camere-de-vanzare-terezian-sibiu-cp2643500/": {
-    "s": 65,
-    "scoasa": true,
-    "m": [
-     "e în lista ta de respinse"
     ]
    },
    "https://www.maac.ro/casa-vila-4-camere-de-vanzare-ultracentral-sibiu-cp2984595/": {
@@ -3256,37 +3254,37 @@
  ],
  "masini": [
   {
-   "pret": 12900,
-   "model": "MG ZS 1.0 T-GDi 6AT Exclusive",
-   "an": 2024,
-   "km": 67900,
-   "zona": "Ploiesti",
-   "warn": null,
-   "url": "https://www.autovit.ro/autoturisme/anunt/mg-zs-ver-1-0-t-gdi-6at-exclusive-ID7HRdx6.html",
-   "scor": 57,
-   "nou": false
-  },
-  {
-   "pret": 15499,
-   "model": "MG HS 1.5T-GDI Aut. Comfort",
-   "an": 2024,
-   "km": 58000,
-   "zona": "Satu Mare",
-   "warn": null,
-   "url": "https://www.autovit.ro/autoturisme/anunt/mg-hs-ver-1-5t-gdi-aut-comfort-ID7HR8NW.html",
-   "scor": 56,
-   "nou": false
-  },
-  {
-   "pret": 16251,
+   "pret": 14520,
    "model": "Mitsubishi ASX",
    "an": 2023,
-   "km": 26223,
-   "zona": "Pitesti",
+   "km": 60847,
+   "zona": "Bucuresti",
    "warn": null,
-   "url": "https://www.autovit.ro/autoturisme/anunt/mitsubishi-asx-ID7HRcph.html",
-   "scor": 56,
-   "nou": false
+   "url": "https://www.autovit.ro/autoturisme/anunt/mitsubishi-asx-ID7HRe8S.html",
+   "scor": 48,
+   "nou": true
+  },
+  {
+   "pret": 16335,
+   "model": "Ford Kuga",
+   "an": 2023,
+   "km": 77548,
+   "zona": "Blejoi",
+   "warn": null,
+   "url": "https://www.autovit.ro/autoturisme/anunt/ford-kuga-ID7HRehl.html",
+   "scor": 41,
+   "nou": true
+  },
+  {
+   "pret": 16700,
+   "model": "MG EHS 1.5T-GDI Luxury",
+   "an": 2021,
+   "km": 81365,
+   "zona": "Satu Mare",
+   "warn": null,
+   "url": "https://www.autovit.ro/autoturisme/anunt/mg-ehs-ver-1-5t-gdi-luxury-ID7HRefk.html",
+   "scor": 23,
+   "nou": true
   }
  ]
 }
