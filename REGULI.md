@@ -530,3 +530,11 @@ sa verific sa cumpar ?" Apoi: „sa salvezi regula asta si pentru cazari si alte
   Mansuar, iar golful Kabui și pasărea paradisului de la Sawinggrai sunt lângă Gam. Regula
   generală: când cer ceva de la un furnizor în numele lui, cer exact ce vrea el să rezerve, nu
   ce scrie în plan.
+
+- **Nici 7 nopți într-un loc; prima parte se rupe în 3 + 4 (2026-12-24).** „si asa mi se pare
+  mult 7 nopti intr-un loc, de ce e mai bine asa ?", apoi „Da, rupe-o". Planul devine 3 nopți
+  pe Kri, 4 pe Mansuar, 3 pe Fam, 4 pe Gam. Mutarea Kri → Mansuar e pusă duminică 7 februarie,
+  ziua în care bărcile de excursie oricum nu ies, deci nu costă nicio ieșire — rămâne de
+  întrebat pensiunile dacă transferul lor se face duminica, fiindcă nu e scris nicăieri.
+  Excursiile s-au reordonat după zone: Mioskon și peretele Friwen de pe Kri, Manta Sandy și
+  Arborek de pe Mansuar.
