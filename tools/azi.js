@@ -646,6 +646,12 @@ function uneste(ga, gb, dupaUrl) {
   ga.anunturi.forEach(x => dupaUrl.set(x.url, ga));
 }
 
+// Anunturile gasite sterse de primeleVii. alege() ruleaza o data inainte de verificare,
+// pentru top, si a doua oara dupa ea, pentru punctajele de pe pagina - a doua oara nu mai
+// alege un anunt mort ca reprezentant al casei si nu-l mai trece in lista de alte preturi,
+// ca pagina sa nu arate "aceeasi casa ca" spre un link care da 410 (2026-12-24).
+const STERSE = new Set();
+
 function alege(lista, index) {
   const picate = [];
   const vazut = new Set();
@@ -668,21 +674,29 @@ function alege(lista, index) {
     // insele de filtre; la egalitate, al celui mai ieftin. Cel mai ieftin anunt al casei
     // de pe Celibidache (TABOO, 222.900 €) nu scrie nici "gata de locuit", nici "gradina",
     // si casa cadea de pe locul 1 pe 7 (2026-12-11). Celelalte preturi raman in "alte".
-    const sef = g.anunturi.filter(a => !filtreazaCasa(a)).map(a => ({ a, p: punctajCasa(a) }))
-      .reduce((s, c) => (c.p > s.p || (c.p === s.p && (c.a.pret || 1e9) < (s.a.pret || 1e9)) ? c : s),
+    const vii = g.anunturi.filter(a => !STERSE.has(a.url));
+    const candidati = vii.filter(a => !filtreazaCasa(a)).map(a => ({ a, p: punctajCasa(a) }))
+      .sort((A, B) => B.p - A.p || (A.a.pret || 1e9) - (B.a.pret || 1e9));
+    const sef = candidati.reduce((s, c) => (c.p > s.p || (c.p === s.p && (c.a.pret || 1e9) < (s.a.pret || 1e9)) ? c : s),
         { a: x, p: punctajCasa(x) }).a;
     // Si demisolul e al casei: ajunge sa-l scrie un singur agent. Pretul e al
     // celui mai ieftin anunt, ca in clasament.
     const demisol = g.anunturi.some(a => DEMISOL.test((a.titlu || '') + ' ' + (a.descriere || '')));
     if (demisol) g.anunturi.forEach(a => CASE_DEMISOL.add(a.url));
     if (demisol && sef.pret > PRET_DEMISOL) { picate.push({ x: sef, motiv: `demisol, peste ${PRET_DEMISOL} €` }); return; }
-    grupuri.push({
-      x: sef,
+    // Casa, vazuta prin fiecare dintre anunturile ei. Cand anuntul ales e sters de pe
+    // site, primeleVii trece la urmatorul de aici, in loc sa scoata toata casa din top.
+    const intrare = a => ({
+      x: a,
       demisol,
-      p: punctajCasa(sef),
-      alte: g.anunturi.filter(a => a.url !== sef.url)
-        .map(a => ({ pret: a.pret, url: a.url, creat: a.creat }))
-        .sort((a, b) => a.pret - b.pret),
+      p: punctajCasa(a),
+      alte: vii.filter(b => b.url !== a.url)
+        .map(b => ({ pret: b.pret, url: b.url, creat: b.creat }))
+        .sort((b, c) => b.pret - c.pret),
+    });
+    grupuri.push({
+      ...intrare(sef),
+      rezerve: candidati.map(c => c.a).filter(a => a.url !== sef.url).map(intrare),
     });
   });
   grupuri.sort((a, b) => b.p - a.p);
@@ -730,7 +744,7 @@ function punctajePagina(toate, index, top) {
     g.alte.forEach(a => { out[idAnunt(a.url)] = { s: g.p, loc: i + 1, top: l, m, aceeasi: g.x.url }; });
   });
   toate.forEach(x => {
-    if (out[idAnunt(x.url)]) return;
+    if (out[idAnunt(x.url)] || STERSE.has(x.url)) return;
     const g = index.get(x.url);
     let m = frumoase(motivePicareCasa(x));
     if (!m.length && g) m = frumoase(g.anunturi.flatMap(motivePicareCasa)).map(e => e + ' (în alt anunț al aceleiași case)');
@@ -745,17 +759,45 @@ function punctajePagina(toate, index, top) {
 // la scanare, dar un anunt poate fi sters intre timp - un Peugeot deja sters a
 // ajuns asa in clasament. Merg pe lista in jos si opresc cand am trei vii,
 // deci un anunt mort nu lasa loc gol, ci il ia urmatorul.
+//
+// O casa are insa mai multe anunturi, la agentii diferite, si cand cel ales moare
+// casa e tot de vanzare sub celelalte. Pe 2026-12-24 Azura si-a sters anuntul casei
+// de pe Celibidache, iar topul a scos toata casa, desi IPRESTIGE o avea in continuare
+// pe site. Asa ca inainte s-o scot incerc celelalte anunturi ale ei (x.rezerve, puse
+// de alege() in ordinea in care ar fi fost alese) si raman cu primul viu. Link-urile
+// moarte ies si din lista de alte preturi a casei.
+async function esteViu(u) {
+  let s = 0;
+  try { s = (await fetch(u, { method: 'HEAD', headers: UA_SIMPLU })).status; } catch (e) { s = 0; }
+  // publi24 da 404 la HEAD pentru anunturi vii; confirm cu GET.
+  if (s === 404 || s === 410) { try { s = (await fetch(u, { headers: UA_SIMPLU })).status; } catch (e) { s = 0; } }
+  return s !== 410 && s !== 404;
+}
+
 async function primeleVii(lista, n, urlDin) {
   const ok = [];
+  const morti = new Set();
   for (const x of lista) {
     if (ok.length === n) break;
-    const u = urlDin(x);
-    let s = 0;
-    try { s = (await fetch(u, { method: 'HEAD', headers: UA_SIMPLU })).status; } catch (e) { s = 0; }
-    // publi24 da 404 la HEAD pentru anunturi vii; confirm cu GET.
-    if (s === 404 || s === 410) { try { s = (await fetch(u, { headers: UA_SIMPLU })).status; } catch (e) { s = 0; } }
-    if (s === 410 || s === 404) { console.log(`  sarit, anunt sters de pe site: ${u}`); continue; }
-    ok.push(x);
+    if (await esteViu(urlDin(x))) { ok.push(x); continue; }
+    console.log(`  sarit, anunt sters de pe site: ${urlDin(x)}`);
+    morti.add(urlDin(x));
+    STERSE.add(urlDin(x));
+    let viu = null;
+    for (const r of x.rezerve || []) {
+      if (morti.has(urlDin(r))) continue;
+      if (await esteViu(urlDin(r))) { viu = r; break; }
+      morti.add(urlDin(r));
+      STERSE.add(urlDin(r));
+      console.log(`  sarit, anunt sters de pe site: ${urlDin(r)}`);
+    }
+    if (!viu) continue;
+    console.log(`  ...dar casa mai are un anunt viu, raman cu el: ${urlDin(viu)}`);
+    ok.push({
+      ...viu,
+      alte: (viu.alte || []).filter(a => !morti.has(a.url)),
+      rezerve: (x.rezerve || []).filter(r => urlDin(r) !== urlDin(viu)),
+    });
   }
   return ok;
 }
