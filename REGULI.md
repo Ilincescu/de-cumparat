@@ -466,3 +466,28 @@ citește paginile publicate.
   un commit le scoate din git, iar `.gitignore` nu le mai aduce înapoi. S-a întâmplat pe 23 decembrie 2026.
 - Versiunile vechi ale paginii rămân în istoricul commit-urilor de pe GitHub. Nu se rescrie
   istoria pentru asta; pe site nu se mai vede.
+
+
+## Fiecare rând de tabel își poartă linkul: zboruri, cazări, orice (2026-12-24)
+
+Mihai, despre tabelul „Toate variantele Jakarta → Sorong": „unde sunt linkurile sa pot da click
+sa verific sa cumpar ?" Apoi: „sa salvezi regula asta si pentru cazari si alte zboruri".
+
+- **Un tabel cu care el poate face ceva — zboruri, cazări, excursii, bilete, anunțuri — are linkul
+  în rând**, pe numele lucrului, nu într-un paragraf de deasupra sau de dedesubt. Un rând fără link
+  îl costă o căutare ca să-l folosească.
+- **Linkul duce cât se poate de aproape de lucrul din rând.** La zboruri, lista zilei cu filtrul
+  „zbor direct" pus, nu pagina principală a site-ului.
+- **Dacă într-adevăr nu există link, scriu în rând de ce** („aici nu e ales încă niciun hotel"),
+  ca să se vadă că lipsa lui e o hotărâre, nu o scăpare.
+- Pe tiket.com **adresa cu rezultate se poate da mai departe** și ține și filtrul:
+  `…/id-id/flights/search?d=CGK&dType=AIRPORT&a=SOQ&aType=AIRPORT&class=economy&adult=2&child=0&infant=0&type=depart&date=2027-02-04&others=DIRECT&sort=recommended`.
+  Site-ul Garuda nu are așa ceva: după căutare adresa devine un șir cifrat legat de sesiune.
+- **Zborurile directe nu se văd în lista nefiltrată.** Pe 6 februarie prima pagină de rezultate
+  arăta numai zboruri cu escală și crezusem că directul de zi nu există; cu filtrul „Penerbangan
+  Langsung" pus, Garuda 09:00 → 15:10 era acolo. Deci înainte să scriu că un zbor direct nu există,
+  pun filtrul.
+- **Prețul de pe tiket.com se ia cel pe care îl plătești la casă, nu cel „setelah cashback".**
+  Cashback-ul vine înapoi mai târziu și numai cu cont la ei. Din cauza asta pagina a scris o zi
+  că Garuda Jakarta → Sorong costă 265 € și că e mai ieftin decât la companie; prețul real e
+  5.351.720 de rupii, 272 €, exact cât cere și Garuda pe site-ul ei. Corectat pe 24 decembrie 2026.
