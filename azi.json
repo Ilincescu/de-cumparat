@@ -1,5 +1,5 @@
 {
- "generat": "2026-12-24 08:31",
+ "generat": "2026-12-24 08:38",
  "de_la": "2026-12-23",
  "pana_la": "2026-12-24",
  "case_noi": 0,
@@ -119,7 +119,7 @@
   {
    "nume": "Storia",
    "pentru": "case",
-   "cand": "2026-12-24 08:24",
+   "cand": "2026-12-24 08:31",
    "ce": "case și apartamente în orașul Sibiu, sub 250.000 €",
    "gasite": 1278,
    "potrivite": 230,
@@ -2701,6 +2701,13 @@
     "scoasa": true,
     "m": [
      "curte ~79 mp, sub 100"
+    ]
+   },
+   "https://www.maac.ro/casa-vila-4-camere-de-vanzare-terezian-sibiu-cp2643500/": {
+    "s": 65,
+    "scoasa": true,
+    "m": [
+     "e în lista ta de respinse"
     ]
    },
    "https://www.maac.ro/casa-vila-4-camere-de-vanzare-ultracentral-sibiu-cp2984595/": {
