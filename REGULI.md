@@ -521,3 +521,12 @@ sa verific sa cumpar ?" Apoi: „sa salvezi regula asta si pentru cazari si alte
   Nou Chinezesc. Pe sărbători feribotul merge de obicei doar la 14:00. 18 februarie cade în
   Ramadan (sărbătoarea de la capăt e pe 10–11 martie); nu am găsit niciun anunț că ruta își taie
   curse în Ramadan.
+
+- **Nu dorm 11 nopți în același loc; șederea se împarte pe zone (2026-12-24).** „nu vreau sa
+  stau 11 nopti intr-un singur loc", „o sa vreau sa combin sa ma duc dintr-o zona in alta", și
+  despre mesajele către pensiuni: „nu vreau sa le scriu asa ca vreau 11 nopti asta ziceam".
+  Planul din Raja Ampat devine 7 nopți pe Kri sau Mansuar, 3 pe Fam, 4 pe Gam. Se potrivește și
+  cu excursiile: bancul de nisip, Manta Sandy, Arborek, Yenbuba și Sauwandarek sunt lângă Kri și
+  Mansuar, iar golful Kabui și pasărea paradisului de la Sawinggrai sunt lângă Gam. Regula
+  generală: când cer ceva de la un furnizor în numele lui, cer exact ce vrea el să rezerve, nu
+  ce scrie în plan.
