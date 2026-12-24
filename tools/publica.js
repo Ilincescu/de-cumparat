@@ -76,9 +76,27 @@ function curteCalculata(o) {
 // impartita cu doi vecini. Cu cuvintele care chiar spun ceva despre curte ("singur
 // in curte", "curte proprie") nu se prinde nimic: niciunul din cele 246 de titluri
 // fara tipul curtii nu le contine, fiindca stau in descriere, iar descrierile
-// anunturilor din afara Storiei nu ajung in date.json. Singura cale corecta e sa fie
-// citite la scanare, din pagina fiecarui anunt (tools/imobiliare-extract.js citeste
-// azi doar pagina de lista).
+// anunturilor din afara Storiei nu ajung in date.json (tools/imobiliare-extract.js
+// citeste doar pagina de lista).
+//
+// Singura cale corecta e sa fie citit din pagina fiecarui anunt. Asta s-a facut pe
+// 2026-12-24 pentru toate cele 133 de case de pe imobiliare.ro, iar ce scrie fiecare
+// despre curte, cu propozitia ca dovada, e in snapshotul imobiliare-curte-<data>.json:
+// 42 cu curte proprie, 21 cu curte comuna, 70 care nu spun nimic.
+function curteCitita() {
+  const dosar = path.join(__dirname, 'snapshots');
+  const f = fs.readdirSync(dosar).filter(x => x.startsWith('imobiliare-curte-')).sort().pop();
+  if (!f) return new Map();
+  return new Map(JSON.parse(fs.readFileSync(path.join(dosar, f), 'utf8')).case.map(c => [String(c.id), c.c]));
+}
+// Ce scrie in pagina anuntului bate ce era in date.json: 21 de case aveau deja
+// "proprie" pus pe alt drum, iar anuntul insusi e sursa mai buna. Cheia e numarul
+// de la capatul linkului.
+function tipCurteCitit(o, citite) {
+  if (o.k !== 'casa' || o.src !== 'imobiliare') return null;
+  const m = String(o.u || '').match(/-(\d+)$/);
+  return m ? citite.get(m[1]) || null : null;
+}
 
 // building_type 'detached' se afiseaza pe Storia ca 'Tip clădire: singur in
 // curte'. E un camp completat de vanzator, deci trece drept confirmare, nu
@@ -122,10 +140,16 @@ function ultimulSnapshot() {
 
   if (DOAR_CURTE) {
     const cu = j.anunturi.filter(o => curteCalculata(o) != null).length;
+    const citite = curteCitita();
+    const tip = j.anunturi.filter(o => { const c = tipCurteCitit(o, citite); return c && c !== o.c; });
     console.log(`date.json: ${inainte} anunturi, lista neatinsa`);
     console.log(`  ${cu} case fara curte in anunt primesc curtea calculata (teren minus casa)`);
+    console.log(`  ${tip.length} case primesc tipul curtii citit din pagina anuntului`
+      + ` (${tip.filter(o => tipCurteCitit(o, citite) === 'proprie').length} proprie,`
+      + ` ${tip.filter(o => tipCurteCitit(o, citite) === 'comuna').length} comuna)`);
     if (!SCRIE) return console.log('\n(proba; ruleaza cu --scrie ca sa salvez)');
     j.anunturi.forEach(o => { const g = curteCalculata(o); if (g != null) o.gmd = g; else delete o.gmd; });
+    j.anunturi.forEach(o => { const c = tipCurteCitit(o, citite); if (c) o.c = c; });
     j.actualizat = new Date().toLocaleString('sv-SE', { timeZone: 'Europe/Bucharest' }).slice(0, 16);
     fs.writeFileSync(caleDate, JSON.stringify(j, null, 1));
     return console.log('\nscris in date.json');
