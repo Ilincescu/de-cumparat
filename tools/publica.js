@@ -67,6 +67,19 @@ function curteCalculata(o) {
   return Math.max(0, Number(m[1]) - Math.round(o.a * 0.7));
 }
 
+// Tipul curtii NU se deduce din titlu sau din categoria anuntului, oricat ar parea
+// ca se poate (2026-12-24). Pe imobiliare.ro categoria din link pare echivalenta cu
+// 'Tip clădire: singur in curte' de pe Storia, dar nu e: ea spune cum e cladirea,
+// nu curtea. Contraexemplu verificat pe 2026-12-24, oferta 275793214 (Lazaret,
+// 106.999 €) - categoria e "Case individuale", iar descrierea scrie "Curte comună
+// cu încă 2 vecini". Deci ar fi trecut drept curte proprie o casa cu curtea
+// impartita cu doi vecini. Cu cuvintele care chiar spun ceva despre curte ("singur
+// in curte", "curte proprie") nu se prinde nimic: niciunul din cele 246 de titluri
+// fara tipul curtii nu le contine, fiindca stau in descriere, iar descrierile
+// anunturilor din afara Storiei nu ajung in date.json. Singura cale corecta e sa fie
+// citite la scanare, din pagina fiecarui anunt (tools/imobiliare-extract.js citeste
+// azi doar pagina de lista).
+
 // building_type 'detached' se afiseaza pe Storia ca 'Tip clădire: singur in
 // curte'. E un camp completat de vanzator, deci trece drept confirmare, nu
 // absenta mentiunii - exact ce cere filtrul de curte proprie.
