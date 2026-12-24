@@ -17024,9 +17024,7 @@
    "d": "2026-12-10",
    "ic": "2026-12-12",
    "lc": "2026-12-12",
-   "avc": "2026-12-12",
-   "mort": true,
-   "mort_din": "2026-12-24"
+   "avc": "2026-12-12"
   },
   {
    "m": "Ford Puma",
@@ -26839,7 +26837,9 @@
    "d": "2026-11-21",
    "ic": "2026-12-01",
    "lc": "2026-12-01",
-   "avc": "2026-12-01"
+   "avc": "2026-12-01",
+   "mort": true,
+   "mort_din": "2026-12-24"
   },
   {
    "m": "Peugeot 3008 1.2 PureTech 130 EAT8 Active Pack",
@@ -26856,7 +26856,9 @@
    "d": "2026-11-19",
    "ic": "2026-12-01",
    "lc": "2026-12-01",
-   "avc": "2026-12-01"
+   "avc": "2026-12-01",
+   "mort": true,
+   "mort_din": "2026-12-24"
   },
   {
    "m": "Kia Sportage 1.6 T-GDI 7DCT 4x4 Plus",
@@ -26873,7 +26875,9 @@
    "d": "2026-11-18",
    "ic": "2026-12-01",
    "lc": "2026-12-01",
-   "avc": "2026-12-01"
+   "avc": "2026-12-01",
+   "mort": true,
+   "mort_din": "2026-12-24"
   },
   {
    "m": "Renault Arkana E-TECH 145 R.S.LINE",
@@ -26910,7 +26914,9 @@
    "d": "2026-11-05",
    "ic": "2026-12-01",
    "lc": "2026-12-01",
-   "avc": "2026-12-01"
+   "avc": "2026-12-01",
+   "mort": true,
+   "mort_din": "2026-12-24"
   },
   {
    "m": "Mazda CX-30 e-SKYACTIV G122 MHEV",
@@ -26927,7 +26933,9 @@
    "d": "2026-11-05",
    "ic": "2026-12-01",
    "lc": "2026-12-01",
-   "avc": "2026-12-01"
+   "avc": "2026-12-01",
+   "mort": true,
+   "mort_din": "2026-12-24"
   },
   {
    "m": "Dacia Duster",
@@ -26961,7 +26969,9 @@
    "d": "2026-12-02",
    "ic": "2026-12-02",
    "lc": "2026-12-02",
-   "avc": "2026-12-02"
+   "avc": "2026-12-02",
+   "mort": true,
+   "mort_din": "2026-12-24"
   },
   {
    "m": "Dacia Duster TCe 130 4X2 MHEV Extreme",
@@ -27032,7 +27042,9 @@
    "avc": "2026-12-06",
    "tip": "HIB",
    "cv": "automata",
-   "hb": "2026-12-06"
+   "hb": "2026-12-06",
+   "mort": true,
+   "mort_din": "2026-12-24"
   },
   {
    "m": "Jeep Renegade 1.3 Turbo 4x2 DDCT6 80th Anniversary",
@@ -27108,7 +27120,9 @@
    "cv": "automata",
    "bat": 11.4,
    "aut": 55,
-   "hb": "2026-12-10"
+   "hb": "2026-12-10",
+   "mort": true,
+   "mort_din": "2026-12-24"
   },
   {
    "m": "Kia Sportage 1.6 GDI 6MT 4x2 Classic",
@@ -27162,7 +27176,9 @@
    "avc": "2026-12-16",
    "tip": "HEV",
    "cv": "automata",
-   "hb": "2026-12-16"
+   "hb": "2026-12-16",
+   "mort": true,
+   "mort_din": "2026-12-24"
   },
   {
    "m": "Ford Kuga 1.5 EcoBoost FWD Trend",
@@ -27262,7 +27278,9 @@
    "warn": null,
    "d": "2026-10-16",
    "avc": "2026-10-17",
-   "gj": false
+   "gj": false,
+   "mort": true,
+   "mort_din": "2026-12-24"
   },
   {
    "m": "Kia Sportage",
@@ -27296,7 +27314,9 @@
    "u": "https://www.autovit.ro/autoturisme/anunt/hyundai-tucson-ID7HQWE4.html",
    "warn": null,
    "d": "2026-10-22",
-   "avc": "2026-10-23"
+   "avc": "2026-10-23",
+   "mort": true,
+   "mort_din": "2026-12-24"
   },
   {
    "m": "Hyundai Tucson",
@@ -27331,7 +27351,9 @@
    "d": "2026-12-07",
    "ic": "2026-12-08",
    "lc": "2026-12-08",
-   "avc": "2026-12-08"
+   "avc": "2026-12-08",
+   "mort": true,
+   "mort_din": "2026-12-24"
   },
   {
    "m": "BMW X5",

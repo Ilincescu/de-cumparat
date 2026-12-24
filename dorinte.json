@@ -63,7 +63,8 @@
      "u": "https://www.autovit.ro/autoturisme/anunt/ford-kuga-ID7HQX18.html",
      "d": "2026-12-22"
     }
-   ]
+   ],
+   "eroare": "fara __NEXT_DATA__ (Autovit a schimbat pagina sau a blocat cererea)"
   },
   {
    "id": "mg-ehs-phev",
@@ -134,7 +135,8 @@
      "u": "https://www.autovit.ro/autoturisme/anunt/mg-ehs-ver-1-5t-gdi-luxury-ID7HRefk.html",
      "d": "2026-12-23"
     }
-   ]
+   ],
+   "eroare": "fara __NEXT_DATA__ (Autovit a schimbat pagina sau a blocat cererea)"
   }
  ]
 }
