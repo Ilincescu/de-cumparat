@@ -499,3 +499,25 @@ sa verific sa cumpar ?" Apoi: „sa salvezi regula asta si pentru cazari si alte
   Cashback-ul vine înapoi mai târziu și numai cu cont la ei. Din cauza asta pagina a scris o zi
   că Garuda Jakarta → Sorong costă 265 € și că e mai ieftin decât la companie; prețul real e
   5.351.720 de rupii, 272 €, exact cât cere și Garuda pe site-ul ei. Corectat pe 24 decembrie 2026.
+
+- **Când Mihai spune că un orar sau un preț nu e cum scrie pe pagină, întâi caut de unde vine
+  ce știe el, nu doar dacă pagina are dreptate (2026-12-24).** „in anumite zile nu e ferry de
+  ora 9 in sorong". Orarul de pe pagină era corect — din 1 septembrie 2026 feribotul merge
+  zilnic la 09:00 și 14:00 — dar el avea dreptate pe fond: în 2026 au existat două perioade
+  fără cursă de dimineață joia (de la 26 ianuarie doar miercuri, vineri, duminică; de la 1 iunie
+  la 31 august doar duminica), iar ghidurile cu orarul ăla vechi circulă și acum. Răspunsul bun
+  nu e „pagina are dreptate", ci istoricul scris pe pagină, ca să se vadă de ce sursele se bat cap
+  în cap.
+
+- **Verificat pe 24 decembrie 2026: vineri 5 februarie 2027 nu există niciun zbor direct
+  Jakarta → Sorong.** Întrebarea lui: „si ca idee nu era nici un zbor vineri dimineata /
+  noaptea nu ?". Pe tiket.com, cu filtrul de zbor direct pus pe 5 februarie, răspunsul e
+  „niciun rezultat"; tot ce zboară în ziua aia trece prin Makassar, 6–10 ore, și ajunge sâmbătă
+  dimineața. Deci dacă pică feribotul de dimineață pe 4 februarie, planul de rezervă e feribotul
+  de 14:00 (Waisai pe la 16:00), nu mutarea zborului.
+
+- **Sărbătorile indoneziene din februarie 2027, din lista oficială publicată pe 22 decembrie
+  2026:** vineri 5 februarie e zi liberă legată și sâmbătă 6 februarie e sărbătoare, pentru Anul
+  Nou Chinezesc. Pe sărbători feribotul merge de obicei doar la 14:00. 18 februarie cade în
+  Ramadan (sărbătoarea de la capăt e pe 10–11 martie); nu am găsit niciun anunț că ruta își taie
+  curse în Ramadan.
