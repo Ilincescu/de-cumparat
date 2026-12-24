@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-24 08:37",
+ "actualizat": "2026-12-24 10:34",
  "buget_total": 250000,
  "note": "Editeaza fisierul asta ca sa adaugi/stergi anunturi. Campuri: k = casa|ap, p = pret EUR, t = titlu, z = zona, r = camere, a = mp utili (null daca nu se stie), g = curte/teren (null daca nu se stie), c = proprie|comuna|null, af = true daca e in afara orasului Sibiu, src = storia|olx|facebook|publi24, u = link, d = data la care anuntul a fost vazut ultima oara. Criterii fixe: casa cu curte proprie si minim 50 mp utili; apartament de 2 camere, fara mansarda, fara apartamente de la dezvoltator (ansambluri noi, la alb, Magnolia/Residence si similare).",
  "observatii_casa": [
@@ -279,7 +279,8 @@
    "pn": 5,
    "pmin": 1608,
    "pmax": 2331,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 176
   },
   {
    "k": "casa",
@@ -1348,7 +1349,8 @@
    "pn": 10,
    "pmin": 1522,
    "pmax": 2849,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 52
   },
   {
    "k": "casa",
@@ -1370,7 +1372,8 @@
    "pn": 5,
    "pmin": 1341,
    "pmax": 4396,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 99
   },
   {
    "k": "casa",
@@ -1393,7 +1396,8 @@
    "pn": 11,
    "pmin": 1224,
    "pmax": 2849,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 52
   },
   {
    "k": "casa",
@@ -1416,7 +1420,8 @@
    "pn": 11,
    "pmin": 1224,
    "pmax": 2849,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 49
   },
   {
    "k": "casa",
@@ -1438,7 +1443,8 @@
    "pn": 5,
    "pmin": 1341,
    "pmax": 4396,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 94
   },
   {
    "k": "casa",
@@ -1460,7 +1466,8 @@
    "pn": 18,
    "pmin": 998,
    "pmax": 3999,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 243
   },
   {
    "k": "casa",
@@ -1483,7 +1490,8 @@
    "pn": 17,
    "pmin": 1006,
    "pmax": 3619,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 196
   },
   {
    "k": "casa",
@@ -1505,7 +1513,8 @@
    "pn": 208,
    "pmin": 734,
    "pmax": 4662,
-   "ps": "oras"
+   "ps": "oras",
+   "gmd": 15
   },
   {
    "k": "ap",
@@ -1942,7 +1951,8 @@
    "pn": 208,
    "pmin": 734,
    "pmax": 4662,
-   "ps": "oras"
+   "ps": "oras",
+   "gmd": 39
   },
   {
    "k": "casa",
@@ -1966,7 +1976,8 @@
    "pn": 18,
    "pmin": 998,
    "pmax": 3999,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 216
   },
   {
    "k": "casa",
@@ -1989,7 +2000,8 @@
    "pn": 16,
    "pmin": 1016,
    "pmax": 4662,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 26
   },
   {
    "k": "casa",
@@ -2012,7 +2024,8 @@
    "pn": 11,
    "pmin": 1224,
    "pmax": 2849,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 152
   },
   {
    "k": "ap",
@@ -3251,7 +3264,8 @@
    "pn": 11,
    "pmin": 1224,
    "pmax": 2849,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 152
   },
   {
    "k": "ap",
@@ -3288,7 +3302,8 @@
    "pn": 208,
    "pmin": 734,
    "pmax": 4662,
-   "ps": "oras"
+   "ps": "oras",
+   "gmd": 401
   },
   {
    "k": "ap",
@@ -4154,7 +4169,8 @@
    "pn": 21,
    "pmin": 734,
    "pmax": 2901,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 136
   },
   {
    "k": "ap",
@@ -4236,7 +4252,8 @@
    "pn": 18,
    "pmin": 998,
    "pmax": 3999,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 17
   },
   {
    "k": "ap",
@@ -4305,7 +4322,8 @@
    "pn": 16,
    "pmin": 863,
    "pmax": 3020,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 255
   },
   {
    "k": "casa",
@@ -4396,7 +4414,8 @@
    "pn": 11,
    "pmin": 1138,
    "pmax": 4662,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 265
   },
   {
    "k": "casa",
@@ -4443,7 +4462,8 @@
    "pn": 209,
    "pmin": 734,
    "pmax": 4662,
-   "ps": "oras"
+   "ps": "oras",
+   "gmd": 85
   },
   {
    "k": "casa",
@@ -4490,7 +4510,8 @@
    "pn": 16,
    "pmin": 863,
    "pmax": 3020,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 250
   },
   {
    "k": "casa",
@@ -4648,7 +4669,8 @@
    "pn": 11,
    "pmin": 1138,
    "pmax": 4662,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 93
   },
   {
    "k": "casa",
@@ -4850,7 +4872,8 @@
    "pn": 21,
    "pmin": 734,
    "pmax": 2901,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 436
   },
   {
    "k": "casa",
@@ -4894,7 +4917,8 @@
    "pn": 18,
    "pmin": 998,
    "pmax": 3999,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 264
   },
   {
    "k": "casa",
@@ -4918,7 +4942,8 @@
    "pn": 16,
    "pmin": 863,
    "pmax": 2690,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 196
   },
   {
    "k": "casa",
@@ -4941,7 +4966,8 @@
    "pn": 8,
    "pmin": 1237,
    "pmax": 3238,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 190
   },
   {
    "k": "casa",
@@ -4988,7 +5014,8 @@
    "pn": 16,
    "pmin": 863,
    "pmax": 3020,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 102
   },
   {
    "k": "casa",
@@ -5102,7 +5129,8 @@
    "pn": 12,
    "pmin": 1138,
    "pmax": 4662,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 351
   },
   {
    "k": "casa",
@@ -5124,7 +5152,8 @@
    "pn": 7,
    "pmin": 1060,
    "pmax": 3930,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 74
   },
   {
    "k": "casa",
@@ -5169,7 +5198,8 @@
    "pn": 16,
    "pmin": 863,
    "pmax": 3020,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 725
   },
   {
    "k": "casa",
@@ -5192,7 +5222,8 @@
    "pn": 16,
    "pmin": 1121,
    "pmax": 3020,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 182
   },
   {
    "k": "casa",
@@ -5238,7 +5269,8 @@
    "pn": 11,
    "pmin": 1224,
    "pmax": 2849,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 152
   },
   {
    "k": "casa",
@@ -5331,7 +5363,8 @@
    "pn": 19,
    "pmin": 998,
    "pmax": 3999,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 482
   },
   {
    "k": "casa",
@@ -5420,7 +5453,8 @@
    "pn": 11,
    "pmin": 1006,
    "pmax": 2694,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 280
   },
   {
    "k": "casa",
@@ -5489,7 +5523,8 @@
    "pn": 18,
    "pmin": 1006,
    "pmax": 3619,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 296
   },
   {
    "k": "casa",
@@ -5513,7 +5548,8 @@
    "pn": 16,
    "pmin": 1016,
    "pmax": 4662,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 233
   },
   {
    "k": "casa",
@@ -5536,7 +5572,8 @@
    "pn": 16,
    "pmin": 1016,
    "pmax": 4662,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 361
   },
   {
    "k": "casa",
@@ -5604,7 +5641,8 @@
    "pn": 11,
    "pmin": 1224,
    "pmax": 2849,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 216
   },
   {
    "k": "casa",
@@ -5627,7 +5665,8 @@
    "pn": 19,
    "pmin": 998,
    "pmax": 3999,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 216
   },
   {
    "k": "casa",
@@ -5650,7 +5689,8 @@
    "pn": 21,
    "pmin": 734,
    "pmax": 2901,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 179
   },
   {
    "k": "casa",
@@ -5696,7 +5736,8 @@
    "pn": 22,
    "pmin": 734,
    "pmax": 2901,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 213
   },
   {
    "k": "casa",
@@ -5742,7 +5783,8 @@
    "pn": 21,
    "pmin": 734,
    "pmax": 2901,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 240
   },
   {
    "k": "casa",
@@ -5764,7 +5806,8 @@
    "pn": 11,
    "pmin": 1006,
    "pmax": 2694,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 152
   },
   {
    "k": "casa",
@@ -5787,7 +5830,8 @@
    "pn": 19,
    "pmin": 998,
    "pmax": 3999,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 282
   },
   {
    "k": "casa",
@@ -6058,7 +6102,8 @@
    "pn": 17,
    "pmin": 863,
    "pmax": 3020,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 255
   },
   {
    "k": "casa",
@@ -6354,7 +6399,8 @@
    "pn": 11,
    "pmin": 1224,
    "pmax": 2849,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 146
   },
   {
    "k": "casa",
@@ -6402,7 +6448,8 @@
    "pn": 8,
    "pmin": 937,
    "pmax": 3930,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 144
   },
   {
    "k": "casa",
@@ -6425,7 +6472,8 @@
    "pn": 18,
    "pmin": 1006,
    "pmax": 3619,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 296
   },
   {
    "k": "casa",
@@ -6448,7 +6496,8 @@
    "pn": 17,
    "pmin": 1016,
    "pmax": 4662,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 233
   },
   {
    "k": "casa",
@@ -6540,7 +6589,8 @@
    "pn": 12,
    "pmin": 1006,
    "pmax": 2694,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 137
   },
   {
    "k": "casa",
@@ -6563,7 +6613,8 @@
    "pn": 208,
    "pmin": 734,
    "pmax": 4662,
-   "ps": "oras"
+   "ps": "oras",
+   "gmd": 136
   },
   {
    "k": "casa",
@@ -6610,7 +6661,8 @@
    "pn": 208,
    "pmin": 734,
    "pmax": 4662,
-   "ps": "oras"
+   "ps": "oras",
+   "gmd": 190
   },
   {
    "k": "casa",
@@ -6634,7 +6686,8 @@
    "pn": 209,
    "pmin": 734,
    "pmax": 4662,
-   "ps": "oras"
+   "ps": "oras",
+   "gmd": 190
   },
   {
    "k": "casa",
@@ -6727,7 +6780,8 @@
    "pn": 16,
    "pmin": 863,
    "pmax": 3020,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 476
   },
   {
    "k": "casa",
@@ -6783,7 +6837,8 @@
    "pn": 22,
    "pmin": 734,
    "pmax": 2901,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 251
   },
   {
    "k": "casa",
@@ -6807,7 +6862,8 @@
    "pn": 22,
    "pmin": 734,
    "pmax": 2901,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 316
   },
   {
    "k": "ap",
@@ -6967,7 +7023,8 @@
    "pn": 19,
    "pmin": 998,
    "pmax": 3999,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 91
   },
   {
    "k": "casa",
@@ -6990,7 +7047,8 @@
    "pn": 17,
    "pmin": 1016,
    "pmax": 4662,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 387
   },
   {
    "k": "casa",
@@ -7012,7 +7070,8 @@
    "pn": 11,
    "pmin": 1138,
    "pmax": 2220,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 293
   },
   {
    "k": "casa",
@@ -7036,7 +7095,8 @@
    "pn": 209,
    "pmin": 734,
    "pmax": 4662,
-   "ps": "oras"
+   "ps": "oras",
+   "gmd": 286
   },
   {
    "k": "casa",
@@ -7059,7 +7119,8 @@
    "pn": 16,
    "pmin": 863,
    "pmax": 3020,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 530
   },
   {
    "k": "casa",
@@ -7082,7 +7143,8 @@
    "pn": 12,
    "pmin": 1006,
    "pmax": 2694,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 213
   },
   {
    "k": "ap",
@@ -7247,7 +7309,8 @@
    "pn": 208,
    "pmin": 734,
    "pmax": 4662,
-   "ps": "oras"
+   "ps": "oras",
+   "gmd": 134
   },
   {
    "k": "casa",
@@ -7271,7 +7334,8 @@
    "pn": 17,
    "pmin": 863,
    "pmax": 3020,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 196
   },
   {
    "k": "casa",
@@ -7340,7 +7404,8 @@
    "pn": 16,
    "pmin": 863,
    "pmax": 3020,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 197
   },
   {
    "k": "ap",
@@ -7529,7 +7594,8 @@
    "pn": 21,
    "pmin": 734,
    "pmax": 2901,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 224
   },
   {
    "k": "casa",
@@ -7674,7 +7740,8 @@
    "pn": 8,
    "pmin": 1249,
    "pmax": 3238,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 258
   },
   {
    "k": "ap",
@@ -7858,7 +7925,8 @@
    "pn": 22,
    "pmin": 734,
    "pmax": 2901,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 321
   },
   {
    "k": "casa",
@@ -7904,7 +7972,8 @@
    "pn": 208,
    "pmin": 734,
    "pmax": 4662,
-   "ps": "oras"
+   "ps": "oras",
+   "gmd": 112
   },
   {
    "k": "casa",
@@ -7928,7 +7997,8 @@
    "pn": 12,
    "pmin": 1138,
    "pmax": 4662,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 107
   },
   {
    "k": "ap",
@@ -8126,7 +8196,8 @@
    "pn": 208,
    "pmin": 734,
    "pmax": 4662,
-   "ps": "oras"
+   "ps": "oras",
+   "gmd": 79
   },
   {
    "k": "casa",
@@ -8149,7 +8220,8 @@
    "pn": 16,
    "pmin": 1016,
    "pmax": 4662,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 372
   },
   {
    "k": "casa",
@@ -8172,7 +8244,8 @@
    "pn": 8,
    "pmin": 937,
    "pmax": 3930,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 0
   },
   {
    "k": "casa",
@@ -8217,7 +8290,8 @@
    "pn": 22,
    "pmin": 734,
    "pmax": 2901,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 240
   },
   {
    "k": "casa",
@@ -8264,7 +8338,8 @@
    "pn": 16,
    "pmin": 1016,
    "pmax": 4662,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 387
   },
   {
    "k": "casa",
@@ -8308,7 +8383,8 @@
    "pn": 16,
    "pmin": 1016,
    "pmax": 4662,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 29
   },
   {
    "k": "casa",
@@ -8422,7 +8498,8 @@
    "pn": 17,
    "pmin": 1006,
    "pmax": 3619,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 29
   },
   {
    "k": "casa",
@@ -8446,7 +8523,8 @@
    "pn": 17,
    "pmin": 863,
    "pmax": 3020,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 196
   },
   {
    "k": "ap",
@@ -8756,7 +8834,8 @@
    "pn": 12,
    "pmin": 1138,
    "pmax": 4662,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 107
   },
   {
    "k": "casa",
@@ -8779,7 +8858,8 @@
    "pn": 9,
    "pmin": 1237,
    "pmax": 3238,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 324
   },
   {
    "k": "casa",
@@ -8855,7 +8935,8 @@
    "pn": 17,
    "pmin": 1006,
    "pmax": 3619,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 0
   },
   {
    "k": "casa",
@@ -8877,7 +8958,8 @@
    "pn": 208,
    "pmin": 734,
    "pmax": 4662,
-   "ps": "oras"
+   "ps": "oras",
+   "gmd": 67
   },
   {
    "k": "ap",
@@ -9064,7 +9146,8 @@
    "pn": 18,
    "pmin": 998,
    "pmax": 3999,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 262
   },
   {
    "k": "casa",
@@ -9218,7 +9301,8 @@
    "pn": 10,
    "pmin": 1224,
    "pmax": 2849,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 91
   },
   {
    "k": "casa",
@@ -9309,7 +9393,8 @@
    "pn": 22,
    "pmin": 734,
    "pmax": 2901,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 164
   },
   {
    "k": "casa",
@@ -9378,7 +9463,8 @@
    "pn": 17,
    "pmin": 1006,
    "pmax": 3619,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 218
   },
   {
    "k": "casa",
@@ -9401,7 +9487,8 @@
    "pn": 22,
    "pmin": 734,
    "pmax": 2901,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 216
   },
   {
    "k": "casa",
@@ -9449,7 +9536,8 @@
    "pn": 5,
    "pmin": 1341,
    "pmax": 2763,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 255
   },
   {
    "k": "ap",
@@ -9678,7 +9766,8 @@
    "pn": 16,
    "pmin": 1016,
    "pmax": 4662,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 102
   },
   {
    "k": "ap",
@@ -9777,7 +9866,8 @@
    "pn": 17,
    "pmin": 1016,
    "pmax": 4662,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 102
   },
   {
    "k": "casa",
@@ -9800,7 +9890,8 @@
    "pn": 17,
    "pmin": 1016,
    "pmax": 4662,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 102
   },
   {
    "k": "casa",
@@ -9822,7 +9913,8 @@
    "pn": 21,
    "pmin": 734,
    "pmax": 2901,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 70
   },
   {
    "k": "casa",
@@ -9867,7 +9959,8 @@
    "pn": 208,
    "pmin": 734,
    "pmax": 4662,
-   "ps": "oras"
+   "ps": "oras",
+   "gmd": 136
   },
   {
    "k": "ap",
@@ -9951,7 +10044,8 @@
    "pn": 21,
    "pmin": 734,
    "pmax": 2901,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 16
   },
   {
    "k": "casa",
@@ -10082,7 +10176,8 @@
    "pn": 22,
    "pmin": 734,
    "pmax": 2901,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 16
   },
   {
    "k": "casa",
@@ -10105,7 +10200,8 @@
    "pn": 208,
    "pmin": 734,
    "pmax": 4662,
-   "ps": "oras"
+   "ps": "oras",
+   "gmd": 30
   },
   {
    "k": "casa",
@@ -10128,7 +10224,8 @@
    "pn": 21,
    "pmin": 734,
    "pmax": 2901,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 33
   },
   {
    "k": "casa",
@@ -10151,7 +10248,8 @@
    "pn": 22,
    "pmin": 734,
    "pmax": 2901,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 28
   },
   {
    "k": "casa",
@@ -10196,7 +10294,8 @@
    "pn": 22,
    "pmin": 734,
    "pmax": 2901,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 216
   },
   {
    "k": "casa",
@@ -10266,7 +10365,8 @@
    "pn": 10,
    "pmin": 1224,
    "pmax": 2849,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 226
   },
   {
    "k": "ap",
@@ -10524,7 +10624,8 @@
    "pn": 209,
    "pmin": 734,
    "pmax": 4662,
-   "ps": "oras"
+   "ps": "oras",
+   "gmd": 112
   },
   {
    "k": "casa",
@@ -10548,7 +10649,8 @@
    "pn": 12,
    "pmin": 1138,
    "pmax": 4662,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 265
   },
   {
    "k": "casa",
@@ -10595,7 +10697,8 @@
    "pn": 18,
    "pmin": 998,
    "pmax": 3999,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 282
   },
   {
    "k": "casa",
@@ -10680,7 +10783,8 @@
    "pn": 22,
    "pmin": 734,
    "pmax": 2901,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 216
   },
   {
    "k": "casa",
@@ -10727,7 +10831,8 @@
    "pn": 208,
    "pmin": 734,
    "pmax": 4662,
-   "ps": "oras"
+   "ps": "oras",
+   "gmd": 286
   },
   {
    "k": "casa",
@@ -10750,7 +10855,8 @@
    "pn": 17,
    "pmin": 1006,
    "pmax": 3619,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 278
   },
   {
    "k": "casa",
@@ -10773,7 +10879,8 @@
    "pn": 16,
    "pmin": 1016,
    "pmax": 4662,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 265
   },
   {
    "k": "casa",
@@ -10796,7 +10903,8 @@
    "pn": 17,
    "pmin": 863,
    "pmax": 3020,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 550
   },
   {
    "k": "casa",
@@ -10819,7 +10927,8 @@
    "pn": 10,
    "pmin": 1224,
    "pmax": 2849,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 282
   },
   {
    "k": "casa",
@@ -10842,7 +10951,8 @@
    "pn": 208,
    "pmin": 734,
    "pmax": 4662,
-   "ps": "oras"
+   "ps": "oras",
+   "gmd": 293
   },
   {
    "k": "casa",
@@ -10864,7 +10974,8 @@
    "pn": 16,
    "pmin": 1016,
    "pmax": 2383,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 293
   },
   {
    "k": "casa",
@@ -10887,7 +10998,8 @@
    "pn": 18,
    "pmin": 998,
    "pmax": 3999,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 121
   },
   {
    "k": "casa",
@@ -10911,7 +11023,8 @@
    "pn": 209,
    "pmin": 734,
    "pmax": 4662,
-   "ps": "oras"
+   "ps": "oras",
+   "gmd": 65
   },
   {
    "k": "ap",
@@ -11338,7 +11451,8 @@
    "pn": 5,
    "pmin": 1630,
    "pmax": 4396,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 76
   },
   {
    "k": "ap",
@@ -11452,7 +11566,8 @@
    "pn": 9,
    "pmin": 1237,
    "pmax": 3238,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 190
   },
   {
    "k": "casa",
@@ -11497,7 +11612,8 @@
    "pn": 22,
    "pmin": 734,
    "pmax": 2901,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 216
   },
   {
    "k": "casa",
@@ -11520,7 +11636,8 @@
    "pn": 22,
    "pmin": 734,
    "pmax": 2901,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 223
   },
   {
    "k": "casa",
@@ -11545,7 +11662,8 @@
    "pn": 17,
    "pmin": 1006,
    "pmax": 3619,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 81
   },
   {
    "k": "casa",
@@ -11569,7 +11687,8 @@
    "pn": 6,
    "pmin": 1341,
    "pmax": 4396,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 255
   },
   {
    "k": "casa",
@@ -11958,7 +12077,8 @@
    "pn": 9,
    "pmin": 1237,
    "pmax": 3238,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 258
   },
   {
    "k": "casa",
@@ -11981,7 +12101,8 @@
    "pn": 21,
    "pmin": 734,
    "pmax": 2645,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 70
   },
   {
    "k": "casa",
@@ -12027,7 +12148,8 @@
    "pn": 9,
    "pmin": 1237,
    "pmax": 3238,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 104
   },
   {
    "k": "ap",
@@ -12126,7 +12248,8 @@
    "pn": 8,
    "pmin": 1237,
    "pmax": 3238,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 447
   },
   {
    "k": "casa",
@@ -12150,7 +12273,8 @@
    "pn": 9,
    "pmin": 1237,
    "pmax": 3238,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 587
   },
   {
    "k": "casa",
@@ -12196,7 +12320,8 @@
    "pn": 9,
    "pmin": 1237,
    "pmax": 3238,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 258
   },
   {
    "k": "casa",
@@ -12242,7 +12367,8 @@
    "pn": 22,
    "pmin": 734,
    "pmax": 2901,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 224
   },
   {
    "k": "casa",
@@ -12258,7 +12384,8 @@
    "u": "https://www.storia.ro/ro/oferta/cas-2-camere-de-vnzare-sibiu-central-mansard-i-teras-IDJ4OV",
    "warn": null,
    "d": "2026-12-01",
-   "alte": 2
+   "alte": 2,
+   "gmd": 0
   },
   {
    "k": "casa",
@@ -12282,7 +12409,8 @@
    "pn": 16,
    "pmin": 863,
    "pmax": 3020,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 165
   },
   {
    "k": "casa",
@@ -12331,7 +12459,8 @@
    "pn": 8,
    "pmin": 1237,
    "pmax": 3238,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 179
   },
   {
    "k": "casa",
@@ -12353,7 +12482,8 @@
    "pn": 208,
    "pmin": 734,
    "pmax": 4662,
-   "ps": "oras"
+   "ps": "oras",
+   "gmd": 63
   },
   {
    "k": "ap",
@@ -12904,7 +13034,8 @@
    "pn": 209,
    "pmin": 734,
    "pmax": 4662,
-   "ps": "oras"
+   "ps": "oras",
+   "gmd": 65
   },
   {
    "k": "casa",
@@ -12972,7 +13103,8 @@
    "pn": 12,
    "pmin": 1138,
    "pmax": 4662,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 108
   },
   {
    "k": "casa",
@@ -13018,7 +13150,8 @@
    "pn": 6,
    "pmin": 1341,
    "pmax": 4396,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 255
   },
   {
    "k": "casa",
@@ -13062,7 +13195,8 @@
    "pn": 208,
    "pmin": 734,
    "pmax": 4662,
-   "ps": "oras"
+   "ps": "oras",
+   "gmd": 361
   },
   {
    "k": "casa",
@@ -13086,7 +13220,8 @@
    "pn": 17,
    "pmin": 863,
    "pmax": 3020,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 250
   },
   {
    "k": "ap",
@@ -13154,7 +13289,8 @@
    "pn": 11,
    "pmin": 1224,
    "pmax": 2849,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 153
   },
   {
    "k": "casa",
@@ -13201,7 +13337,8 @@
    "pn": 10,
    "pmin": 1224,
    "pmax": 2849,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 216
   },
   {
    "k": "ap",
@@ -13635,7 +13772,8 @@
    "pn": 18,
    "pmin": 998,
    "pmax": 3999,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 473
   },
   {
    "k": "casa",
@@ -13832,7 +13970,8 @@
    "pn": 208,
    "pmin": 734,
    "pmax": 4662,
-   "ps": "oras"
+   "ps": "oras",
+   "gmd": 30
   },
   {
    "k": "casa",
@@ -13856,7 +13995,8 @@
    "pn": 8,
    "pmin": 1237,
    "pmax": 2720,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 464
   },
   {
    "k": "ap",
@@ -14015,7 +14155,8 @@
    "pn": 208,
    "pmin": 734,
    "pmax": 4662,
-   "ps": "oras"
+   "ps": "oras",
+   "gmd": 407
   },
   {
    "k": "casa",
@@ -14137,7 +14278,8 @@
    "pn": 6,
    "pmin": 1106,
    "pmax": 2155,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 120
   },
   {
    "k": "casa",
@@ -14186,7 +14328,8 @@
    "pn": 6,
    "pmin": 1106,
    "pmax": 2155,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 120
   },
   {
    "k": "casa",
@@ -14209,7 +14352,8 @@
    "pn": 17,
    "pmin": 863,
    "pmax": 3020,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 102
   },
   {
    "k": "casa",
@@ -14232,7 +14376,8 @@
    "pn": 17,
    "pmin": 863,
    "pmax": 3020,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 182
   },
   {
    "k": "casa",
@@ -14287,7 +14432,8 @@
    "pn": 209,
    "pmin": 734,
    "pmax": 4662,
-   "ps": "oras"
+   "ps": "oras",
+   "gmd": 407
   },
   {
    "k": "casa",
@@ -14311,7 +14457,8 @@
    "pn": 209,
    "pmin": 734,
    "pmax": 4662,
-   "ps": "oras"
+   "ps": "oras",
+   "gmd": 286
   },
   {
    "k": "casa",
@@ -14406,7 +14553,8 @@
    "pn": 208,
    "pmin": 734,
    "pmax": 4662,
-   "ps": "oras"
+   "ps": "oras",
+   "gmd": 407
   },
   {
    "k": "casa",
@@ -14474,7 +14622,8 @@
    "pn": 22,
    "pmin": 734,
    "pmax": 2901,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 240
   },
   {
    "k": "casa",
@@ -14496,7 +14645,8 @@
    "pn": 17,
    "pmin": 1006,
    "pmax": 3619,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 74
   },
   {
    "k": "casa",
@@ -14518,7 +14668,8 @@
    "pn": 208,
    "pmin": 734,
    "pmax": 4662,
-   "ps": "oras"
+   "ps": "oras",
+   "gmd": 65
   },
   {
    "k": "casa",
@@ -14540,7 +14691,8 @@
    "pn": 17,
    "pmin": 1006,
    "pmax": 3619,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 79
   },
   {
    "k": "ap",
@@ -14993,7 +15145,8 @@
    "pn": 9,
    "pmin": 1237,
    "pmax": 3238,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 464
   },
   {
    "k": "casa",
@@ -15061,7 +15214,8 @@
    "pn": 17,
    "pmin": 863,
    "pmax": 3020,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 182
   },
   {
    "k": "casa",
@@ -15084,7 +15238,8 @@
    "pn": 17,
    "pmin": 863,
    "pmax": 3020,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 102
   },
   {
    "k": "casa",
@@ -15107,7 +15262,8 @@
    "pn": 17,
    "pmin": 1006,
    "pmax": 3020,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 295
   },
   {
    "k": "casa",
@@ -15129,7 +15285,8 @@
    "pn": 208,
    "pmin": 734,
    "pmax": 4662,
-   "ps": "oras"
+   "ps": "oras",
+   "gmd": 41
   },
   {
    "k": "ap",
@@ -15393,7 +15550,8 @@
    "pn": 8,
    "pmin": 1237,
    "pmax": 3238,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 105
   },
   {
    "k": "casa",
@@ -15417,7 +15575,8 @@
    "pn": 17,
    "pmin": 863,
    "pmax": 3020,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 196
   },
   {
    "k": "casa",
@@ -15462,7 +15621,8 @@
    "pn": 16,
    "pmin": 863,
    "pmax": 3020,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 32
   },
   {
    "k": "casa",
@@ -15756,7 +15916,8 @@
    "pn": 17,
    "pmin": 1006,
    "pmax": 3619,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 79
   },
   {
    "k": "casa",
@@ -15779,7 +15940,8 @@
    "pn": 16,
    "pmin": 1016,
    "pmax": 4662,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 73
   },
   {
    "k": "ap",
@@ -15923,7 +16085,8 @@
    "pn": 21,
    "pmin": 734,
    "pmax": 2901,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 129
   },
   {
    "k": "casa",
@@ -15968,7 +16131,8 @@
    "pn": 17,
    "pmin": 1006,
    "pmax": 3619,
-   "ps": "cartier"
+   "ps": "cartier",
+   "gmd": 46
   },
   {
    "k": "ap",

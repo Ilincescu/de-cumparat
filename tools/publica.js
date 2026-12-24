@@ -4,6 +4,7 @@
 //
 //   node tools/publica.js            arata ce s-ar schimba, fara sa scrie
 //   node tools/publica.js --scrie    scrie efectiv in date.json
+//   node tools/publica.js --doar-curte --scrie   doar curtea calculata, lista neatinsa
 //
 // Scoate anunturile moarte (410/404, cu reluare pentru raspunsurile neclare)
 // si adauga din ultimul snapshot ce nu e deja in lista si nu a fost exclus
@@ -17,6 +18,10 @@ const RADACINA = path.join(__dirname, '..');
 const UA = { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)', 'Accept': 'text/html' };
 const AZI = new Date().toISOString().slice(0, 10);
 const SCRIE = process.argv.includes('--scrie');
+// Doar curtea calculata, fara sa umble la lista: nu verifica anunturile moarte si
+// nu adauga nimic din snapshot. Pentru cand vreau doar sa completez gmd pe ce e
+// deja publicat, fara sa bag 138 de anunturi noi in acelasi pas (2026-12-24).
+const DOAR_CURTE = process.argv.includes('--doar-curte');
 
 const idAnunt = u => ((String(u).match(/-(ID[A-Za-z0-9]+)(?:\.html)?$/) || [])[1]) || u;
 
@@ -45,6 +50,21 @@ function curteDinDescriere(text) {
     }
   }
   return null;
+}
+
+// Cand anuntul nu scrie curtea, pagina o ascundea de tot: filtrul ei porneste pe
+// minim 100 mp de curte, iar o casa fara cifra nu trece. Raportul de dimineata o
+// socotea totusi (casa de 212.000 € din Est statea pe locul 3 cu "curte ~280 mp"
+// si nu se vedea nicaieri pe site, 2026-12-24). Deci scriu aici aceeasi cifra pe
+// care o calculeaza raportul, in campul gmd, pe care pagina il arata ca "cel
+// putin N mp, teren minus casa". Regula e cea din tools/azi.js, curteLibera():
+// terenul din anunt minus mp utili x 0,7 (amprenta estimata). Nu inlocuieste gm,
+// care vine din anunt; se pune doar unde gm lipseste.
+function curteCalculata(o) {
+  if (o.k !== 'casa' || o.gm || !o.a) return null;
+  const m = String(o.g || '').match(/teren\s+(\d{2,5})\s*mp/i);
+  if (!m) return null;
+  return Math.max(0, Number(m[1]) - Math.round(o.a * 0.7));
 }
 
 // building_type 'detached' se afiseaza pe Storia ca 'Tip clădire: singur in
@@ -86,6 +106,17 @@ function ultimulSnapshot() {
   const caleDate = path.join(RADACINA, 'date.json');
   const j = JSON.parse(fs.readFileSync(caleDate, 'utf8'));
   const inainte = j.anunturi.length;
+
+  if (DOAR_CURTE) {
+    const cu = j.anunturi.filter(o => curteCalculata(o) != null).length;
+    console.log(`date.json: ${inainte} anunturi, lista neatinsa`);
+    console.log(`  ${cu} case fara curte in anunt primesc curtea calculata (teren minus casa)`);
+    if (!SCRIE) return console.log('\n(proba; ruleaza cu --scrie ca sa salvez)');
+    j.anunturi.forEach(o => { const g = curteCalculata(o); if (g != null) o.gmd = g; else delete o.gmd; });
+    j.actualizat = new Date().toLocaleString('sv-SE', { timeZone: 'Europe/Bucharest' }).slice(0, 16);
+    fs.writeFileSync(caleDate, JSON.stringify(j, null, 1));
+    return console.log('\nscris in date.json');
+  }
 
   // 1. anunturi moarte
   const stari = await paralel(j.anunturi, 12, o => o.u ? stare(o.u) : 200);
@@ -155,8 +186,13 @@ function ultimulSnapshot() {
   noi.forEach(x => console.log(`    ${x.k === 'casa' ? 'casa' : 'ap  '} ${String(x.p).padStart(7)} ${String(x.a || '?').padStart(4)}mpu ${String(x.z).padEnd(18)} ${String(x.t).slice(0, 56)}`));
   console.log(`  rezultat: ${vii.length + noi.length} anunturi`);
 
+  const toate = vii.concat(noi);
+  const cuCurteCalculata = toate.filter(o => curteCalculata(o) != null).length;
+  console.log(`  ${cuCurteCalculata} case fara curte in anunt primesc curtea calculata (teren minus casa)`);
+
   if (!SCRIE) { console.log('\n(proba; ruleaza cu --scrie ca sa salvez)'); return; }
-  j.anunturi = vii.concat(noi);
+  toate.forEach(o => { const g = curteCalculata(o); if (g != null) o.gmd = g; else delete o.gmd; });
+  j.anunturi = toate;
   // Cu ora, ca pe site sa se vada cand a rulat (Mihai, 2026-10-28)
   j.actualizat = new Date().toLocaleString('sv-SE', { timeZone: 'Europe/Bucharest' }).slice(0, 16);
   fs.writeFileSync(caleDate, JSON.stringify(j, null, 1));
