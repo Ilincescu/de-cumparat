@@ -37,7 +37,8 @@
   "2026-12-21",
   "2026-12-22",
   "2026-12-23",
-  "2026-12-24"
+  "2026-12-24",
+  "2026-12-25"
  ],
  "anunturi": {
   "IDl3f23": {
@@ -98,7 +99,7 @@
     90,
     320
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDkWTBw": {
@@ -112,7 +113,7 @@
     400,
     380
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDkTeJu": {
@@ -165,7 +166,7 @@
     415,
     450
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDl2SpX": {
@@ -591,9 +592,10 @@
     580,
     595,
     570,
-    590
+    590,
+    565
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDk53gp": {
@@ -635,7 +637,7 @@
     330,
     380
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDkZFwD": {
@@ -734,9 +736,10 @@
     43,
     30,
     95,
-    90
+    90,
+    87
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDl4oaz": {
@@ -1136,7 +1139,7 @@
    "preturi": [
     450
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDl2c0O": {
@@ -1189,7 +1192,7 @@
    "preturi": [
     550
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDl4r8X": {
@@ -1292,7 +1295,7 @@
     350,
     450
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDl40aI": {
@@ -1757,7 +1760,7 @@
    "preturi": [
     590
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDl4Iwu": {
@@ -2002,7 +2005,7 @@
    "preturi": [
     200
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDl5V6x": {
@@ -2310,7 +2313,7 @@
     470,
     460
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDl6uup": {
@@ -2791,7 +2794,7 @@
     480,
     450
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDl7v9I": {
@@ -3197,7 +3200,7 @@
     500
    ],
    "vazut_ultima": "2026-12-24",
-   "disparut": null
+   "disparut": "2026-12-25"
   },
   "IDl8ojW": {
    "u": "https://www.olx.ro/d/oferta/inchiriere-apartament-IDl8ojW.html",
@@ -3210,7 +3213,7 @@
     290
    ],
    "vazut_ultima": "2026-12-24",
-   "disparut": null
+   "disparut": "2026-12-25"
   },
   "IDl8x1T": {
    "u": "https://www.olx.ro/d/oferta/propietar-inchiriez-apartament-2-camere-bulevardul-mihai-viteazu-sibiu-IDl8x1T.html",
@@ -3223,7 +3226,7 @@
     350,
     330
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDl8xmh": {
@@ -3236,7 +3239,7 @@
    "preturi": [
     350
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDl8uIF": {
@@ -3249,7 +3252,7 @@
    "preturi": [
     330
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDl8uMy": {
@@ -3262,7 +3265,7 @@
    "preturi": [
     400
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDkcozB": {
@@ -3275,7 +3278,7 @@
    "preturi": [
     350
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDl8xNu": {
@@ -3316,7 +3319,7 @@
     95
    ],
    "vazut_ultima": "2026-12-24",
-   "disparut": null
+   "disparut": "2026-12-25"
   },
   "IDkNIet": {
    "u": "https://www.olx.ro/d/oferta/2-camere-zona-cedonia-IDkNIet.html",
@@ -3328,7 +3331,7 @@
    "preturi": [
     300
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDl743K": {
@@ -3356,7 +3359,7 @@
     380,
     360
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDl8DJB": {
@@ -3371,7 +3374,7 @@
     400,
     380
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDl8I1Q": {
@@ -3385,7 +3388,7 @@
     300
    ],
    "vazut_ultima": "2026-12-24",
-   "disparut": null
+   "disparut": "2026-12-25"
   },
   "IDl96xu": {
    "u": "https://www.olx.ro/d/oferta/apartament-de-inchiriat-IDl96xu.html",
@@ -3410,7 +3413,7 @@
    "preturi": [
     300
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDl8Yei": {
@@ -3425,7 +3428,7 @@
     399,
     380
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDl8XMU": {
@@ -3459,9 +3462,10 @@
     38,
     88,
     374,
-    95
+    95,
+    91
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDkRrgN": {
@@ -3474,7 +3478,7 @@
    "preturi": [
     495
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDl9gft": {
@@ -3521,9 +3525,10 @@
     95,
     49,
     60,
-    55
+    55,
+    52
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDl99rn": {
@@ -3570,9 +3575,10 @@
     79,
     41,
     50,
-    46
+    46,
+    44
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDl9cIa": {
@@ -3585,7 +3591,7 @@
    "preturi": [
     340
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDl9hmb": {
@@ -3598,7 +3604,7 @@
    "preturi": [
     450
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDl9eYs": {
@@ -3611,7 +3617,7 @@
    "preturi": [
     430
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDkSACU": {
@@ -3638,7 +3644,7 @@
     370,
     350
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDl9mjz": {
@@ -3651,7 +3657,7 @@
    "preturi": [
     300
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDl9B9V": {
@@ -3664,7 +3670,7 @@
    "preturi": [
     450
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDl9Bq0": {
@@ -3677,7 +3683,7 @@
    "preturi": [
     400
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDl9EcF": {
@@ -3691,7 +3697,7 @@
     490,
     590
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDl9DO9": {
@@ -3704,7 +3710,7 @@
    "preturi": [
     330
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDiUBgB": {
@@ -3717,7 +3723,7 @@
    "preturi": [
     670
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDkClTz": {
@@ -3761,9 +3767,10 @@
     79,
     41,
     50,
-    46
+    46,
+    44
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDl0PS5": {
@@ -3777,7 +3784,7 @@
     450,
     430
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDl9KBY": {
@@ -3790,7 +3797,7 @@
    "preturi": [
     300
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDl5axq": {
@@ -3816,7 +3823,7 @@
    "preturi": [
     400
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDl9YC9": {
@@ -3841,7 +3848,7 @@
    "postat": "2026-12-05",
    "vazut_prima": "2026-12-06",
    "preturi": [],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDla7K7": {
@@ -3855,7 +3862,7 @@
     450,
     430
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDla8sj": {
@@ -3881,7 +3888,7 @@
    "preturi": [
     380
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDlahHt": {
@@ -3894,7 +3901,7 @@
    "preturi": [
     415
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDlac07": {
@@ -3907,7 +3914,7 @@
    "preturi": [
     350
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDlajcy": {
@@ -3927,9 +3934,10 @@
     9,
     8,
     4,
-    5
+    5,
+    4
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDlakV2": {
@@ -3950,9 +3958,10 @@
     51,
     10,
     20,
-    16
+    16,
+    13
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDlapY4": {
@@ -3966,7 +3975,7 @@
     380,
     350
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDl8odI": {
@@ -3979,7 +3988,7 @@
    "preturi": [
     350
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDlaz4W": {
@@ -4011,9 +4020,10 @@
     91,
     63,
     70,
-    67
+    67,
+    65
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDlaA7V": {
@@ -4026,7 +4036,7 @@
    "preturi": [
     380
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDlaDkO": {
@@ -4045,9 +4055,10 @@
     79,
     41,
     50,
-    46
+    46,
+    44
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDlaCft": {
@@ -4060,7 +4071,7 @@
    "preturi": [
     350
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDlaD5U": {
@@ -4073,7 +4084,7 @@
    "preturi": [
     430
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDlaEIQ": {
@@ -4086,7 +4097,7 @@
    "preturi": [
     350
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDlaNpe": {
@@ -4099,7 +4110,7 @@
    "preturi": [
     330
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDlaLGf": {
@@ -4112,7 +4123,7 @@
    "preturi": [
     500
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDk6L6F": {
@@ -4125,7 +4136,7 @@
    "preturi": [
     250
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDlboo4": {
@@ -4167,9 +4178,10 @@
     51,
     10,
     20,
-    16
+    16,
+    13
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDkYCKE": {
@@ -4184,7 +4196,7 @@
     43,
     330
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDlb8Gq": {
@@ -4197,7 +4209,7 @@
    "preturi": [
     400
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDlb8sk": {
@@ -4213,9 +4225,10 @@
     86,
     13,
     30,
-    23
+    23,
+    17
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDlb6Ma": {
@@ -4229,7 +4242,7 @@
     430
    ],
    "vazut_ultima": "2026-12-24",
-   "disparut": null
+   "disparut": "2026-12-25"
   },
   "IDlbg4V": {
    "u": "https://www.olx.ro/d/oferta/inchiriez-apartament-2-camere-IDlbg4V.html",
@@ -4241,7 +4254,7 @@
    "preturi": [
     400
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDlb1O3": {
@@ -4255,7 +4268,7 @@
     400,
     380
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDl7lrD": {
@@ -4281,7 +4294,7 @@
    "preturi": [
     330
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDlbM8X": {
@@ -4294,7 +4307,7 @@
    "preturi": [
     350
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDlbEMe": {
@@ -4307,7 +4320,7 @@
    "preturi": [
     350
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDlbLUr": {
@@ -4320,7 +4333,7 @@
    "preturi": [
     470
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDlbynV": {
@@ -4346,7 +4359,7 @@
    "preturi": [
     999
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDlbW47": {
@@ -4373,9 +4386,10 @@
     95,
     49,
     60,
-    55
+    55,
+    52
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDlbW46": {
@@ -4388,7 +4402,7 @@
    "preturi": [
     350
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDlbSXQ": {
@@ -4401,7 +4415,7 @@
    "preturi": [
     350
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDlbUCq": {
@@ -4413,9 +4427,10 @@
    "vazut_prima": "2026-12-21",
    "preturi": [
     360,
-    500
+    500,
+    510
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDlbYKu": {
@@ -4428,9 +4443,10 @@
    "preturi": [
     88,
     374,
-    95
+    95,
+    91
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   },
   "IDlc9KB": {
@@ -4443,7 +4459,46 @@
    "preturi": [
     400
    ],
-   "vazut_ultima": "2026-12-24",
+   "vazut_ultima": "2026-12-25",
+   "disparut": null
+  },
+  "IDlcjln": {
+   "u": "https://www.olx.ro/d/oferta/inchiriez-apartament-IDlcjln.html",
+   "t": "Inchiriez apartament",
+   "mp": 55,
+   "zona": "DescriereApartamentul are 2 camere, 55 mp și compartimentare decomandată. Se află la etajul 1, in cartierul Strand \n\nCamerele au pardoseli laminate și ferestre mari, care lasă să intre lumina naturală. Bucătăria este utilata iar balconul inchis, fiind tip logie. \n\nChiria este de 1.750 lei pe lună. Programează o vizionare pentru a vedea apartamentul.",
+   "postat": "2026-12-24",
+   "vazut_prima": "2026-12-25",
+   "preturi": [
+    17
+   ],
+   "vazut_ultima": "2026-12-25",
+   "disparut": null
+  },
+  "IDlchSW": {
+   "u": "https://www.olx.ro/d/oferta/apartament-de-inchiriat-in-zona-vasile-aron-IDlchSW.html",
+   "t": "Apartament de închiriat in zona vasile aron",
+   "mp": 40,
+   "zona": "DescriereAparatmentul se afla intr.o zona exelenta pe strada negoveanu, este la prima inchiriere si se afla mobilat  etc fara animale de companie.",
+   "postat": "2026-12-24",
+   "vazut_prima": "2026-12-25",
+   "preturi": [
+    300
+   ],
+   "vazut_ultima": "2026-12-25",
+   "disparut": null
+  },
+  "IDlciw9": {
+   "u": "https://www.olx.ro/d/oferta/innchiriez-ap-2-cam-IDlciw9.html",
+   "t": "Innchiriez ap 2 cam",
+   "mp": 50,
+   "zona": "DescriereÎnchiriez un frumos apartament în cartierul Arhitecților compus din două camere cu bucătărie open space.\nEste mobilat și utilat modern cu toate cele necesare: televizoare, mașină de spălat vase și rufe, plită inducție, cuptor electric, frigider etc.",
+   "postat": "2026-12-24",
+   "vazut_prima": "2026-12-25",
+   "preturi": [
+    400
+   ],
+   "vazut_ultima": "2026-12-25",
    "disparut": null
   }
  }

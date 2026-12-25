@@ -18,7 +18,7 @@
    "warn": "Ciclocross, nu sosea pura - anvelope mai late, geometrie diferita",
    "d": "2026-09-21",
    "mort": true,
-   "mort_din": "2026-12-24"
+   "mort_din": "2026-12-25"
   },
   {
    "t": "Cube Agree, Shimano 105, marime 58",
@@ -33,7 +33,7 @@
    "warn": null,
    "d": "2026-09-24",
    "mort": true,
-   "mort_din": "2026-12-24"
+   "mort_din": "2026-12-25"
   },
   {
    "t": "Rauler Thron",
@@ -59,7 +59,9 @@
    "src": "olx",
    "u": "https://www.olx.ro/d/oferta/bicicleta-aluminiu-sosea-gravel-hybrid-trekking-boardman-hyb-8-6-noua-IDkKnxD.html",
    "warn": "Nu e cursiera - ghidon drept, hybrid de naveta. Si 54 cm, prea mica.",
-   "d": "2026-09-15"
+   "d": "2026-09-15",
+   "mort": true,
+   "mort_din": "2026-12-25"
   },
   {
    "t": "Decathlon Triban RC500",
@@ -74,7 +76,7 @@
    "warn": "Marimea nu e trecuta - intreaba prima data",
    "d": "2026-09-14",
    "mort": true,
-   "mort_din": "2026-12-24"
+   "mort_din": "2026-12-25"
   },
   {
    "t": "Canyon Road Lite, aluminiu",
@@ -89,7 +91,7 @@
    "warn": "M/L - cere cotele cadrului inainte de drum",
    "d": "2026-09-14",
    "mort": true,
-   "mort_din": "2026-12-24"
+   "mort_din": "2026-12-25"
   },
   {
    "t": "Scott Speedster 20",
@@ -104,7 +106,7 @@
    "warn": "54 cm - prea mica pentru 181 cm",
    "d": "2026-09-14",
    "mort": true,
-   "mort_din": "2026-12-24"
+   "mort_din": "2026-12-25"
   },
   {
    "t": "Merida Scultura 500 disc",
@@ -119,7 +121,7 @@
    "warn": "Marimea nu e trecuta - intreaba prima data",
    "d": "2026-09-14",
    "mort": true,
-   "mort_din": "2026-12-24"
+   "mort_din": "2026-12-25"
   },
   {
    "t": "Pinnacle Laterite 28 inch, aluminiu, XL",
@@ -134,7 +136,7 @@
    "warn": "XL poate fi prea mare pentru 181 cm - cere cotele cadrului",
    "d": "2026-09-24",
    "mort": true,
-   "mort_din": "2026-12-24"
+   "mort_din": "2026-12-25"
   },
   {
    "t": "Jamis Xenith Comp 2012, carbon, marimea L",
@@ -149,7 +151,7 @@
    "warn": "Era 2.200 RON pe 14 septembrie, acum 2.700 - verifica daca e acelasi anunt sau altul",
    "d": "2026-09-29",
    "mort": true,
-   "mort_din": "2026-12-24"
+   "mort_din": "2026-12-25"
   },
   {
    "t": "Stevens SCF 2, carbon",
@@ -229,7 +231,7 @@
    "warn": null,
    "d": "2026-09-14",
    "mort": true,
-   "mort_din": "2026-12-24"
+   "mort_din": "2026-12-25"
   },
   {
    "t": "Cannondale SuperSix EVO, full carbon",
@@ -244,7 +246,7 @@
    "warn": "Exact la limita bugetului. Di2 e electronic: verifica bateria si cablajul.",
    "d": "2026-09-21",
    "mort": true,
-   "mort_din": "2026-12-24"
+   "mort_din": "2026-12-25"
   },
   {
    "t": "Cervelo Soloist Team 2007, aluminiu, Shimano 105 11v, marime 56",
@@ -260,7 +262,7 @@
    "d": "2026-10-16",
    "jante": 40,
    "mort": true,
-   "mort_din": "2026-12-24"
+   "mort_din": "2026-12-25"
   },
   {
    "t": "Radon R1 Road, aluminiu + furca carbon, Shimano 105, XL",
@@ -275,7 +277,7 @@
    "src": "olx",
    "d": "2026-10-16",
    "mort": true,
-   "mort_din": "2026-12-24"
+   "mort_din": "2026-12-25"
   },
   {
    "t": "C4 carbon 1997, Shimano Dura Ace 7700, cadru 55",
@@ -290,7 +292,7 @@
    "src": "olx",
    "d": "2026-10-16",
    "mort": true,
-   "mort_din": "2026-12-24"
+   "mort_din": "2026-12-25"
   },
   {
    "t": "Lombardo Hiker Racing 3000, aluminiu, Campagnolo Xenon, cadru 55",
@@ -305,7 +307,7 @@
    "src": "olx",
    "d": "2026-10-16",
    "mort": true,
-   "mort_din": "2026-12-24"
+   "mort_din": "2026-12-25"
   },
   {
    "t": "Look clasica, cadru carbon, Shimano 600, marime 55",
@@ -334,7 +336,7 @@
    "src": "olx",
    "d": "2026-10-16",
    "mort": true,
-   "mort_din": "2026-12-24"
+   "mort_din": "2026-12-25"
   },
   {
    "t": "Cannondale CAAD12 Disc, Ultegra R8000 2x11, Vision Team 35, marime 58",
@@ -350,7 +352,7 @@
    "src": "olx",
    "d": "2026-10-16",
    "mort": true,
-   "mort_din": "2026-12-24"
+   "mort_din": "2026-12-25"
   },
   {
    "t": "Cannondale SuperSix EVO carbon, Ultegra/105 2x10, Vision Team 30, 58 cm / XL",
@@ -366,7 +368,7 @@
    "src": "olx",
    "d": "2026-10-16",
    "mort": true,
-   "mort_din": "2026-12-24"
+   "mort_din": "2026-12-25"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-24",
+ "actualizat": "2026-12-25",
  "note": "Istoric de preturi. Cheia e ID-ul de la capatul linkului. Fiecare intrare are linkul, titlul si lista de preturi observate, cu data. Se scrie o valoare noua doar cand pretul se schimba.",
  "anunturi": {
   "IDIFiL": {
@@ -42089,6 +42089,10 @@
     {
      "d": "2026-11-20",
      "p": 108000
+    },
+    {
+     "d": "2026-12-25",
+     "p": 101000
     }
    ]
   },
@@ -55543,6 +55547,66 @@
     {
      "d": "2026-12-24",
      "p": 17490
+    }
+   ]
+  },
+  "IDJAqW": {
+   "u": "https://www.storia.ro/ro/oferta/garsoniera-comision-0-renovata-loc-de-parcare-zona-vasile-aaron-IDJAqW",
+   "t": "Garsoniera Comision 0  renovata loc de parcare zona Vasile Aaron",
+   "preturi": [
+    {
+     "d": "2026-12-25",
+     "p": 48500
+    }
+   ]
+  },
+  "IDJApj": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-de-vanzare-2-camere-decomandate-pe-strada-semaforului-IDJApj",
+   "t": "Apartament de vanzare 2 camere decomandate pe strada Semaforului",
+   "preturi": [
+    {
+     "d": "2026-12-25",
+     "p": 101990
+    }
+   ]
+  },
+  "IDJAoO": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-decomandat-57-mpu-cu-2-parcari-si-gradina-in-lazaret-sibiu-IDJAoO",
+   "t": "Apartament decomandat 57 mpu cu 2 parcari si gradina in Lazaret Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-25",
+     "p": 104990
+    }
+   ]
+  },
+  "IDJAoj": {
+   "u": "https://www.storia.ro/ro/oferta/garsoniera-de-vanzare-mobilata-partial-utilata-zona-tiglari-sibiu-IDJAoj",
+   "t": "Garsoniera de vanzare mobilata partial utilata zona Tiglari Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-25",
+     "p": 19500
+    }
+   ]
+  },
+  "IDJAnn": {
+   "u": "https://www.storia.ro/ro/oferta/garsonier-decomandat-de-vnzare-sibiu-terezian-30-mp-IDJAnn",
+   "t": "Garsonieră decomandată de vânzare | Sibiu, Terezian | 30 mp",
+   "preturi": [
+    {
+     "d": "2026-12-25",
+     "p": 59000
+    }
+   ]
+  },
+  "IDJAnf": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-de-vnzare-sibiu-cedonia-40-mp-IDJAnf",
+   "t": "Apartament 2 camere de vânzare | Sibiu, Cedonia | 40 mp",
+   "preturi": [
+    {
+     "d": "2026-12-25",
+     "p": 78500
     }
    ]
   }
