@@ -625,3 +625,19 @@ de nopți. Regula: nicio variantă, niciun tabel și nicio recomandare nu propun
 bază pentru toată șederea. O cazare liberă în orice zi se propune pentru nopțile ei din plan,
 nu pentru tot intervalul.
 
+## Un mesaj de cerere nu spune că s-a rezervat (2026-12-26)
+
+Mihai, despre textul pe care i-l dădusem pentru pensiunile din Raja Ampat:
+„legat de mesaj pe whatsapp nu vreau sa spun ca am rezervat, eu acum vreau sa sa ma asigur
+ca sunt disponibile si sa aflu mai multe informatii".
+
+Îi scrisesem mesajul ca și cum formularul de rezervare fusese deja trimis. Nu era, și nici
+nu voia să fie: întâi întreabă dacă e liber și cât costă, abia apoi rezervă. Un mesaj care
+spune „am trimis cererea" îl pune într-o poziție în care nu e, iar gazda poate bloca o
+cameră pe care el n-a cerut-o.
+
+Regula: orice mesaj pe care i-l scriu către un vânzător, gazdă sau agent **întreabă, nu
+anunță**, până când el îmi spune că a trimis sau a plătit ceva. Fără „am rezervat",
+„am trimis cererea", „am cumpărat". Întrebările se pun direct, iar mesajul spune limpede
+că e vorba despre un plan, nu despre o rezervare.
+
