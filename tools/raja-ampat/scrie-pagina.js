@@ -1,0 +1,222 @@
+// Scrie raja-ampat-cazari.html, pagina cu toate cazarile din Raja Ampat.
+// Datele vin din cele doua instantanee; textul e aici, ca sa se refaca pagina
+// intreaga dintr-o comanda cind preturile se schimba.
+//
+// Rulare: node tools/raja-ampat/scrie-pagina.js && node tools/stampila.js raja-ampat-cazari.html
+
+const fs = require('fs');
+const path = require('path');
+const m = require('./pagina.js');
+
+const RAD = path.join(__dirname, '..', '..');
+const stil = fs
+  .readFileSync(path.join(RAD, 'raja-ampat-bali-2027.html'), 'utf8')
+  .match(/<style>[\s\S]*?<\/style>/)[0];
+
+const comp = m.tabelComparatie();
+const doar = m.tabelDoarBooking();
+
+// ---------------------------------------------------------------- bloguri
+const BLOGURI = [
+  ['The Best Homestays in Raja Ampat: Our Reviews &amp; Recommendations', 'https://remoteandafloat.com/best-homestays-in-raja-ampat-reviews/', 'Remote + Afloat', '27 octombrie 2020', 'nu vinde nimic', 'Singurul care dă note separate pentru recif, mâncare și curățenie, cazare cu cazare. Beser Bay ia 10 la mâncare și 8 la recif; la Warahnus pe Kri scrie că sunt șobolani, iar reciful de la Marko pe Mansuar e aproape distrus. <b>Vechi</b> — două dintre locuri s-au închis sau s-au mutat.'],
+  ['Raja Ampat Itinerary: 7, 10 and 14 Days for Snorkelers and Divers, With Real Costs', 'https://attheedgeofthemap.blog/raja-ampat-itinerary/', 'At the Edge of the Map', '21 decembrie 2026', 'nu vinde tururi, dar are linkuri din care câștigă', '<b>Cel mai apropiat de ce facem noi.</b> Pentru 14 zile de snorkeling dă în jur de 22.450.000 rupii (1.139 €) de persoană, în doi, fără zboruri. Autorul a fost de două ori, noiembrie 2025 și septembrie 2026, și numește Yenros pe Gam și Coco Huts în vestul insulei Waigeo.'],
+  ['Best travel route for Island hopping in Raja Ampat', 'https://brunetteatsunset.com/asia/best-travel-route-for-island-hopping-in-raja-ampat/', 'Brunette at Sunset', '28 octombrie 2026, data e doar în codul paginii', 'nu vinde tururi, dar are linkuri din care câștigă', 'Traseu de două săptămâni: o săptămână pe Kri, cinci zile pe Batanta, patru pe Gam, la 30–50 € pe noapte cu trei mese. <b>Autoarea e vegetariană</b> și spune că a fost servită peste tot, dar că mâncarea e puțin variată.'],
+  ['Raja Ampat Snorkelling Guide: How to DIY Kri Island, Nab Boat Rides, and Review of 15 World-Class Spots', 'https://maiandchristravel.com/raja-ampat-kri-island-snorkeling-guide/', 'Mai and Chris Travel', '23 iulie 2026', 'nu vinde nimic', 'După patru șederi pe Kri, sfătuiește să alegi o pensiune cu barcă proprie de scufundări, ca să mergi cu ea la snorkeling în loc să plătești barcă de fiecare dată. Spune că la Cape Kri curentul e foarte puternic.'],
+  ['Kri Island – Our guide to one of the best Island in Raja Ampat', 'https://www.letsescapetogether.com/kri-island-raja-ampat/', 'Let\u2019s Escape Together', 'fără dată pe pagină', 'nu vinde nimic', 'La Yenbuba plăteau 900.000 rupii (46 €) pe noapte pentru doi, cu trei mese, și spun că pontoanele sunt cele mai bune locuri de intrat în apă — rechini și țestoase. Curentul spre insula vecină e puternic.'],
+  ['Budget Guide to Raja Ampat (Top 7 Tips)', 'https://meganthetravelingwriter.com/indonesia/raja-ampat-budget/', 'Megan Gieske', '19 mai 2025, data e doar în codul paginii', 'nu vinde tururi, dar are linkuri din care câștigă', 'A stat la Beser Bay și la Raja Ampat Blue Sea, amândouă pe Gam, și spune că Blue Sea are cel mai bun recif chiar la cazare dintre cele încercate de ea. Dă prețuri de barcă: Waisai–Gam în jur de 700.000 rupii (36 €), Gam–Kri 500.000 (25 €).'],
+  ['5 Things to Do on the Piaynemo &amp; Fam Islands in Raja Ampat', 'https://travelrebels.com/raja-ampat/piaynemo-fam-islands/', 'Travel Rebels', '11 iunie 2025, data e doar în codul paginii', 'nu vinde tururi, dar are linkuri din care câștigă', '<b>Important pentru planul nostru.</b> Spun că Fam Wall e printre cele mai bune locuri de snorkeling din zonă și numesc Or Mandira și Meos Ambower ca pensiuni. De pe Gam, Kri sau Mansuar drumul ține 2–3 ore într-un sens, iar <b>Melissa\u2019s Garden e prea adânc pentru snorkeling</b>.'],
+  ['OUR FAVORITE Homestays &amp; Resorts in Raja Ampat', 'https://travelrebels.com/homestay-resort-raja-ampat/', 'Travel Rebels', '11 iunie 2025, data e doar în codul paginii', 'nu vinde tururi, dar are linkuri din care câștigă', 'Listă cu prețuri de pornire pe Kri, Mansuar, Fam, Batanta, Gam și Arborek. Nu reiese în care au dormit chiar ei, iar Methos, lăudat aici, are pe alte site-uri plângeri despre mâncare.'],
+  ['Snorkeling Trip Report Land Based in Raja Ampat 2023', 'https://www.tropicalsnorkeling.com/snorkeling-trip-report-land-based-in-raja-ampat/', 'Mark Kolsen, Tropical Snorkeling', '25 august 2026, scris întâi în martie 2023', 'articolul nu vinde nimic; site-ul vinde cărți', 'Cinci săptămâni de snorkeling pe Mansuar și Yeben, cu locurile comparate unul câte unul. Pomenește plastic plutitor. <b>A stat în resorturi, nu în pensiuni.</b>'],
+  ['Our 2024 Snorkeling Adventure in Indonesia', 'https://www.tropicalsnorkeling.com/our-2024-snorkeling-adventure-in-indonesia/', 'Tropical Snorkeling', '16 aprilie 2025', 'articolul nu vinde nimic', 'Pe Batanta a stat la Snonbepur și Biryei, bungalouri simple de familie, iar la Biryei spune că reciful din față e foarte bun. Curenții pot fi puternici și unele ieșiri n-au adus animalele promise.'],
+  ['Batanta Island – Raja Ampat\u2019s Untamed Hidden Gem', 'https://brunetteatsunset.com/asia/indonesia/raja-ampat/batanta-island-raja-ampats-untamed-hidden-gem/', 'Brunette at Sunset', '14 octombrie 2025, data e doar în codul paginii', 'nu vinde tururi, dar are linkuri din care câștigă', 'A stat la Dayan Dive Homestay și laudă recifurile din fața pensiunilor și insula Urun. Vaporul de marfă, varianta ieftină de ajuns, nu circulă zilnic și nu e de încredere.'],
+  ['A World Apart in Raja Ampat', 'https://theslowroad.org/a-world-apart-in-raja-ampat/', 'The Slow Road', '30 martie 2024', 'nu vinde nimic', 'Cinci pensiuni pe Gam, Arborek, Pam și Batanta, la vreo 35 $ (33 €) de persoană pe noapte. <b>Partea critică:</b> mâncare monotonă, nopți sufocante, băi rudimentare.'],
+  ['We visited the last paradise in Indonesia! Welcome to Raja Ampat', 'https://2troubletravelers.com/en/we-visited-the-last-paradise-in-indonesia-welcome-to-raja-ampat/', '2 Trouble Travelers', 'fără dată pe pagină', 'vinde un ghid, nu tururi', 'Numesc Beser Bay, Nus pe Kri și Lagoon pe Rufas. Barca Rufas–Piaynemo i-a costat 30 € pentru până la patru oameni. Spun că pe unele insule sunt șobolani și că nu există bancomate.'],
+  ['Raja Ampat Itinerary: The Perfect Two Weeks in Paradise', 'https://www.laidbacktrip.com/posts/raja-ampat-itinerary', 'Laidback Trip', '10 aprilie 2023, anul e doar în codul paginii', 'nu vinde tururi, dar are linkuri din care câștigă', 'Traseu adevărat: Friwen, Kri, Piaynemo, Arborek. Fără prețuri în text. La întoarcere barca a rămas fără benzină.'],
+  ['Raja Ampat homestay food and drink: What to expect at homestays', 'https://www.stayrajaampat.com/ultimate-raja-ampat-guide/information/raja-ampat-homestay-food-and-drink/', 'Stay Raja Ampat', '3 iunie 2023', 'vinde cazări', '<b>Răspunsul la întrebarea cu mâncarea vegetariană:</b> spun că toate pensiunile gătesc vegetarian și vegan dacă anunți la sosire, dar sfătuiesc să-ți aduci proteine cu tine, fiindcă tofu și tempeh se pot termina.'],
+  ['Raja Ampat on a budget', 'https://www.stayrajaampat.com/ultimate-raja-ampat-guide/information/raja-ampat-on-a-budget/', 'Stay Raja Ampat', '14 aprilie 2026', 'vinde cazări', 'Estimează vreo 3.500 $ (3.272 €) pentru un cuplu, două săptămâni plecând din Bali, cu zboruri și patru ieșiri cu barca. Ieșirea de pe Kri la Piaynemo o dă la vreo 5.000.000 rupii (254 €) pe barcă.'],
+  ['Misool Raja Ampat: Complete Itinerary, How to Get There and Mistakes to Avoid', 'https://attheedgeofthemap.blog/misool-indonesia-raja-ampat-guide/', 'At the Edge of the Map', '21 decembrie 2026', 'nu vinde tururi, dar are linkuri din care câștigă', '<b>De ce Misool nu e în plan.</b> Feribotul i-a ținut 17 ore în loc de 8, iar barca privată Sorong–Misool costă 18.000.000 rupii (913 €) într-un sens.'],
+  ['Raja Ampat Travel Guide 2026: Routes, Costs &amp; Reefs', 'https://asiktravel.com/blog/raja-ampat-travel-guide', 'Asik Travel', '5 iunie 2026', '<b>vinde tururi</b>', 'Dă taxa de intrare în parc ca de două ori 1.000.000 rupii, adică vreo 101 € de persoană, și spune că noile tarife au fost amânate pe 24 august 2026. <b>Se bate cap în cap cu pagina asociației</b>, care dă 700.000 + 300.000 rupii, vreo 51 €.'],
+];
+
+// ---------------------------------------------------------------- video
+const VIDEO = [
+  ['Cum e de fapt într-o pensiune', [
+    ['What the Homestays in Raja Ampat Indonesia are really like', 'ETm_u0O1X14', 'Bill and Jo', '8 august 2026', '21:38', 'Arată camerele de la Korain și Yenbuba, ce e inclus, ce să iei cu tine și cât costă.'],
+    ['RAJA AMPAT WHERE WE STAY | AVINSEA HOMESTAY | NO LIVEABOARD | GAM ISLAND', 'Nm3rvf6M3rQ', 'The Travel Junkie', '20 aprilie 2025', '34:50', 'O ședere întreagă la Avinsea, pe Gam — una dintre cele bine notate din tabelul de mai sus.'],
+    ['Raja Ampat 2024 @ Methos Homestay! The BEST SNORKELING in Indonesia!', 'rV4TJ4hrGFo', 'Kevin de Boer', '25 august 2025', '17:48', 'Methos ca bază de snorkeling. De citit împreună cu plângerile despre mâncare de pe alte site-uri.'],
+    ['Snorkeling autour de Friwen (village) depuis l\u2019Aldejus', 'IlzGCxWZqcQ', 'Tsarabanjina', '23 februarie 2025', '13:34', '<b>Filmat chiar în februarie</b>, de la o pensiune de pe Friwen. Descrierea laudă baia proprie cu apă caldă și mesele.'],
+  ]],
+  ['Snorkeling în strâmtoarea Dampier', [
+    ['Snorkeling Raja Ampat. Pulau Kri. Turtle Homestay HouseReef', 'kveuvFK-ibM', 'Snorkel lovers', '14 februarie 2025', '6:24', 'Reciful din fața unei pensiuni de pe Kri. Descrierea spune curent de la apus până pe la miezul nopții și semnal 4G.'],
+    ['VISITING MANSUAR, SNORKELING SAUWANDAREK JETTY', 'Ui5mJzkwslU', 'outcastbehaviour', '31 ianuarie 2026', '30:35', 'Mansuar și pontonul de la Sauwandarek, unul dintre locurile din plan.'],
+    ['Snorkeling Raja Ampat. Manta Sandy and Arborek HouseReef', '6u99ZsFQSLs', 'Snorkel lovers', '23 aprilie 2024', '6:17', 'Mantele de la Manta Sandy și reciful de lângă satul Arborek.'],
+    ['The Best Snorkeling Spot in Raja Ampat – But We Made a Big Mistake!!', 'KOS1Sc6WDO0', 'PacOrsi', '26 februarie 2025', '5:18', 'Friwen Wall, cu avertismentul că după-amiaza i-a prins furtuna. Dimineața e mai sigur.'],
+    ['Raja Ampat snorkel adventures via Nyande homestay Mansuar Island', 'eGrChu2bVf8', 'Robert De Labertauche', '15 decembrie 2025', '61:31', 'O oră de snorkeling din trei săptămâni cu baza pe Mansuar.'],
+    ['Snorkeling Mioskon, Raja Ampat', 'ewElwEPrZnw', 'Snorkeling World', '28 februarie 2025', '2:54', 'Mioskon, insula cu lilieci-vulpe de lângă Kri.'],
+  ]],
+  ['Fam și Piaynemo', [
+    ['Snorkeling Raja Ampat. Fam Islands. Sunrise at Fam Wall Homestay', 'wYC1M8cDLc0', 'Snorkel lovers', '3 aprilie 2026', '12:51', '<b>Chiar pensiunea de pe lista noastră scurtă.</b> Arată cum e dimineața acolo.'],
+    ['Raja Ampat, Fam Island: Piaynemo, Dolphins, Manta Rays &amp; Freediving', '5Ld7TkJczfA', 'Janine Freuling', '8 iunie 2025', '40:11', 'Zona Fam și Piaynemo, de ansamblu. Are link de afiliat spre cazarea folosită.'],
+    ['Snorkeling Raja Ampat. Fam Islands. Beauties of Melissa\u2019s Garden Reef', 'yUrAglkV8L4', 'Snorkel lovers', '1 noiembrie 2024', '10:35', 'Melissa\u2019s Garden sub apă — de văzut, fiindcă un blog spune că e prea adânc pentru snorkeling.'],
+    ['RAJA AMPAT PIAYNEMO Snorkeling Trip', 'CSnP_nJTI8s', 'ADonde Next', '5 aprilie 2025', '18:38', 'Excursie de jumătate de zi, dată în descriere la 136 $ (127 €) de persoană cu prânz, cu trei locuri de snorkeling și belvederea.'],
+  ]],
+  ['Trasee și bugete', [
+    ['2 Weeks in Raja Ampat | What to Do, Where to Stay &amp; Where to Snorkel', 'FuTkiSTOVyA', 'Life with Oonz', '24 mai 2026', '18:22', '<b>Exact durata noastră.</b> Waisai, Arborek, Coco Huts, Mansuar, în familie.'],
+    ['Raja Ampat: Le Guide voyage complet', 'h3-rLhBv85M', 'Van trotters', '11 septembrie 2026', '29:24', 'În franceză, cu capitole pe buget, pe ce insulă să stai (din minutul 5) și „fața ascunsă a paradisului" (din 23:14).'],
+  ]],
+  ['Cum se ajunge', [
+    ['RAJA AMPAT how do you get here? (part one)', 'abIAizIUG98', 'outcastbehaviour', '10 ianuarie 2026', '28:24', 'Bali, Makassar, Sorong cu o noapte acolo, feribot la Waisai, preluare de pensiune. Drumul nostru.'],
+    ['How to travel to Raja Ampat Indonesia', 'QIV04iX1vak', 'PacOrsi', '28 ianuarie 2025', '6:55', 'Zboruri, feribot și bărci. Descrierea dă plecări la 9:00 și 14:00 și vreo 125.000 rupii (6 €) la clasa economic.'],
+  ]],
+  ['Ce nu ți se spune', [
+    ['We Tried to Budget Travel in Raja Ampat Indonesia', 'vgzjcY62RL4', 'Darien &amp; Joanna', '23 octombrie 2024', '16:55', 'Buget mic care n-a ieșit. Are capitole „ce a mers prost", „adevărul despre pensiuni" și „de ce am anulat călătoria".'],
+    ['Things to know about Raja Ampat others don\u2019t talk about', 'nwvRflccPKE', 'High On Low Tide', '13 iulie 2024', '5:32', 'Cineva care a fost de două ori, la cinci ani distanță, și crede că zona se schimbă în rău.'],
+    ['Is RAJA AMPAT Still Worth It in 2026? (CORAL BLEACHING)', '5r-uNJQ5uOo', 'Aaron and Cassie', '12 noiembrie 2025', '16:05', '<b>Albirea coralilor</b>, plastic și aglomerație, inclusiv la Mioskon. Filmat de scufundători.'],
+  ]],
+];
+
+function blogTabel() {
+  let h = '<table class="t3tab">\n<tr><th>Articolul</th><th>Cine, când</th><th>Ce ajută la hotărâre</th></tr>\n';
+  for (const [t, u, cine, data, vinde, ce] of BLOGURI) {
+    h += `<tr><td data-l="Articolul"><a href="${u}">${t}</a></td>`;
+    h += `<td data-l="Cine, când">${cine}<br><span class="muted">${data}<br>${vinde}</span></td>`;
+    h += `<td data-l="Ce ajută">${ce}</td></tr>\n`;
+  }
+  return h + '</table>\n';
+}
+
+function videoTabel() {
+  let h = '';
+  for (const [grup, lista] of VIDEO) {
+    h += `<h3>${grup}</h3>\n<table class="t3tab">\n<tr><th>Videoclipul</th><th>Cine, când</th><th>Ce arată</th></tr>\n`;
+    for (const [t, id, canal, data, dur, ce] of lista) {
+      h += `<tr><td data-l="Videoclipul"><a href="https://www.youtube.com/watch?v=${id}">${t}</a></td>`;
+      h += `<td data-l="Cine, când">${canal}<br><span class="muted">${data} · ${dur}</span></td>`;
+      h += `<td data-l="Ce arată">${ce}</td></tr>\n`;
+    }
+    h += '</table>\n';
+  }
+  return h;
+}
+
+// ---------------------------------------------------------------- pagina
+const nav = m.ZONE.map(([n]) => `<a href="#zona-${m.curata(n) || 'x'}">${n}</a>`).join('');
+
+let zone = '';
+for (const [nume, , lamurire] of m.ZONE) zone += m.tabelZona(nume, lamurire);
+
+const html = `<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Cazările din Raja Ampat, toate, pe zone</title>
+<meta property="og:title" content="Cazările din Raja Ampat, toate, pe zone">
+<meta property="og:description" content="155 de cazări din directorul asociației plus 60 de pe Booking, comparate pe preț și pe păreri, cu blogurile și videoclipurile de citit înainte de hotărâre.">
+${stil}
+</head>
+<body>
+<main>
+<h1>Cazările din Raja Ampat, toate, pe zone</h1>
+<p class="sub">${m.dir.cazari.length} de cazări din directorul asociației locale și ${m.bkg.cazari.length} de pe Booking, citite pe 26 decembrie 2026 · prețurile de pe Booking sunt pentru <b>11–14 februarie 2027</b>, doi adulți · partea de plan e pe <a href="raja-ampat-bali-2027.html">pagina călătoriei</a></p>
+<p class="stamp"><!--stampila-->Actualizat<!--/stampila--></p>
+<nav>
+  <a href="#verdict">Verdictul</a><a href="#trei-feluri">Trei feluri de a rezerva</a><a href="#acelasi-loc">Același loc, două prețuri</a><a href="#pret-calitate">Preț–calitate, pe zone</a><a href="#toate">Toate, pe zone</a>${nav}<a href="#doar-booking">Doar pe Booking</a><a href="#de-citit">De citit</a><a href="#de-vazut">De văzut</a><a href="#nestiute">Ce nu știu</a>
+</nav>
+
+<div class="warn" id="verdict">
+  <p><b>Nu există „cel mai bun loc de rezervat". Există cel mai bun loc pentru fiecare cazare în parte.</b> Am pus față în față cele ${comp.n} de cazări care sunt și în directorul asociației, și pe Booking: <b>${comp.maiIeftinBooking} sunt mai ieftine pe Booking</b>, restul la asociație. Diferențele nu sunt mici — merg de la 128 € mai ieftin pe Booking până la 62 € mai ieftin la asociație, pe aceleași trei nopți.</p>
+  <p><b>Deci regula e: cauți cazarea pe amândouă și plătești unde e mai ieftin.</b> Nu invers, adică nu alegi întâi canalul și apoi cazarea.</p>
+  <p><b>Și o corectură la ce ți-am spus mai devreme.</b> Îți spusesem că pe Fam sunt 15 pensiuni și că Fam Homestay nu e în directorul asociației. Sunt <b>25</b>, iar Fam Homestay <b>este</b> acolo, la 59 € pe noapte, cu recif bun, corali și baie proprie. Citisem doar pensiunile cu formular de rezervare, nu lista întreagă. Pe Booking aceeași pensiune iese 52 € pe noapte și are 65 de păreri față de 4.</p>
+</div>
+
+<h2 id="trei-feluri">Trei feluri de a rezerva, și ce înseamnă fiecare</h2>
+<table class="t3tab">
+  <tr><th>Felul</th><th>Cât costă</th><th>Ce iei pe banii ăia</th><th>Ce te enervează</th></tr>
+  <tr>
+    <td data-l="Felul"><b>Pensiune, prin asociația locală</b><br><span class="muted">stayrajaampat.com</span></td>
+    <td data-l="Cât costă"><b>30–94 € pe noapte</b><br><span class="muted">pentru doi, cu trei mese</span></td>
+    <td data-l="Ce iei">Căsuță de lemn pe plajă, de obicei pe piloni. Trei mese pe zi. Banii merg la familia care o ține. Au <b>${m.dir.cazari.length} de cazări</b> — de peste două ori mai multe decât Booking. Comision 15%, din care trăiește asociația</td>
+    <td data-l="Ce te enervează">Aștepți până la 48 de ore ca gazda să răspundă prin SMS cu 1 sau 2. Calendarele nu sunt ținute de gazde, deci nu spun nimic. Notele vin din foarte puține păreri: <b>mediana e 3</b>, iar 30 de cazări n-au nicio părere</td>
+  </tr>
+  <tr>
+    <td data-l="Felul"><b>Aceleași pensiuni, pe Booking</b></td>
+    <td data-l="Cât costă"><b>16–94 € pe noapte</b><br><span class="muted">cele din tabelele de mai jos</span></td>
+    <td data-l="Ce iei">Aceeași căsuță, dar <b>vezi pe loc dacă e liber</b> și ai sute de păreri în loc de câteva. Beser Bay are 139 de păreri pe Booking și 10 la asociație</td>
+    <td data-l="Ce te enervează">Doar 60 de cazări din ${m.dir.cazari.length}, deci multe lipsesc. Nu scrie mereu limpede dacă mesele sunt incluse. Booking ia comision de la gazdă, nu de la tine, dar gazda îl pune în preț</td>
+  </tr>
+  <tr>
+    <td data-l="Felul"><b>Resort</b><br><span class="muted">Andau, Bakoeria, Raflow, AFU, Hamueco, Coriana</span></td>
+    <td data-l="Cât costă"><b>64–279 € pe noapte</b><br><span class="muted">Andau 279, Bakoeria 150, Raflow 112, AFU 90, Hamueco 80, Coriana 64</span></td>
+    <td data-l="Ce iei">Aer condiționat, baie proprie cu apă caldă, curent toată noaptea, cameră de 28–35 m², restaurant, centru de scufundări cu echipament</td>
+    <td data-l="Ce te enervează"><b>De trei până la șapte ori prețul unei pensiuni bune.</b> Pentru snorkeling nu primești nimic în plus în apă: reciful din fața unui resort nu e mai bun decât cel din fața unei pensiuni. Plătești confortul de pe uscat</td>
+  </tr>
+</table>
+<p><b>Ce înseamnă asta pentru noi.</b> Stăm 14 nopți. Diferența dintre o pensiune bună la 50 € și Andau la 279 € este <b>peste 3.200 € pe toată șederea</b> — mai mult decât costă toate biletele de avion. Pentru asta primim aer condiționat și apă caldă, nu corali mai buni. <b>Resortul nu merită, afară de cazul în care una-două nopți de confort la sfârșit contează pentru Raluca.</b></p>
+
+<h2 id="acelasi-loc">Același loc, două prețuri</h2>
+<p>Cele ${comp.n} de cazări care apar și în directorul asociației, și pe Booking. Prețul asociației e cel afișat pe noapte, înmulțit cu trei nopți, plus comisionul de 15% — adică socoteala cea mai scumpă posibilă, fiindcă nu am verificat dacă nu e deja inclus. Prețul de pe Booking e cel real pentru 11–14 februarie, din contul lui Mihai, deci cu reducerile lui.</p>
+${comp.html}
+<p class="muted"><b>Două rânduri de citit cu grijă.</b> Saubaryam arată 7 € pe trei nopți pe Booking — e o greșeală a listării, nu o ofertă. Și prețul asociației e „de la", adică al celei mai ieftine camere, pe când Booking arată camera liberă pe datele cerute; uneori nu e aceeași cameră.</p>
+
+<h2 id="pret-calitate">Cea mai bună alegere preț–calitate, pe zone</h2>
+<p>Criteriile, în ordine: <b>recif bun chiar la cazare</b> — singurul snorkeling gratuit, fiindcă fiecare ieșire cu barca e 25–76 €; apoi <b>nota citită împreună cu numărul de păreri</b>, fiindcă 5 din 4 păreri nu înseamnă nimic lângă 8,4 din 139; apoi prețul; abia apoi baia și curentul.</p>
+<table class="t3tab">
+  <tr><th>Zona</th><th>Alegerea</th><th>De ce</th></tr>
+  <tr><td data-l="Zona"><b>Kri</b><br><span class="muted">baza principală, 7 nopți</span></td>
+    <td data-l="Alegerea"><a href="https://www.stayrajaampat.com/accommodation/brar-homestay/">Brar Homestay</a><br><b>47 € pe noapte</b></td>
+    <td data-l="De ce">Cea mai ieftină de pe Kri dintre cele cu recif bun și corali, și notată 4,88 din 8 păreri. <b>E și singura de pe Kri cu prețurile bărcilor scrise pe pagină</b>, de la 250.000 rupii la Cape Kri până la 1.000.000 la mante. Alternativa scumpă: <a href="https://www.stayrajaampat.com/accommodation/kri-guesthouse/">Kri Guesthouse</a>, 70 €, dar cu <b>36 de păreri</b> — cele mai multe din tot directorul, și în ele apar șobolani și apă sărată la duș</td></tr>
+  <tr><td data-l="Zona"><b>Gam</b><br><span class="muted">2 nopți spre sfârșit</span></td>
+    <td data-l="Alegerea">Raja Ampat Blue Sea<br><b>35 € pe noapte</b><br><span class="muted">doar pe Booking</span></td>
+    <td data-l="De ce"><b>184 de păreri, 8,4</b> — cele mai multe din toată Raja Ampat, la cel mai mic preț dintre cele bine notate. Un blog spune că are cel mai bun recif la cazare dintre toate cele încercate de autoare. Dacă vrei prin asociație: <a href="https://www.stayrajaampat.com/accommodation/yengkris-homestay/">Yengkris</a>, 59 €, 5 din 21 de păreri, recif bun și corali</td></tr>
+  <tr><td data-l="Zona"><b>Pam (Fam)</b><br><span class="muted">3 nopți, 11–14 februarie</span></td>
+    <td data-l="Alegerea"><a href="https://www.stayrajaampat.com/accommodation/fam-homestay/">Fam Homestay</a><br><b>52 € pe noapte pe Booking</b></td>
+    <td data-l="De ce"><b>Cea mai citită de pe Fam, de departe:</b> 65 de păreri cu 8,0 pe Booking, față de 3–24 la toate celelalte. Are recif bun, corali <i>și</i> baie proprie, ceea ce pe Fam e rar. Și e cu 22 € mai ieftină pe Booking decât prin asociație. Gloria Dive, pe care ți-o pusesem prima, are 10 păreri și costă mai mult pe amândouă canalele</td></tr>
+  <tr><td data-l="Zona"><b>Friwen</b><br><span class="muted">de luat în seamă</span></td>
+    <td data-l="Alegerea"><a href="https://www.stayrajaampat.com/accommodation/korain-homestay/">Korain Homestay</a><br><b>53 € pe noapte</b></td>
+    <td data-l="De ce">5 din <b>21 de păreri</b>, recif bun și corali, iar Friwen Wall e chiar acolo — unul dintre locurile pe care planul le atinge altfel cu barca, la 30 € dus-întors</td></tr>
+  <tr><td data-l="Zona"><b>Batanta</b><br><span class="muted">nu e în plan</span></td>
+    <td data-l="Alegerea">Batanta Panorama<br><b>36 € pe noapte pe Booking</b></td>
+    <td data-l="De ce">9,3 din 33 de păreri, recif bun, corali și baie proprie, la cel mai mic preț din tot tabelul pentru calitatea asta. <b>Cu 95 € mai ieftină pe Booking</b> decât prin asociație. Minusul rămâne transferul: Batanta e departe</td></tr>
+  <tr><td data-l="Zona"><b>Lângă Waisai</b><br><span class="muted">ultima noapte</span></td>
+    <td data-l="Alegerea"><a href="https://www.stayrajaampat.com/accommodation/mandum-stay/">Mandum Stay</a><br><b>50 € pe noapte</b></td>
+    <td data-l="De ce">4,92 din 12 păreri, aproape de port, deci în dimineața zborului nu mai prinzi feribotul. Pentru o noapte de tranzit, nota și poziția contează, reciful nu</td></tr>
+</table>
+
+<h2 id="toate">Toate cele ${m.dir.cazari.length} de cazări, pe zone</h2>
+<p>Din directorul asociației, citit pe 26 decembrie 2026. Notele sunt din 5 și vin numai de la oaspeți care chiar au stat acolo. Prețul e pe noapte, pentru doi, cu trei mese. Coloana „Pe Booking" arată prețul pe noapte acolo, când cazarea e și pe Booking.</p>
+${zone}
+
+<h2 id="doar-booking">Cele ${doar.n} care sunt doar pe Booking</h2>
+<p>Nu sunt membre ale asociației, deci nu apar în tabelele de mai sus. Prețul e totalul pe trei nopți, 11–14 februarie 2027.</p>
+${doar.html}
+
+<h2 id="de-citit">De citit înainte de hotărâre</h2>
+<p>${BLOGURI.length} de articole, deschise și verificate pe 26 decembrie 2026. Unde data nu se vede pe pagină, am scris de unde am luat-o. „Are linkuri din care câștigă" înseamnă că site-ul ia un comision dacă rezervi prin el, fără să vândă el însuși excursii.</p>
+${blogTabel()}
+
+<h2 id="de-vazut">De văzut</h2>
+<p>20 de videoclipuri, toate verificate pe 26 decembrie 2026 — titlul și data sunt citite de pe pagina fiecăruia, nu din rezultatul căutării. <b>Nu le-am urmărit</b>: ce scrie în coloana din dreapta vine din titlu, descriere și capitole.</p>
+${videoTabel()}
+
+<h2 id="nestiute">Ce nu știu</h2>
+<ul>
+  <li><b>Dacă cei 15% comision ai asociației sunt deja în prețul afișat.</b> Am socotit peste tot că se adaugă, adică varianta mai scumpă pentru ei. Dacă sunt incluși, asociația câștigă teren în tabelul comparativ.</li>
+  <li><b>Dacă prețurile de pe Booking includ mesele.</b> La asociație scrie limpede că da, trei pe zi. Pe Booking, nu peste tot.</li>
+  <li><b>Cât costă taxa de intrare în parc.</b> Două surse se bat cap în cap: asociația dă 700.000 + 300.000 rupii (51 €), un site care vinde tururi dă de două ori 1.000.000 (101 €). Nu am verificat la sursa oficială.</li>
+  <li><b>Dacă Melissa\u2019s Garden merită.</b> Un blog spune că e prea adânc pentru snorkeling. Pe pagina călătoriei apare în patru liste din treisprezece ca loc bun. Videoclipul de mai sus arată cum e.</li>
+  <li><b>Cum e în februarie.</b> Niciunul dintre cele ${BLOGURI.length} de articole nu e scris despre februarie. Un videoclip e filmat atunci.</li>
+  <li><b>Dacă notele asociației și cele de pe Booking măsoară același lucru.</b> Korbekwan are 2,5 din 5 la asociație și 8,7 din 10 pe Booking, din 79 de păreri. Una dintre ele greșește.</li>
+</ul>
+
+</main>
+</body>
+</html>
+`;
+
+fs.writeFileSync(path.join(RAD, 'raja-ampat-cazari.html'), html);
+console.log('scris raja-ampat-cazari.html,', html.length, 'de octeti');
+console.log('tr', (html.match(/<tr/g) || []).length, (html.match(/<\/tr>/g) || []).length);
+console.log('td', (html.match(/<td/g) || []).length, (html.match(/<\/td>/g) || []).length);
+console.log('a ', (html.match(/<a /g) || []).length, (html.match(/<\/a>/g) || []).length);
