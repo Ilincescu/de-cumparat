@@ -66,6 +66,7 @@ miniaturi — la poze. „Te muți mâine" a ieșit dintr-un contact sheet privi
 - **Câmpurile completate de agenție mint.** `construction_status: ready_to_use` l-am prins mințind de trei ori: Gușterița cu sobe de teracotă, Lazaret cu baie de fontă și boiler pe perete, Țiglari fără nicio mențiune de încălzire. Nu îl folosesc ca dovadă pentru nimic.
 - **Absența unui câmp e informație.** Dacă fișa n-are `heating` și descrierea nu pomenește încălzirea, nu scriu nimic despre încălzire — scriu că lipsește și că trebuie întrebat.
 - Nu dau un **link** fără să-l fi verificat. Am dat `izolatiicutablainox.ro`, domeniu care nu mai există.
+- **Nu propun ca pas următor o casă pe care tocmai am exclus-o** (2026-12-26: „ce casa la 150 sa cauti si de ce ?”). Scrisesem că cea de 150.000 € din Gușterița cade la „două corpuri”, și tot eu am pus ca prim buton „caut anunțul ei viu”. O casă care a picat un filtru nu se mai caută, nu se mai verifică și nu mai apare ca opțiune — decât dacă Mihai cere el asta. Înainte să ofer un pas următor, îl trec prin verdictele pe care le-am dat în același răspuns.
 
 ## 2. Clasamente și comparabile
 
