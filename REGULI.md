@@ -538,3 +538,15 @@ sa verific sa cumpar ?" Apoi: „sa salvezi regula asta si pentru cazari si alte
   întrebat pensiunile dacă transferul lor se face duminica, fiindcă nu e scris nicăieri.
   Excursiile s-au reordonat după zone: Mioskon și peretele Friwen de pe Kri, Manta Sandy și
   Arborek de pe Mansuar.
+
+- **Coasta de sud a insulei Gam intră în plan, marți 16 februarie (2026-12-26).** Mihai:
+  „vreau sa stiu ca ma duc in ramja ampat si ca ma duc in locurile cele mai bune pentru
+  snorkeling, si vreau sa cauti si sa imi spui tu care sunt", apoi „Da, pune-o". Din cele
+  zece locuri pe care sursele de snorkeling le dau drept cele mai bune și la care se ajunge
+  de unde dorm, planul avea opt; lipseau coasta de sud a insulei Gam (Kapisawar –
+  Sawinggrai, pe care asociația pensiunilor o numește „cu adevărat excelentă") și Batu Lima.
+  Amândouă intră marți 16 după-amiaza, după păsări. Curentul de pe coasta de sud e foarte
+  puternic când curge mareea: se stă lângă marginea recifului, nu se înoată singur.
+  Ce s-a verificat și rămâne în afara planului fiindcă e adânc sau cu curent prea mare:
+  Sardine Reef, Blue Magic, Chicken Reef, Mike's Point. Pulau Dayan e pe altă insulă
+  (Batanta), deci nu se ajunge.
