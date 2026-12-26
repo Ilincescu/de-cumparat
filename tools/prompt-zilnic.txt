@@ -102,6 +102,14 @@ singur pe cele salvate azi:
     si cardul nu mai aparea). La browser_run_code_unsafe, filename INCARCA
     codul din fisier, nu salveaza rezultatul - salveaza cu browser_evaluate.
     Tot asa merge si f).
+    2026-12-26: tab-ul cu o pagina de CAUTARE s-a inchis singur de doua ori
+    in timp ce newPage() deschidea anunturi, si window.__fb / __fc s-au
+    pierdut (o data dupa ce scrisese 11 descrieri). Deci: salveaza cardurile
+    cu filename, apoi navigheaza tab-ul principal la /marketplace/sibiu/
+    (fara cautare - acolo a tinut 3 loturi la rand), pune lista de linkuri
+    in codul rulat (scrie-l intai in tools/externe/, filename il incarca) si
+    salveaza descrierile cu browser_evaluate dupa FIECARE lot de ~4 minute.
+    Cu cont, o descriere ia ~7 s: 46 de case + 105 chirii = ~18 minute.
     FARA CONT, fetch pe pagina anuntului NU merge (2026-10-26:
     pagina goala, fara og:description). Merge doar click pe card in pagina
     de cautare: asteapta "Descriere", apasa "Mai mult", ia textul dintre

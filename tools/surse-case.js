@@ -182,6 +182,19 @@ function exclusePeStoria() {
   return m;
 }
 
+// Tipul curtii citit din pagina fiecarui anunt imobiliare.ro (snapshotul
+// imobiliare-curte-<data>.json), dupa numarul de la capatul linkului. Cardul de
+// pe lista nu spune curtea, deci fara asta o casa cu curte comuna scoasa de
+// curata.js revenea a doua zi ca "noua", cu c = null. 2026-12-26: 14 case au
+// revenit asa, una pe locul 1 (Orasul de Jos 32895452, "curte comuna cu inca
+// un proprietar").
+function curteCititaImobiliare() {
+  const dosar = path.join(__dirname, 'snapshots');
+  const f = fs.readdirSync(dosar).filter(x => x.startsWith('imobiliare-curte-')).sort().pop();
+  if (!f) return new Map();
+  return new Map(JSON.parse(fs.readFileSync(path.join(dosar, f), 'utf8')).case.map(c => [String(c.id), c.c]));
+}
+
 // ANAF eLicitatii: lista e o pagina Next.js citibila direct (?pagina=N), pe
 // categorii. Judetul si pretul de pornire sunt in datele paginii fiecarui bun
 // ("judet":"SIBIU", "pretPornireLicitatie":"297039.5", in lei). Leul il
@@ -409,6 +422,7 @@ function noteaza(sursa, ce, date) {
   const zone = cartiere(date);
   const excluse = exclusePeStoria();
   const existente = new Set(date.anunturi.map(o => o.u));
+  const curteImobiliare = curteCititaImobiliare();
 
   for (const [nume, fn] of surse) {
     let lista;
@@ -428,6 +442,11 @@ function noteaza(sursa, ce, date) {
       const chei = [teren && `${o.p}|t${teren}`, o.a && o.z !== 'Sibiu' && `${fara(o.z)}|${o.p}|a${o.a}`].filter(Boolean);
       const motiv = chei.map(k => excluse.get(k)).find(Boolean);
       if (motiv) { motive['exclusa pe Storia: ' + motiv] = (motive['exclusa pe Storia: ' + motiv] || 0) + 1; return false; }
+      if (nume === 'imobiliare' && o.k === 'casa') {
+        const c = curteImobiliare.get((String(o.u).match(/-(\d+)$/) || [])[1]);
+        if (c === 'comuna') { motive['curte comuna (citita in pagina anuntului)'] = (motive['curte comuna (citita in pagina anuntului)'] || 0) + 1; return false; }
+        if (c) o.c = c;
+      }
       return true;
     });
     console.log(`${nume}: ${lista.length} case in oras, ${bune.length} trec filtrele, ${noi.length} noi`);

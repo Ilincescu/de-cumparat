@@ -1,9 +1,9 @@
 {
- "generat": "2026-12-26 12:06",
+ "generat": "2026-12-26 12:08",
  "de_la": "2026-12-25",
  "pana_la": "2026-12-26",
- "case_noi": 13,
- "case_trec": 1,
+ "case_noi": 2,
+ "case_trec": 0,
  "din_rezerva": true,
  "din_tot_lista": true,
  "masini_din_rezerva": true,
@@ -139,6 +139,8 @@
  ],
  "nu_am_cautat": [],
  "case_demisol": [
+  "https://www.olx.ro/d/oferta/casa-4-camere-individuala-cu-etaj-tiglari-IDiU322.html",
+  "https://www.storia.ro/ro/oferta/cas-individual-p-1-137-mp-utili-4-camere-acces-auto-zona-lac-IDHZPP",
   "https://www.storia.ro/ro/oferta/cas-individuala-aproape-de-parcul-sub-ariniteren-291-mp-comision-0-IDJrjM",
   "https://www.storia.ro/ro/oferta/cas-individual-zona-centralateren-291-mp-comision-0-IDJmCl",
   "https://www.storia.ro/ro/oferta/cas-individual-aproape-de-parcul-sub-ariniteren-291-mp-comision-0-IDJc6a",
@@ -149,129 +151,122 @@
   "https://www.storia.ro/ro/oferta/cas-individual-cu-3-camere-curte-n-sibiu-zona-lupeni-IDIyH3",
   "https://www.storia.ro/ro/oferta/cas-4-camere-de-vnzare-sibiu-turnior-140-mp-IDIbVt",
   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-4-camere-275857217",
-  "https://www.olx.ro/d/oferta/casa-4-camere-individuala-cu-etaj-tiglari-IDiU322.html",
-  "https://www.storia.ro/ro/oferta/cas-individual-p-1-137-mp-utili-4-camere-acces-auto-zona-lac-IDHZPP",
   "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-in-sibiu-teren-428-mp-IDHW2K",
   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-mobilata-3-camere-274166061",
   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-mobilata-3-camere-275767225",
   "https://www.azura-estate.ro/casa-vila-3-camere-de-vanzare-tiglari-sibiu-cp3236391/"
  ],
  "punctaje": {
-  "din": 17,
+  "din": 16,
   "case": {
    "IDJfcc": {
     "s": 82,
     "loc": 1,
-    "top": 2,
+    "top": 1,
     "m": []
    },
    "IDJxqj": {
     "s": 82,
     "loc": 1,
-    "top": 2,
+    "top": 1,
     "m": [],
     "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
    },
    "IDJpRA": {
     "s": 82,
     "loc": 1,
-    "top": 2,
+    "top": 1,
     "m": [],
     "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
    },
    "IDIrXe": {
     "s": 82,
     "loc": 1,
-    "top": 2,
+    "top": 1,
     "m": [],
     "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
    },
    "IDIRWD": {
     "s": 82,
     "loc": 1,
-    "top": 2,
+    "top": 1,
     "m": [],
     "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
    },
    "IDIRWm": {
     "s": 82,
     "loc": 1,
-    "top": 2,
+    "top": 1,
     "m": [],
     "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
    },
    "IDJ2iU": {
     "s": 82,
     "loc": 1,
-    "top": 2,
+    "top": 1,
     "m": [],
     "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
    },
    "IDJht8": {
     "s": 82,
     "loc": 1,
-    "top": 2,
+    "top": 1,
     "m": [],
     "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
    },
    "IDJibH": {
     "s": 82,
     "loc": 1,
-    "top": 2,
+    "top": 1,
     "m": [],
     "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
    },
    "IDJdeG": {
     "s": 82,
     "loc": 1,
-    "top": 2,
+    "top": 1,
     "m": [],
     "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
    },
    "IDJk3x": {
     "s": 82,
     "loc": 1,
-    "top": 2,
+    "top": 1,
     "m": [],
     "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
    },
    "IDIXgH": {
     "s": 82,
     "loc": 1,
-    "top": 2,
+    "top": 1,
     "m": [],
     "aceeasi": "https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc"
    },
    "IDI2JG": {
     "s": 82,
     "loc": 2,
-    "top": 3,
+    "top": 2,
     "m": []
    },
    "https://www.maac.ro/casa-vila-4-camere-de-vanzare-gusterita-sibiu-cp3266320/": {
     "s": 82,
     "loc": 2,
-    "top": 3,
+    "top": 2,
     "m": [],
     "aceeasi": "https://www.storia.ro/ro/oferta/cas-4-camere-guteria-sibiu-146-mp-teren-326-mp-IDI2JG"
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-4-camere-275493806": {
     "s": 67,
     "loc": 3,
-    "top": null,
-    "m": [
-     "nu e dată gata de locuit (−12 puncte)",
-     "preț pe metru, cu comision, mai mare: 1.772 €/mp (−4 puncte)"
-    ]
+    "top": 3,
+    "m": []
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-est-mobilata-5-camere-272475635": {
     "s": 66,
     "loc": 4,
     "top": null,
     "m": [
-     "nu e dată gata de locuit (−12 puncte)",
-     "preț pe metru, cu comision, mai mare: 1.638 €/mp (−3 puncte)",
-     "preț cu comision mai mare (−1 punct)"
+     "preț cu comision mai mare (−2 puncte)"
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-3-camere-275859785": {
@@ -279,8 +274,7 @@
     "loc": 5,
     "top": null,
     "m": [
-     "nu e dată gata de locuit (−12 puncte)",
-     "preț pe metru, cu comision, mai mare: 2.051 €/mp (−8 puncte)"
+     "preț pe metru, cu comision, mai mare: 2.051 €/mp (−4 puncte)"
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-3-camere-275493759": {
@@ -288,8 +282,7 @@
     "loc": 6,
     "top": null,
     "m": [
-     "nu e dată gata de locuit (−12 puncte)",
-     "preț pe metru, cu comision, mai mare: 2.168 €/mp (−9 puncte)"
+     "preț pe metru, cu comision, mai mare: 2.168 €/mp (−5 puncte)"
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-sub-arini-3-camere-276201301": {
@@ -297,115 +290,105 @@
     "loc": 7,
     "top": null,
     "m": [
-     "nu e dată gata de locuit (−12 puncte)",
-     "preț pe metru, cu comision, mai mare: 2.163 €/mp (−9 puncte)",
-     "preț cu comision mai mare (−1 punct)"
+     "preț pe metru, cu comision, mai mare: 2.163 €/mp (−5 puncte)",
+     "preț cu comision mai mare (−2 puncte)"
     ]
-   },
-   "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-orasul-de-jos-mobilata-2-camere-32895452": {
-    "s": 60,
-    "loc": 8,
-    "top": 1,
-    "m": []
    },
    "IDJAse": {
     "s": 56,
-    "loc": 9,
+    "loc": 8,
     "top": null,
     "m": [
-     "preț pe metru, cu comision, mai mare: 2.727 €/mp (−14 puncte)",
-     "nu e dată gata de locuit (−12 puncte)",
-     "66 mp utili, sub 70 (−11 puncte)"
+     "66 mp utili, sub 70 (−11 puncte)",
+     "preț pe metru, cu comision, mai mare: 2.727 €/mp (−10 puncte)"
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-3-camere-262683078": {
     "s": 56,
-    "loc": 10,
+    "loc": 9,
     "top": null,
     "m": [
-     "preț pe metru, cu comision, mai mare: 2.678 €/mp (−14 puncte)",
-     "nu e dată gata de locuit (−12 puncte)"
+     "preț pe metru, cu comision, mai mare: 2.678 €/mp (−10 puncte)",
+     "preț cu comision mai mare (−1 punct)"
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-4-camere-271227357": {
     "s": 53,
-    "loc": 11,
+    "loc": 10,
     "top": null,
     "m": [
      "curte ~725 mp, peste 450 (−12 puncte)",
-     "nu e dată gata de locuit (−12 puncte)",
-     "preț pe metru, cu comision, mai mare: 1.855 €/mp (−5 puncte)"
+     "preț pe metru, cu comision, mai mare: 1.855 €/mp (−1 punct)",
+     "preț cu comision mai mare (−1 punct)"
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-5-camere-248802588": {
     "s": 52,
-    "loc": 12,
+    "loc": 11,
     "top": null,
     "m": [
      "240 mp utili, peste 160 (−15 puncte)",
-     "curte ~500 mp, peste 450 (−12 puncte)",
-     "nu e dată gata de locuit (−12 puncte)"
+     "curte ~500 mp, peste 450 (−12 puncte)"
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-arhitectilor-calea-cisnadiei-3-camere-273002167": {
     "s": 47,
-    "loc": 13,
+    "loc": 12,
     "top": null,
     "m": [
      "Cartierul Arhitecților: trafic și aglomerație (−15 puncte)",
-     "nu e dată gata de locuit (−12 puncte)",
-     "preț pe metru, cu comision, mai mare: 2.125 €/mp (−9 puncte)"
+     "preț pe metru, cu comision, mai mare: 2.125 €/mp (−5 puncte)"
     ]
    },
    "https://www.maac.ro/casa-vila-2-camere-de-vanzare-piata-cluj-sibiu-cp2650412/": {
     "s": 44,
-    "loc": 14,
+    "loc": 13,
     "top": null,
     "m": [
-     "preț pe metru, cu comision, mai mare: 4.590 €/mp (−14 puncte)",
-     "nu e dată gata de locuit (−12 puncte)",
-     "50 mp utili, sub 70 (−11 puncte)"
+     "50 mp utili, sub 70 (−11 puncte)",
+     "preț pe metru, cu comision, mai mare: 4.590 €/mp (−10 puncte)",
+     "preț cu comision mai mare (−2 puncte)"
     ]
    },
    "IDJyVW": {
     "s": 32,
-    "loc": 15,
+    "loc": 14,
     "top": null,
     "m": [
      "curte ~133 mp, sub 150 (−18 puncte)",
      "Cartierul Arhitecților: trafic și aglomerație (−15 puncte)",
-     "nu e dată gata de locuit (−12 puncte)"
+     "preț pe metru, cu comision, mai mare: 1.831 €/mp (−1 punct)"
     ]
    },
    "IDJyDD": {
     "s": 32,
-    "loc": 15,
+    "loc": 14,
     "top": null,
     "m": [
      "curte ~133 mp, sub 150 (−18 puncte)",
      "Cartierul Arhitecților: trafic și aglomerație (−15 puncte)",
-     "nu e dată gata de locuit (−12 puncte)"
+     "preț pe metru, cu comision, mai mare: 1.831 €/mp (−1 punct)"
     ],
     "aceeasi": "https://www.storia.ro/ro/oferta/casa-mobilata-117-mp-utili-curte-proprie-arhitectilor-IDJyVW"
    },
    "IDFPwD": {
     "s": 31,
-    "loc": 16,
+    "loc": 15,
     "top": null,
     "m": [
      "curte ~112 mp, sub 150 (−18 puncte)",
-     "nu e dată gata de locuit (−12 puncte)",
-     "preț pe metru, cu comision, mai mare: 2.392 €/mp (−12 puncte)"
+     "55 mp utili, sub 70 (−11 puncte)",
+     "preț pe metru, cu comision, mai mare: 2.392 €/mp (−8 puncte)"
     ]
    },
    "https://www.maac.ro/casa-vila-2-camere-de-vanzare-ultracentral-sibiu-cp2850584/": {
     "s": 31,
-    "loc": 17,
+    "loc": 16,
     "top": null,
     "m": [
      "curte ~112 mp, sub 150 (−18 puncte)",
-     "nu e dată gata de locuit (−12 puncte)",
-     "preț pe metru, cu comision, mai mare: 2.392 €/mp (−12 puncte)"
+     "55 mp utili, sub 70 (−11 puncte)",
+     "preț pe metru, cu comision, mai mare: 2.392 €/mp (−8 puncte)"
     ]
    },
    "IDJAuL": {
@@ -2944,81 +2927,8 @@
      "curte ~52 mp, sub 100"
     ]
    },
-   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-mobilata-3-camere-275560947": {
-    "s": 60,
-    "scoasa": true,
-    "m": [
-     "anunțul nu scrie terenul"
-    ]
-   },
-   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-central-mobilata-2-camere-276207339": {
-    "s": 31,
-    "scoasa": true,
-    "m": [
-     "sub 50 mp utili",
-     "anunțul nu scrie terenul"
-    ]
-   },
-   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-mobilata-1-camera-275793214": {
-    "s": 40,
-    "scoasa": true,
-    "m": [
-     "sub 50 mp utili"
-    ]
-   },
-   "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-terezian-mobilata-2-camere-276013069": {
-    "s": 56,
-    "scoasa": true,
-    "m": [
-     "anunțul nu scrie terenul"
-    ]
-   },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-orasul-de-jos-3-camere-276331738": {
     "s": 55,
-    "scoasa": true,
-    "m": [
-     "anunțul nu scrie terenul"
-    ]
-   },
-   "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-terezian-mobilata-3-camere-269512137": {
-    "s": 52,
-    "scoasa": true,
-    "m": [
-     "e în lista ta de respinse",
-     "două corpuri, duplex sau garsonieră",
-     "anunțul nu scrie terenul"
-    ]
-   },
-   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lupeni-3-camere-275638188": {
-    "s": 50,
-    "scoasa": true,
-    "m": [
-     "anunțul nu scrie terenul"
-    ]
-   },
-   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-piata-cluj-mobilata-3-camere-276100610": {
-    "s": 45,
-    "scoasa": true,
-    "m": [
-     "anunțul nu scrie terenul"
-    ]
-   },
-   "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-piata-cluj-3-camere-268164122": {
-    "s": 48,
-    "scoasa": true,
-    "m": [
-     "anunțul nu scrie terenul"
-    ]
-   },
-   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-piata-cluj-4-camere-274516074": {
-    "s": 52,
-    "scoasa": true,
-    "m": [
-     "anunțul nu scrie terenul"
-    ]
-   },
-   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-central-mobilata-8-camere-275703948": {
-    "s": 40,
     "scoasa": true,
     "m": [
      "anunțul nu scrie terenul"
@@ -3027,22 +2937,6 @@
   }
  },
  "case": [
-  {
-   "pret": 150000,
-   "mpu": 90,
-   "curte": 120,
-   "curte_sigura": true,
-   "teren": null,
-   "demisol": false,
-   "zona": "Orasul de Jos",
-   "creat": "2026-12-26",
-   "sursa": "imobiliare",
-   "repostat": false,
-   "alte": [],
-   "titlu": "Casa cu 2 camere si gradina de vanzare in Sibiu zona Orasul de jos",
-   "url": "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-orasul-de-jos-mobilata-2-camere-32895452",
-   "scor": 60
-  },
   {
    "pret": 223300,
    "mpu": 104,
@@ -3140,6 +3034,22 @@
    "titlu": "Casă 4 camere | Gușterița, Sibiu | 146 mp, teren 326 mp",
    "url": "https://www.storia.ro/ro/oferta/cas-4-camere-guteria-sibiu-146-mp-teren-326-mp-IDI2JG",
    "scor": 82
+  },
+  {
+   "pret": 165000,
+   "mpu": 95,
+   "curte": 436,
+   "curte_sigura": false,
+   "teren": 503,
+   "demisol": false,
+   "zona": "Gusterita",
+   "creat": "2026-10-17",
+   "sursa": "imobiliare",
+   "repostat": false,
+   "alte": [],
+   "titlu": "Casa individuala de vanzare in Sibiu, teren 503 mp zona Gusterita",
+   "url": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-4-camere-275493806",
+   "scor": 67
   }
  ],
  "masini": [
