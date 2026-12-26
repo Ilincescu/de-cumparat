@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-25",
+ "actualizat": "2026-12-26",
  "note": "Istoric de preturi. Cheia e ID-ul de la capatul linkului. Fiecare intrare are linkul, titlul si lista de preturi observate, cu data. Se scrie o valoare noua doar cand pretul se schimba.",
  "anunturi": {
   "IDIFiL": {
@@ -55607,6 +55607,146 @@
     {
      "d": "2026-12-25",
      "p": 78500
+    }
+   ]
+  },
+  "IDJAuL": {
+   "u": "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-2-camere-curte-140-mp-zona-turnisor-IDJAuL",
+   "t": "Casa individuala de vanzare 2 camere curte 140 mp zona Turnisor",
+   "preturi": [
+    {
+     "d": "2026-12-26",
+     "p": 98000
+    }
+   ]
+  },
+  "IDJAse": {
+   "u": "https://www.storia.ro/ro/oferta/casa-2-camere-cu-gradina-si-pivnita-lupeni-sibiu-IDJAse",
+   "t": "Casa 2 camere cu gradina si pivnita, Lupeni, Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-26",
+     "p": 180000
+    }
+   ]
+  },
+  "IDJAvO": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-cu-terasa-smart-si-acces-la-facilitati-comune-IDJAvO",
+   "t": "Apartament cu terasa, Smart si acces la facilitati comune",
+   "preturi": [
+    {
+     "d": "2026-12-26",
+     "p": 104000
+    }
+   ]
+  },
+  "IDJAux": {
+   "u": "https://www.storia.ro/ro/oferta/garsoniera-de-vanzare-47-mp-utili-cu-o-mica-gradina-de-17-mp-IDJAux",
+   "t": "Garsoniera de vanzare 47 mp utili cu o mica gradina de 17 mp",
+   "preturi": [
+    {
+     "d": "2026-12-26",
+     "p": 68900
+    }
+   ]
+  },
+  "IDJAts": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-renovat-complet-cu-3-camere-60-mpu-pivnita-piata-cluj-sibiu-IDJAts",
+   "t": "Apartament renovat complet cu 3 camere 60 mpu pivnita Piata Cluj Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-26",
+     "p": 98990
+    }
+   ]
+  },
+  "https://www.facebook.com/marketplace/item/1418239117054908/": {
+   "u": "https://www.facebook.com/marketplace/item/1418239117054908/",
+   "t": "Casă tip duplex modernă de vânzare cu 5 locuri de parcare teren193 mp",
+   "preturi": [
+    {
+     "d": "2026-12-25",
+     "p": 199000
+    }
+   ]
+  },
+  "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-OLX_ID7HRepu.html": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-OLX_ID7HRepu.html",
+   "t": "Dacia Sandero Stepway",
+   "preturi": [
+    {
+     "d": "2026-12-25",
+     "p": 10000
+    }
+   ]
+  },
+  "ID7HRety": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-ver-tce-90-cvt-comfort-ID7HRety.html",
+   "t": "Dacia Sandero Stepway TCe 90 CVT Comfort",
+   "preturi": [
+    {
+     "d": "2026-12-25",
+     "p": 11000
+    }
+   ]
+  },
+  "ID7HRenB": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-sandero-stepway-ver-tce-90-cvt-expression-ID7HRenB.html",
+   "t": "Dacia Sandero Stepway TCe 90 CVT Expression",
+   "preturi": [
+    {
+     "d": "2026-12-25",
+     "p": 12900
+    }
+   ]
+  },
+  "ID7HRenI": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/dacia-duster-ver-blue-dci-115-4wd-comfort-ID7HRenI.html",
+   "t": "Dacia Duster Blue dCi 115 4WD Comfort",
+   "preturi": [
+    {
+     "d": "2026-12-25",
+     "p": 14500
+    }
+   ]
+  },
+  "ID7HRerf": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/mg-zs-ev-ver-standard-comfort-ID7HRerf.html",
+   "t": "MG ZS EV Standard Comfort",
+   "preturi": [
+    {
+     "d": "2026-12-25",
+     "p": 15999
+    }
+   ]
+  },
+  "ID7HReoB": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/renault-captur-ver-mhev-140-edc-techno-ID7HReoB.html",
+   "t": "Renault Captur MHEV 140 EDC Techno",
+   "preturi": [
+    {
+     "d": "2026-12-25",
+     "p": 16500
+    }
+   ]
+  },
+  "ID7HRenu": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/mazda-cx-30-ver-e-skyactiv-g150-at-mhev-plus-ID7HRenu.html",
+   "t": "Mazda CX-30 e-SKYACTIV G150 AT MHEV Plus",
+   "preturi": [
+    {
+     "d": "2026-12-25",
+     "p": 17450
+    }
+   ]
+  },
+  "https://elicitatii.anaf.ro/publicitate/produs/12600034576000000053731-autoturism-dacia-sandero-an-2009": {
+   "u": "https://elicitatii.anaf.ro/publicitate/produs/12600034576000000053731-autoturism-dacia-sandero-an-2009",
+   "t": "Dacia Sandero",
+   "preturi": [
+    {
+     "d": "2026-12-25",
+     "p": 597
     }
    ]
   }
