@@ -565,3 +565,22 @@ Regula: scriu ce face lucrul, nu o prescurtare a mea. Coloana se numește acum
 coloană, titlu sau etichetă nu folosește o formulare inventată de mine care are
 nevoie de explicație. Dacă nu încape pe un rând, tabelul e greșit împărțit, nu
 cititorul prea grăbit.
+
+## „Se plătesc singure nopțile" nu înseamnă nimic (2026-12-26)
+
+Mihai: „Si la fam cum adica Aici se plătesc singure nopțile ?"
+
+A doua formulare inventată de mine prinsă în aceeași zi, după „ce prinzi cu o
+ieșire scurtă". Voiam să spun că barca până la Piaynemo e atât de scumpă din
+alte locuri încât cele trei nopți pe Fam plus excursia de acolo ies cam cât
+costă numai excursia, făcută din altă parte.
+
+Regula, din nou: scriu cifra și comparația, nu o imagine. „Dormind aici, ziua la
+Piaynemo costă 51–76 €; de pe Kri 152 €, de pe Gam 254 €." Nicio propoziție în
+care un lucru „se plătește singur", „se scoate", „merită banii" fără cifrele
+care arată asta, una lângă alta.
+
+Tot atunci am găsit și două cifre care nu se potriveau între ele pe aceeași
+pagină — Piaynemo de pe Fam scris o dată 25–76 € și o dată 51–76 €, și „254–305 €
+de pe Kri" când de pe Kri costă 152 €. Când aceeași cifră apare în două locuri,
+le verific pe amândouă odată cu sursa, nu doar pe cea la care mă uit.
