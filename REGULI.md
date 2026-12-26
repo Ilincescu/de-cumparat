@@ -301,6 +301,19 @@ a ieșit; ce am investigat, în `docs/`; nu rămâne doar în conversație, fiin
 **Nu vrea chiriaș în curte.** A spus-o pe 3 octombrie 2026. Garsoniera din Berzelor nu
 mai e un argument.
 
+**Grupul de case de pe Facebook e sursă de căutat** (2026-12-26: „salveaza si locul asta
+de cautat”). Grupul este [673147667311690](https://www.facebook.com/groups/673147667311690/);
+în el postează pagina [Listari case Sibiu](https://www.facebook.com/groups/673147667311690/user/61565829146479/),
+care reia anunțurile de pe listari.ro, plus agenții care nu sunt pe Storia sau
+imobiliare.ro. Cum se citește — postările paginii și căutarea în grup, cartier cu
+cartier — e pasul `g)` din `tools/prompt-zilnic.txt`. Cere cont, deci îl aduce laptopul,
+nu rularea din cloud. În raportul zilnic apare ca sursă separată de Marketplace, ca să
+se vadă când grupul n-a fost citit deși Marketplace a fost.
+Prima citire, 2026-12-26: paginile din ultimele două săptămâni n-aveau nicio casă din
+Gușterița, iar căutarea în grup a scos o casă din Gușterița la 229.000 € negociabil
+(110 mp utili, teren 300 mp, postată pe 26 noiembrie) pe care n-o avea nicio altă sursă.
+Pozele au arătat că nu e casa de pe Celibidache 4.
+
 ## Excursia în Asia, primăvara 2027 (primavara-2027.html)
 
 Ce a hotărât Mihai pe 2026-11-22. Pagina și sarcina de prețuri la două zile pornesc de aici.

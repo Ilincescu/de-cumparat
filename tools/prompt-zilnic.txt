@@ -169,9 +169,33 @@ singur pe cele salvate azi:
     inchiriez/chirie, fara "partener" si fara 3-5 camere; page.goto pe fiecare,
     "Vezi mai mult", ia descrierea. {u, t, p, desc}. Da putin (7 pe
     2026-10-26, 2 cu mp scris) - daca nu merge, sari peste.
+ g) Grup Facebook de case Sibiu -> tools/externe/facebook-grup-raw.json
+    https://www.facebook.com/groups/673147667311690/
+    Mihai, 2026-12-26: "salveaza si locul asta de cautat". Acolo posteaza
+    pagina "Listari case Sibiu"
+    (https://www.facebook.com/groups/673147667311690/user/61565829146479/),
+    care reia anunturile de pe listari.ro, si agentii care nu sunt pe Storia
+    sau imobiliare.ro (de ex. "Sibiu Apartament").
+    Citit pe 2026-12-26 din Chrome-ul lui Mihai, cu cont. Fara cont nu s-a
+    incercat, deci din cloud nu conta pe pasul asta; e de facut de pe laptop.
+    Doua citiri:
+      - postarile paginii, ultimele doua saptamani (pe 2026-12-26: 14 postari,
+        Selimbar, Terezian, Sura Mare, Cornatel, Saliste, Cisnadioara, Tocile -
+        niciuna din Gusterita, deci pagina singura nu ajunge);
+      - cautarea in grup, cartier cu cartier:
+        /groups/673147667311690/search/?q=gusterita (apoi turnisor, tiglari,
+        lupeni, terezian, lazaret, turnisor, arhitectilor).
+    Postarea nu are link spre un anunt: ia textul intreg (pret, mp utili,
+    teren, camere, comision, data) si pozele. Potrivirea cu date.json se face
+    pe zona + mp utili + pret, ca la celelalte surse fara id.
+    2026-12-26: casa din Gusterita de 229.000 € negociabil (110 mp utili,
+    teren 300 mp, parter + mansarda, garaj, comision 0, postata 26 noiembrie
+    de "Sibiu Apartament") nu era in date.json din nicio alta sursa. Pozele
+    au aratat ca NU e cea de pe Celibidache 4: bucatarie rosie lucioasa si
+    parchet galbui, fata de podeaua gri si canapeaua maro de acolo.
 
 Daca Playwright nu raspunde (browser_navigate sta fara raspuns), nu mai
-incerca: o singura incercare, apoi treci la update.js fara a)-f).
+incerca: o singura incercare, apoi treci la update.js fara a)-g).
 Celelalte surse tot trebuie publicate (2026-10-18: doua incercari x 30 min).
 
 RELUARE: update.js scrie in tools/ultima-rulare.json ce a esuat (esuate) si
@@ -187,7 +211,7 @@ programata "de-cumparat: actualizare zilnica din cloud". Ea citeste Storia,
 Autovit, publi24, lajumate, agentiile, licitatiile, ANAF si OLX. Din cloud
 imobiliare.ro da 403 si Facebook cere login, asa ca laptopul le completeaza.
 Cand update-zilnic.ps1 te porneste cu "DOAR BROWSER:" in fata acestui text:
- - fa pasii din browser a)-f) ca de obicei, si OLX. tools/externe/ nu e in git,
+ - fa pasii din browser a)-g) ca de obicei, si OLX. tools/externe/ nu e in git,
    deci ce a scos cloud-ul nu e aici, iar chiriile de azi trebuie sa fie toate
    in acelasi fisier;
  - in loc de node tools/update.js, ruleaza node tools/update.js --doar-browser.

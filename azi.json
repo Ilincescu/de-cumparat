@@ -1,5 +1,5 @@
 {
- "generat": "2026-12-26 12:29",
+ "generat": "2026-12-26 15:27",
  "de_la": "2026-12-25",
  "pana_la": "2026-12-26",
  "case_noi": 2,
@@ -137,7 +137,13 @@
    "veche": false
   }
  ],
- "nu_am_cautat": [],
+ "nu_am_cautat": [
+  {
+   "nume": "Grupul Facebook de case",
+   "pentru": "case",
+   "motiv": "nu le-am citit azi"
+  }
+ ],
  "case_demisol": [
   "https://www.olx.ro/d/oferta/casa-4-camere-individuala-cu-etaj-tiglari-IDiU322.html",
   "https://www.storia.ro/ro/oferta/cas-individual-p-1-137-mp-utili-4-camere-acces-auto-zona-lac-IDHZPP",

@@ -400,7 +400,10 @@ function noteaza(sursa, ce, date) {
     // verifica filtrele din descriere.
     // Cautarea Facebook "casa de vanzare" intoarce si garsoniere, apartamente si
     // terenuri (2026-10-26: 13 intrate ca "casa"), deci titlul trebuie sa numeasca o casa.
-    const eCasa = x => src !== 'facebook' || (/cas[aăe]\b|vil[aă]\b|duplex|house/i.test(x.t || '')
+    // "facebook-grup" (pasul g din prompt-zilnic.txt, grupul de case Sibiu) se
+    // citeste cu aceleasi reguli ca Marketplace: de aceea prefixul, nu egalitatea.
+    const eFacebook = src.startsWith('facebook');
+    const eCasa = x => !eFacebook || (/cas[aăe]\b|vil[aă]\b|duplex|house/i.test(x.t || '')
       && !/garsonier|apartament(?!\s+(la|de)\s+cas)|^\s*teren|combin[aă]|de\s+[iî]nchiriat|[iî]nchiriez/i.test(x.t || ''));
     return lista.filter(x => (!x.loc || /^sibiu\b/i.test(x.loc.trim())) && eCasa(x)).map(x => x.titlu ? x : ({
       src,
@@ -408,7 +411,7 @@ function noteaza(sursa, ce, date) {
       descriere: curat(`${x.desc || ''} ${x.params || ''}`),
       // Pretul de pe cardul OLX vine lipit de CSS ("229 700 €.css-o2j8v0{...16px...}",
       // 2026-11-17 si 11-18): fara taiere, cifrele din CSS intrau in pret.
-      pret: (src === 'facebook' || /€|eur/i.test(x.p || '')) ? +String(x.p).split('.css')[0].replace(/[^\d]/g, '') || null : null,
+      pret: (eFacebook || /€|eur/i.test(x.p || '')) ? +String(x.p).split('.css')[0].replace(/[^\d]/g, '') || null : null,
       mpu: nr(/Suprafa[tț]a utila:\s*(\d+)/i, x.params || '') || x.mp || null,
       camere: nr(/Camere:\s*(\d)/i, x.params || '') || x.camere || null,
       url: x.u,

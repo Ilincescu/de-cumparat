@@ -531,7 +531,11 @@ function nuAmCautat() {
   const jurnalAzi = k => !!(jurnal[k] && String(jurnal[k].cand).slice(0, 10) === AZI);
   [['OLX', 'olx', ['olx-raw.json', 'olx-chirii.json']],
    ['imobiliare.ro', 'imobiliare', ['imobiliare-raw.json', 'imobiliare-chirii.json']],
-   ['Facebook', 'facebook', ['facebook-raw.json', 'facebook-chirii.json']]]
+   ['Facebook', 'facebook', ['facebook-raw.json', 'facebook-chirii.json']],
+   // Grupul de case de pe Facebook, pasul g din prompt-zilnic.txt (Mihai,
+   // 2026-12-26: "salveaza si locul asta de cautat"). Separat de Marketplace,
+   // ca sa se vada cand grupul n-a fost citit desi Marketplace a fost.
+   ['Grupul Facebook de case', 'facebook-grup', ['facebook-grup-raw.json']]]
     .forEach(([nume, cheie, fis]) => { if (!fis.every(azi) && !jurnalAzi(cheie)) out.push({ nume, pentru: 'case', motiv: 'nu le-am citit azi' }); });
   return out;
 }

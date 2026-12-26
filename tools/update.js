@@ -51,8 +51,11 @@ function ruleaza(comanda, argumente, optional = false) {
   }
 }
 
-// Sursele din browser (prompt-zilnic.txt a-f) conteaza doar daca fisierul e de azi
-const DIN_BROWSER = ['olx-raw.json', 'imobiliare-raw.json', 'facebook-raw.json', 'olx-chirii.json', 'imobiliare-chirii.json', 'facebook-chirii.json'];
+// Sursele din browser (prompt-zilnic.txt a-g) conteaza doar daca fisierul e de azi
+const DIN_BROWSER = ['olx-raw.json', 'imobiliare-raw.json', 'facebook-raw.json', 'olx-chirii.json', 'imobiliare-chirii.json', 'facebook-chirii.json',
+  // Grupul de case de pe Facebook (pasul g), cerut de Mihai pe 2026-12-26:
+  // "salveaza si locul asta de cautat". Cere cont, deci il aduce laptopul.
+  'facebook-grup-raw.json'];
 function scrieStare() {
   const dir = path.join(RADACINA, 'tools', 'externe');
   const lipsa = DIN_BROWSER.filter(f => {
