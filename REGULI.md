@@ -597,3 +597,16 @@ Tot atunci am găsit și două cifre care nu se potriveau între ele pe aceeași
 pagină — Piaynemo de pe Fam scris o dată 25–76 € și o dată 51–76 €, și „254–305 €
 de pe Kri" când de pe Kri costă 152 €. Când aceeași cifră apare în două locuri,
 le verific pe amândouă odată cu sursa, nu doar pe cea la care mă uit.
+
+## Nicio rezervare pe o singură bază pentru toată vacanța (2026-12-26)
+
+Mihai, despre o cazare pe care i-o propusesem pentru toate cele 14 nopți din Raja Ampat:
+„de ce sa blochez blue sea ptr 14 nopti cand ti-am tot zis ca nu vreau sa stau intr-un singur loc".
+
+Spusese de mai multe ori că vrea să vadă mai multe zone. O rezervare pe toată perioada
+într-un singur loc o contrazice, oricât de ieftină sau de anulabilă ar fi, și faptul că
+era „doar o plasă de siguranță" nu se vede din recomandare — se vede doar locul și numărul
+de nopți. Regula: nicio variantă, niciun tabel și nicio recomandare nu propune o singură
+bază pentru toată șederea. O cazare liberă în orice zi se propune pentru nopțile ei din plan,
+nu pentru tot intervalul.
+
