@@ -310,9 +310,23 @@ cartier — e pasul `g)` din `tools/prompt-zilnic.txt`. Cere cont, deci îl aduc
 nu rularea din cloud. În raportul zilnic apare ca sursă separată de Marketplace, ca să
 se vadă când grupul n-a fost citit deși Marketplace a fost.
 Prima citire, 2026-12-26: paginile din ultimele două săptămâni n-aveau nicio casă din
-Gușterița, iar căutarea în grup a scos o casă din Gușterița la 229.000 € negociabil
-(110 mp utili, teren 300 mp, postată pe 26 noiembrie) pe care n-o avea nicio altă sursă.
-Pozele au arătat că nu e casa de pe Celibidache 4.
+Gușterița. Căutarea în grup, cartier cu cartier (Gușterița, Turnișor, Țiglari, Lupeni,
+Terezian, Lazaret, Arhitecților — 376 de postări), a scos **o singură casă pe care n-o
+avea nicio altă sursă**: Gușterița, 150.000 €, 112 mp, curte 502 mp, „la 2 străzi”. Ea
+cade la filtrul „două corpuri” — în curte mai e o casă semifinisată. Restul erau fie case
+pe care le aveam deja, fie peste plafon, fie cu curtea sub 100 mp, fie cu două corpuri.
+Datele sunt în `tools/snapshots/facebook-grup-2026-12-26.json`.
+
+**Potrivirea unei postări de Facebook cu o casă se face pe cifre, nu pe poze**
+(2026-12-26). Prima citire a grupului a dat o postare de 229.000 € din 26 noiembrie, pe
+care am declarat-o altă casă decât Celibidache 4 fiindcă pozele arătau o bucătărie roșie
+și parchet gălbui, iar anunțurile casei aveau podea gri. Era greșit: comparasem 4 poze
+din peste 20, iar bucătăria nu era printre ele. Textul postării e cuvânt cu cuvânt
+anunțul casei — 110 mp utili, teren 300 mp, parter + mansardă, 3 dormitoare, 2 băi, garaj,
+poartă electrică, comision 0% — iar prețul din grup a urmat prețul de pe site-uri:
+229.000 € pe 1 decembrie, 223.700 € de pe 15 decembrie. Deci: compar întâi mp utili,
+teren, compartimentare și evoluția prețului; pozele pot despărți două case doar când le-am
+văzut pe toate, de ambele părți.
 
 ## Excursia în Asia, primăvara 2027 (primavara-2027.html)
 

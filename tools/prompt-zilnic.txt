@@ -188,11 +188,27 @@ singur pe cele salvate azi:
     Postarea nu are link spre un anunt: ia textul intreg (pret, mp utili,
     teren, camere, comision, data) si pozele. Potrivirea cu date.json se face
     pe zona + mp utili + pret, ca la celelalte surse fara id.
-    2026-12-26: casa din Gusterita de 229.000 € negociabil (110 mp utili,
-    teren 300 mp, parter + mansarda, garaj, comision 0, postata 26 noiembrie
-    de "Sibiu Apartament") nu era in date.json din nicio alta sursa. Pozele
-    au aratat ca NU e cea de pe Celibidache 4: bucatarie rosie lucioasa si
-    parchet galbui, fata de podeaua gri si canapeaua maro de acolo.
+    POTRIVIREA SE FACE PE CIFRE, NU PE POZE. 2026-12-26, prima citire: postarea
+    de 229.000 € din 26 noiembrie a fost declarata alta casa decat Celibidache 4
+    pentru ca pozele aratau bucatarie rosie si parchet galbui, iar anunturile
+    casei au podea gri - comparasem 4 poze din peste 20, iar bucataria nu era
+    printre ele. Textul postarii e cuvant cu cuvant anuntul casei (110 mp utili,
+    teren 300 mp, parter + mansarda, 3 dormitoare, 2 bai, garaj, poarta
+    electrica, comision 0%) si pretul din grup a urmat pretul de pe site-uri:
+    229.000 € pe 1 decembrie, 223.700 € de pe 15 decembrie. Deci compar intai
+    mp utili, teren, compartimentare si evolutia pretului.
+    Prima citire intreaga, 2026-12-26 (7 cartiere, 376 de postari): o singura
+    casa pe care n-o avea nicio alta sursa - Gusterita, 150.000 €, 112 mp,
+    curte 502 mp, "la 2 strazi", si aceea cade la "doua corpuri" (mai e o casa
+    semifinisata in curte). Rezultatele, cu verdictul fiecarei case, sunt in
+    tools/snapshots/facebook-grup-2026-12-26.json.
+    CE INCURCA DERULAREA: lista e virtualizata, deci textul postarilor se
+    culege PE MASURA ce derulezi, nu la final (la final body.innerText are
+    ~2500 de caractere). Cheia de deduplicare se ia din textul curatat de
+    liniile "Facebook", altfel toate postarile au aceeasi cheie. Si nu apasa
+    orice buton "Vezi mai mult": unul dintr-un reel a schimbat pagina si a
+    pierdut tot ce stransesem - sari peste butoanele cu a[href] sau video in
+    jurul lor.
 
 Daca Playwright nu raspunde (browser_navigate sta fara raspuns), nu mai
 incerca: o singura incercare, apoi treci la update.js fara a)-g).

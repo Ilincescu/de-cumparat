@@ -1,0 +1,102 @@
+{
+ "grup": "https://www.facebook.com/groups/673147667311690/",
+ "nume_grup": "Vanzari-Inchirieri case la tara din judetul Sibiu",
+ "citit": "2026-12-26",
+ "cum": "Chrome-ul lui Mihai, cu cont; cautare in grup pe fiecare cartier, derulare pana la capat, 'Vezi mai mult' apasat pe fiecare postare",
+ "nota": "Numele consultantilor care posteaza nu se scriu aici: repo-ul e public.",
+ "cartiere_cautate": ["gusterita", "turnisor", "tiglari", "lupeni", "terezian", "lazaret", "arhitectilor"],
+ "postari_citite": { "gusterita": 91, "turnisor": 69, "tiglari": 61, "lupeni": 40, "terezian": 46, "lazaret": 30, "arhitectilor": 39 },
+ "case": [
+  {
+   "cartier": "Gusterita", "pret": 150000, "mpu": 112, "camere": 4, "teren": 502,
+   "postat": ["2026-10-08", "2026-12-10"], "sursa": "pagina Listari case Sibiu",
+   "link": null,
+   "de_ce_fara_link": "postarea trimite la listari.ro cu adresa taiata de Facebook; pe listari.ro nu mai apare (cautat 2026-12-26)",
+   "text": "Casa individuala, Gusterita la 2 strazi. Vand casa compusa din 2 dormitoare, bucatarie, hol, baie cu geam plus o alta casa semifinisata compusa din 2 camere si o curte de 502 mp cu intrari. Casa este pe un singur nivel.",
+   "in_date_json": false,
+   "verdict": "cade la filtrul 'doua corpuri' - a doua casa semifinisata in aceeasi curte"
+  },
+  {
+   "cartier": "Gusterita", "pret": 249000, "mpu": 100, "teren": 349, "curte_libera": 282,
+   "postat": ["2026-11-06", "2026-11-17", "2026-12-13"], "sursa": "agentie",
+   "link": "https://www.storia.ro/ro/oferta/casa-individuala-curte-generoasa-si-intimitate-o-combinatie-rara-IDIXOt",
+   "text": "Casa individuala pe doua niveluri, 100 mp utili, living cu dining, bucatarie cu iesire in curte, 2 dormitoare, 2 bai. Incalzire in pardoseala, curte imprejmuita si pavata, poarta automatizata, supraveghere video. Pret redus de la 255.000 la 249.000 pe 6 noiembrie. Comision 0.",
+   "in_date_json": true,
+   "verdict": "peste plafonul de 230.000 €"
+  },
+  {
+   "cartier": "Turnisor", "pret": 185000, "mpu": 100, "teren": 500,
+   "postat": ["2026-12-03", "2026-12-05"], "sursa": "agentie",
+   "link": "https://intermedcasasibiu.ro/proprietate/casa-2-corpuri-turnisor/",
+   "text": "Casa cu 2 corpuri individuale, 4 camere in total, fiecare corp cu 2 camere, bucatarie si baie. Curte cu gradina, pod/mansarda.",
+   "in_date_json": false,
+   "verdict": "cade la filtrul 'doua corpuri'"
+  },
+  {
+   "cartier": "Turnisor", "pret": 169000, "mpu": 90, "camere": 4, "curte_libera": 30,
+   "postat": ["2026-10-16", "2026-10-28", "2026-10-29"], "sursa": "agentie",
+   "link": null,
+   "text": "Casa 90 mp utili, 4 camere, garaj cu usa automata, curte privata de 30 mp, terasa si 2 balcoane, pod mansardabil, mobilata si utilata. Comision 0.",
+   "in_date_json": false,
+   "verdict": "curte 30 mp, sub pragul de 100"
+  },
+  {
+   "cartier": "Tiglari", "pret": 125000, "mpu": 75, "camere": 3, "teren": 232,
+   "postat": ["2026-12-05"], "sursa": "pagina Listari case Sibiu",
+   "link": "https://www.storia.ro/ro/oferta/comision-0-casa-individuala-cu-curte-si-gradina-232-mp-str-varului-IDJpWv",
+   "text": "Casa individuala cu curte si gradina proprie, str. Varului. Trei camere, doua bai, hol, pivnita de 10 mp, curte cu carport si gradina, teren total 232 mp. Comision 0.",
+   "in_date_json": true,
+   "verdict": "respinsa deja de Mihai (vezi tools/respinse.json)"
+  },
+  {
+   "cartier": "Tiglari", "pret": 189900, "mpu": 159, "camere": 3,
+   "postat": ["2026-09-29"], "sursa": "agentie",
+   "link": "https://www.storia.ro/ro/oferta/cas-de-vnzare-sibiu-3-camere-tiglari-159-mp-anex-IDIHFT",
+   "text": "Casa de vanzare Sibiu, 3 camere, Tiglari, 159 mp, anexa.",
+   "in_date_json": true,
+   "verdict": "deja in lista, nu e noua"
+  },
+  {
+   "cartier": "Lupeni", "pret": 220000, "mpu": 80, "camere": 4, "teren": 330,
+   "postat": ["2026-12-23", "2026-12-26"], "sursa": "agentie",
+   "link": null,
+   "text": "Doua corpuri de cladire independente, teren 330 mp, ~80 mp utili, 4 camere in total, 2 bucatarii si 2 bai, garaj, doua pivnite si anexe. Necesita renovare.",
+   "in_date_json": false,
+   "verdict": "cade la filtrul 'doua corpuri'"
+  },
+  {
+   "cartier": "Terezian / Piata Cluj", "pret": 207000, "mpu": 96, "camere": 4, "teren": 433,
+   "postat": ["2026-10-28"], "sursa": "pagina Listari case Sibiu",
+   "link": "https://lajumate.ro/ad/casa-individuala-si-curte-de-480-mp-zona-piata-cluj-16888998",
+   "text": "Casa singur in curte cu teren 433 mp, 4 camere, 2 bai, bucatarie, magazie, pivnita, curte libera.",
+   "in_date_json": true,
+   "verdict": "respinsa deja de Mihai"
+  },
+  {
+   "cartier": "Terezian", "pret": 249000, "mpu": 200, "teren": 997,
+   "postat": ["2026-11-04", "2026-11-05"], "sursa": "agentie",
+   "link": null,
+   "text": "Casa cu 7 camere, teren 997 mp, spatiu comercial de 25 mp cu intrare din strada, 5 dormitoare, 3 bai, 2 bucatarii, pivnita si mansarda, finalizata in 2000.",
+   "in_date_json": false,
+   "verdict": "peste plafonul de 230.000 €"
+  },
+  {
+   "cartier": "Cartierul Arhitectilor", "pret": 209990, "mpu": 87, "camere": 4, "teren": 133,
+   "postat": ["2026-12-17", "2026-12-24"], "sursa": "agentie",
+   "link": null,
+   "text": "Casa moderna cu 4 camere, 87 mp utili pe 3 niveluri, construita 2018 si finisata 2022, complet mobilata si utilata.",
+   "in_date_json": false,
+   "verdict": "teren 133 mp, deci curte sub 100 mp"
+  },
+  {
+   "cartier": "Cartierul Arhitectilor", "pret": 200000, "mpu": 113, "teren": 200, "curte_libera": 130,
+   "postat": ["2026-10-13", "2026-12-07"], "sursa": "agentie",
+   "link": null,
+   "text": "Casa duplex, zona Bazinul de Apa. 113 mp utili, teren 200 mp (130 mp curte libera + 2 parcari), P+1E, incalzire in pardoseala, curte pavata si imprejmuita. Comision 0.",
+   "in_date_json": false,
+   "verdict": "duplex, deci cladire comuna"
+  }
+ ],
+ "lazaret": "nicio casa de vanzare sub 250.000 € postata din septembrie incoace (30 de postari citite)",
+ "celibidache": "Majoritatea postarilor gasite pe 'gusterita' sunt casa de pe Sergiu Celibidache 4, pusa de 12 agentii cu acelasi text: 110 mp utili, teren 300 mp, parter + mansarda, 3 dormitoare, 2 bai, garaj, poarta electrica, comision 0%. Pretul din grup a urmat pretul de pe site-uri: 229.000 € pe 1 decembrie, 223.700 € de pe 15 decembrie."
+}
