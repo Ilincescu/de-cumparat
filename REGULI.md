@@ -550,3 +550,18 @@ sa verific sa cumpar ?" Apoi: „sa salvezi regula asta si pentru cazari si alte
   Ce s-a verificat și rămâne în afara planului fiindcă e adânc sau cu curent prea mare:
   Sardine Reef, Blue Magic, Chicken Reef, Mike's Point. Pulau Dayan e pe altă insulă
   (Batanta), deci nu se ajunge.
+
+## „Ce prinzi cu o ieșire scurtă" nu înseamnă nimic (2026-12-26)
+
+Mihai: „cum adica ce prinzi cu o ieșire scurtă ?"
+
+Era capul unei coloane dintr-un tabel de pe pagina Raja Ampat. Eu știam ce vreau
+să spun — locurile la care ajungi cu o barcă de o jumătate de zi, plătită pe
+cursă — dar el a trebuit să se oprească și să întrebe. O coloană de tabel se
+citește singură, fără context din jur.
+
+Regula: scriu ce face lucrul, nu o prescurtare a mea. Coloana se numește acum
+„Unde te duce barca de acolo, și cât costă". La fel peste tot: niciun cap de
+coloană, titlu sau etichetă nu folosește o formulare inventată de mine care are
+nevoie de explicație. Dacă nu încape pe un rând, tabelul e greșit împărțit, nu
+cititorul prea grăbit.
