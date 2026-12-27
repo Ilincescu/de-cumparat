@@ -670,3 +670,15 @@ era altul. Un rând de pe care nu pot cumpăra la prețul scris nu e folositor.
 
 Regula: linkul din rând duce exact acolo de unde vine prețul scris în el. Când aceeași
 cazare e pe două canale, rândul are amândouă linkurile, fiecare pe prețul lui.
+
+**Baza de lângă Waisai e scoasă (2026-12-27).** Mihai: „Scoate Waisai", ca răspuns la
+întrebarea dacă taie o bază din cele patru. Atenție la ce a tăiat de fapt: baza de lângă
+Waisai exista numai în tabelul „Cea mai bună alegere preț–calitate" din
+`raja-ampat-cazari.html`, nu și în planul pe zile din `raja-ampat-bali-2027.html`. Deci
+hotărârea n-a scos nicio noapte din traseu. **Planul pe zile rămâne cel adevărat: Kri 3
+nopți (4–7 februarie), Mansuar 4 (7–11), Fam 3 (11–14), Gam 4 (14–18).** Tot atunci s-a
+îndreptat tabelul de cazări, care scria altă împărțire („Kri, baza principală, 7 nopți"
+și „Gam, 2 nopți") și n-avea nicio alegere pentru Mansuar, unde se dorm cele mai multe
+nopți. Regula care iese din asta: **împărțirea pe nopți se citește din planul pe zile,
+nicio altă pagină nu inventează alta.** Rămâne deschis că sunt tot patru baze, iar sursele
+cer cel mult trei.
