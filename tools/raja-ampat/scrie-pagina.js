@@ -111,15 +111,16 @@ const html = `<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Cazările din Raja Ampat, toate, pe zone</title>
-<meta property="og:title" content="Cazările din Raja Ampat, toate, pe zone">
-<meta property="og:description" content="155 de cazări din directorul asociației plus 133 de pe Booking, comparate pe preț și pe păreri, cu blogurile și videoclipurile de citit înainte de hotărâre.">
+<title>Raja Ampat: unde dormi și ce trebuie știut înainte</title>
+<meta property="og:title" content="Raja Ampat: unde dormi și ce trebuie știut înainte">
+<meta property="og:description" content="Unde dormi în nordul arhipelagului, cât costă pe fiecare canal, cât de bun e reciful de la mal, ce iei cu tine și ce spun sursele. Fără Misool: acolo asociația nu ajunge.">
 ${stil}
 </head>
 <body>
 <main>
-<h1>Cazările din Raja Ampat, toate, pe zone</h1>
+<h1>Raja Ampat: unde dormi și ce trebuie știut înainte</h1>
 <p class="sub">${m.dir.cazari.length} de cazări din directorul asociației locale și ${m.bkg.cazari.length} de pe Booking, citite pe 26 și 27 decembrie 2026 · prețurile de pe Booking sunt pentru <b>11–14 februarie 2027</b>, doi adulți · partea de plan e pe <a href="raja-ampat-bali-2027.html">pagina călătoriei</a></p>
+<p class="warn"><b>Ce acoperă pagina asta și ce nu.</b> Tot ce urmează e despre <b>nordul arhipelagului</b> — strâmtoarea Dampier și împrejurimile: Waigeo, Gam, Kri, Mansuar, Arborek, Batanta, insulele Fam, Friwen. <b>Misool nu e aici deloc</b>, și nu fiindcă n-ar fi în Raja Ampat: <b>e una dintre cele patru insule mari care dau arhipelagului numele</b> (Waigeo, Batanta, Salawati, Misool — „cei patru regi"). Lipsește fiindcă <b>asociația pensiunilor nu acoperă sudul</b> — din cele ${m.dir.cazari.length} de cazări din director, <b>zero sunt pe Misool</b> — deci n-am pentru ele nici prețuri comparabile, nici păreri numărate la fel. Ce știu despre Misool e pe <a href="raja-ampat-bali-2027.html#ce-e-misool">pagina călătoriei</a>.</p>
 <p class="stamp"><!--stampila-->Actualizat<!--/stampila--></p>
 <nav>
   <a href="#verdict">Verdictul</a><a href="#trei-feluri">Trei feluri de a rezerva</a><a href="#acelasi-loc">Același loc, două prețuri</a><a href="#pret-calitate">Preț–calitate, pe zone</a><a href="#toate">Toate, pe zone</a>${nav}<a href="#doar-booking">Doar pe Booking</a><a href="#recif-de-la-mal">Reciful de la mal</a><a href="#ce-spun-sursele">Ce spun sursele</a><a href="#de-luat">Ce luăm cu noi</a><a href="#pranz">Prânzul pe barcă</a><a href="#de-citit">De citit</a><a href="#de-vazut">De văzut</a><a href="#nestiute">Ce nu știu</a>
