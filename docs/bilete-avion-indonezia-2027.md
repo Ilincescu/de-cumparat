@@ -178,6 +178,32 @@ călătoriei, cu numerar, card sau QRIS. Pleacă din **Pelabuhan Rakyat**, portu
 **Amândouă sursele dau același lucru pentru februarie 2027: două curse pe zi, la 09:00 și la 14:00,
 în ambele sensuri.** Deci orarul scris pe pagina călătoriei e confirmat.
 
+### Vinerea nu e o zi specială
+
+Verificat pe 27 decembrie, în textul ambelor surse: tabelul de la stayrajaampat scrie „Every day"
+pe amândouă sensurile, iar Ocean Earth Travels scrie „Monday to Sunday, 09:00 and 14:00". Nicio
+sursă nu scoate vinerea din orar și nicăieri nu apare o regulă legată de rugăciunea de vineri. Ziua
+care apărea altfel în orarele vechi era **sâmbăta**, nu vinerea: într-un comentariu mai vechi de pe
+pagina asociației, „Waisai – Sorong: Sunday to Friday at 9 am and 2 pm, Saturday at 9 am and 12 am".
+Iar la o întrebare directă despre o vineri, asociația a răspuns că orarul arată limpede o cursă de
+9 dimineața în ziua aceea.
+
+Deci vineri 5 februarie 2027 nu e o problemă fiindcă e vineri, ci **fiindcă e zi liberă legată**.
+
+### Cum aflați dinainte dacă o cursă e tăiată
+
+Asociația scrie, într-un răspuns de pe propria pagină, că **de obicei află cu vreo săptămână înainte**
+dacă se suspendă curse pentru o anumită sărbătoare, și că **anunță imediat pe pagina lor de Facebook
+și în grupul de călători**. Suspendările s-au rărit, spun ei. Deci întrebarea despre 5 februarie se
+poate lămuri și fără WhatsApp, citind [pagina lor de Facebook](https://www.facebook.com/groups/StayRajaAmpat/)
+spre sfârșitul lui ianuarie.
+
+Mai e ceva ce nu scria pe pagina călătoriei: **biletele se pot termina.** Ocean Earth Travels scrie
+că nu există sistem de rezervare, că în sezonul înalt se ajunge cu 1–2 ore înainte de plecare ca să
+prinzi loc, mai ales la cursa de 09:00, și că **în perioadele de sărbătoare și în weekend nu e nicio
+garanție că prinzi cursa pe care o vrei**. Adică, pe 5 februarie, până și o cursă de 09:00 care chiar
+pleacă poate fi plină.
+
 ### 18 februarie nu e sărbătoare — zbor și feribot sunt amândouă în siguranță din partea asta
 
 Asta era întrebarea cu adevărat importantă, fiindcă pe sărbători ar merge doar cursa de 14:00, iar cu
@@ -265,6 +291,11 @@ schimbă fără anunț. Deci nu e o sursă pe care se poate pune bază în 2027.
 Confirmarea pe WhatsApp cu operatorul o faci tu — contactul e în memoria proiectului și nu intră în
 repo, fiindcă repo-ul e public. Două momente, nu unul: **cu două-trei săptămâni înainte** și **din
 nou pe 17 februarie seara**, fiindcă schimbarea se anunță cu câteva zile înainte.
+
+Partea care se poate citi și fără WhatsApp: suspendările de sărbători apar pe
+[pagina de Facebook a asociației](https://www.facebook.com/groups/StayRajaAmpat/) cu vreo săptămână
+înainte. Dacă varianta cu sosirea pe 5 februarie rămâne în discuție, acolo se vede pe la sfârșitul
+lui ianuarie dacă se taie ceva în zilele de Anul Nou Chinezesc.
 
 ## Surse
 

@@ -1,94 +1,181 @@
 {
-  "citit": "2026-12-27",
-  "curs": { "sursa": "Banca Centrala Europeana", "data_cursului": "2026-12-24", "EUR_IDR": 19709.66, "EUR_RON": 5.3489 },
-  "note": [
-    "Numerele de telefon ale operatorului si ale pensiunilor nu se scriu aici: repo-ul e public. Contactul sta in memoria proiectului.",
-    "Confirmarea pe WhatsApp o face Mihai, nu sesiunea asta."
+ "citit": "2026-12-27",
+ "curs": {
+  "sursa": "Banca Centrala Europeana",
+  "data_cursului": "2026-12-24",
+  "EUR_IDR": 19709.66,
+  "EUR_RON": 5.3489
+ },
+ "note": [
+  "Numerele de telefon ale operatorului si ale pensiunilor nu se scriu aici: repo-ul e public. Contactul sta in memoria proiectului.",
+  "Confirmarea pe WhatsApp o face Mihai, nu sesiunea asta."
+ ],
+ "feribot_sorong_waisai": {
+  "nava": "Express Bahari (feribot rapid)",
+  "operator": "PT Belibis Papua Mandiri",
+  "linktree_operator": "https://linktr.ee/berlayarbersamabelibis",
+  "portul_din_sorong": "Pelabuhan Rakyat",
+  "durata": "circa 2 ore",
+  "rezervare_online": "nu exista; biletul se ia la ghiseul din port in ziua calatoriei, numerar/card/QRIS",
+  "surse": [
+   {
+    "sursa": "stayrajaampat.com, pagina 'How to get to Raja Ampat'",
+    "url": "https://www.stayrajaampat.com/ultimate-raja-ampat-guide/information/how-to-get-to-raja-ampat/",
+    "actualizata": "2026-08-27",
+    "valabil_de_la": "2026-09-01, pana la noi ordine",
+    "orar": [
+     {
+      "sens": "Sorong -> Waisai",
+      "zile": "in fiecare zi",
+      "plecari": [
+       "09:00",
+       "14:00"
+      ]
+     },
+     {
+      "sens": "Waisai -> Sorong",
+      "zile": "in fiecare zi",
+      "plecari": [
+       "09:00",
+       "14:00"
+      ]
+     }
+    ],
+    "sarbatori": "de obicei merge numai cursa de 14:00",
+    "pret_idr": {
+     "economic": 200000,
+     "vip": 300000,
+     "mentiune": "pret pentru vizitatori straini"
+    },
+    "taxa_de_imbarcare_idr": {
+     "sorong": 12000,
+     "waisai": 5000
+    }
+   },
+   {
+    "sursa": "oceanearthtravels.com, 'Sorong to Waisai Ferry Schedule 2026'",
+    "url": "https://www.oceanearthtravels.com/travel-tips/sorong-waisai-ferry-schedule-2026",
+    "articol_din": "2026-02-16",
+    "actualizata": "noiembrie 2026",
+    "orele_vin_din": "anuntul oficial PT Belibis Papua Mandiri, in vigoare de la 2026-01-26",
+    "orar": [
+     {
+      "perioada": "noiembrie - martie (sezon inalt)",
+      "zile": "in fiecare zi, ambele sensuri",
+      "plecari": [
+       "09:00",
+       "14:00"
+      ]
+     },
+     {
+      "perioada": "aprilie - octombrie",
+      "zile": "in fiecare zi, ambele sensuri",
+      "plecari": [
+       "14:00"
+      ]
+     }
+    ],
+    "avertisment": "operatorul schimba programul dupa cerere si anunta cu cateva zile inainte; data trecerii de la un orar la altul nu e publicata",
+    "pret_idr": {
+     "economic": 137000,
+     "vip": 262000
+    }
+   }
   ],
-  "feribot_sorong_waisai": {
-    "nava": "Express Bahari (feribot rapid)",
-    "operator": "PT Belibis Papua Mandiri",
-    "linktree_operator": "https://linktr.ee/berlayarbersamabelibis",
-    "portul_din_sorong": "Pelabuhan Rakyat",
-    "durata": "circa 2 ore",
-    "rezervare_online": "nu exista; biletul se ia la ghiseul din port in ziua calatoriei, numerar/card/QRIS",
-    "surse": [
-      {
-        "sursa": "stayrajaampat.com, pagina 'How to get to Raja Ampat'",
-        "url": "https://www.stayrajaampat.com/ultimate-raja-ampat-guide/information/how-to-get-to-raja-ampat/",
-        "actualizata": "2026-08-27",
-        "valabil_de_la": "2026-09-01, pana la noi ordine",
-        "orar": [
-          { "sens": "Sorong -> Waisai", "zile": "in fiecare zi", "plecari": ["09:00", "14:00"] },
-          { "sens": "Waisai -> Sorong", "zile": "in fiecare zi", "plecari": ["09:00", "14:00"] }
-        ],
-        "sarbatori": "de obicei merge numai cursa de 14:00",
-        "pret_idr": { "economic": 200000, "vip": 300000, "mentiune": "pret pentru vizitatori straini" },
-        "taxa_de_imbarcare_idr": { "sorong": 12000, "waisai": 5000 }
-      },
-      {
-        "sursa": "oceanearthtravels.com, 'Sorong to Waisai Ferry Schedule 2026'",
-        "url": "https://www.oceanearthtravels.com/travel-tips/sorong-waisai-ferry-schedule-2026",
-        "articol_din": "2026-02-16",
-        "actualizata": "noiembrie 2026",
-        "orele_vin_din": "anuntul oficial PT Belibis Papua Mandiri, in vigoare de la 2026-01-26",
-        "orar": [
-          { "perioada": "noiembrie - martie (sezon inalt)", "zile": "in fiecare zi, ambele sensuri", "plecari": ["09:00", "14:00"] },
-          { "perioada": "aprilie - octombrie", "zile": "in fiecare zi, ambele sensuri", "plecari": ["14:00"] }
-        ],
-        "avertisment": "operatorul schimba programul dupa cerere si anunta cu cateva zile inainte; data trecerii de la un orar la altul nu e publicata",
-        "pret_idr": { "economic": 137000, "vip": 262000 }
-      }
-    ],
-    "contraziceri_fata_de_pagina_calatoriei": [
-      "Pagina scrie ca 'Bahari Express nu mai circula'. Ocean Earth Travels, actualizat in noiembrie 2026, scrie ca Express Bahari e chiar nava care face ruta in fiecare zi.",
-      "Pretul biletului difera intre surse: 200.000/300.000 (stayrajaampat, 27 august 2026) fata de 137.000/262.000 (Ocean Earth Travels, noiembrie 2026)."
-    ]
+  "contraziceri_fata_de_pagina_calatoriei": [
+   "Pagina scrie ca 'Bahari Express nu mai circula'. Ocean Earth Travels, actualizat in noiembrie 2026, scrie ca Express Bahari e chiar nava care face ruta in fiecare zi.",
+   "Pretul biletului difera intre surse: 200.000/300.000 (stayrajaampat, 27 august 2026) fata de 137.000/262.000 (Ocean Earth Travels, noiembrie 2026)."
+  ]
+ },
+ "sarbatori_indoneziene_2027": {
+  "sursa": "ANTARA News, lista SKB Tiga Menteri nr. 1205/2026, 3/2026 si 2/2026",
+  "url": "https://www.antaranews.com/berita/5931974/daftar-libur-nasional-dan-cuti-bersama-2027-simak-dan-tandai",
+  "articol_din": "2026-12-22",
+  "februarie_2027": [
+   {
+    "data": "2027-02-05",
+    "zi": "vineri",
+    "ce": "cuti bersama pentru Anul Nou Chinezesc"
+   },
+   {
+    "data": "2027-02-06",
+    "zi": "sambata",
+    "ce": "Tahun Baru Imlek 2578, sarbatoare nationala"
+   }
+  ],
+  "2027-02-04": "nu e sarbatoare si nu e cuti bersama",
+  "2027-02-18": "nu e sarbatoare si nu e cuti bersama"
+ },
+ "avion_mic_waisai_sorong": {
+  "aeroport": "Marinda (RJM), Waisai",
+  "program": "Perintis 2026, afis al aeroportului Marinda (Directia Generala a Aviatiei Civile)",
+  "url_afis": "https://www.stayrajaampat.com/wp-content/uploads/2014/04/Susi_Air_January_2026_Raja_Ampat_Flight_Schedule.jpg",
+  "rute": [
+   {
+    "ruta": "Sorong - Kabare",
+    "zile": "luni si joi",
+    "ore": "07:00-07:30",
+    "pret_idr": 326970
+   },
+   {
+    "ruta": "Kabare - Waisai",
+    "zile": "luni si joi",
+    "ore": "07:45-08:10",
+    "pret_idr": 194270
+   },
+   {
+    "ruta": "Waisai - Kabare",
+    "zile": "luni si joi",
+    "ore": "08:25-08:50",
+    "pret_idr": 199270
+   },
+   {
+    "ruta": "Kabare - Sorong",
+    "zile": "luni si joi",
+    "ore": "09:05-09:35",
+    "pret_idr": 271970
+   }
+  ],
+  "bagaj_kg": 15,
+  "de_stiut": [
+   "Afisul spune ca programul se poate schimba oricand, si e cel pe 2026.",
+   "Nu exista zbor direct Waisai - Sorong: se trece prin Kabare.",
+   "Afisul cere KTP (buletin indonezian) pentru adulti; nu stiu daca pasaportul tine loc."
+  ]
+ },
+ "vapoare_sorong_misool": {
+  "sursa": "stayrajaampat.com, pagina Misool, Kofiau & Salawati",
+  "url": "https://www.stayrajaampat.com/ultimate-raja-ampat-guide/raja-ampat-islands/misool-kofiau-salawati/",
+  "actualizata": "2026-10-08",
+  "ce_scrie_acum": "nu mai publica niciun orar; scrie sa suni pensiunile din Misool sau ghizii din Sorong pentru orarul la zi",
+  "cel_mai_nou_orar_gasit": {
+   "din_raspunsul_sitului": "2023-10-03",
+   "nava": "Fajar Indah sau Fajar Mulia (vapor lent)",
+   "sorong_misool": "in fiecare luni seara, plecare 23:00, sosire la Misool (Yellu) marti 07:00",
+   "misool_sorong": "in fiecare joi dupa-amiaza, plecare 18:00 din Yellu, sosire la Sorong vineri 03:00",
+   "cate_curse": "una dus-intors pe saptamana"
   },
-  "sarbatori_indoneziene_2027": {
-    "sursa": "ANTARA News, lista SKB Tiga Menteri nr. 1205/2026, 3/2026 si 2/2026",
-    "url": "https://www.antaranews.com/berita/5931974/daftar-libur-nasional-dan-cuti-bersama-2027-simak-dan-tandai",
-    "articol_din": "2026-12-22",
-    "februarie_2027": [
-      { "data": "2027-02-05", "zi": "vineri", "ce": "cuti bersama pentru Anul Nou Chinezesc" },
-      { "data": "2027-02-06", "zi": "sambata", "ce": "Tahun Baru Imlek 2578, sarbatoare nationala" }
-    ],
-    "2027-02-04": "nu e sarbatoare si nu e cuti bersama",
-    "2027-02-18": "nu e sarbatoare si nu e cuti bersama"
+  "marina_express": {
+   "din_raspunsul_sitului": "2018-04-14",
+   "ce_scrie": "un vas Marina Express face Sorong - Misool (porturile 35, Foley, Yellu, Fafanlap); orarele nu sunt publicate online si se schimba fara anunt"
   },
-  "avion_mic_waisai_sorong": {
-    "aeroport": "Marinda (RJM), Waisai",
-    "program": "Perintis 2026, afis al aeroportului Marinda (Directia Generala a Aviatiei Civile)",
-    "url_afis": "https://www.stayrajaampat.com/wp-content/uploads/2014/04/Susi_Air_January_2026_Raja_Ampat_Flight_Schedule.jpg",
-    "rute": [
-      { "ruta": "Sorong - Kabare", "zile": "luni si joi", "ore": "07:00-07:30", "pret_idr": 326970 },
-      { "ruta": "Kabare - Waisai", "zile": "luni si joi", "ore": "07:45-08:10", "pret_idr": 194270 },
-      { "ruta": "Waisai - Kabare", "zile": "luni si joi", "ore": "08:25-08:50", "pret_idr": 199270 },
-      { "ruta": "Kabare - Sorong", "zile": "luni si joi", "ore": "09:05-09:35", "pret_idr": 271970 }
-    ],
-    "bagaj_kg": 15,
-    "de_stiut": [
-      "Afisul spune ca programul se poate schimba oricand, si e cel pe 2026.",
-      "Nu exista zbor direct Waisai - Sorong: se trece prin Kabare.",
-      "Afisul cere KTP (buletin indonezian) pentru adulti; nu stiu daca pasaportul tine loc."
-    ]
-  },
-  "vapoare_sorong_misool": {
-    "sursa": "stayrajaampat.com, pagina Misool, Kofiau & Salawati",
-    "url": "https://www.stayrajaampat.com/ultimate-raja-ampat-guide/raja-ampat-islands/misool-kofiau-salawati/",
-    "actualizata": "2026-10-08",
-    "ce_scrie_acum": "nu mai publica niciun orar; scrie sa suni pensiunile din Misool sau ghizii din Sorong pentru orarul la zi",
-    "cel_mai_nou_orar_gasit": {
-      "din_raspunsul_sitului": "2023-10-03",
-      "nava": "Fajar Indah sau Fajar Mulia (vapor lent)",
-      "sorong_misool": "in fiecare luni seara, plecare 23:00, sosire la Misool (Yellu) marti 07:00",
-      "misool_sorong": "in fiecare joi dupa-amiaza, plecare 18:00 din Yellu, sosire la Sorong vineri 03:00",
-      "cate_curse": "una dus-intors pe saptamana"
-    },
-    "marina_express": {
-      "din_raspunsul_sitului": "2018-04-14",
-      "ce_scrie": "un vas Marina Express face Sorong - Misool (porturile 35, Foley, Yellu, Fafanlap); orarele nu sunt publicate online si se schimba fara anunt"
-    },
-    "contrazicere_fata_de_pagina_calatoriei": "Pagina scrie KM Terubuk luni seara si KM Fajar Indah II martea, adica doua curse pe saptamana. Pe pagina asociatiei, asa cum e azi, nu apare KM Terubuk si nu apar doua curse: singurul orar scris acolo e cel din 2023, cu o singura cursa dus-intors pe saptamana."
-  }
+  "contrazicere_fata_de_pagina_calatoriei": "Pagina scrie KM Terubuk luni seara si KM Fajar Indah II martea, adica doua curse pe saptamana. Pe pagina asociatiei, asa cum e azi, nu apare KM Terubuk si nu apar doua curse: singurul orar scris acolo e cel din 2023, cu o singura cursa dus-intors pe saptamana."
+ },
+ "vineri_nu_e_zi_speciala": {
+  "verificat": "2026-12-27",
+  "stayrajaampat_tabel": "ROUTE/DAYS/DEPARTURE TIME: Sorong to Waisai - Every day - 0900 and 1400; Waisai to Sorong - Every day - 0900 and 1400",
+  "oceanearthtravels_tabel": "Monday to Sunday, 09:00 and 14:00 (noiembrie-martie); Monday to Sunday, 14:00 (aprilie-octombrie)",
+  "concluzie": "nicio sursa nu scoate vinerea din orar; nicio regula legata de rugaciunea de vineri",
+  "ziua_altfel_in_orarele_vechi": "sambata - comentariu pe pagina asociatiei: 'Waisai - Sorong: Sunday to Friday at 9 am and 2 pm, Saturday at 9 am and 12 am'",
+  "raspuns_direct_al_asociatiei": "la o intrebare despre o vineri, asociatia a raspuns ca orarul arata limpede o cursa de 9 dimineata in ziua aceea"
+ },
+ "unde_se_anunta_suspendarile": {
+  "sursa": "raspuns al asociatiei pe propria pagina",
+  "text": "We usually only find out a week beforehand if services will be suspended for particular public holidays. Service suspensions are becoming less common. We post on our fb page and in the travellers' forum group as soon as we hear of service suspensions.",
+  "link": "https://www.facebook.com/groups/StayRajaAmpat/"
+ },
+ "biletele_se_pot_termina": {
+  "sursa": "Ocean Earth Travels, noiembrie 2026",
+  "text": "nu exista sistem de rezervare; in sezonul inalt se ajunge cu 1-2 ore inainte de plecare, mai ales pentru cursa de 09:00; in perioadele de sarbatoare si in weekend nu e nicio garantie ca prinzi cursa dorita"
+ }
 }
