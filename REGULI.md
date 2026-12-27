@@ -641,3 +641,32 @@ anunță**, până când el îmi spune că a trimis sau a plătit ceva. Fără �
 „am trimis cererea", „am cumpărat". Întrebările se pun direct, iar mesajul spune limpede
 că e vorba despre un plan, nu despre o rezervare.
 
+
+## Un număr pe care îl pun într-un clasament se citește din pagina lui, nu din listă (2026-12-27)
+
+Mihai, despre pensiunea pe care i-o pusesem prima pe Kri:
+„sunt cam putine 8 pareri sa stau 7 nopti .. de ce sunt doar 8 pareri este noua ?"
+
+Nu era nouă. „8" era numărul de oameni care apăsaseră pe stele în lista de cazări a
+asociației; păreri scrise avea 66, din decembrie 2016. La fel peste tot: Kri Guesthouse
+36 de stele și 135 de păreri, Lumba Lumba 9 stele și 279 de păreri. Clasamentul pe care
+i-l dădusem era făcut pe numărul greșit, deci cazările vechi și bine cunoscute apăreau
+ca „aproape necitite". Tot atunci s-a văzut că instantaneul de pe Booking avea 60 de
+proprietăți în loc de 133, fiindcă nu apăsasem „Load more results" până la capăt.
+
+Regula: înainte să public un clasament, deschid pagina fiecărui lucru clasat și citesc
+de acolo numărul pe care mă sprijin. O listă, un card de căutare sau un rezumat dau
+adesea alt număr decât pagina, și nu spun care e care. La fel, o listă care se încarcă
+pe bucăți se încarcă până la capăt, și scriu în instantaneu câte bucăți am luat.
+
+## Prețul citat duce la locul de unde e citat (2026-12-27)
+
+Mihai, despre rândul cu pensiunea de pe Fam:
+„52 € pe noapte pe Booking aici vreau linkul de pe booking daca acolo e mai ieftina",
+și apoi, despre altul: „si aici nu ai pus linkul de pe booking".
+
+Rândul arăta prețul de pe Booking, dar linkul ducea la pagina asociației, unde prețul
+era altul. Un rând de pe care nu pot cumpăra la prețul scris nu e folositor.
+
+Regula: linkul din rând duce exact acolo de unde vine prețul scris în el. Când aceeași
+cazare e pe două canale, rândul are amândouă linkurile, fiecare pe prețul lui.

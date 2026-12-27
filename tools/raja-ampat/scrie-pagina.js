@@ -113,22 +113,23 @@ const html = `<!doctype html>
 <meta name="robots" content="noindex">
 <title>Cazările din Raja Ampat, toate, pe zone</title>
 <meta property="og:title" content="Cazările din Raja Ampat, toate, pe zone">
-<meta property="og:description" content="155 de cazări din directorul asociației plus 60 de pe Booking, comparate pe preț și pe păreri, cu blogurile și videoclipurile de citit înainte de hotărâre.">
+<meta property="og:description" content="155 de cazări din directorul asociației plus 133 de pe Booking, comparate pe preț și pe păreri, cu blogurile și videoclipurile de citit înainte de hotărâre.">
 ${stil}
 </head>
 <body>
 <main>
 <h1>Cazările din Raja Ampat, toate, pe zone</h1>
-<p class="sub">${m.dir.cazari.length} de cazări din directorul asociației locale și ${m.bkg.cazari.length} de pe Booking, citite pe 26 decembrie 2026 · prețurile de pe Booking sunt pentru <b>11–14 februarie 2027</b>, doi adulți · partea de plan e pe <a href="raja-ampat-bali-2027.html">pagina călătoriei</a></p>
+<p class="sub">${m.dir.cazari.length} de cazări din directorul asociației locale și ${m.bkg.cazari.length} de pe Booking, citite pe 26 și 27 decembrie 2026 · prețurile de pe Booking sunt pentru <b>11–14 februarie 2027</b>, doi adulți · partea de plan e pe <a href="raja-ampat-bali-2027.html">pagina călătoriei</a></p>
 <p class="stamp"><!--stampila-->Actualizat<!--/stampila--></p>
 <nav>
   <a href="#verdict">Verdictul</a><a href="#trei-feluri">Trei feluri de a rezerva</a><a href="#acelasi-loc">Același loc, două prețuri</a><a href="#pret-calitate">Preț–calitate, pe zone</a><a href="#toate">Toate, pe zone</a>${nav}<a href="#doar-booking">Doar pe Booking</a><a href="#de-citit">De citit</a><a href="#de-vazut">De văzut</a><a href="#nestiute">Ce nu știu</a>
 </nav>
 
 <div class="warn" id="verdict">
-  <p><b>Nu există „cel mai bun loc de rezervat". Există cel mai bun loc pentru fiecare cazare în parte.</b> Am pus față în față cele ${comp.n} de cazări care sunt și în directorul asociației, și pe Booking: <b>${comp.maiIeftinBooking} sunt mai ieftine pe Booking</b>, restul la asociație. Diferențele nu sunt mici — merg de la 128 € mai ieftin pe Booking până la 62 € mai ieftin la asociație, pe aceleași trei nopți.</p>
+  <p><b>Nu există „cel mai bun loc de rezervat". Există cel mai bun loc pentru fiecare cazare în parte.</b> Am pus față în față cele ${comp.n} de cazări care sunt și în directorul asociației, și pe Booking: <b>${comp.maiIeftinBooking} sunt mai ieftine pe Booking</b>, restul la asociație. Diferențele nu sunt mici — merg de la 128 € mai ieftin pe Booking până la 73 € mai ieftin la asociație, pe aceleași trei nopți.</p>
   <p><b>Deci regula e: cauți cazarea pe amândouă și plătești unde e mai ieftin.</b> Nu invers, adică nu alegi întâi canalul și apoi cazarea.</p>
-  <p><b>Și o corectură la ce ți-am spus mai devreme.</b> Îți spusesem că pe Fam sunt 15 pensiuni și că Fam Homestay nu e în directorul asociației. Sunt <b>25</b>, iar Fam Homestay <b>este</b> acolo, la 59 € pe noapte, cu recif bun, corali și baie proprie. Citisem doar pensiunile cu formular de rezervare, nu lista întreagă. Pe Booking aceeași pensiune iese 52 € pe noapte și are 65 de păreri față de 4.</p>
+  <p><b>Numărul de păreri de pe pagina asociației nu e numărul de păreri.</b> Lista de cazări arată ceva de felul „4,88 din 8" — acela e numărul de oameni care au apăsat pe stele, și apasă puțini. Păreri scrise sunt mult mai multe: Brar are 8 stele și <b>66 de păreri</b>, din decembrie 2016 încoace; Kri Guesthouse are 36 de stele și <b>135 de păreri</b>. Tabelele de mai jos arată acum amândouă numerele, iar ordinea din fiecare zonă merge după părerile scrise. Pe 27 decembrie am deschis pagina fiecărei cazări ca să le număr.</p>
+  <p><b>A doua corectură: pe Booking sunt ${m.bkg.cazari.length} de cazări, nu 60.</b> Prima dată nu apăsasem „Load more results" până la capăt. De aceea unele cazări care păreau „nu sunt pe Booking" sunt de fapt acolo.</p>
 </div>
 
 <h2 id="trei-feluri">Trei feluri de a rezerva, și ce înseamnă fiecare</h2>
@@ -137,18 +138,18 @@ ${stil}
   <tr>
     <td data-l="Felul"><b>Pensiune, prin asociația locală</b><br><span class="muted">stayrajaampat.com</span></td>
     <td data-l="Cât costă"><b>30–94 € pe noapte</b><br><span class="muted">pentru doi, cu trei mese</span></td>
-    <td data-l="Ce iei">Căsuță de lemn pe plajă, de obicei pe piloni. Trei mese pe zi. Banii merg la familia care o ține. Au <b>${m.dir.cazari.length} de cazări</b> — de peste două ori mai multe decât Booking. Comision 15%, din care trăiește asociația</td>
-    <td data-l="Ce te enervează">Aștepți până la 48 de ore ca gazda să răspundă prin SMS cu 1 sau 2. Calendarele nu sunt ținute de gazde, deci nu spun nimic. Notele vin din foarte puține păreri: <b>mediana e 3</b>, iar 30 de cazări n-au nicio părere</td>
+    <td data-l="Ce iei">Căsuță de lemn pe plajă, de obicei pe piloni. Trei mese pe zi. Banii merg la familia care o ține. Au <b>${m.dir.cazari.length} de cazări</b>, iar pe Kri niciuna dintre ele nu e pe Booking. Comision 15%, din care trăiește asociația</td>
+    <td data-l="Ce te enervează">Aștepți până la 48 de ore ca gazda să răspundă prin SMS cu 1 sau 2. Calendarele nu sunt ținute de gazde, deci nu spun nimic. Nota din stele vine de la foarte puțini oameni — <b>mediana e 3 stele date</b>, iar 30 de cazări n-au primit niciuna — deși părerile scrise sunt multe (mediana e 20)</td>
   </tr>
   <tr>
     <td data-l="Felul"><b>Aceleași pensiuni, pe Booking</b></td>
-    <td data-l="Cât costă"><b>16–94 € pe noapte</b><br><span class="muted">cele din tabelele de mai jos</span></td>
-    <td data-l="Ce iei">Aceeași căsuță, dar <b>vezi pe loc dacă e liber</b> și ai sute de păreri în loc de câteva. Beser Bay are 139 de păreri pe Booking și 10 la asociație</td>
-    <td data-l="Ce te enervează">Doar 60 de cazări din ${m.dir.cazari.length}, deci multe lipsesc. Nu scrie mereu limpede dacă mesele sunt incluse. Booking ia comision de la gazdă, nu de la tine, dar gazda îl pune în preț</td>
+    <td data-l="Cât costă"><b>16–183 € pe noapte</b><br><span class="muted">cele din tabelele de mai jos</span></td>
+    <td data-l="Ce iei"><b>Vezi pe loc dacă e liber</b>, fără să aștepți 48 de ore. Plătești și anulezi după regulile Booking, nu prin SMS-uri. Raja Ampat Blue Sea are 184 de păreri aici și nu e deloc în directorul asociației</td>
+    <td data-l="Ce te enervează">${m.bkg.cazari.length} de cazări față de ${m.dir.cazari.length}, deci multe lipsesc — pe Kri, unde stăm 7 nopți, <b>niciuna</b> dintre cele 17 ale asociației nu e pe Booking. Nu scrie mereu limpede dacă mesele sunt incluse. Booking ia comision de la gazdă, nu de la tine, dar gazda îl pune în preț</td>
   </tr>
   <tr>
-    <td data-l="Felul"><b>Resort</b><br><span class="muted">Andau, Bakoeria, Raflow, AFU, Hamueco, Coriana</span></td>
-    <td data-l="Cât costă"><b>64–279 € pe noapte</b><br><span class="muted">Andau 279, Bakoeria 150, Raflow 112, AFU 90, Hamueco 80, Coriana 64</span></td>
+    <td data-l="Felul"><b>Resort</b><br><span class="muted">Meridian, Andau, Bakoeria, Korpak, Raflow, Hamueco, Amoryg, Coriana</span></td>
+    <td data-l="Cât costă"><b>64–305 € pe noapte</b><br><span class="muted">Meridian 305, Andau 279, Bakoeria 150, Korpak 142, Raflow 112, Hamueco 80, Amoryg 68, Coriana 64</span></td>
     <td data-l="Ce iei">Aer condiționat, baie proprie cu apă caldă, curent toată noaptea, cameră de 28–35 m², restaurant, centru de scufundări cu echipament</td>
     <td data-l="Ce te enervează"><b>De trei până la șapte ori prețul unei pensiuni bune.</b> Pentru snorkeling nu primești nimic în plus în apă: reciful din fața unui resort nu e mai bun decât cel din fața unei pensiuni. Plătești confortul de pe uscat</td>
   </tr>
@@ -161,31 +162,31 @@ ${comp.html}
 <p class="muted"><b>Două rânduri de citit cu grijă.</b> Saubaryam arată 7 € pe trei nopți pe Booking — e o greșeală a listării, nu o ofertă. Și prețul asociației e „de la", adică al celei mai ieftine camere, pe când Booking arată camera liberă pe datele cerute; uneori nu e aceeași cameră.</p>
 
 <h2 id="pret-calitate">Cea mai bună alegere preț–calitate, pe zone</h2>
-<p>Criteriile, în ordine: <b>recif bun chiar la cazare</b> — singurul snorkeling gratuit, fiindcă fiecare ieșire cu barca e 25–76 €; apoi <b>nota citită împreună cu numărul de păreri</b>, fiindcă 5 din 4 păreri nu înseamnă nimic lângă 8,4 din 139; apoi prețul; abia apoi baia și curentul.</p>
+<p>Criteriile, în ordine: <b>recif bun chiar la cazare</b> — singurul snorkeling gratuit, fiindcă fiecare ieșire cu barca e 25–76 €; apoi <b>câte păreri scrise are</b>, fiindcă acolo stăm nopți multe și vrem să știm la ce ne ducem; apoi prețul; abia apoi baia și curentul. Stelele le-am lăsat pe locul al treilea: la o cazare cu 279 de păreri scrise pot fi doar 9 stele date.</p>
 <table class="t3tab">
   <tr><th>Zona</th><th>Alegerea</th><th>De ce</th></tr>
   <tr><td data-l="Zona"><b>Kri</b><br><span class="muted">baza principală, 7 nopți</span></td>
-    <td data-l="Alegerea"><a href="https://www.stayrajaampat.com/accommodation/brar-homestay/">Brar Homestay</a><br><b>47 € pe noapte</b></td>
-    <td data-l="De ce">Cea mai ieftină de pe Kri dintre cele cu recif bun și corali, și notată 4,88 din 8 păreri. <b>E și singura de pe Kri cu prețurile bărcilor scrise pe pagină</b>, de la 250.000 rupii la Cape Kri până la 1.000.000 la mante. Alternativa scumpă: <a href="https://www.stayrajaampat.com/accommodation/kri-guesthouse/">Kri Guesthouse</a>, 70 €, dar cu <b>36 de păreri</b> — cele mai multe din tot directorul, și în ele apar șobolani și apă sărată la duș</td></tr>
+    <td data-l="Alegerea"><a href="https://www.stayrajaampat.com/accommodation/lumba-lumba-guesthouse/">Lumba Lumba Guesthouse</a><br><b>64 € pe noapte</b></td>
+    <td data-l="De ce"><b>279 de păreri scrise, din martie 2013 până săptămâna trecută</b> — cele mai multe din toată Raja Ampat. Are tot ce trebuie: recif bun la mal, corali, perete de recif și baie proprie. Pentru 7 nopți asta cântărește mai mult decât cele 17 € pe noapte pe care le-ai economisi la <a href="https://www.stayrajaampat.com/accommodation/mangkur-kodon-homestay/">Mangkur Kodon</a> (104 păreri, 53 €, fără baie proprie). <a href="https://www.stayrajaampat.com/accommodation/brar-homestay/">Brar</a>, pe care ți-o pusesem prima, are 66 de păreri și e cea mai ieftină cu recif bun, 47 €, dar ultima părere scrisă e din iunie</td></tr>
   <tr><td data-l="Zona"><b>Gam</b><br><span class="muted">2 nopți spre sfârșit</span></td>
-    <td data-l="Alegerea">Raja Ampat Blue Sea<br><b>35 € pe noapte</b><br><span class="muted">doar pe Booking</span></td>
-    <td data-l="De ce"><b>184 de păreri, 8,4</b> — cele mai multe din toată Raja Ampat, la cel mai mic preț dintre cele bine notate. Un blog spune că are cel mai bun recif la cazare dintre toate cele încercate de autoare. Dacă vrei prin asociație: <a href="https://www.stayrajaampat.com/accommodation/yengkris-homestay/">Yengkris</a>, 59 €, 5 din 21 de păreri, recif bun și corali</td></tr>
+    <td data-l="Alegerea"><a href="https://www.booking.com/hotel/id/raja-ampat-blue-sea.en-gb.html?checkin=2027-02-11&amp;checkout=2027-02-14&amp;group_adults=2&amp;no_rooms=1&amp;selected_currency=EUR">Raja Ampat Blue Sea</a><br><b>35 € pe noapte</b><br><span class="muted">doar pe Booking</span></td>
+    <td data-l="De ce"><b>184 de păreri, 8,4</b>, la cel mai mic preț dintre cele bine notate. Un blog spune că are cel mai bun recif la cazare dintre toate cele încercate de autoare. Prin asociație, cea mai citită de pe Gam e <a href="https://www.stayrajaampat.com/accommodation/corepen-dive-homestay/">Corepen</a>, 275 de păreri, 59 €; iar <a href="https://www.stayrajaampat.com/accommodation/beser-bay-homestay/">Beser Bay</a> (215 păreri) e <b>cu 13 € pe noapte mai ieftină pe <a href="https://www.booking.com/hotel/id/beser-bay-homestay.en-gb.html?checkin=2027-02-11&amp;checkout=2027-02-14&amp;group_adults=2&amp;no_rooms=1&amp;selected_currency=EUR">Booking</a></b></td></tr>
   <tr><td data-l="Zona"><b>Pam (Fam)</b><br><span class="muted">3 nopți, 11–14 februarie</span></td>
-    <td data-l="Alegerea"><a href="https://www.stayrajaampat.com/accommodation/fam-homestay/">Fam Homestay</a><br><b>52 € pe noapte pe Booking</b></td>
-    <td data-l="De ce"><b>Cea mai citită de pe Fam, de departe:</b> 65 de păreri cu 8,0 pe Booking, față de 3–24 la toate celelalte. Are recif bun, corali <i>și</i> baie proprie, ceea ce pe Fam e rar. Și e cu 22 € mai ieftină pe Booking decât prin asociație. Gloria Dive, pe care ți-o pusesem prima, are 10 păreri și costă mai mult pe amândouă canalele</td></tr>
+    <td data-l="Alegerea"><a href="https://www.stayrajaampat.com/accommodation/gloria-dive-homestay/">Gloria Dive Homestay</a><br><b>56 € pe noapte</b><br><span class="muted">prin asociație</span></td>
+    <td data-l="De ce">Aici m-am întors de unde plecasem, și de data asta cu numerele reale. <b>89 de păreri scrise</b> față de 23 la <a href="https://www.stayrajaampat.com/accommodation/fam-homestay/">Fam Homestay</a>, pe care ți-o pusesem ieri. Are recif bun și corali. Pe Booking aceeași Gloria costă 80 € pe noapte, deci aici asociația e mai ieftină. Singurele de pe Fam cu mai multe păreri, Rufas și Lagoon, au note proaste: 3,18 și 3,12 din 5</td></tr>
   <tr><td data-l="Zona"><b>Friwen</b><br><span class="muted">de luat în seamă</span></td>
-    <td data-l="Alegerea"><a href="https://www.stayrajaampat.com/accommodation/korain-homestay/">Korain Homestay</a><br><b>53 € pe noapte</b></td>
-    <td data-l="De ce">5 din <b>21 de păreri</b>, recif bun și corali, iar Friwen Wall e chiar acolo — unul dintre locurile pe care planul le atinge altfel cu barca, la 30 € dus-întors</td></tr>
+    <td data-l="Alegerea"><a href="https://www.stayrajaampat.com/accommodation/nyandetor-homestay/">Nyandetor Homestay</a><br><b>53 € pe noapte</b></td>
+    <td data-l="De ce"><b>79 de păreri scrise, din 2015</b>, față de 25 la <a href="https://www.stayrajaampat.com/accommodation/korain-homestay/">Korain</a>, pe care ți-o pusesem înainte. Recif bun, corali și perete de recif, iar Friwen Wall e chiar acolo — unul dintre locurile pe care planul le atinge altfel cu barca, la 30 € dus-întors. Pe <a href="https://www.booking.com/hotel/id/nyandetor-homestay.en-gb.html?checkin=2027-02-11&amp;checkout=2027-02-14&amp;group_adults=2&amp;no_rooms=1&amp;selected_currency=EUR">Booking</a> e mai scumpă, 66 €</td></tr>
   <tr><td data-l="Zona"><b>Batanta</b><br><span class="muted">nu e în plan</span></td>
-    <td data-l="Alegerea">Batanta Panorama<br><b>36 € pe noapte pe Booking</b></td>
-    <td data-l="De ce">9,3 din 33 de păreri, recif bun, corali și baie proprie, la cel mai mic preț din tot tabelul pentru calitatea asta. <b>Cu 95 € mai ieftină pe Booking</b> decât prin asociație. Minusul rămâne transferul: Batanta e departe</td></tr>
+    <td data-l="Alegerea"><a href="https://www.stayrajaampat.com/accommodation/dayan-dive-homestay-raja-ampat/">Dayan Dive Homestay</a><br><b>59 € pe noapte</b></td>
+    <td data-l="De ce"><b>198 de păreri scrise</b>, recif bun, corali și perete de recif. Pe Booking costă 80 €, deci asociația e mai ieftină. <a href="https://www.booking.com/hotel/id/batanta-panorama-homestay.en-gb.html?checkin=2027-02-11&amp;checkout=2027-02-14&amp;group_adults=2&amp;no_rooms=1&amp;selected_currency=EUR">Batanta Panorama</a>, pe care ți-o pusesem ieri, are 9,3 din 33 pe Booking la 36 € — dar numai 10 păreri scrise la asociație, fiindcă s-a deschis în 2025. Minusul zonei rămâne transferul: Batanta e departe</td></tr>
   <tr><td data-l="Zona"><b>Lângă Waisai</b><br><span class="muted">ultima noapte</span></td>
-    <td data-l="Alegerea"><a href="https://www.stayrajaampat.com/accommodation/mandum-stay/">Mandum Stay</a><br><b>50 € pe noapte</b></td>
-    <td data-l="De ce">4,92 din 12 păreri, aproape de port, deci în dimineața zborului nu mai prinzi feribotul. Pentru o noapte de tranzit, nota și poziția contează, reciful nu</td></tr>
+    <td data-l="Alegerea"><a href="https://www.stayrajaampat.com/accommodation/warimpurem-homestay/">Warimpurem Homestay</a><br><b>59 € pe noapte</b></td>
+    <td data-l="De ce"><b>163 de păreri scrise, din ianuarie 2014</b>, față de 39 la <a href="https://www.stayrajaampat.com/accommodation/mandum-stay/">Mandum Stay</a>, pe care ți-o pusesem înainte. Pentru o noapte de tranzit nu reciful contează, ci să nu pierzi feribotul dimineața — amândouă sunt aproape de Waisai, dar despre asta a scris de patru ori mai multă lume</td></tr>
 </table>
 
 <h2 id="toate">Toate cele ${m.dir.cazari.length} de cazări, pe zone</h2>
-<p>Din directorul asociației, citit pe 26 decembrie 2026. Notele sunt din 5 și vin numai de la oaspeți care chiar au stat acolo. Prețul e pe noapte, pentru doi, cu trei mese. Coloana „Pe Booking" arată prețul pe noapte acolo, când cazarea e și pe Booking.</p>
+<p>Din directorul asociației. <b>„Păreri scrise"</b> e câte texte au lăsat oaspeții, cu anul primului și al ultimului — acolo se vede dacă locul e vechi și ținut, sau nou. <b>„Stele"</b> e nota din 5 și, sub ea, de la câți oameni vine; sunt mereu mult mai puțini decât cei care scriu. Prețul e pe noapte, pentru doi, cu trei mese. Coloana <b>„Pe Booking"</b> arată prețul pe noapte acolo și duce direct la pagina de pe Booking, când cazarea e și acolo.</p>
 ${zone}
 
 <h2 id="doar-booking">Cele ${doar.n} care sunt doar pe Booking</h2>
@@ -207,7 +208,7 @@ ${videoTabel()}
   <li><b>Cât costă taxa de intrare în parc.</b> Două surse se bat cap în cap: asociația dă 700.000 + 300.000 rupii (51 €), un site care vinde tururi dă de două ori 1.000.000 (101 €). Nu am verificat la sursa oficială.</li>
   <li><b>Dacă Melissa\u2019s Garden merită.</b> Un blog spune că e prea adânc pentru snorkeling. Pe pagina călătoriei apare în patru liste din treisprezece ca loc bun. Videoclipul de mai sus arată cum e.</li>
   <li><b>Cum e în februarie.</b> Niciunul dintre cele ${BLOGURI.length} de articole nu e scris despre februarie. Un videoclip e filmat atunci.</li>
-  <li><b>Dacă notele asociației și cele de pe Booking măsoară același lucru.</b> Korbekwan are 2,5 din 5 la asociație și 8,7 din 10 pe Booking, din 79 de păreri. Una dintre ele greșește.</li>
+  <li><b>Cât valorează o notă din stele.</b> Korbekwan avea 2,5 din 5 la asociație și 8,7 din 10 pe Booking — părea o contrazicere, dar acum se vede de ce: la asociație nota aceea vine de la <b>doi oameni</b>, pe când pe Booking sunt 79 de păreri. Aceeași problemă e peste tot în coloana „Stele".</li>
 </ul>
 
 </main>

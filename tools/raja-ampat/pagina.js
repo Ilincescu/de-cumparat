@@ -1,6 +1,15 @@
 // Construieste pagina raja-ampat-cazari.html din cele doua instantanee:
-// directorul asociatiei (155 de cazari) si Booking (60, cu preturile pe
+// directorul asociatiei (155 de cazari) si Booking (133, cu preturile pe
 // 11-14 februarie 2027).
+//
+// 27 decembrie 2026: doua cifre erau gresite si au fost refacute amindoua.
+// (1) "8 pareri" la Brar erau doar stelele; pareri scrise are 66, din 2016.
+//     Numarul adevarat se ia acum din pagina fiecarei cazari (detalii.js).
+// (2) Booking avea 60 de proprietati in instantaneu fiindca butonul "Load more
+//     results" nu fusese apasat pina la capat; sint 133.
+// Linkul de pe Booking merge acum in tabel, ca sa se poata deschide direct
+// acolo unde e mai ieftin ("aici vreau linkul de pe booking daca acolo e mai
+// ieftina", Mihai, 27 decembrie 2026).
 //
 // S-a nascut pe 26 decembrie 2026, cind Mihai a cerut "o pagina separata doar
 // pentru ramja ampat un tabel cu toate cazarile grupate pe zona" si, imediat
@@ -17,7 +26,7 @@ const path = require('path');
 
 const RAD = path.join(__dirname, '..', '..');
 const dir = JSON.parse(fs.readFileSync(path.join(RAD, 'tools/snapshots/raja-ampat-cazari-2026-12-26.json'), 'utf8'));
-const bkg = JSON.parse(fs.readFileSync(path.join(RAD, 'tools/snapshots/raja-ampat-booking-2026-12-26.json'), 'utf8'));
+const bkg = JSON.parse(fs.readFileSync(path.join(RAD, 'tools/snapshots/raja-ampat-booking-2026-12-27.json'), 'utf8'));
 
 // --- zonele, in ordinea in care conteaza pentru planul lui Mihai ---------
 const ZONE = [
@@ -90,11 +99,7 @@ for (const c of dir.cazari) {
 function tabelZona(nume, lamurire) {
   const lista = dir.cazari
     .filter((c) => c.zonaMare === nume)
-    .sort((a, b) => {
-      const na = a.pareri >= 3 ? a.nota : -1;
-      const nb = b.pareri >= 3 ? b.nota : -1;
-      return nb - na || (a.euroPeNoapte || 999) - (b.euroPeNoapte || 999);
-    });
+    .sort((a, b) => (b.pareriScrise || 0) - (a.pareriScrise || 0) || (a.euroPeNoapte || 999) - (b.euroPeNoapte || 999));
   if (!lista.length) return '';
 
   const cuPret = lista.filter((c) => c.euroPeNoapte);
@@ -102,26 +107,35 @@ function tabelZona(nume, lamurire) {
   const max = Math.max(...cuPret.map((c) => c.euroPeNoapte));
 
   let h = `<h3 id="zona-${curata(nume) || 'x'}">${esc(nume)} — ${lista.length} cazări</h3>\n`;
-  h += `<p>${lamurire} Prețurile merg de la <b>${min} €</b> la <b>${max} € pe noapte</b>, pentru doi, cu trei mese pe zi.</p>\n`;
-  h += '<table class="t3tab">\n<tr><th>Cazarea</th><th>Nota</th><th>Pe noapte</th><th>Pe Booking</th><th>Ce are</th></tr>\n';
+  h += `<p>${lamurire} Prețurile merg de la <b>${min} €</b> la <b>${max} € pe noapte</b>, pentru doi, cu trei mese pe zi. Primele din tabel sunt cele despre care au scris cei mai mulți oameni.</p>\n`;
+  h += '<table class="t3tab">\n<tr><th>Cazarea</th><th>Păreri scrise</th><th>Stele</th><th>Pe noapte</th><th>Pe Booking</th><th>Ce are</th></tr>\n';
   for (const c of lista) {
-    const nota = c.pareri
-      ? `<b>${c.nota}</b>/5<br><span class="muted">${c.pareri} ${c.pareri === 1 ? 'părere' : 'păreri'}</span>`
-      : '<span class="muted">nicio părere</span>';
+    const ps = c.pareriScrise
+      ? `<b>${c.pareriScrise}</b><br><span class="muted">${an(c.primaParere)}–${an(c.ultimaParere)}</span>`
+      : '<span class="muted">niciuna</span>';
+    const stele = c.pareri
+      ? `${c.nota}/5<br><span class="muted">de la ${c.pareri}</span>`
+      : '<span class="muted">—</span>';
     const pret = c.euroPeNoapte ? `${c.euroPeNoapte} €` : '—';
     const b = c.booking
-      ? `<b>${b_pret(c.booking)}</b><br><span class="muted">${c.booking.nota ? c.booking.nota + '/10' : 'fără notă'}${
+      ? `<a href="${c.booking.url}"><b>${b_pret(c.booking)}</b></a><br><span class="muted">${c.booking.nota ? c.booking.nota + '/10' : 'fără notă'}${
           c.booking.pareri ? ', ' + c.booking.pareri + ' păreri' : ''
         }</span>`
       : '<span class="muted">nu e</span>';
     h += `<tr><td data-l="Cazarea"><a href="${c.url}">${esc(c.nume)}</a><br><span class="muted">${esc(c.insula)}</span></td>`;
-    h += `<td class="n" data-l="Nota">${nota}</td>`;
+    h += `<td class="n" data-l="Păreri scrise">${ps}</td>`;
+    h += `<td class="n" data-l="Stele">${stele}</td>`;
     h += `<td class="n" data-l="Pe noapte">${pret}</td>`;
     h += `<td class="n" data-l="Pe Booking">${b}</td>`;
     h += `<td data-l="Ce are">${esc(dotariScurt(c.dotari))}</td></tr>\n`;
   }
   h += '</table>\n';
   return h;
+}
+
+// anul dintr-o data "2016-12-03"
+function an(d) {
+  return d ? d.slice(0, 4) : '?';
 }
 
 function b_pret(b) {
@@ -145,7 +159,7 @@ function tabelComparatie() {
     h += `<tr><td data-l="Cazarea"><a href="${x.c.url}">${esc(x.c.nume)}</a></td>`;
     h += `<td data-l="Zona">${esc(x.c.zonaMare)}</td>`;
     h += `<td class="n" data-l="Prin asociație">${x.asocCuComision} €<br><span class="muted">${x.asoc} € + comision</span></td>`;
-    h += `<td class="n" data-l="Pe Booking">${x.bk} €<br><span class="muted">${x.c.booking.nota ? x.c.booking.nota + '/10, ' + x.c.booking.pareri + ' păreri' : 'fără notă'}</span></td>`;
+    h += `<td class="n" data-l="Pe Booking"><a href="${x.c.booking.url}">${x.bk} €</a><br><span class="muted">${x.c.booking.nota ? x.c.booking.nota + '/10, ' + x.c.booking.pareri + ' păreri' : 'fără notă'}</span></td>`;
     h += `<td data-l="Diferența">${semn}</td></tr>\n`;
   }
   h += '</table>\n';
@@ -160,7 +174,7 @@ function tabelDoarBooking() {
     .sort((a, b) => (b.pareri || 0) - (a.pareri || 0));
   let h = '<table class="t3tab">\n<tr><th>Cazarea</th><th>Nota</th><th>3 nopți</th><th>Pe noapte</th></tr>\n';
   for (const b of doar) {
-    h += `<tr><td data-l="Cazarea">${esc(b.nume)}</td>`;
+    h += `<tr><td data-l="Cazarea"><a href="${b.url}">${esc(b.nume)}</a></td>`;
     h += `<td class="n" data-l="Nota">${b.nota ? '<b>' + b.nota + '</b>/10<br><span class="muted">' + b.pareri + ' păreri</span>' : '<span class="muted">fără păreri</span>'}</td>`;
     h += `<td class="n" data-l="3 nopți"><b>${b.euroTreiNopti} €</b></td>`;
     h += `<td class="n" data-l="Pe noapte">${Math.round(b.euroTreiNopti / 3)} €</td></tr>\n`;

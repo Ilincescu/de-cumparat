@@ -1,0 +1,939 @@
+{
+ "citit": "2026-12-27",
+ "sursa": "https://www.booking.com/searchresults.en-gb.html?ss=Raja+Ampat&checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&group_children=0&selected_currency=EUR&lang=en-gb",
+ "nota": "Pretul este totalul pe trei nopti (11-14 februarie 2027) pentru doi adulti, citit din contul lui Mihai, deci cu reducerile Genius. Saubaryam (7 euro) si Homestay taporaikos (12 euro) au preturi gresite in anunt. Instantaneul din 26 decembrie avea doar 60 de proprietati: butonul \"Load more results\" nu fusese apasat pina la capat.",
+ "numar": 133,
+ "cazari": [
+  {
+   "nume": "Paradise Raja Ampat",
+   "url": "https://www.booking.com/hotel/id/holiday-home-guest-hause.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 9.8,
+   "pareri": 20,
+   "euroTreiNopti": 95
+  },
+  {
+   "nume": "Batanta Panorama Homestay",
+   "url": "https://www.booking.com/hotel/id/batanta-panorama-homestay.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 9.3,
+   "pareri": 33,
+   "euroTreiNopti": 109
+  },
+  {
+   "nume": "Korbekwan Homestay",
+   "url": "https://www.booking.com/hotel/id/korbekwan-home-stay.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 8.7,
+   "pareri": 79,
+   "euroTreiNopti": 123
+  },
+  {
+   "nume": "Bakoeria Dive Resort",
+   "url": "https://www.booking.com/hotel/id/bakoeria-dive-resort.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 451
+  },
+  {
+   "nume": "Raja Ampat Blue Sea",
+   "url": "https://www.booking.com/hotel/id/raja-ampat-blue-sea.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 8.4,
+   "pareri": 184,
+   "euroTreiNopti": 105
+  },
+  {
+   "nume": "Frits Homestay",
+   "url": "https://www.booking.com/hotel/id/frits-homestay.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 9,
+   "pareri": 52,
+   "euroTreiNopti": 271
+  },
+  {
+   "nume": "Coriana Dive Resort",
+   "url": "https://www.booking.com/hotel/id/coriana-dive-resort.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 7.8,
+   "pareri": 262,
+   "euroTreiNopti": 192
+  },
+  {
+   "nume": "Kemmi Homestay Raja Ampat",
+   "url": "https://www.booking.com/hotel/id/kemmi-homestay.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 9.6,
+   "pareri": 12,
+   "euroTreiNopti": 216
+  },
+  {
+   "nume": "Hostel Misool",
+   "url": "https://www.booking.com/hotel/id/hostel-misool.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 45
+  },
+  {
+   "nume": "Gloria Dive Homestay",
+   "url": "https://www.booking.com/hotel/id/gloria-dive-homestay.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 7.6,
+   "pareri": 7,
+   "euroTreiNopti": 239
+  },
+  {
+   "nume": "Fam Homestay",
+   "url": "https://www.booking.com/hotel/id/fam-homestay.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 8,
+   "pareri": 65,
+   "euroTreiNopti": 155
+  },
+  {
+   "nume": "Beser Bay Homestay",
+   "url": "https://www.booking.com/hotel/id/beser-bay-homestay.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 8.4,
+   "pareri": 139,
+   "euroTreiNopti": 137
+  },
+  {
+   "nume": "Batanta Panorama Guest' Hause",
+   "url": "https://www.booking.com/hotel/id/batanta-panorama-gueshause.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 9.5,
+   "pareri": 66,
+   "euroTreiNopti": 190
+  },
+  {
+   "nume": "Logbond Cozy Guesthouse",
+   "url": "https://www.booking.com/hotel/id/logbond-cozy-guesthouse-kabupaten-raja-ampat.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 8.4,
+   "pareri": 20,
+   "euroTreiNopti": 142
+  },
+  {
+   "nume": "Rufas Homestay",
+   "url": "https://www.booking.com/hotel/id/rufas-homestay-kabupaten-raja-ampat1.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 7.3,
+   "pareri": 3,
+   "euroTreiNopti": 128
+  },
+  {
+   "nume": "Marwes Homestay",
+   "url": "https://www.booking.com/hotel/id/marwes-homestay-papua-barat.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 8.9,
+   "pareri": 56,
+   "euroTreiNopti": 159
+  },
+  {
+   "nume": "Tamaku homestay privat island",
+   "url": "https://www.booking.com/hotel/id/tamaku-homestay-pulau-tamagui.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 8.2,
+   "pareri": 14,
+   "euroTreiNopti": 144
+  },
+  {
+   "nume": "Angelfish Guest House Raja Ampat",
+   "url": "https://www.booking.com/hotel/id/angelfish-homestay-raja-ampat.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 7.9,
+   "pareri": 23,
+   "euroTreiNopti": 101
+  },
+  {
+   "nume": "Raflow Resort Raja Ampat",
+   "url": "https://www.booking.com/hotel/id/raflow-resort-raja-ampat.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 8.2,
+   "pareri": 69,
+   "euroTreiNopti": 335
+  },
+  {
+   "nume": "Nyanderos homestay",
+   "url": "https://www.booking.com/hotel/id/nyanderos-homestay.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 8.7,
+   "pareri": 4,
+   "euroTreiNopti": 183
+  },
+  {
+   "nume": "Ransiwor Homestay",
+   "url": "https://www.booking.com/hotel/id/ransiwor-homestay-pulau-mansuar.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 236
+  },
+  {
+   "nume": "Raja Ampat Sandy Guesthouse",
+   "url": "https://www.booking.com/hotel/id/sandy-guesthouse.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 9.3,
+   "pareri": 70,
+   "euroTreiNopti": 90
+  },
+  {
+   "nume": "Wesano Homestay Raja Ampat",
+   "url": "https://www.booking.com/hotel/id/wesano-homestay-raja-ampat.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 8.3,
+   "pareri": 24,
+   "euroTreiNopti": 149
+  },
+  {
+   "nume": "RumbepyarDiveHomeStay",
+   "url": "https://www.booking.com/hotel/id/rumbepyarhomestay.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 8,
+   "pareri": 7,
+   "euroTreiNopti": 74
+  },
+  {
+   "nume": "Kombrof Homestay Raja Ampat & Dive Center",
+   "url": "https://www.booking.com/hotel/id/kombrof-homestay-wasai.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 9,
+   "pareri": 5,
+   "euroTreiNopti": 145
+  },
+  {
+   "nume": "Isiie Homestay",
+   "url": "https://www.booking.com/hotel/id/isiie-homestay.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 10,
+   "pareri": 2,
+   "euroTreiNopti": 119
+  },
+  {
+   "nume": "Rifalda",
+   "url": "https://www.booking.com/hotel/id/rifalda.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 9,
+   "pareri": 28,
+   "euroTreiNopti": 134
+  },
+  {
+   "nume": "Homestay Tapor Aikos",
+   "url": "https://www.booking.com/hotel/id/homestay-taporaikos.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 8.3,
+   "pareri": 20,
+   "euroTreiNopti": 111
+  },
+  {
+   "nume": "Coco Huts Guest House",
+   "url": "https://www.booking.com/hotel/id/coco-huts-guest-house.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 8.1,
+   "pareri": 38,
+   "euroTreiNopti": 178
+  },
+  {
+   "nume": "Hamueco Dive Resort Raja Ampat",
+   "url": "https://www.booking.com/hotel/id/hamueco-raja-ampat.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 7.7,
+   "pareri": 77,
+   "euroTreiNopti": 241
+  },
+  {
+   "nume": "\" Wobbegong Raja Ampat \"",
+   "url": "https://www.booking.com/hotel/id/wobbegong-raja-ampat.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 7.9,
+   "pareri": 9,
+   "euroTreiNopti": 92
+  },
+  {
+   "nume": "Sawandarek Raja Ampat Bungalows",
+   "url": "https://www.booking.com/hotel/id/sawandarek-bungalows-raja-ampat.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 219
+  },
+  {
+   "nume": "Jeheli Homestay, Raja Ampat",
+   "url": "https://www.booking.com/hotel/id/jeheli-homestay-raja-ampat.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 9,
+   "pareri": 1,
+   "euroTreiNopti": 213
+  },
+  {
+   "nume": "ParfrayHomestay Raja ampat",
+   "url": "https://www.booking.com/hotel/id/parfrayhomestay-raja-ampat.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 7.4,
+   "pareri": 5,
+   "euroTreiNopti": 68
+  },
+  {
+   "nume": "Imuri Homestay Sauwandarek",
+   "url": "https://www.booking.com/hotel/id/imuri-homestay.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 8,
+   "pareri": 4,
+   "euroTreiNopti": 254
+  },
+  {
+   "nume": "Lukson Adventure",
+   "url": "https://www.booking.com/hotel/id/lukson-adventure.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 10,
+   "pareri": 2,
+   "euroTreiNopti": 274
+  },
+  {
+   "nume": "Freedom Homestay - Raja Ampat",
+   "url": "https://www.booking.com/hotel/id/freedom-homestay-raja-ampat.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 5.3,
+   "pareri": 3,
+   "euroTreiNopti": 119
+  },
+  {
+   "nume": "Raja Ampat Saukabu Homestay",
+   "url": "https://www.booking.com/hotel/id/saukabu-homestay-waisai1.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 10,
+   "pareri": 2,
+   "euroTreiNopti": 76
+  },
+  {
+   "nume": "Raja Ampat Sandy Guest House",
+   "url": "https://www.booking.com/hotel/id/sandy-guest-house-raja-ampat.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 9,
+   "pareri": 87,
+   "euroTreiNopti": 85
+  },
+  {
+   "nume": "Cozzy Saukabu Homestay",
+   "url": "https://www.booking.com/hotel/id/cozzy-saukabu-homestay.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 194
+  },
+  {
+   "nume": "Risen Raja Ampat",
+   "url": "https://www.booking.com/hotel/id/rissen-raja-ampat.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 8.5,
+   "pareri": 16,
+   "euroTreiNopti": 157
+  },
+  {
+   "nume": "manyaifun guest house",
+   "url": "https://www.booking.com/hotel/id/manyaifun-guest-house.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 9.4,
+   "pareri": 6,
+   "euroTreiNopti": 49
+  },
+  {
+   "nume": "Maricho Homestay",
+   "url": "https://www.booking.com/hotel/id/bunibah-homestay.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 8,
+   "pareri": 17,
+   "euroTreiNopti": 137
+  },
+  {
+   "nume": "Nyandetor Homestay",
+   "url": "https://www.booking.com/hotel/id/nyandetor-homestay.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 8.1,
+   "pareri": 10,
+   "euroTreiNopti": 198
+  },
+  {
+   "nume": "Nuttonton Homes",
+   "url": "https://www.booking.com/hotel/id/nuttonton-homes-kabupaten-raja-ampat.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 7.4,
+   "pareri": 6,
+   "euroTreiNopti": 415
+  },
+  {
+   "nume": "Dayan Dive Homestay Raja Ampat",
+   "url": "https://www.booking.com/hotel/id/dayan-dive-homestay-raja-ampat.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 9,
+   "pareri": 1,
+   "euroTreiNopti": 239
+  },
+  {
+   "nume": "Tarafudin Bungalow",
+   "url": "https://www.booking.com/hotel/id/sau-baryam.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 7.7,
+   "pareri": 7,
+   "euroTreiNopti": 224
+  },
+  {
+   "nume": "Ingkri Homestay Sauwandarek",
+   "url": "https://www.booking.com/hotel/id/ingkri-homestay-sauwandarek.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 194
+  },
+  {
+   "nume": "Yefkabu Homestay",
+   "url": "https://www.booking.com/hotel/id/yefkabu-homestay.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 209
+  },
+  {
+   "nume": "Marlina Homestay",
+   "url": "https://www.booking.com/hotel/id/marlina-homestay.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 7.9,
+   "pareri": 20,
+   "euroTreiNopti": 282
+  },
+  {
+   "nume": "Sampari Paradise Homestay",
+   "url": "https://www.booking.com/hotel/id/sampari-paradise-homestay-kabupaten-raja-ampat1.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 237
+  },
+  {
+   "nume": "Rara Guest House Raja Ampat",
+   "url": "https://www.booking.com/hotel/id/rara-guest-house-raja-ampat-kabupaten-raja-ampat.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 8.5,
+   "pareri": 40,
+   "euroTreiNopti": 100
+  },
+  {
+   "nume": "Yefnabi Homestay",
+   "url": "https://www.booking.com/hotel/id/yef-nabi-kecil.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 10,
+   "pareri": 2,
+   "euroTreiNopti": 266
+  },
+  {
+   "nume": "Walking Shark Guest House",
+   "url": "https://www.booking.com/hotel/id/walking-shark-guest-house.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 9.2,
+   "pareri": 8,
+   "euroTreiNopti": 122
+  },
+  {
+   "nume": "Famangkor Homestay",
+   "url": "https://www.booking.com/hotel/id/famangkor-homestay.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 7.6,
+   "pareri": 60,
+   "euroTreiNopti": 181
+  },
+  {
+   "nume": "Andau Dive Resort Raja Ampat",
+   "url": "https://www.booking.com/hotel/id/andau-resort-amp-homestay-raja-ampat.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 8.2,
+   "pareri": 104,
+   "euroTreiNopti": 838
+  },
+  {
+   "nume": "Sunrise Raja Ampat",
+   "url": "https://www.booking.com/hotel/id/sunrice-raja-ampat.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 114
+  },
+  {
+   "nume": "Intum Homestay",
+   "url": "https://www.booking.com/hotel/id/intum-homestay.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 7.9,
+   "pareri": 71,
+   "euroTreiNopti": 183
+  },
+  {
+   "nume": "Saubaryam Home stay",
+   "url": "https://www.booking.com/hotel/id/saubaryam-homestay.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 7
+  },
+  {
+   "nume": "Korpak Villa & Resort Raja Ampat",
+   "url": "https://www.booking.com/hotel/id/korpak-villa-amp-resort-raja-ampat.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 7.2,
+   "pareri": 24,
+   "euroTreiNopti": 426
+  },
+  {
+   "nume": "Yenaduak Guest House",
+   "url": "https://www.booking.com/hotel/id/yenaduak-guest-house.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 7.8,
+   "pareri": 8,
+   "euroTreiNopti": 183
+  },
+  {
+   "nume": "Yendebabo Homestay",
+   "url": "https://www.booking.com/hotel/id/yendebabo-homestay-raja-ampat1.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 7.5,
+   "pareri": 4,
+   "euroTreiNopti": 266
+  },
+  {
+   "nume": "Griya Beach Raja Ampat",
+   "url": "https://www.booking.com/hotel/id/griya-beach-raja-ampat.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 192
+  },
+  {
+   "nume": "Homestay taporaikos",
+   "url": "https://www.booking.com/hotel/id/homestay-taporaikos-kabupaten-raja-ampat.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 8.3,
+   "pareri": 12,
+   "euroTreiNopti": 12
+  },
+  {
+   "nume": "Coco Beach Homestay Raja Ampat",
+   "url": "https://www.booking.com/hotel/id/yefkabu-homestay-raja-ampat.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 10,
+   "pareri": 3,
+   "euroTreiNopti": 123
+  },
+  {
+   "nume": "Lainkalogos Glamping",
+   "url": "https://www.booking.com/hotel/id/lainkalogos-glamping.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 9,
+   "pareri": 3,
+   "euroTreiNopti": 200
+  },
+  {
+   "nume": "Raja 4 Nature Lodge",
+   "url": "https://www.booking.com/hotel/id/raja-4-nature-lodge.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 9.7,
+   "pareri": 3,
+   "euroTreiNopti": 216
+  },
+  {
+   "nume": "Keruwo Homestay",
+   "url": "https://www.booking.com/hotel/id/keruwo-homestay-waisai.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 7.2,
+   "pareri": 13,
+   "euroTreiNopti": 116
+  },
+  {
+   "nume": "Meridian Adventure Marina Club & Resort",
+   "url": "https://www.booking.com/hotel/id/meridian-adventure-marina-club-amp-resort-waisai.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 7.9,
+   "pareri": 8,
+   "euroTreiNopti": 914
+  },
+  {
+   "nume": "Nuttonton Homes",
+   "url": "https://www.booking.com/hotel/id/nuttonton-homes.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 10,
+   "pareri": 1,
+   "euroTreiNopti": 377
+  },
+  {
+   "nume": "Fam Wall Homestay",
+   "url": "https://www.booking.com/hotel/id/fam-wall-homestay.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 10,
+   "pareri": 1,
+   "euroTreiNopti": 236
+  },
+  {
+   "nume": "Novella Homestay",
+   "url": "https://www.booking.com/hotel/id/novella-homestay.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 8,
+   "pareri": 1,
+   "euroTreiNopti": 179
+  },
+  {
+   "nume": "Mangrove Reef Homestay",
+   "url": "https://www.booking.com/hotel/id/mangrove-reef-guest-house.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 8,
+   "pareri": 1,
+   "euroTreiNopti": 115
+  },
+  {
+   "nume": "Kafdarun Homestay",
+   "url": "https://www.booking.com/hotel/id/kafdarun-homestay.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 99
+  },
+  {
+   "nume": "Lagoon Homestay",
+   "url": "https://www.booking.com/hotel/id/lagoon-homestay.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 3,
+   "pareri": 1,
+   "euroTreiNopti": 149
+  },
+  {
+   "nume": "Ombar Guest House",
+   "url": "https://www.booking.com/hotel/id/coconut-kampung-manyaifun.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 9.5,
+   "pareri": 2,
+   "euroTreiNopti": 187
+  },
+  {
+   "nume": "KAINORA Guest Hause",
+   "url": "https://www.booking.com/hotel/id/kainora-guest-hause.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 116
+  },
+  {
+   "nume": "Arborek Homestay & Dive Center",
+   "url": "https://www.booking.com/hotel/id/arborek-homestay-amp-dive-center.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 4,
+   "pareri": 2,
+   "euroTreiNopti": 142
+  },
+  {
+   "nume": "Batu Lima Raja Ampat",
+   "url": "https://www.booking.com/hotel/id/batu-lima-raja-ampat.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 230
+  },
+  {
+   "nume": "\" Miguel Homestay RAJA AMPAT \"",
+   "url": "https://www.booking.com/hotel/id/miguel-homestay-kabupaten-raja-ampat.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 10,
+   "pareri": 1,
+   "euroTreiNopti": 105
+  },
+  {
+   "nume": "Mangkringkringhomestay",
+   "url": "https://www.booking.com/hotel/id/mangkringkringhomestay.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 178
+  },
+  {
+   "nume": "Sea Fans Homestay",
+   "url": "https://www.booking.com/hotel/id/sea-fans-homestay-raja-ampat.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 9.3,
+   "pareri": 3,
+   "euroTreiNopti": 179
+  },
+  {
+   "nume": "Raja4 Bungalow",
+   "url": "https://www.booking.com/hotel/id/raja4-bungalow.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 216
+  },
+  {
+   "nume": "Mantorom homestay",
+   "url": "https://www.booking.com/hotel/id/i-kwo-kwe.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 136
+  },
+  {
+   "nume": "Raja Ampat Ayem Homestay",
+   "url": "https://www.booking.com/hotel/id/raja-ampat-ayem-homestay.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 157
+  },
+  {
+   "nume": "Tarafudin Guest House",
+   "url": "https://www.booking.com/hotel/id/tarafudin-guest-house.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 9,
+   "pareri": 1,
+   "euroTreiNopti": 194
+  },
+  {
+   "nume": "\"Saporkren Village - Raja Ampat\"",
+   "url": "https://www.booking.com/hotel/id/saporkren-raja-ampat-island.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 6.3,
+   "pareri": 10,
+   "euroTreiNopti": 50
+  },
+  {
+   "nume": "Elsa Homestay",
+   "url": "https://www.booking.com/hotel/id/elsa-homestay.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 8,
+   "pareri": 2,
+   "euroTreiNopti": 224
+  },
+  {
+   "nume": "Nadi awin kamam",
+   "url": "https://www.booking.com/hotel/id/nadi-awin-kamam.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 164
+  },
+  {
+   "nume": "Sau Baryam",
+   "url": "https://www.booking.com/hotel/id/sau-baryam-raja-ampat-regency.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 143
+  },
+  {
+   "nume": "Mandarou Homestay Raja Ampat",
+   "url": "https://www.booking.com/hotel/id/mandarou-homestay-raja-ampat-saukabu.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 232
+  },
+  {
+   "nume": "Sea Whip Homestay",
+   "url": "https://www.booking.com/hotel/id/sea-whip-raja-ampat-waigeo-barat-kepulauan-kabupaten-raja-ampat.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 137
+  },
+  {
+   "nume": "NELDA Homestay",
+   "url": "https://www.booking.com/hotel/id/yenmankankan-homestay-kabupaten-raja-ampat1.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 7.3,
+   "pareri": 3,
+   "euroTreiNopti": 193
+  },
+  {
+   "nume": "Meriska Homestay Raja Ampat",
+   "url": "https://www.booking.com/hotel/id/meriska-homestay-raja-ampat.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 112
+  },
+  {
+   "nume": "Juna Homestay",
+   "url": "https://www.booking.com/hotel/id/juna-homestay.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 99
+  },
+  {
+   "nume": "Par fray homestay",
+   "url": "https://www.booking.com/hotel/id/par-fray-homestay-kabupaten-raja-ampat2.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 174
+  },
+  {
+   "nume": "Bonwau West Waigeo",
+   "url": "https://www.booking.com/hotel/id/bonwau-west-waigeo.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 233
+  },
+  {
+   "nume": "Lefrida Island Homestay",
+   "url": "https://www.booking.com/hotel/id/tara-fudin-homestay.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 133
+  },
+  {
+   "nume": "Mannyailov Blue River",
+   "url": "https://www.booking.com/hotel/id/mannyailov-resort.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 158
+  },
+  {
+   "nume": "Batanta Paradise Homestay",
+   "url": "https://www.booking.com/hotel/id/batanta-paradise-homestay-waisai.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 277
+  },
+  {
+   "nume": "West Waigeo Bungalow",
+   "url": "https://www.booking.com/hotel/id/west-waigeo-bungalow.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 166
+  },
+  {
+   "nume": "Parfray Homestay Raja Ampat",
+   "url": "https://www.booking.com/hotel/id/parfray-homestay-raja-ampat.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 6,
+   "pareri": 1,
+   "euroTreiNopti": 224
+  },
+  {
+   "nume": "Penginapan Najwa Indah",
+   "url": "https://www.booking.com/hotel/id/penginapan-najwa-indah-kabupaten-raja-ampat.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 5.8,
+   "pareri": 11,
+   "euroTreiNopti": 57
+  },
+  {
+   "nume": "Damai Homestay",
+   "url": "https://www.booking.com/hotel/id/damai-homestay-pulau-yefkabu-raja-ampat.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 134
+  },
+  {
+   "nume": "Tapordes Homestay",
+   "url": "https://www.booking.com/hotel/id/batanta-guest-house.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 5.5,
+   "pareri": 2,
+   "euroTreiNopti": 292
+  },
+  {
+   "nume": "Yenbau Homestay",
+   "url": "https://www.booking.com/hotel/id/yenbau-homestay.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 1,
+   "pareri": 1,
+   "euroTreiNopti": 179
+  },
+  {
+   "nume": "Tapor Pandera Homestay",
+   "url": "https://www.booking.com/hotel/id/tapor-pandera-homestay.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 198
+  },
+  {
+   "nume": "Alvano homestay",
+   "url": "https://www.booking.com/hotel/id/alvano-homestay-kabupaten-raja-ampat.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 89
+  },
+  {
+   "nume": "Penginapan Imelda",
+   "url": "https://www.booking.com/hotel/id/penginapan-imelda.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 3,
+   "pareri": 3,
+   "euroTreiNopti": 52
+  },
+  {
+   "nume": "Napoleon Homestay Raja Ampat",
+   "url": "https://www.booking.com/hotel/id/napoleon-homestay.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 7,
+   "pareri": 1,
+   "euroTreiNopti": 282
+  },
+  {
+   "nume": "Panun Paradise Misool",
+   "url": "https://www.booking.com/hotel/id/panun-paradise-misool.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 549
+  },
+  {
+   "nume": "Novella Guest House",
+   "url": "https://www.booking.com/hotel/id/hilda-guest-house.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 228
+  },
+  {
+   "nume": "Shark Homestay rajaampat",
+   "url": "https://www.booking.com/hotel/id/shark-homestay.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 216
+  },
+  {
+   "nume": "Shandy Sea",
+   "url": "https://www.booking.com/hotel/id/shandy-sea.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 137
+  },
+  {
+   "nume": "Diving Mansuar and home",
+   "url": "https://www.booking.com/hotel/id/diving-mansuar-and-home.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 274
+  },
+  {
+   "nume": "Sawinsrom Homestay",
+   "url": "https://www.booking.com/hotel/id/sawinsrom-homestay.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 9,
+   "pareri": 1,
+   "euroTreiNopti": 149
+  },
+  {
+   "nume": "Saleo Pesona Satu",
+   "url": "https://www.booking.com/hotel/id/saleo-pesona.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 6,
+   "pareri": 3,
+   "euroTreiNopti": 76
+  },
+  {
+   "nume": "Mangkara Guest House",
+   "url": "https://www.booking.com/hotel/id/mangkara-guest-house.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 192
+  },
+  {
+   "nume": "Raswan Homestay",
+   "url": "https://www.booking.com/hotel/id/raswan-homestay-kabupaten-raja-ampat.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 179
+  },
+  {
+   "nume": "Ina Homestay Guest House",
+   "url": "https://www.booking.com/hotel/id/ina-homestay-guest-house.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 149
+  },
+  {
+   "nume": "Dani homestay",
+   "url": "https://www.booking.com/hotel/id/dani-homestay-kabupaten-raja-ampat.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 368
+  },
+  {
+   "nume": "Firdas Bungalows",
+   "url": "https://www.booking.com/hotel/id/firdas-bungalows.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 7.6,
+   "pareri": 105,
+   "euroTreiNopti": 243
+  },
+  {
+   "nume": "de Tambower Guest House Arborek Raja Ampat",
+   "url": "https://www.booking.com/hotel/id/de-tambower-guest-house-arborek-raja-ampat.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 8.8,
+   "pareri": 4,
+   "euroTreiNopti": 61
+  },
+  {
+   "nume": "Pesona Papua Homestay",
+   "url": "https://www.booking.com/hotel/id/pesona-papua-guest-house.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 8.4,
+   "pareri": 32,
+   "euroTreiNopti": 125
+  },
+  {
+   "nume": "Amoryg Resort and Dive Raja Ampat",
+   "url": "https://www.booking.com/hotel/id/amoryg-resort-raja-ampat-raja-ampat1.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 6.2,
+   "pareri": 148,
+   "euroTreiNopti": 205
+  },
+  {
+   "nume": "Or Mandira Homestay",
+   "url": "https://www.booking.com/hotel/id/or-mandira.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 7.5,
+   "pareri": 48,
+   "euroTreiNopti": 199
+  },
+  {
+   "nume": "Citrus Homestay - Raja Ampat",
+   "url": "https://www.booking.com/hotel/id/citrus-homestay-raja-ampat.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 116
+  },
+  {
+   "nume": "Sawedi homestay",
+   "url": "https://www.booking.com/hotel/id/sawedi-homestay.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 179
+  },
+  {
+   "nume": "Or Mandira Homestay",
+   "url": "https://www.booking.com/hotel/id/or-mandira-raja-ampat.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 187
+  },
+  {
+   "nume": "Subdikar Guest Houses",
+   "url": "https://www.booking.com/hotel/id/subdikar-guest-houses.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": null,
+   "pareri": null,
+   "euroTreiNopti": 166
+  },
+  {
+   "nume": "Subdikar Guest House",
+   "url": "https://www.booking.com/hotel/id/subdikar-guest-house-manyaifun.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 2,
+   "pareri": 1,
+   "euroTreiNopti": 140
+  },
+  {
+   "nume": "The Driftwood House",
+   "url": "https://www.booking.com/hotel/id/the-driftwood-house.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 1,
+   "pareri": 1,
+   "euroTreiNopti": 448
+  },
+  {
+   "nume": "Yenanas Paradise Homestay",
+   "url": "https://www.booking.com/hotel/id/yenanas-paradise-homestay.en-gb.html?checkin=2027-02-11&checkout=2027-02-14&group_adults=2&no_rooms=1&selected_currency=EUR",
+   "nota": 8.5,
+   "pareri": 4,
+   "euroTreiNopti": 156
+  }
+ ]
+}
