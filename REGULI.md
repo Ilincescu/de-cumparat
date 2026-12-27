@@ -682,3 +682,22 @@ nopți (4–7 februarie), Mansuar 4 (7–11), Fam 3 (11–14), Gam 4 (14–18).*
 nopți. Regula care iese din asta: **împărțirea pe nopți se citește din planul pe zile,
 nicio altă pagină nu inventează alta.** Rămâne deschis că sunt tot patru baze, iar sursele
 cer cel mult trei.
+
+**Reciful de la mal e criteriul principal pentru o bază de mai multe nopți (2026-12-27).**
+Mihai: „ce ma intereseaza este sa pot face snorkeling chiar din cazare mai ales daca
+stau mai multe zile la aceea cazare, deci nu mi-ar placea sa fie banal cum a zis cineva",
+apoi „mai bine dau un pic in plus la cazare si stiu ca am corali, apa faina". Deci
+**prețul nu mai e plafon** acolo unde dormim mai multe nopți, iar semnul „recif bun" pus
+de asociație nu e dovadă: el vine de la gazdă și e doar da/nu. Dovada se ia din textele
+oaspeților, cu `node tools/raja-ampat/recif.js`, care numără pentru fiecare cazare de
+câte ori e lăudat anume reciful din față și de câte ori e plâns, și salvează părerile
+întregi în `tools/snapshots/raja-ampat-recif-<data>.json` („salveaza asta undeva la tine
+in fisiere sa nu trebuieasca sa tot citeste comentarii de pe site-uri").
+
+Ce a ieșit pe 27 decembrie, din 67 de cazări cu cel puțin 15 păreri scrise: **primele
+patru sunt toate de pe Gam** (Avinsea 36,7 %, Yengkris 29,3 %, Yenanas 24,2 %, Yenros
+21,6 %), cea mai bună de pe Kri e Turtle cu 11,4 %, iar Lumba Lumba, Yenbuba și Kri
+Guesthouse stau la 10 %. **Brar, prima pe care i-o propusesem, are o singură laudă din
+66 de păreri.** Toate plângerile despre corali albiți sau distruși în fața casei sunt de
+pe Kri. Se potrivește cu albirea din 2024–2025, care a lovit cel mai tare strâmtoarea
+Dampier (Birds Head Seascape, 23 decembrie 2024, citat verificat în pagină).
