@@ -117,7 +117,7 @@ const GRUPURI = [
   ['Toate cazările', [['toate','Din directorul asociației'],['doar-booking','Doar pe Booking']]],
   ['Pe ce mă sprijin', [['ce-spun-sursele','Ce spun sursele'],['ce-spun-cei','Ce spun cei care au fost'],['altii','Cât stau alții'],['de-citit','De citit'],['de-vazut','De văzut']]],
   ['Misool și Wayag', [['misool','De ce nu încap']]],
-  ['De pregătit', [['de-luat','Ce luăm cu noi'],['pranz','Prânzul pe barcă'],['telefon','Telefon și internet'],['pregatit','De acasă']]],
+  ['De pregătit', [['de-luat','Ce luăm cu noi'],['pranz','Prânzul pe barcă'],['telefon','Telefon și internet'],['pregatit','De acasă'],['bani-taxe','Banii și taxele']]],
   ['Ce nu știu', [['nestiute','Ce nu știu']]],
 ];
 const ORDINE = GRUPURI.flatMap(([,l]) => l.map(([id]) => id)).filter(id => id !== 'verdict');
