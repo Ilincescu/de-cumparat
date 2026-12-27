@@ -880,3 +880,19 @@ joia, în ~6 ore. A fost **oprit în aprilie 2026**, fără dată de reluare
 (`rri.co.id`, 10 aprilie 2026; `mytrip.co.id`, 22 august 2026, confirmă că e
 tot oprit). Deci regula de sus ține — sunt două vase diferite — dar „nu un vas
 de Misool" era prea tare: era și unul de Misool, numai că nu mai circulă.
+
+### Titlurile si etichetele spun ce e lucrul, nu-l descriu rasucit (2026-12-27)
+
+Mihai, despre „Citiți pe larg: Forma în care încape": „forma care incape ? e o exprimare
+ciudata si greoaie de ce tot scrii asa? modifica aceste exprimari ciudate si cauta si alte
+exprimari de pe pagina asa ciudate si schimbale cu unele mai usor de inteles".
+
+O formulare e rasucita cind cititorul trebuie s-o descifreze inainte s-o poata citi: „forma
+in care incape" in loc de „cum ar arata, zi cu zi", „ce e de fapt sub talpa" in loc de „pe ce
+calci cind intri in apa", „sursele bat planul" in loc de „sursele nu sint de acord cu planul",
+„Hotarirea 1" in loc de „pe ce insule stati". Regula e aceeasi cu cea din ~/.claude/CLAUDE.md
+despre metafore folosite ca termeni tehnici, dar se aplica si titlurilor, etichetelor de
+buton si textelor de link, nu doar propozitiilor.
+
+Un titlu bun se poate citi cu voce tare unui om care n-a vazut pagina si el intelege din prima
+despre ce e sectiunea. Daca trebuie sa adaug „adica..." dupa el, e gresit.

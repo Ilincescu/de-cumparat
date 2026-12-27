@@ -114,7 +114,7 @@ const GRUPURI = [
   ['Planul', [['verdict','Verdictul'],['zone','Ce e Raja Ampat'],['planul','Unde dormim'],['ore-raja','Cele 14 zile'],['aceeasi-iesire','Prețul ieșirilor']]],
   ['Reciful de la mal', [['recif-de-la-mal','Unde chiar e bun']]],
   ['Ce vezi acolo', [['cele-mai-bune','Cele mai bune locuri'],['ce-vedeti','Ce vezi sub apă'],['animale','Rechini și crocodili'],['locuri-harta','Harta']]],
-  ['Unde dormi', [['unde-stai','Cum aleg'],['pret-calitate','Cele mai bune, pe zone'],['trei-feluri','Cum rezervi'],['acelasi-loc','Același loc, două prețuri']]],
+  ['Unde dormi', [['unde-stai','Cum aleg'],['pret-calitate','Cele mai bune, pe zone'],['trei-feluri','Cum rezervi'],['acelasi-loc','Aceeași cazare, alt preț']]],
   ['Toate cazările', [['toate','Din directorul asociației'],['doar-booking','Doar pe Booking']]],
   ['Pe ce mă sprijin', [['ce-spun-sursele','Ce spun sursele'],['ce-spun-cei','Ce spun cei care au fost'],['altii','Cât stau alții'],['de-citit','De citit'],['de-vazut','De văzut']]],
   ['Misool și Wayag', [['misool','Tot ce am găsit']]],
@@ -186,7 +186,7 @@ ${stil}
 <main>
 <h1>Raja Ampat: unde dormi și ce trebuie știut înainte</h1>
 <p class="sub">${m.dir.cazari.length} de cazări din directorul asociației locale și ${m.bkg.cazari.length} de pe Booking, citite pe 26 și 27 decembrie 2026 · prețurile de pe Booking sunt pentru <b>11–14 februarie 2027</b>, doi adulți · partea de plan e pe <a href="raja-ampat-bali-2027.html">pagina călătoriei</a></p>
-<p class="warn"><b>Ce acoperă pagina asta și ce nu.</b> Tot ce urmează e despre <b>nordul arhipelagului</b> — strâmtoarea Dampier și împrejurimile: Waigeo, Gam, Kri, Mansuar, Arborek, Batanta, insulele Fam, Friwen. <b>Misool, în sud, are secțiunea lui la sfârșit</b> — <b>e una dintre cele patru insule mari care dau arhipelagului numele</b> (Waigeo, Batanta, Salawati, Misool — „cei patru regi") — dar <b>nu intră în niciun tabel și în niciun clasament de aici</b>, fiindcă <b>asociația pensiunilor nu acoperă sudul</b>: din cele ${m.dir.cazari.length} de cazări din director, <b>zero sunt pe Misool</b>. Deci n-am pentru ele nici prețuri comparabile, nici păreri numărate la fel. Ce am găsit e la <a href="#misool">Wayag și Misool</a>.</p>
+<p class="warn"><b>Despre ce e pagina asta.</b> Tot ce urmează e despre <b>nordul arhipelagului</b> — strâmtoarea Dampier și împrejurimile: Waigeo, Gam, Kri, Mansuar, Arborek, Batanta, insulele Fam, Friwen. <b>Misool, în sud, are secțiunea lui la sfârșit</b> — <b>e una dintre cele patru insule mari care dau arhipelagului numele</b> (Waigeo, Batanta, Salawati, Misool — „cei patru regi") — dar <b>nu intră în niciun tabel și în niciun clasament de aici</b>, fiindcă <b>asociația pensiunilor nu acoperă sudul</b>: din cele ${m.dir.cazari.length} de cazări din director, <b>zero sunt pe Misool</b>. Deci n-am pentru ele nici prețuri comparabile, nici păreri numărate la fel. Ce am găsit e la <a href="#misool">Wayag și Misool</a>.</p>
 <p class="warn"><b>👉 Dacă ați venit să hotărâți dacă mergeți și la Misool, săriți direct la <a href="#doua-planuri">Cu Misool sau fără</a></b> — cele două variante sunt acolo una lângă alta, cu ce câștigați și ce pierdeți la fiecare.</p>
 <p class="stamp"><!--stampila-->Actualizat<!--/stampila--></p>
 <nav>
@@ -226,7 +226,7 @@ ${detaliiPlan}
 </table>
 <p><b>Ce înseamnă asta pentru noi.</b> Stăm 14 nopți. Diferența dintre o pensiune bună la 50 € și Andau la 279 € este <b>peste 3.200 € pe toată șederea</b> — mai mult decât costă toate biletele de avion. Pentru asta primim aer condiționat și apă caldă, nu corali mai buni. <b>Resortul nu merită, afară de cazul în care una-două nopți de confort la sfârșit contează pentru Raluca.</b></p>
 
-<h2 id="acelasi-loc">Același loc, două prețuri</h2>
+<h2 id="acelasi-loc">Aceeași cazare, alt preț la asociație și pe Booking</h2>
 <p>Cele ${comp.n} de cazări care apar și în directorul asociației, și pe Booking. Prețul asociației e cel afișat pe noapte, înmulțit cu trei nopți, plus comisionul de 15% — adică socoteala cea mai scumpă posibilă, fiindcă nu am verificat dacă nu e deja inclus. Prețul de pe Booking e cel real pentru 11–14 februarie, din contul lui Mihai, deci cu reducerile lui.</p>
 ${comp.html}
 <p class="muted"><b>Două rânduri de citit cu grijă.</b> Saubaryam arată 7 € pe trei nopți pe Booking — e o greșeală a listării, nu o ofertă. Și prețul asociației e „de la", adică al celei mai ieftine camere, pe când Booking arată camera liberă pe datele cerute; uneori nu e aceeași cameră.</p>
@@ -362,7 +362,7 @@ ${doar.html}
   <tr><td data-l="Sursa"><a href="https://www.laidbacktrip.com/posts/raja-ampat-itinerary">Laidback Trip</a></td><td data-l="Unde a stat">Friwen, apoi Kri</td><td data-l="Ce spune"><b>La mijloc.</b> „Kri e o insulă mai aglomerată și mai mare, dar numai raportat la Raja Ampat." Reciful de pe Kri le-a plăcut. Cel mai mult însă le-a plăcut peretele Friwen: „unul dintre cele mai bune locuri de snorkeling pe care le-am văzut vreodată"</td><td data-l="Data">fără an pe pagină</td></tr>
 </table>
 
-<h3 id="unde-ma-contrazic">Cele patru locuri în care sursele bat planul</h3>
+<h3 id="unde-ma-contrazic">Cele patru lucruri în care sursele nu sunt de acord cu planul</h3>
 <table class="t3tab">
   <tr><th>Ce spun ele</th><th>Ce e în plan</th><th>Ce fac cu asta</th></tr>
   <tr><td data-l="Ce spun ele"><b>„Alegeți o bază, nu săriți din insulă în insulă."</b> Fraza e a celei care scrie cel mai apropiat de ce facem noi: „fiecare schimbare de insulă costă o barcă și o jumătate de zi". Toate itinerariile ei, de 7, 10 și 14 zile, folosesc cel mult trei baze</td><td data-l="Ce e în plan"><b>Acum trei baze în 14 nopți</b>: Gam 7, Fam 3, Mansuar 4</td><td data-l="Ce fac cu asta"><b>Rezolvat pe 27 decembrie.</b> Întâi ai zis „Scoate Waisai", dar baza de lângă Waisai era numai în tabelul de cazări, nu și în planul pe zile, deci aceea n-a scos nicio noapte. <b>Ce a scos o bază a fost mutarea pe Gam:</b> Kri nu mai e loc de dormit, ci excursie de o zi din Mansuar, insula de alături. Au rămas trei baze, cât cere sursa</td></tr>
@@ -401,7 +401,7 @@ ${doar.html}
   <tr><td data-l="Zona"><b>Vestul insulei Waigeo</b></td><td class="n" data-l="Articole"><b>0</b></td><td class="n" data-l="Filme">—</td><td data-l="Laude la recif">6,7 %</td><td data-l="În planul vostru">—</td></tr>
 </table>
 
-<h2 id="de-luat">Ce luăm cu noi: șobolani și țânțari</h2>
+<h2 id="de-luat">Ce luăm cu noi, din cauza șobolanilor și a țânțarilor</h2>
 <p>Totul de aici e citit pe 27 decembrie 2026 în părerile oaspeților de pe paginile pensiunilor și pe paginile de informații ale asociației, nu din amintire.</p>
 
 <h3 id="de-luat-sobolani">Șobolanii: cutia o dau ei, dar trebuie cerută</h3>
