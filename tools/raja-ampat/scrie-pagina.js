@@ -110,7 +110,7 @@ for (const [nume, , lamurire] of m.ZONE) zone += m.tabelZona(nume, lamurire);
 // grup, iar sectiunile din el vin una dupa alta. Daca adaugi o sectiune, pune-i
 // id-ul aici, altfel generatorul se opreste si-ti spune.
 const GRUPURI = [
-  ['Planul', [['verdict','Verdictul'],['zone','Ce e Raja Ampat'],['planul','Unde dormim'],['ore-raja','Cele 14 zile'],['aceeasi-iesire','Prețul ieșirilor'],['doua-planuri','Două forme']]],
+  ['Planul', [['verdict','Verdictul'],['doua-planuri','Cu Misool sau fără'],['zone','Ce e Raja Ampat'],['planul','Unde dormim'],['ore-raja','Cele 14 zile'],['aceeasi-iesire','Prețul ieșirilor']]],
   ['Reciful de la mal', [['recif-de-la-mal','Unde chiar e bun']]],
   ['Ce vezi acolo', [['cele-mai-bune','Cele mai bune locuri'],['ce-vedeti','Ce vezi sub apă'],['animale','Rechini și crocodili'],['locuri-harta','Harta']]],
   ['Unde dormi', [['unde-stai','Cum aleg'],['pret-calitate','Cele mai bune, pe zone'],['trei-feluri','Cum rezervi'],['acelasi-loc','Același loc, două prețuri']]],
