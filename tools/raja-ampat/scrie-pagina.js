@@ -9,6 +9,7 @@ const path = require('path');
 const m = require('./pagina.js');
 
 const RAD = path.join(__dirname, '..', '..');
+const detaliiPlan = fs.readFileSync(path.join(__dirname,'detalii-plan.html'),'utf8');
 const stil = fs
   .readFileSync(path.join(RAD, 'raja-ampat-bali-2027.html'), 'utf8')
   .match(/<style>[\s\S]*?<\/style>/)[0];
@@ -123,7 +124,7 @@ ${stil}
 <p class="warn"><b>Ce acoperă pagina asta și ce nu.</b> Tot ce urmează e despre <b>nordul arhipelagului</b> — strâmtoarea Dampier și împrejurimile: Waigeo, Gam, Kri, Mansuar, Arborek, Batanta, insulele Fam, Friwen. <b>Misool nu e aici deloc</b>, și nu fiindcă n-ar fi în Raja Ampat: <b>e una dintre cele patru insule mari care dau arhipelagului numele</b> (Waigeo, Batanta, Salawati, Misool — „cei patru regi"). Lipsește fiindcă <b>asociația pensiunilor nu acoperă sudul</b> — din cele ${m.dir.cazari.length} de cazări din director, <b>zero sunt pe Misool</b> — deci n-am pentru ele nici prețuri comparabile, nici păreri numărate la fel. Ce știu despre Misool e pe <a href="raja-ampat-bali-2027.html#ce-e-misool">pagina călătoriei</a>.</p>
 <p class="stamp"><!--stampila-->Actualizat<!--/stampila--></p>
 <nav>
-  <a href="#verdict">Verdictul</a><a href="#trei-feluri">Trei feluri de a rezerva</a><a href="#acelasi-loc">Același loc, două prețuri</a><a href="#pret-calitate">Preț–calitate, pe zone</a><a href="#toate">Toate, pe zone</a>${nav}<a href="#doar-booking">Doar pe Booking</a><a href="#recif-de-la-mal">Reciful de la mal</a><a href="#ce-spun-sursele">Ce spun sursele</a><a href="#de-luat">Ce luăm cu noi</a><a href="#pranz">Prânzul pe barcă</a><a href="#de-citit">De citit</a><a href="#de-vazut">De văzut</a><a href="#nestiute">Ce nu știu</a>
+  <a href="#verdict">Verdictul</a><a href="#ore-raja">Cele 14 zile</a><a href="#de-ce-atatea">De ce atâtea nopți</a><a href="#aceeasi-iesire">Prețul ieșirilor</a><a href="#locuri-harta">Harta</a><a href="#trei-feluri">Trei feluri de a rezerva</a><a href="#acelasi-loc">Același loc, două prețuri</a><a href="#pret-calitate">Preț–calitate, pe zone</a><a href="#toate">Toate, pe zone</a>${nav}<a href="#doar-booking">Doar pe Booking</a><a href="#recif-de-la-mal">Reciful de la mal</a><a href="#ce-spun-sursele">Ce spun sursele</a><a href="#de-luat">Ce luăm cu noi</a><a href="#pranz">Prânzul pe barcă</a><a href="#de-citit">De citit</a><a href="#de-vazut">De văzut</a><a href="#nestiute">Ce nu știu</a>
 </nav>
 
 <div class="warn" id="verdict">
@@ -134,6 +135,7 @@ ${stil}
   <p><b>A treia, și cea care a schimbat planul: baza principală s-a mutat de pe Kri pe Gam.</b> Pe 27 decembrie am citit întregi toate cele 18 articole de mai jos, apoi am numărat în părerile oaspeților de la 67 de cazări cât de des e lăudat anume reciful din fața casei. <b>Primele patru sunt toate de pe Gam, cu 22–37 %; cea mai bună de pe Kri e la 11,4 %</b>. Dar pe zone se vede că <b>nu insula hotărăște, ci fâșia de recif</b>: sudul aceleiași insule Gam stă mai prost decât Kri, la 6,9 % din 1.135 de păreri. Kri nu pierde fiindcă e rea, ci fiindcă <b>n-are niciun loc care să iasă în evidență</b>, la cele mai mari prețuri din plan. Mihai a hotărât în aceeași zi: „Da, mută pe Gam". <b>Kri rămâne în plan, dar ca excursie de o zi</b>, nu ca loc de dormit. Cifrele sunt la <a href="#recif-de-la-mal">Reciful din fața cazării</a>, taberele din articole la <a href="#ce-spun-sursele">Ce spun sursele</a>.</p>
 </div>
 
+${detaliiPlan}
 <h2 id="trei-feluri">Trei feluri de a rezerva, și ce înseamnă fiecare</h2>
 <table class="t3tab">
   <tr><th>Felul</th><th>Cât costă</th><th>Ce iei pe banii ăia</th><th>Ce te enervează</th></tr>
