@@ -727,7 +727,11 @@ prea scurtă.** Unele pensiuni leagă un PDF cu prețurile lor în blocul „Act
 pagina de la asociație. Yenros, de pe aceeași coastă de est a insulei Gam, are una:
 `Yenros-Homestay-Trip-Pricelist-October-2026.pdf` (textul dinăuntru e datat august 2026).
 Deci **înainte să scriu „nu se poate ști", caut linkurile de PDF din pagina cazării și din
-cele vecine de pe aceeași insulă.**
+cele vecine de pe aceeași insulă.** Pe 27 decembrie am scris `tools/raja-ampat/preturi-excursii.js`,
+care caută în toate cele 155 de pagini: **47 de liste**, datele în
+`tools/snapshots/raja-ampat-preturi-excursii-2026-12-27.json`, fișierele în
+`tools/snapshots/preturi-excursii/`. **Lumba Lumba publică una** — afirmasem pe pagină că nu,
+și era greșit. Yengkris, Gloria Dive și Sawedi chiar nu publică.
 
 Ce a ieșit, prețuri pe barcă de maximum 4 locuri, plecare de pe Gam: Cape Kri + bancul de
 nisip + pontonul Yenbuba **1.300.000 (66 €)**; Arborek Manta Point **1.500.000 (76 €)**;
