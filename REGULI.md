@@ -796,3 +796,47 @@ Ce rămâne totuși: **un fapt corectat se scrie corect, pur și simplu** — nu
 nou, nu numărul vechi plus explicația. Și rămâne ce spune cât de sigur e un
 lucru („neconfirmat", „o singură relatare", „n-am găsit"), fiindcă aia e despre
 date, nu despre mine. Istoria corecturii stă în commit, unde îi e locul.
+
+## Planul cu Misool se scrie pe orarul asociației, nu pe blog (2026-12-27)
+
+Mihai, după ce i-am arătat ce am găsit la surse: **„rescrie-l pe o cursa"**.
+
+Planul cu Misool era construit pe un blog care se numește pe sine „în 2026" și
+care dă **două curse pe săptămână** (KM Terubuk dus luni seara, KM Fajar Indah II
+întors vineri dimineața). Operatorul nu confirmă asta nicăieri.
+
+Ce am citit eu pe 27 decembrie 2026, direct din pagină, cu `curl`:
+
+- Pagina de Misool a asociației (`stayrajaampat.com/ultimate-raja-ampat-guide/raja-ampat-islands/misool-kofiau-salawati/`),
+  **actualizată 8 octombrie 2026, nu mai publică niciun orar**: scrie
+  „call one of the homestays listed below for the latest Misool ferry schedules".
+- Singurele ore rămase la ea sunt într-un **răspuns al ei din 3 octombrie 2023**:
+  vas lent (Fajar Indah sau Fajar Mulia), **Sorong → Misool (Yellu) luni 23:00,
+  sosire marți 07:00; Misool → Sorong joi 18:00, sosire vineri 03:00**. O singură
+  cursă dus-întors pe săptămână.
+
+**Regula:** planul se scrie pe orarul asociației, fiindcă e singurul care vine de
+la o sursă care stă acolo. Blogul rămâne în tabelul celor trei orare, ca variantă,
+nu ca temei. Dacă vreodată se confirmă două curse (de la operator sau de la o
+pensiune, pe WhatsApp), se rescrie înapoi — și se scrie de unde vine confirmarea.
+
+**Ce schimbă asta, și de ce contează:** cu o singură cursă, întoarcerea e numai
+joia. Dacă vasul de joi 11 nu pleacă, următorul e joi 18 la 18:00, deci Sorong
+vineri 19 la 03:00 — **o zi după zborul spre Bali**. Planul ajunge să atârne de
+barca privată de rezervă (760–1.520 €). Asta se scrie pe pagină, nu se ascunde.
+
+## Express Bahari e feribotul de Waisai, nu un vas de Misool (2026-12-27)
+
+Pe pagină scria „Expresul rapid Bahari Express **nu mai circulă**". Fals.
+`oceanearthtravels.com/travel-tips/sorong-waisai-ferry-schedule-2026`, actualizat
+în noiembrie 2026 după anunțul operatorului **PT Belibis Papua Mandiri** (în
+vigoare din 26 ianuarie 2026), scrie că vasul rapid **Express Bahari face
+Sorong ↔ Waisai în fiecare zi a anului**: noiembrie–martie de două ori pe zi,
+la 09:00 și 14:00; aprilie–octombrie o singură dată, la 14:00.
+
+Ce spusese asociația, în februarie 2023, era că „n-a mai auzit nimic" despre un
+**vas rapid spre Misool** — altă rută, alt vas, și o afirmație mult mai slabă.
+De acolo venea confuzia.
+
+**Regula:** când o sursă pomenește un vas, se scrie și ruta lui. „Expresul" de pe
+ruta Waisai și „expresul" de pe ruta Misool sunt două lucruri diferite.
