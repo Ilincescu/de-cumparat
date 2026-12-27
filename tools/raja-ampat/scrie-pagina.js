@@ -122,7 +122,7 @@ ${stil}
 <p class="sub">${m.dir.cazari.length} de cazări din directorul asociației locale și ${m.bkg.cazari.length} de pe Booking, citite pe 26 și 27 decembrie 2026 · prețurile de pe Booking sunt pentru <b>11–14 februarie 2027</b>, doi adulți · partea de plan e pe <a href="raja-ampat-bali-2027.html">pagina călătoriei</a></p>
 <p class="stamp"><!--stampila-->Actualizat<!--/stampila--></p>
 <nav>
-  <a href="#verdict">Verdictul</a><a href="#trei-feluri">Trei feluri de a rezerva</a><a href="#acelasi-loc">Același loc, două prețuri</a><a href="#pret-calitate">Preț–calitate, pe zone</a><a href="#toate">Toate, pe zone</a>${nav}<a href="#doar-booking">Doar pe Booking</a><a href="#de-luat">Ce luăm cu noi</a><a href="#de-citit">De citit</a><a href="#de-vazut">De văzut</a><a href="#nestiute">Ce nu știu</a>
+  <a href="#verdict">Verdictul</a><a href="#trei-feluri">Trei feluri de a rezerva</a><a href="#acelasi-loc">Același loc, două prețuri</a><a href="#pret-calitate">Preț–calitate, pe zone</a><a href="#toate">Toate, pe zone</a>${nav}<a href="#doar-booking">Doar pe Booking</a><a href="#de-luat">Ce luăm cu noi</a><a href="#pranz">Prânzul pe barcă</a><a href="#de-citit">De citit</a><a href="#de-vazut">De văzut</a><a href="#nestiute">Ce nu știu</a>
 </nav>
 
 <div class="warn" id="verdict">
@@ -227,6 +227,20 @@ ${doar.html}
   <tr><td data-l="De luat"><b>Bandă adezivă lată</b></td><td data-l="Pentru ce">Pentru o gaură în plasă, dacă nu se poate schimba bungaloul</td></tr>
 </table>
 <p class="muted"><b>Ce scrie asociația despre boli, pe pagina lor medicală.</b> Malaria există în insule, dar riscul la pensiunile de pe <b>Mansuar, Kri, Gam și Arborek e relativ mic</b>, fiindcă nu sunt mulți purtători și sunt surprinzător de puțini țânțari. <b>Dengue și encefalita japoneză</b> au fost raportate; împotriva dengue nu există decât evitarea înțepăturilor, pentru encefalită există vaccin. Despre tratamentul preventiv de malarie ei spun doar că mulți care stau puțin aleg să nu-l ia și n-au pățit nimic — <b>asta e o întrebare pentru un medic de medicina călătoriei, nu pentru pagina asta.</b></p>
+
+<h2 id="pranz">Prânzul când ieși cu barca toată ziua</h2>
+<p><b>Gazdele dau prânz la pachet, și e un lucru obișnuit — dar trebuie cerut din ziua dinainte.</b> Nu scrie nicăieri pe paginile de informații ale asociației; se vede numai din părerile oaspeților, citite pe 27 decembrie 2026. Cineva de la Kri Guesthouse scrie chiar că i-ar fi prins bine o lămurire de două minute la sosire, despre orele meselor și despre cum se cere pachetul.</p>
+<table class="t3tab">
+  <tr><th>Pensiunea</th><th>Ce scriu oaspeții</th></tr>
+  <tr><td data-l="Pensiunea"><a href="https://www.stayrajaampat.com/accommodation/brar-homestay/">Brar</a>, Kri</td><td data-l="Ce scriu oaspeții">„niciun fel de problemă cu pregătirea pachetelor de prânz"</td></tr>
+  <tr><td data-l="Pensiunea"><a href="https://www.stayrajaampat.com/accommodation/kri-guesthouse/">Kri Guesthouse</a>, Kri</td><td data-l="Ce scriu oaspeții">„ne-au pregătit pachete de prânz când am mers în excursie de o zi". Altcineva: „pachetele erau întotdeauna foarte bune când eram plecați toată ziua"</td></tr>
+  <tr><td data-l="Pensiunea"><a href="https://www.stayrajaampat.com/accommodation/yenbuba-homestay/">Yenbuba</a>, Kri</td><td data-l="Ce scriu oaspeții">„îți pregătesc un pachet bun dacă pleci în excursie de o zi". Altcineva: „niciodată n-a fost o problemă să primim micul dejun mai devreme sau un pachet de prânz"</td></tr>
+  <tr><td data-l="Pensiunea"><a href="https://www.stayrajaampat.com/accommodation/turtle-homestay/">Turtle</a>, Kri</td><td data-l="Ce scriu oaspeții">„se putea cere un pachet de prânz dacă erai plecat toată ziua". Altcineva: „eu n-am apucat să-l mănânc, dar i-am văzut pe ceilalți — era un ospăț, mai variat și mai sănătos decât la alte pensiuni"</td></tr>
+  <tr><td data-l="Pensiunea"><a href="https://www.stayrajaampat.com/accommodation/nyandetor-homestay/">Nyandetor</a>, Friwen</td><td data-l="Ce scriu oaspeții">„Ekis și familia lui ne-au gătit mâncare vegetariană grozavă și ne-au pregătit și pachete de prânz" — <b>singura părere care leagă pachetul de mâncarea vegetariană</b></td></tr>
+  <tr><td data-l="Pensiunea"><a href="https://www.stayrajaampat.com/accommodation/corepen-dive-homestay/">Corepen</a>, Gam</td><td data-l="Ce scriu oaspeții">„ieșeam în fiecare zi, cu ghizi foarte buni și cu pachete de prânz bune"</td></tr>
+  <tr><td data-l="Pensiunea"><a href="https://www.stayrajaampat.com/accommodation/lumba-lumba-guesthouse/">Lumba Lumba</a>, Kri</td><td data-l="Ce scriu oaspeții"><b>Niciunul dintre cele 279 de texte de pe pagina ei nu pomenește pachetul de prânz</b> (păreri plus răspunsurile gazdei). Nu înseamnă că nu se face — înseamnă că la ea nu am dovadă, deci se întreabă</td></tr>
+</table>
+<p class="muted">Ce nu se vede din păreri: dacă pachetul se plătește separat sau intră în cele trei mese pe zi care sunt oricum incluse în preț. Nimeni nu scrie că a plătit în plus, dar nici invers.</p>
 
 <h2 id="de-citit">De citit înainte de hotărâre</h2>
 <p>${BLOGURI.length} de articole, deschise și verificate pe 26 decembrie 2026. Unde data nu se vede pe pagină, am scris de unde am luat-o. „Are linkuri din care câștigă" înseamnă că site-ul ia un comision dacă rezervi prin el, fără să vândă el însuși excursii.</p>
