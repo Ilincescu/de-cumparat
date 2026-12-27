@@ -47,6 +47,33 @@ Ultimele două pleacă **joi seara**, nu miercuri, și ajung **vineri dimineața
 Un singur lucru de corectat față de pagină: în noaptea aia nu e un singur zbor direct, ci **două** —
 Garuda la 00:10 și Batik la 00:30. Amândouă ajung în Sorong dimineața, la timp pentru feribotul de 09:00.
 
+### Dacă 15 kg ajung: ce se economisește de fapt în aceeași noapte
+
+Întrebarea e bună, dar zborul Sriwijaya de 187 € **nu ajunge la timp**: pleacă joi 4 la 22:15 și
+aterizează **vineri 5 la 07:00**. Pierdeți joi întreagă în Raja Ampat și plătiți o noapte de pensiune
+în plus, deci cei 170 € economisiți se duc înapoi.
+
+Am căutat varianta corectă — plecare **miercuri 3 seara**, sosire joi 4 dimineața, la timp pentru
+feribotul de 09:00. Ea există, dar nu la Sriwijaya:
+
+| Varianta | Pleacă | Ajunge | Cum | Bagaj | De om | Pentru doi | Cât economisiți | Link |
+|---|---|---|---|---|---|---|---|---|
+| **Garuda, direct** | joi 4, 00:10 | joi 4, 06:20 | direct, 4 h 10 min | 23 kg | 272 € | **543 €** | — | [tiket.com](https://www.tiket.com/id-id/flights/search?d=CGK&dType=AIRPORT&a=SOQ&aType=AIRPORT&class=economy&adult=2&child=0&infant=0&type=depart&date=2027-02-04&others=DIRECT&sort=recommended) |
+| Lion Air | miercuri 3, 21:30 | joi 4, 06:00 | Makassar 1 h 45 min; 6 h 30 min în total | **10 kg** | 229 € | **457 €** | 86 € | [tiket.com](https://www.tiket.com/id-id/flights/search?d=CGK&dType=AIRPORT&a=SOQ&aType=AIRPORT&class=economy&adult=2&child=0&infant=0&type=depart&date=2027-02-03&sort=cheapest) |
+| Sriwijaya + Lion Air | miercuri 3, **14:25** | joi 4, 06:00 | Makassar; 13 h 35 min în total | 15 kg pe Sriwijaya, **10 kg pe Lion** | 228 € | **456 €** | 87 € | [Traveloka](https://www.traveloka.com/en-id/flight/fullsearch?ap=CGK.SOQ&dt=03-02-2027.null&ps=2.0.0&sc=ECONOMY) |
+
+**Deci economia reală e 86 €, nu 170 €**, și niciuna dintre variante nu dă 15 kg pe tot drumul:
+cea de la Lion dă **10 kg**, iar cea mixtă are o bucată de Lion, tot cu 10 kg. Ultima o vede numai
+Traveloka; pe tiket.com nu apare, deci e de verificat înainte s-o socotiți.
+
+Ce dați pe cei 86 €: două ore și douăzeci în plus pe drum, o schimbare de avion la Makassar pe la
+**miezul nopții**, și 13 kg de bagaj de cală mai puțin. Dacă depășiți 10 kg, bagajul în plus la Lion
+Air se plătește pe kilogram la ghișeu și poate înghiți singur toată diferența. Varianta de la 14:25
+vă mai ia și jumătate din ultima zi în Jakarta.
+
+**Dacă plecați cu rucsacuri și vă încadrați sigur în 10 kg de om**, Lion Air de la 21:30 e o alegere
+corectă și păstrează planul neatins. Dacă e vorba de valize cu echipament de snorkeling, nu.
+
 ## 2. Sorong → Bali, joi 18 februarie
 
 | Companie | Pleacă | Ajunge | Cum | Bagaj | Preț de om | Preț pentru doi | Unde se cumpără |
@@ -93,6 +120,111 @@ umple avionul, iar pe ruta asta zboară două companii, nu șase.
 - **Skyscanner.** Nu l-am deschis.
 - **Dacă biletul Turkish e într-adevăr plătit.** Am luat-o de pe pagina călătoriei, nu dintr-o
   confirmare de rezervare.
+
+## 3. Feribotul din Sorong, verificat pe 27 decembrie
+
+Nava e **Express Bahari**, un feribot rapid, iar operatorul e **PT Belibis Papua Mandiri**. Drumul
+ține **circa 2 ore**. Nu există rezervare online: biletul se ia la ghișeul din port în ziua
+călătoriei, cu numerar, card sau QRIS. Pleacă din **Pelabuhan Rakyat**, portul public din Sorong.
+
+| Sens | Zile | Plecări | Ce spune sursa | Sursa și data ei |
+|---|---|---|---|---|
+| Sorong → Waisai | în fiecare zi | **09:00 și 14:00** | orarul e valabil de la 1 septembrie 2026 „până la noi ordine" | [stayrajaampat, „How to get to Raja Ampat"](https://www.stayrajaampat.com/ultimate-raja-ampat-guide/information/how-to-get-to-raja-ampat/), pagină actualizată 27 august 2026 |
+| Waisai → Sorong | în fiecare zi | **09:00 și 14:00** | același orar, în ambele sensuri | [stayrajaampat](https://www.stayrajaampat.com/ultimate-raja-ampat-guide/information/how-to-get-to-raja-ampat/), 27 august 2026 |
+| Amândouă, noiembrie – martie | în fiecare zi | **09:00 și 14:00** | în sezonul înalt merge de două ori pe zi | [Ocean Earth Travels](https://www.oceanearthtravels.com/travel-tips/sorong-waisai-ferry-schedule-2026), articol din 16 februarie 2026, actualizat în noiembrie 2026; orele din anunțul oficial al operatorului, în vigoare de la 26 ianuarie 2026 |
+| Amândouă, aprilie – octombrie | în fiecare zi | **numai 14:00** | în restul anului cursa de dimineață nu există deloc | [Ocean Earth Travels](https://www.oceanearthtravels.com/travel-tips/sorong-waisai-ferry-schedule-2026), noiembrie 2026 |
+| Pe sărbătorile indoneziene | — | de obicei **numai 14:00** | „Usually, only the 1400 departures operate" | [stayrajaampat](https://www.stayrajaampat.com/ultimate-raja-ampat-guide/information/how-to-get-to-raja-ampat/), 27 august 2026 |
+
+**Amândouă sursele dau același lucru pentru februarie 2027: două curse pe zi, la 09:00 și la 14:00,
+în ambele sensuri.** Deci orarul scris pe pagina călătoriei e confirmat.
+
+### 18 februarie nu e sărbătoare — zbor și feribot sunt amândouă în siguranță din partea asta
+
+Asta era întrebarea cu adevărat importantă, fiindcă pe sărbători ar merge doar cursa de 14:00, iar cu
+ea se pierde avionul. **Nu e cazul.** Lista oficială pe 2027, hotărârea comună a trei ministere
+(numerele 1205/2026, 3/2026 și 2/2026), are în toată luna februarie doar două zile:
+
+| Data | Ce e |
+|---|---|
+| vineri 5 februarie 2027 | zi liberă legată, pentru Anul Nou Chinezesc |
+| sâmbătă 6 februarie 2027 | Anul Nou Chinezesc, sărbătoare națională |
+
+**Nici 4, nici 18 februarie nu sunt sărbători și nici zile libere legate.** Lista e
+[aici](https://www.antaranews.com/berita/5931974/daftar-libur-nasional-dan-cuti-bersama-2027-simak-dan-tandai),
+articol din 22 decembrie 2026. Următoarea sărbătoare după 6 februarie e Nyepi, luni 8 martie, adică
+după ce plecați din Indonezia.
+
+Rămâne în picioare singurul risc real: **operatorul schimbă orarul când vrea și anunță cu câteva zile
+înainte.** Ocean Earth Travels o spune direct — data la care se trece de la un orar la altul nu o
+știe nimeni din afara companiei și se mută de la an la an.
+
+### Prețul biletului: cele două surse nu spun același lucru
+
+| Bilet | stayrajaampat, 27 august 2026 | Ocean Earth Travels, noiembrie 2026 |
+|---|---|---|
+| Loc normal | 200.000 Rp = **10,15 €** (54 lei) | 137.000 Rp = **6,95 €** (37 lei) |
+| VIP, cabină cu aer condiționat | 300.000 Rp = **15,22 €** (81 lei) | 262.000 Rp = **13,29 €** (71 lei) |
+
+Nu aleg eu între ele. Prima sursă spune explicit că acelea sunt prețurile **pentru vizitatori
+străini**, ceea ce ar explica diferența. Oricum ar fi, sunt sume mici și se plătesc pe loc.
+Peste bilet se mai plătește o taxă de îmbarcare: 12.000 de rupii la Sorong și 5.000 la Waisai.
+
+### Ce s-a schimbat sau se contrazice față de ce scrie pe pagina călătoriei
+
+1. **„Bahari Express nu mai circulă" nu se mai confirmă.** Ocean Earth Travels, actualizat în
+   noiembrie 2026, scrie că **Express Bahari este chiar nava** care face ruta în fiecare zi. Nu pot
+   spune care are dreptate; le dau pe amândouă.
+2. **Prețul biletului** diferă între cele două surse, vezi tabelul de mai sus. Pagina are cifrele de
+   pe stayrajaampat.
+3. **Restul se confirmă:** zilnic la 09:00 și 14:00, două ore de drum, numai 14:00 pe sărbători,
+   taxele de port de 12.000 și 5.000 de rupii.
+4. **Ghișeul de permise la 11:00 și 16:00** nu l-am recitit azi — nu e pe pagina de transport pe care
+   am citit-o.
+
+### O plasă de siguranță pe care pagina n-o are: avionul mic de joi
+
+Dacă pe 18 februarie feribotul de 09:00 nu merge, **există un zbor Waisai → Sorong exact în ziua
+aia**, fiindcă 18 februarie e o joi. E o cursă subvenționată de stat, cu avion mic, de pe aeroportul
+Marinda din Waisai, și nu merge direct: trece prin Kabare.
+
+| Bucata | Zile | Ore | Preț de om |
+|---|---|---|---|
+| Waisai → Kabare | luni și joi | 08:25 – 08:50 | 199.270 Rp = **10,11 €** (54 lei) |
+| Kabare → Sorong | luni și joi | 09:05 – 09:35 | 271.970 Rp = **13,80 €** (74 lei) |
+| **Tot drumul** | | **08:25 – 09:35** | 471.240 Rp = **23,91 €** (128 lei) |
+
+Ajunge în Sorong la 09:35, cu aproape patru ore înainte de zborul Garuda de 13:30 — mai devreme decât
+feribotul, și mai ieftin decât o noapte de hotel pierdută. [Afișul aeroportului Marinda](https://www.stayrajaampat.com/wp-content/uploads/2014/04/Susi_Air_January_2026_Raja_Ampat_Flight_Schedule.jpg).
+
+Trei lucruri de verificat înainte să vă bazați pe el: afișul e cel **pe 2026** și scrie el însuși că
+programul se poate schimba oricând; bagajul e de **15 kg** de persoană, mai puțin decât aveți; și
+cere **buletin indonezian** la rezervare, nu știu dacă pașaportul ține loc. Deci e o variantă de
+întrebat, nu una pe care s-o socotiți sigură.
+
+### Vapoarele spre Misool: asociația nu mai publică niciun orar
+
+Pagina lor despre Misool, [actualizată pe 8 octombrie 2026](https://www.stayrajaampat.com/ultimate-raja-ampat-guide/raja-ampat-islands/misool-kofiau-salawati/),
+**nu mai are tabel cu orarul**. Scrie doar să sunați pensiunile din Misool sau ghizii din Sorong
+pentru orarul la zi. Singurele ore scrise acolo azi sunt într-un răspuns al lor din **3 octombrie 2023**:
+
+| Sens | Când | Durata |
+|---|---|---|
+| Sorong → Misool (Yellu), vapor lent Fajar Indah sau Fajar Mulia | în fiecare luni, plecare 23:00, sosire marți 07:00 | 8 ore |
+| Misool (Yellu) → Sorong | în fiecare joi, plecare 18:00, sosire vineri 03:00 | 9 ore |
+
+**Asta e o singură cursă dus-întors pe săptămână, nu două.** Pagina călătoriei scrie KM Terubuk lunea
+și KM Fajar Indah II marțea, adică două curse — varianta aia nu apare pe pagina asociației așa cum e
+ea azi, iar numele „KM Terubuk" nu apare deloc. Le scriu pe amândouă cu datele lor, nu aleg.
+
+Despre vasul rapid **Marina Express**: singura mențiune e într-un răspuns din **14 aprilie 2018**, iar
+în același răspuns asociația spune că orarele spre Misool nu sunt publicate nicăieri online și se
+schimbă fără anunț. Deci nu e o sursă pe care se poate pune bază în 2027.
+
+### Ce rămâne de confirmat, și cine o face
+
+Confirmarea pe WhatsApp cu operatorul o faci tu — contactul e în memoria proiectului și nu intră în
+repo, fiindcă repo-ul e public. Două momente, nu unul: **cu două-trei săptămâni înainte** și **din
+nou pe 17 februarie seara**, fiindcă schimbarea se anunță cu câteva zile înainte.
 
 ## Surse
 
