@@ -20,7 +20,12 @@ const path = require('path');
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)';
 
 // Zonele in care planul doarme mai multe nopti. In rest nu conteaza reciful de la mal.
-const ZONE_PLAN = /kri|mansuar|gam|fam|friwen|waigeo/i;
+// Batanta si Arborek au intrat pe 27 decembrie 2026, la intrebarea lui Mihai
+// "cauta atunci si despre Batanta si Arborek date despre recif si daca e mai
+// bine de stat aici decat ce am acum": patru din cele 18 articole au dormit pe
+// Batanta si trei pe Arborek, mai multe decit pe Fam sau pe Mansuar, iar
+// tabelul lor era gol.
+const ZONE_PLAN = /kri|mansuar|gam|fam|friwen|waigeo|batanta|arborek/i;
 const PRAG_PARERI = 15;
 
 // Cuvinte care arata ca fraza e chiar despre apa din fata cazarii, nu despre
@@ -31,8 +36,17 @@ const DESPRE_RECIF =
   /house ?reef|home ?reef|reef in front|in front of the (?:homestay|house|bungalow|jetty|guesthouse)|snorkel\w* (?:in front|from the (?:beach|jetty|shore|pier))|off the (?:beach|jetty)|coral garden|reef drop ?off|at (?:the|our) (?:jetty|doorstep|door ?step)|right (?:in front|outside) (?:of )?(?:the|our)/i;
 
 // Fraze de care nu avem nevoie: vorbesc de alte locuri, nu de reciful de acasa.
-const ALTUNDEVA =
-  /cape kri|manta|piaynemo|arborek|melissa|mioskon|sauwandarek|blue magic|sardine|day trip|boat trip|we went to|took us to/i;
+// Numele de locuri care arata ca fraza e despre o iesire cu barca. Dar un nume
+// nu inseamna "altundeva" cind cazarea e chiar acolo: pe o pensiune de pe
+// Arborek, "the reef in front of Arborek" e tocmai reciful de acasa. De aceea
+// lista se construieste pentru fiecare cazare, fara numele insulei ei.
+const LOCURI_ALTUNDEVA = ['cape kri','manta','piaynemo','arborek','melissa','mioskon','sauwandarek','blue magic','sardine'];
+const MERSUL_ACOLO = /day trip|boat trip|we went to|took us to/i;
+function altundeva(insula) {
+  const loc = String(insula || '').toLowerCase();
+  const lista = LOCURI_ALTUNDEVA.filter((x) => !loc.includes(x));
+  return new RegExp(lista.join('|') + '|' + MERSUL_ACOLO.source, 'i');
+}
 
 const LAUDA =
   /\b(amazing|incredible|stunning|spectacular|fantastic|best|beautiful|pristine|healthy|rich|abundant|colou?rful|paradise|unbelievable|breathtaking|superb|excellent|great|wonderful|perfect|untouched|thriving)\b/i;
@@ -82,7 +96,8 @@ function pareri(html) {
   return texte;
 }
 
-function frazeDespreRecif(texte) {
+function frazeDespreRecif(texte, insula) {
+  const ALTUNDEVA = altundeva(insula);
   const laude = [];
   const plingeri = [];
   for (const t of texte) {
@@ -147,7 +162,7 @@ async function ia(url) {
         continue;
       }
       const texte = pareri(html);
-      const { laude, plingeri } = frazeDespreRecif(texte);
+      const { laude, plingeri } = frazeDespreRecif(texte, c.insula || c.zona);
       rezultat.push({
         nume: c.nume,
         url: c.url,
