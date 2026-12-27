@@ -74,6 +74,46 @@ vă mai ia și jumătate din ultima zi în Jakarta.
 **Dacă plecați cu rucsacuri și vă încadrați sigur în 10 kg de om**, Lion Air de la 21:30 e o alegere
 corectă și păstrează planul neatins. Dacă e vorba de valize cu echipament de snorkeling, nu.
 
+### Varianta cealaltă: acceptați că ajungeți vineri și mai stați o zi în Jakarta
+
+Asta schimbă întrebarea. Nu mai e „ce zbor luăm în aceeași noapte", ci **o zi pe Gam în schimbul
+unei zile în Jakarta, plus vreo 170 €**. Socoteala pe bani, cu cele două nopți puse una lângă alta:
+
+| Ce se schimbă | Cât, pentru doi |
+|---|---|
+| Zborul: Sriwijaya 374 € în loc de Garuda 543 € | **−169 €** |
+| O noapte în plus la hotelul din Jakarta, noaptea de 3 spre 4 | +32 € ieftin, +41 € mai confortabil |
+| O noapte mai puțin la Yengkris pe Gam (6 nopți în loc de 7) | **−59 €**, și ea cu trei mese incluse |
+| Mâncarea pe ziua în plus din Jakarta, care pe Gam era inclusă | +, n-am o cifră verificată |
+
+**Deci cifra ta de 170 € e corectă pentru varianta asta**, fiindcă noaptea de pensiune pe care o
+pierdeți e mai scumpă decât noaptea de hotel pe care o plătiți. Corecția mea de 86 € era pentru
+varianta care ajunge tot joi dimineața, nu pentru asta.
+
+Banii nu sunt problema. Trei lucruri sunt:
+
+1. **Vineri 5 februarie e zi liberă legată.** Pe sărbătorile indoneziene feribotul merge de obicei
+   doar la 14:00. Ați ateriza la 07:00 exact în dimineața aia: dacă nu merge cursa de 09:00,
+   așteptați până la 14:00, ajungeți la Waisai la 16:00 și faceți barca spre Gam pe înserat, unde
+   curentul vine abia de la apus. N-am găsit nicăieri scris dacă operatorul tratează o zi liberă
+   legată la fel ca pe o sărbătoare propriu-zisă — Anul Nou Chinezesc e sâmbătă 6 — deci e un risc
+   pe care nu-l pot nici confirma, nici elimina.
+2. **Dacă zborul de joi seara se anulează, pierdeți două zile, nu una.** Garuda nu zboară deloc
+   vineri 5 și duminică 7; următorul direct e sâmbătă 6, cel de zi, care ajunge după ultimul feribot.
+3. **Ziua pe care o câștigați e în Jakarta, în vârful sezonului ploios**, într-un oraș în care aveți
+   deja două zile pline și în care pe 19 decembrie inundațiile au tăiat 25 de rute de autobuz. Ziua
+   pe care o pierdeți e prima pe Gam. Tot planul a fost construit invers: Raja Ampat a urcat de la 7
+   la 14 nopți, și una dintre ele venea tocmai din Jakarta.
+
+Mai e și drumul: urcați la 22:15, schimbați avionul la Makassar în toiul nopții, aterizați la 07:00
+și plecați direct către feribot. Iar joi seara se circulă mai greu spre aeroport, fiindcă lumea
+pleacă din oraș înainte de zilele libere.
+
+**Despre cele 15 kg**: tariful pe kilogram în plus la Sriwijaya nu l-am putut verifica din sursă
+oficială — Traveloka dă o plajă de la 25.000 la 196.000 de rupii pe kilogram, după rută, fără dată,
+prea largă ca să calculez cu ea. Deci nu sprijin hotărârea pe bagaj: dacă 15 kg vă ajung, ele vă
+ajung, dar nici 23 kg de la Garuda nu costă în plus.
+
 ## 2. Sorong → Bali, joi 18 februarie
 
 | Companie | Pleacă | Ajunge | Cum | Bagaj | Preț de om | Preț pentru doi | Unde se cumpără |
@@ -92,12 +132,12 @@ există niciun motiv de bani ca să mutați zborul pe 19.
 
 ## Recomandarea
 
-**Problema pe care o rezolvă:** bagajul. Mergeți cu labe, măști și costume de neopren, iar cele două
-zboruri interne au limite foarte diferite — 23 kg la Garuda, 20 la Batik, 10 la Lion Air. O valiză de
-20 kg pe un bilet Lion înseamnă 10 kg plătite în plus la ghișeu, de patru ori, și bagajul suplimentar
-cumpărat în aeroport costă singur mai mult decât toată diferența de preț dintre companii. A doua
-problemă e ora: zborurile prin Makassar vă pun să schimbați avionul pe la 2 noaptea, iar cele mai
-ieftine vă duc în Sorong abia vineri dimineața, adică o zi mai puțin în apă.
+**Problema pe care o rezolvă:** ziua pierdută și dimineața de sărbătoare. Toate variantele mai
+ieftine vă duc în Sorong abia vineri 5 dimineața, iar vineri 5 e zi liberă legată — exact ziua în
+care feribotul merge de obicei doar la 14:00. Plătiți mai puțin și cumpărați un risc pe care nimeni
+nu vi-l poate scoate acum. Cele care ajung tot joi dimineața vă pun să schimbați avionul la Makassar
+în toiul nopții și vă lasă cu 10 kg de bagaj de cală, față de 23 la Garuda, cu labe, măști și
+costume de neopren în valize. Cât costă kilogramul în plus n-am putut verifica din sursă oficială.
 
 **Deci: Garuda pe amândouă zborurile.** 543 € pentru amândoi la dus și 355 € la întors, în total
 **898 € (4.803 lei)**. Asta confirmă suma de 900 € deja scrisă pe pagina călătoriei.
