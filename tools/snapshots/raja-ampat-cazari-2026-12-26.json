@@ -30,7 +30,12 @@
    ],
    "pareriScrise": 2,
    "primaParere": "2025-07-04",
-   "ultimaParere": "2026-02-18"
+   "ultimaParere": "2026-02-18",
+   "barcaWaisai": {
+    "rupii": 2500000,
+    "locuri": 3,
+    "text": "Transfers between Waisai and Marlina Homestay are by longboat. The boat can carry up to 3 passengers. Prices quoted are shared by passengers. Transfers between Waisai and Marlina Homestay cost IDR 2,500,000. Pickups from the public boat harbour at Pambemuk (see below) cost IDR 300,000 (max 4 passengers)"
+   }
   },
   {
    "nume": "Puyau Homestay",
@@ -55,7 +60,12 @@
    ],
    "pareriScrise": 1,
    "primaParere": "2026-06-09",
-   "ultimaParere": "2026-06-09"
+   "ultimaParere": "2026-06-09",
+   "barcaWaisai": {
+    "rupii": null,
+    "locuri": 15,
+    "text": "Puyau Homestay guests need to fly from Sorong (or Waisai) to Kabare. (opens in a new window) (Note that Susi Air flights to Waisai/Kabare have a maximum of 15kg baggage allowance!) Puyau Homestay does not offer Waisai pickups. Please don't select the Waisai pickup checkbox. Instead, contact Puyau after booking to arrange your Kabare pickup. (Contact details will be provided in your booking confirmation email.) Pickups from Kabare airport are by car and boat, and cost IDR 600,000. The cost is shared by up to 4 passengers. Longboat pickups from Kabare harbour cost IDR 500,000. (Max 4, cost share"
+   }
   },
   {
    "nume": "Wainay Homestay",
@@ -87,7 +97,12 @@
    ],
    "pareriScrise": 23,
    "primaParere": "2023-08-28",
-   "ultimaParere": "2026-11-09"
+   "ultimaParere": "2026-11-09",
+   "barcaWaisai": {
+    "rupii": 500000,
+    "locuri": 2,
+    "text": "One way transfers between Wainay Homestay and Waisai cost IDR 500,000. Transfers are by longboat that can carry a maximum of 2 people. Cost is shared by boat passengers."
+   }
   },
   {
    "nume": "Citrus Homestay",
@@ -117,7 +132,12 @@
    ],
    "pareriScrise": 1,
    "primaParere": "2026-03-31",
-   "ultimaParere": "2026-03-31"
+   "ultimaParere": "2026-03-31",
+   "barcaWaisai": {
+    "rupii": 1300000,
+    "locuri": 4,
+    "text": "Waisai transfers are by longboat. A single transfer (from OR to Waisai) costs IDR 1,300,000 The cost is shared by passengers (max 4)."
+   }
   },
   {
    "nume": "Arborek Dive Homestay",
@@ -149,7 +169,12 @@
    ],
    "pareriScrise": 40,
    "primaParere": "2017-12-16",
-   "ultimaParere": "2026-05-08"
+   "ultimaParere": "2026-05-08",
+   "barcaWaisai": {
+    "rupii": 1500000,
+    "locuri": null,
+    "text": "Transfers between Arborek Dive Homestay and Waisai cost between IDR 1,500,000 and 7,000,000, depending on the boat needed. See their September 2025 pricelist for details."
+   }
   },
   {
    "nume": "Batanta Panorama Homestay",
@@ -178,7 +203,12 @@
    ],
    "pareriScrise": 10,
    "primaParere": "2025-05-08",
-   "ultimaParere": "2026-10-18"
+   "ultimaParere": "2026-10-18",
+   "barcaWaisai": {
+    "rupii": 2500000,
+    "locuri": 4,
+    "text": "Batanta Panorama Homestay transfers are by longboat. The boat used can carry up to four passengers. (if there are more than four of you, then a larger boat will be used, and an extra fee may apply.) The prices below are per trip, not per person. Select the appropriate pickup location when requesting bookings. (Leave empty if coming from another homestay.) Waisai transfer IDR 2,500,000 Yensawai transfer (to meet public boat): IDR 600,000 Sorong transfer: IDR 5,000,000 Public Boat to Batanta If you have plenty of time, you don’t mind a bit of discomfort, and you want spend as little as possible "
+   }
   },
   {
    "nume": "Saukabu Homestay",
@@ -209,7 +239,12 @@
    ],
    "pareriScrise": 23,
    "primaParere": "2020-02-02",
-   "ultimaParere": "2026-07-23"
+   "ultimaParere": "2026-07-23",
+   "barcaWaisai": {
+    "rupii": 3500000,
+    "locuri": 4,
+    "text": "Transfers between Waisai and Saukabu Homestay can be provided by speedboat or longboat. You will need to contact Saukabu if you want to specify a preference. (Contact details are provided in booking confirmation emails.) Prices below are the trip price for a one way transfer. The price is shared by passengers. Speedboat: IDR 3,500,000. Maximum of 4 passengers Longboat: IDR 2,500,000. Maximum of 4 passengers."
+   }
   },
   {
    "nume": "Yefnabi Mkun Homestay",
@@ -236,7 +271,12 @@
    ],
    "pareriScrise": 2,
    "primaParere": "2026-01-29",
-   "ultimaParere": "2026-05-02"
+   "ultimaParere": "2026-05-02",
+   "barcaWaisai": {
+    "rupii": 2500000,
+    "locuri": 4,
+    "text": "A one way transfer between Yefnabi Mkun Homestay and Waisai costs IDR 2,500,000 Transport is by longboat that can carry four passengers. Trip cost is shared by passengers. Reaching West Waigeo is not cheap, but the remote region’s unique attractions and wild nature justify the expense. You’ll also see a lot of Raja Ampat on the way, including Kabui Bay and the famed Kabui Passage."
+   }
   },
   {
    "nume": "Mnuway Homestay",
@@ -267,7 +307,12 @@
    ],
    "pareriScrise": 3,
    "primaParere": "2025-05-28",
-   "ultimaParere": "2026-12-07"
+   "ultimaParere": "2026-12-07",
+   "barcaWaisai": {
+    "rupii": null,
+    "locuri": 15,
+    "text": "By far the quickest, and most comfortable way to get to Mnuway Homestay is to fly from Sorong, via Waisai, to Kabare , and have Mnuway pick you up from there. (Note that Susi Air flights to Waisai/Kabare have a maximum of 15kg baggage allowance!) If you want to do that, then do not select the Waisai pickup checkbox on Mnuway's booking form. Instead, contact Mnuway after booking to arrange your Kabare pickup. (Contact details will be provided in your booking confirmation email.) Longboat transfers between Kabare and Mnuway Homestay cost IDR 500,000 for 1 or 2 people, or IDR 200,000 per person f"
+   }
   },
   {
    "nume": "Vila Homestay",
@@ -292,7 +337,12 @@
    ],
    "pareriScrise": 1,
    "primaParere": "2026-06-10",
-   "ultimaParere": "2026-06-10"
+   "ultimaParere": "2026-06-10",
+   "barcaWaisai": {
+    "rupii": 2500000,
+    "locuri": null,
+    "text": "Transfers between Vila Homestay and Waisai cost IDR 2,500,000 shared by 1 or 2 passengers. More than 2 passengers, and the cost is IDR 1,000,000 per person Reaching West Waigeo is not cheap, but the remote region’s unique attractions and wild nature justify the expense. You’ll also see a lot of Raja Ampat on the way, including Kabui Bay and the famed Kabui Passage."
+   }
   },
   {
    "nume": "Mandarou Homestay",
@@ -322,7 +372,12 @@
    ],
    "pareriScrise": 16,
    "primaParere": "2024-04-23",
-   "ultimaParere": "2026-03-30"
+   "ultimaParere": "2026-03-30",
+   "barcaWaisai": {
+    "rupii": 2500000,
+    "locuri": 4,
+    "text": "Transfers between Waisai and Mandarou Homestay cost IDR 2,500,000. The longboat used can carry up to four passengers and the trip cost is shared. Transfers between Meos Ambower Homestay (opens in a new window) and Mandarou cost IDR 400,000. Cost is shared by passengers (max 4)."
+   }
   },
   {
    "nume": "Fam Wall Homestay",
@@ -352,7 +407,12 @@
    ],
    "pareriScrise": 16,
    "primaParere": "2025-08-15",
-   "ultimaParere": "2026-12-22"
+   "ultimaParere": "2026-12-22",
+   "barcaWaisai": {
+    "rupii": 2500000,
+    "locuri": 4,
+    "text": "Transport between Fam Wall Homestay and Waisai is by longboat and costs IDR 2,500,000 each way, shared by passengers (max 4). See these September 2025 trip and transfer pricelists for transfer prices for other locations."
+   }
   },
   {
    "nume": "Rissen Homestay",
@@ -386,7 +446,12 @@
    ],
    "pareriScrise": 34,
    "primaParere": "2019-09-14",
-   "ultimaParere": "2026-12-13"
+   "ultimaParere": "2026-12-13",
+   "barcaWaisai": {
+    "rupii": 2000000,
+    "locuri": 4,
+    "text": "Transport between Rissen Homestay and Waisai is by longboat capable of carrying a maximum of 4 passengers. A one way trip costs IDR 2,000,000. The trip cost is shared by passengers. Transfers to/from other destinations as below. Price is IDR per trip, shared by up to 4 pax max. TRANSFER TO PRICE Biryei Homestays (opens in a new window) 900,000 Kri Homestays (opens in a new window) 1,000,000 Friwen Homestays (opens in a new window) 2,000,000 Gam Homestays (Sawinggrai) (opens in a new window) 2,000,000 Arborek Homestays (opens in a new window) 1,000,000 Sauwandarek Homestays (opens in a new wind"
+   }
   },
   {
    "nume": "Iko Homestay",
@@ -419,7 +484,12 @@
    ],
    "pareriScrise": 20,
    "primaParere": "2025-05-12",
-   "ultimaParere": "2026-11-23"
+   "ultimaParere": "2026-11-23",
+   "barcaWaisai": {
+    "rupii": 800000,
+    "locuri": 4,
+    "text": "Transport between Waisai and Iko Guesthouse costs IDR 800,000. The longboat used can carry up to 4 passengers, and the trip cost is shared by passengers."
+   }
   },
   {
    "nume": "Turtle Homestay",
@@ -457,7 +527,12 @@
    ],
    "pareriScrise": 210,
    "primaParere": "2018-11-14",
-   "ultimaParere": "2026-11-26"
+   "ultimaParere": "2026-11-26",
+   "barcaWaisai": {
+    "rupii": 800000,
+    "locuri": 4,
+    "text": "Transport between Turtle Homestay and Waisai costs IDR 800,000 each way. The cost is shared, and the boat can carry a maximum of 4 passengers. Sorong transfers are also available at a cost of IDR 6,200,000. The boat used can accommodate 7 passengers. (Or 8 if minimal baggage.) Don't select the Waisai pickup checkbox if you want to be picked up from Sorong. You will need to contact Turtle to arrange a Sorong pickup. (Contact details are provided in booking confirmation emails.)"
+   }
   },
   {
    "nume": "Helda Homestay",
@@ -486,7 +561,12 @@
    ],
    "pareriScrise": 6,
    "primaParere": "2023-02-12",
-   "ultimaParere": "2026-12-25"
+   "ultimaParere": "2026-12-25",
+   "barcaWaisai": {
+    "rupii": 2500000,
+    "locuri": 4,
+    "text": "A one way transfer between Helda Homestay and Waisai costs IDR 2,500,000 Helda Homestay also offers Waisai pickups with sightseeing stops included, and transfers to/from other locations. Transport is by longboat that can carry four passengers. Trip cost is shared by passengers. Reaching West Waigeo is not cheap, but the remote region’s unique attractions and wild nature justify the expense. You’ll also see a lot of Raja Ampat on the way, including Kabui Bay and the famed Kabui Passage."
+   }
   },
   {
    "nume": "Batanta Guest House",
@@ -514,7 +594,12 @@
    ],
    "pareriScrise": 1,
    "primaParere": "2026-03-24",
-   "ultimaParere": "2026-03-24"
+   "ultimaParere": "2026-03-24",
+   "barcaWaisai": {
+    "rupii": 1500000,
+    "locuri": null,
+    "text": "Batanta Guest House - Waisai transfer cost: 1 or 2 passengers: IDR 1,500,000 3 passengers: IDR 1,750,000 4 passengers IDR 2,000,000 Public Boat to Batanta If you have plenty of time, you don’t mind a bit of discomfort, and you want spend as little as possible on transport costs, then there are cargo boats that you can use to get to Batanta. (If you are going to arrive on the cargo boat, then please select a Yensawai pickup when submitting the booking form above.) Here’s what you need to know (opens in a new window) about getting the cargo boat to Batanta."
+   }
   },
   {
    "nume": "Yengkris Homestay",
@@ -547,7 +632,12 @@
    ],
    "pareriScrise": 58,
    "primaParere": "2020-02-13",
-   "ultimaParere": "2026-12-22"
+   "ultimaParere": "2026-12-22",
+   "barcaWaisai": {
+    "rupii": 700000,
+    "locuri": null,
+    "text": "One-way transfers between Yengkris Homestay and Waisai cost IDR 700,000 Transfers are longboat, and the cost is shared by passengers. (Maximum capacity of 6.)"
+   }
   },
   {
    "nume": "Meos Ambower Homestay",
@@ -577,7 +667,12 @@
    ],
    "pareriScrise": 75,
    "primaParere": "2020-01-30",
-   "ultimaParere": "2026-02-16"
+   "ultimaParere": "2026-02-16",
+   "barcaWaisai": {
+    "rupii": null,
+    "locuri": null,
+    "text": "Meos Ambower offers both longboat and speedboat transfers. The boat used will depend on sea conditions and the total number of passengers needing transport. Transfer prices quoted are IDR and are shared by total passengers. Longboat transfers (4 passengers maximum) To or from Waisai: 3,000,000 To or from Kri: 2,500,000 To or from Mansuar: 2,000,000 To or from Arborek: 1,500,000 Speedboat transfers (8 passengers maximum) To or from Waisai: 5,000,000 To or from Kri: 4,500,000 To or from Mansuar: 4,000,000 To or from Arborek: 2,500,000"
+   }
   },
   {
    "nume": "Firdas Homestay",
@@ -610,7 +705,12 @@
    ],
    "pareriScrise": 33,
    "primaParere": "2018-11-12",
-   "ultimaParere": "2026-09-17"
+   "ultimaParere": "2026-09-17",
+   "barcaWaisai": {
+    "rupii": 800000,
+    "locuri": null,
+    "text": "Transport between Waisai and Firdas Homestay costs IDR 800,000 each way, shared among passengers. The longboat used can accommodate up to 5 passengers. See Firdas' July 2026 pricelist for transfer prices to/from other locations."
+   }
   },
   {
    "nume": "Worisun Homestay",
@@ -638,7 +738,12 @@
    ],
    "pareriScrise": 24,
    "primaParere": "2023-12-10",
-   "ultimaParere": "2026-11-21"
+   "ultimaParere": "2026-11-21",
+   "barcaWaisai": {
+    "rupii": 1000000,
+    "locuri": null,
+    "text": "Waisai transfers are by longboat and cost IDR 1,000,000 if 4 or less passengers, or 1,200,000 if 5 passengers. The transfer price is shared by passengers."
+   }
   },
   {
    "nume": "Nyanderos Homestay",
@@ -665,7 +770,12 @@
    ],
    "pareriScrise": 3,
    "primaParere": "2025-05-15",
-   "ultimaParere": "2026-10-15"
+   "ultimaParere": "2026-10-15",
+   "barcaWaisai": {
+    "rupii": 1200000,
+    "locuri": null,
+    "text": "Transfers between Waisai and Nyanderos Homestay cost IDR 1,200,000 each way. A long boat capable of carrying 5 passengers is used, and the cost is shared among passengers."
+   }
   },
   {
    "nume": "Beser Bay Homestay",
@@ -700,7 +810,12 @@
    ],
    "pareriScrise": 215,
    "primaParere": "2015-05-11",
-   "ultimaParere": "2026-12-14"
+   "ultimaParere": "2026-12-14",
+   "barcaWaisai": {
+    "rupii": 1000000,
+    "locuri": 3,
+    "text": "Transfers between Waisai and Beser Bay Homestay cost IDR 1,000,000. The cost is for a one way transfer, and is shared by boat passengers. The boat used can carry a maximum of three passengers See Beser Bay's June 2024 price list (JPG 58KB) (opens in a new window) for transfer prices for other destinations"
+   }
   },
   {
    "nume": "Marwes Homestay",
@@ -735,7 +850,12 @@
    ],
    "pareriScrise": 52,
    "primaParere": "2019-09-14",
-   "ultimaParere": "2026-11-09"
+   "ultimaParere": "2026-11-09",
+   "barcaWaisai": {
+    "rupii": 2500000,
+    "locuri": 4,
+    "text": "Marwes Homestay offers both speedboat and longboat transfers. The boat used will depend on distance, sea conditions, and the number of passengers needing transport. Longboat transfers can accommodate up to a maximum of four passengers. The cost below is shared by passengers. Waisai: IDR 2,500,000 Kri: IDR 1,700,000 Gam: IDR 2,500,000 Pam Islands: IDR 2,500,000 See Marwes' speedboat transfer pricelist here ."
+   }
   },
   {
    "nume": "Alvano Homestay",
@@ -761,7 +881,12 @@
    ],
    "pareriScrise": 1,
    "primaParere": "2026-09-29",
-   "ultimaParere": "2026-09-29"
+   "ultimaParere": "2026-09-29",
+   "barcaWaisai": {
+    "rupii": 700000,
+    "locuri": null,
+    "text": "There are two options for transfers between Waisai and Alvano Homestay. Warsambin (car): You will travel by car from Waisai to Warsambin, and then take a short boat ride to Alvano. Cost is IDR 700,000. (Shared by up to 4 pax max.) Waisai (longboat): Travel from Waisai harbour to Alvano by longboat. Cost IDR 1,000,000. (Shared by up to 4 pax max.) Select your preference on the booking form."
+   }
   },
   {
    "nume": "Lagoon Homestay",
@@ -796,7 +921,12 @@
    ],
    "pareriScrise": 142,
    "primaParere": "2020-02-10",
-   "ultimaParere": "2026-11-23"
+   "ultimaParere": "2026-11-23",
+   "barcaWaisai": {
+    "rupii": null,
+    "locuri": 4,
+    "text": "Lagoon Homestay transfers are by longboat which can carry up to 4 people. The table below shows the cost for Waisai and other transfers. Trip cost is for pick up OR drop off, and is shared by passengers. FROM/TO PRICE Waisai 2,500,000 East Gam 1,800,000 West Gam 1,500,000 Selpele 1,800,000 Kri 1.800,000 Manyaifun 1,500,000 Dayan 1,700,000 Yensawai 2,000,000 Arborek 1,300,000 Saukabu 400,000"
+   }
   },
   {
    "nume": "Yenmankankan Homestay",
@@ -822,7 +952,12 @@
    ],
    "pareriScrise": 16,
    "primaParere": "2024-04-10",
-   "ultimaParere": "2026-03-04"
+   "ultimaParere": "2026-03-04",
+   "barcaWaisai": {
+    "rupii": 2500000,
+    "locuri": null,
+    "text": "Waisai pickups and dropoffs cost IDR 2,500,000. Transfers are by longboat capable of carrying 4 passengers. Transfer cost is shared by passengers."
+   }
   },
   {
    "nume": "Rufas Homestay",
@@ -859,7 +994,12 @@
    ],
    "pareriScrise": 153,
    "primaParere": "2018-02-25",
-   "ultimaParere": "2026-09-04"
+   "ultimaParere": "2026-09-04",
+   "barcaWaisai": {
+    "rupii": 2500000,
+    "locuri": 4,
+    "text": "Rufas transfers are by longboat, which can carry up to 4 passengers. Waisai transfers cost IDR 2,500,000. See Rufas' October 2025 transfer and trip pricelist for transfer prices to/from other locations."
+   }
   },
   {
    "nume": "Seagrass Homestay",
@@ -885,7 +1025,12 @@
    ],
    "pareriScrise": 1,
    "primaParere": "2026-01-07",
-   "ultimaParere": "2026-01-07"
+   "ultimaParere": "2026-01-07",
+   "barcaWaisai": {
+    "rupii": 2000000,
+    "locuri": null,
+    "text": "Transfers between Waisai and Seagrass Homestay are by longboat. Transfers cost IDR 2,000,000. The cost is shared by the longboat passengers (3 max). Transfers for more than 3 guests can be arranged. There may be additional cost. Alternatively, you can get the weekly public boat from Sorong or Batanta as below. (It’s a short walk from the harbour to Seagrass Homestay.)"
+   }
   },
   {
    "nume": "Yenbuba Homestay",
@@ -925,7 +1070,12 @@
    ],
    "pareriScrise": 229,
    "primaParere": "2016-01-03",
-   "ultimaParere": "2026-12-27"
+   "ultimaParere": "2026-12-27",
+   "barcaWaisai": {
+    "rupii": 800000,
+    "locuri": null,
+    "text": "Waisai transfers cost IDR 800,000 each way (IDR 1,600,000 for the round trip), with cost shared among passengers."
+   }
   },
   {
    "nume": "Kayafyof Homestay",
@@ -956,7 +1106,12 @@
    ],
    "pareriScrise": 73,
    "primaParere": "2017-04-17",
-   "ultimaParere": "2026-06-29"
+   "ultimaParere": "2026-06-29",
+   "barcaWaisai": {
+    "rupii": 1300000,
+    "locuri": null,
+    "text": "Waisai transfer cost depends on number of passengers and sea conditions. In windy weather, the speedboat will be used for comfort and safety. Longboat: IDR 1,300,000 each way. 4 passengers max. Speedboat: IDR 2,500,000 each way. 10 passengers max."
+   }
   },
   {
    "nume": "Brar Homestay",
@@ -989,7 +1144,12 @@
    ],
    "pareriScrise": 66,
    "primaParere": "2016-12-03",
-   "ultimaParere": "2026-06-03"
+   "ultimaParere": "2026-06-03",
+   "barcaWaisai": {
+    "rupii": 800000,
+    "locuri": 5,
+    "text": "Transfers between the Brar Homestay and Waisai are by longboat, and cost IDR 800,000, shared by passengers (max. 5)"
+   }
   },
   {
    "nume": "Wobbegong Homestay",
@@ -1021,7 +1181,12 @@
    ],
    "pareriScrise": 14,
    "primaParere": "2024-05-21",
-   "ultimaParere": "2026-04-03"
+   "ultimaParere": "2026-04-03",
+   "barcaWaisai": {
+    "rupii": 500000,
+    "locuri": 4,
+    "text": "One way transfers between Wobbegong Homestay and Waisai cost IDR 500,000. Transfers are by longboat that can carry a maximum of 4 people. Cost is shared by boat passengers."
+   }
   },
   {
    "nume": "Subdikar Guest House",
@@ -1055,7 +1220,12 @@
    ],
    "pareriScrise": 49,
    "primaParere": "2017-11-25",
-   "ultimaParere": "2026-11-07"
+   "ultimaParere": "2026-11-07",
+   "barcaWaisai": {
+    "rupii": null,
+    "locuri": null,
+    "text": "It's a long trip (about 2.5 hours) from Waisai to Subdikar, but you'll see a lot of Raja Ampat on the way. The route passes through Kabui Bay and Kabui Passage, then past white sand beaches and turquoise waters of the Meos Manggara islands. See Subdikar's 2026 transfer and trip pricelist here ."
+   }
   },
   {
    "nume": "Saupon Mangrove Homestay",
@@ -1084,7 +1254,12 @@
    ],
    "pareriScrise": 2,
    "primaParere": "2024-05-07",
-   "ultimaParere": "2025-08-16"
+   "ultimaParere": "2025-08-16",
+   "barcaWaisai": {
+    "rupii": 4000000,
+    "locuri": 6,
+    "text": "Transport between Waisai and Saupon Mangrove Homestay costs IDR 4,000,000. (IDR 8,000,000 for the round trip) The boat used can carry up to six passengers, and the trip cost is shared by passengers. It's long way from Waisai, and you'll get to see some spectacular Mayalibit Bay scenery on the way. Pickups and dropoffs are also available from Warsambin (opens in a new window) , a village in the river-like channel that joins Mayalibit Bay to the ocean. Warsambin is connected to Waisai by road, and is serviced by taxis and local public transport. (Ask around in Waisai if you want to get the bus.)"
+   }
   },
   {
    "nume": "Coco Huts Homestay",
@@ -1111,7 +1286,12 @@
    ],
    "pareriScrise": 27,
    "primaParere": "2024-05-02",
-   "ultimaParere": "2026-12-20"
+   "ultimaParere": "2026-12-20",
+   "barcaWaisai": {
+    "rupii": null,
+    "locuri": null,
+    "text": "See Coco Huts' September 2025 transfer and trip pricelist (opens in a new window) for Waisai and other transfer prices Reaching West Waigeo is not cheap, but the remote region’s unique attractions and wild nature justify the expense. You’ll also see a lot of Raja Ampat on the way, including Kabui Bay and the famed Kabui Passage."
+   }
   },
   {
    "nume": "Tanjung Mefiyai Homestay",
@@ -1143,7 +1323,12 @@
    ],
    "pareriScrise": 52,
    "primaParere": "2015-12-26",
-   "ultimaParere": "2026-11-27"
+   "ultimaParere": "2026-11-27",
+   "barcaWaisai": {
+    "rupii": 2500000,
+    "locuri": 4,
+    "text": "Transport between Tanjung Mefiyai Homestay and Waisai is by longboat and costs IDR 2,500,000 each way, shared by passengers (max 4). For transfers to/from other destinations, see Tanjung Mefiyai's March 2026 transfer and tour prices here . If more than 4 passengers, a speedboat is used. The speedboat can accommodate up to 8 passengers and costs IDR 4,000,000 each way."
+   }
   },
   {
    "nume": "Kurawesi Homestay",
@@ -1172,7 +1357,12 @@
    ],
    "pareriScrise": 2,
    "primaParere": "2025-06-03",
-   "ultimaParere": "2026-05-22"
+   "ultimaParere": "2026-05-22",
+   "barcaWaisai": {
+    "rupii": 700000,
+    "locuri": null,
+    "text": "There are two options for transfers between Waisai and Kurawesi Homestay. Waisai: Travel from Waisai harbour to Kurawesi by longboat. Cost IDR 700,000. (Shared by up to 4 pax max.) Warsambin: Pickup by longboat from Warsambin. Cost is IDR 400,000. (Shared by up to 4 pax max.) You will need to hire a taxi from Waisai harbour to Warsambin. Select your preference on the booking form."
+   }
   },
   {
    "nume": "Nyandetor Homestay",
@@ -1204,7 +1394,12 @@
    ],
    "pareriScrise": 79,
    "primaParere": "2015-07-27",
-   "ultimaParere": "2026-11-12"
+   "ultimaParere": "2026-11-12",
+   "barcaWaisai": {
+    "rupii": 600000,
+    "locuri": 3,
+    "text": "Transport between Waisai and Nyandetor Homestay costs IDR 600,000 each way. A longboat capable of carrying up to 3 people is used and the cost is shared by passengers."
+   }
   },
   {
    "nume": "Korain Homestay",
@@ -1233,7 +1428,12 @@
    ],
    "pareriScrise": 25,
    "primaParere": "2025-06-02",
-   "ultimaParere": "2026-12-22"
+   "ultimaParere": "2026-12-22",
+   "barcaWaisai": {
+    "rupii": 600000,
+    "locuri": 4,
+    "text": "Transport between Waisai and Korain Homestay costs IDR 600,000 each way. A longboat capable of carrying up to 4 people is used. The cost is shared by passengers."
+   }
   },
   {
    "nume": "Tapor Aikos Homestay",
@@ -1269,7 +1469,12 @@
    ],
    "pareriScrise": 37,
    "primaParere": "2015-12-27",
-   "ultimaParere": "2026-07-24"
+   "ultimaParere": "2026-07-24",
+   "barcaWaisai": {
+    "rupii": 1000000,
+    "locuri": null,
+    "text": "Waisai transfers are by speedboat and cost IDR 1,000,000 one way, for up to 2 passengers. Extra passengers are charged at IDR 100,000 per person. (Total cost is evenly shared by passengers) For transfer prices to other locations, see Tapor Aikos' 2026-2027 price list here (opens in a new window)"
+   }
   },
   {
    "nume": "Korbekwan Homestay",
@@ -1302,7 +1507,12 @@
    ],
    "pareriScrise": 28,
    "primaParere": "2018-05-10",
-   "ultimaParere": "2026-11-09"
+   "ultimaParere": "2026-11-09",
+   "barcaWaisai": {
+    "rupii": 1300000,
+    "locuri": 4,
+    "text": "Korbekwan’s longboat is used for Waisai transfers. The transfer cost is IDR 1,300,000 each way, which can be shared by a maximum of 4 passengers."
+   }
   },
   {
    "nume": "Avinsea Homestay",
@@ -1333,7 +1543,12 @@
    ],
    "pareriScrise": 49,
    "primaParere": "2023-06-16",
-   "ultimaParere": "2026-11-29"
+   "ultimaParere": "2026-11-29",
+   "barcaWaisai": {
+    "rupii": 2000000,
+    "locuri": 4,
+    "text": "Transfers between Avinsea Homestay and Waisai cost IDR 2,000,000 by longboat (max 4 pax) and IDR 3,000,000 by speedboat (max 7 pax). Cost is shared by passengers. Contact Avinsea if you want to request a preference (Contact details are provided in booking confirmation emails). Other transfers: Pam: IDR 1,300,000 (max 2 passengers) Friwen: IDR 1,000,000 (max 2 passengers) Avinsea's location makes it a convenient place to stay on the way to accommodation in the Pam/Fam Islands (opens in a new window) or at the West Waigeo (opens in a new window) homestays."
+   }
   },
   {
    "nume": "Nyandesner Homestay",
@@ -1364,7 +1579,12 @@
    ],
    "pareriScrise": 28,
    "primaParere": "2021-03-24",
-   "ultimaParere": "2026-11-03"
+   "ultimaParere": "2026-11-03",
+   "barcaWaisai": {
+    "rupii": 1000000,
+    "locuri": 4,
+    "text": "Transfers between Waisai and Nyandesner Homestay cost IDR 1,000,000 each way, in a longboat capable of carrying up to 4 passengers. Cost is shared by passengers."
+   }
   },
   {
    "nume": "Aldy Homestay",
@@ -1396,7 +1616,12 @@
    ],
    "pareriScrise": 1,
    "primaParere": "2026-12-22",
-   "ultimaParere": "2026-12-22"
+   "ultimaParere": "2026-12-22",
+   "barcaWaisai": {
+    "rupii": 600000,
+    "locuri": null,
+    "text": "Longboat transfers between Aldy Homestay and Waisai cost IDR 600,000."
+   }
   },
   {
    "nume": "Par Fray Homestay",
@@ -1425,7 +1650,12 @@
    ],
    "pareriScrise": 15,
    "primaParere": "2024-03-16",
-   "ultimaParere": "2026-02-15"
+   "ultimaParere": "2026-02-15",
+   "barcaWaisai": {
+    "rupii": 1200000,
+    "locuri": null,
+    "text": "Transport between Waisai and Par Fray Homestay is by longboat and costs IDR 1,200,000. The cost is shared by passengers (4 max.)"
+   }
   },
   {
    "nume": "Southwest Homestay",
@@ -1450,7 +1680,12 @@
    ],
    "pareriScrise": 1,
    "primaParere": "2026-09-29",
-   "ultimaParere": "2026-09-29"
+   "ultimaParere": "2026-09-29",
+   "barcaWaisai": {
+    "rupii": 2500000,
+    "locuri": 3,
+    "text": "A one way transfer between Southwest Homestay and Waisai costs IDR 2,500,000 Transport is by longboat that can carry three passengers. Trip cost is shared by passengers. Reaching West Waigeo is not cheap, but the remote region’s unique attractions and wild nature justify the expense. You’ll also see a lot of Raja Ampat on the way, including Kabui Bay and the famed Kabui Passage."
+   }
   },
   {
    "nume": "Snonbepur Homestay",
@@ -1482,7 +1717,12 @@
    ],
    "pareriScrise": 107,
    "primaParere": "2023-03-16",
-   "ultimaParere": "2026-11-16"
+   "ultimaParere": "2026-11-16",
+   "barcaWaisai": {
+    "rupii": null,
+    "locuri": null,
+    "text": "See Snonbepur's pricelist here . Snonbepur offers both speedboat and longboat transfers If you want to specify a preference, then you will need to contact Snonbepur after booking."
+   }
   },
   {
    "nume": "Sea Whip Homestay",
@@ -1509,7 +1749,12 @@
    ],
    "pareriScrise": 1,
    "primaParere": "2025-05-14",
-   "ultimaParere": "2025-05-14"
+   "ultimaParere": "2025-05-14",
+   "barcaWaisai": {
+    "rupii": 2500000,
+    "locuri": 2,
+    "text": "Transport between Sea Whip Homestay and Waisai costs IDR 2,500,000 each way. Trip cost is shared by passengers. The boat used can carry two passengers. (If there are more than two of you, a different boat will be arranged. There may be extra cost.) It’s a long trip (about 2.5 hours), but you’ll see a lot of Raja Ampat on the way. The route passes through Kabui Bay and Kabui Passage, then past a number of cays with white sand beaches and turquoise waters between Kabui and Manyaifun."
+   }
   },
   {
    "nume": "Sehati Homestay",
@@ -1541,7 +1786,12 @@
    ],
    "pareriScrise": 19,
    "primaParere": "2024-03-16",
-   "ultimaParere": "2026-07-04"
+   "ultimaParere": "2026-07-04",
+   "barcaWaisai": {
+    "rupii": 1500000,
+    "locuri": null,
+    "text": "Transport between Waisai and Sehati Homestay is by longboat and costs IDR 1,500,000. The cost is shared by passengers (3 max.)"
+   }
   },
   {
    "nume": "Raja Ampat Diva Homestay",
@@ -1577,7 +1827,12 @@
    ],
    "pareriScrise": 25,
    "primaParere": "2023-12-10",
-   "ultimaParere": "2026-12-25"
+   "ultimaParere": "2026-12-25",
+   "barcaWaisai": {
+    "rupii": 600000,
+    "locuri": null,
+    "text": "One way Waisai transfers cost IDR 600,000. The price is shared by passengers. The trip is by longboat, with a maximum capacity of four passengers."
+   }
   },
   {
    "nume": "Mioskor Homestay",
@@ -1604,7 +1859,12 @@
    ],
    "pareriScrise": 1,
    "primaParere": "2020-03-03",
-   "ultimaParere": "2020-03-03"
+   "ultimaParere": "2020-03-03",
+   "barcaWaisai": {
+    "rupii": 2500000,
+    "locuri": null,
+    "text": "Transfers between Waisai and Mioskor Homestay are by longboat capable of carrying 4 passengers max. The one-way transfer cost of IDR 2,500,000 is shared by passengers."
+   }
   },
   {
    "nume": "Papua Experience Homestay Raja Ampat",
@@ -1631,7 +1891,12 @@
    ],
    "pareriScrise": 1,
    "primaParere": "2026-03-25",
-   "ultimaParere": "2026-03-25"
+   "ultimaParere": "2026-03-25",
+   "barcaWaisai": {
+    "rupii": null,
+    "locuri": null,
+    "text": "Waisai transfers are available by longboat or speedboat. To specify a preference, please contact Mirales directly. (Contact details are provided in booking confirmation emails.) Costs below are per transfer, and are shared by passengers. Speedboat (max 6 pax): IDR 3,000,000 Longboat (max 4 pax): IDR 2,500,000 Public Boat to Batanta If you have plenty of time, you don’t mind a bit of discomfort, and you want spend as little as possible on transport costs, then there are cargo boats that you can use to get to Batanta. (If you are going to arrive on the cargo boat, then please select a Yensawai p"
+   }
   },
   {
    "nume": "Biryei Homestay",
@@ -1665,7 +1930,12 @@
    ],
    "pareriScrise": 108,
    "primaParere": "2017-12-05",
-   "ultimaParere": "2026-09-01"
+   "ultimaParere": "2026-09-01",
+   "barcaWaisai": {
+    "rupii": 2000000,
+    "locuri": 8,
+    "text": "Waisai transfers are by longboat that can carry up to 8 passengers. For 1 to 5 passengers, the cost is IDR 2,000,000 shared. Extra passengers are charged IDR 500,000 each. If you're arriving on the public boat and need picking up from Yensawai, the pickup cost is IDR 500,000 for 1 to 4 pax. Transfers between Biryei and Gam cost IDR 2,000,000 for 1 to 4 pax. Extra passengers are charged IDR 500,000 each. Transfers between Biryei and Kri/Mansuar cost IDR 1,500,000 for 1 to 4 pax. Extra passengers are charged IDR 500,000 each. Biryei Homestay can also organise transfers directly between the homes"
+   }
   },
   {
    "nume": "Fam Homestay",
@@ -1700,7 +1970,12 @@
    ],
    "pareriScrise": 23,
    "primaParere": "2024-03-17",
-   "ultimaParere": "2026-12-20"
+   "ultimaParere": "2026-12-20",
+   "barcaWaisai": {
+    "rupii": 2500000,
+    "locuri": 4,
+    "text": "Transfers between Waisai and Fam Homestay are by longboat which can carry up to 4 people. The trip cost is IDR 2,500,000 and is shared by passengers. Speedboat transfers (max 8) cost IDR 5,000,000. The boat used will depend on weather conditions and number of passengers on the day."
+   }
   },
   {
    "nume": "Ransiwor Homestay",
@@ -1734,7 +2009,12 @@
    ],
    "pareriScrise": 52,
    "primaParere": "2019-09-18",
-   "ultimaParere": "2026-01-21"
+   "ultimaParere": "2026-01-21",
+   "barcaWaisai": {
+    "rupii": 800000,
+    "locuri": 6,
+    "text": "One way transport between Waisai and Ransiwor Homestay costs IDR 800,000 A longboat capable of carrying a maximum of six passengers is used. The transfer cost is shared among passengers."
+   }
   },
   {
    "nume": "Yendebabo Homestay",
@@ -1765,7 +2045,12 @@
    ],
    "pareriScrise": 28,
    "primaParere": "2013-10-17",
-   "ultimaParere": "2026-02-24"
+   "ultimaParere": "2026-02-24",
+   "barcaWaisai": {
+    "rupii": 700000,
+    "locuri": 6,
+    "text": "Waisai - Yendebabo transfers cost IDR 700,000 each way. The transfer price is shared by passengers. The boat used can carry up to 6 people."
+   }
   },
   {
    "nume": "Yenros Homestay",
@@ -1801,7 +2086,12 @@
    ],
    "pareriScrise": 190,
    "primaParere": "2015-03-15",
-   "ultimaParere": "2026-05-16"
+   "ultimaParere": "2026-05-16",
+   "barcaWaisai": {
+    "rupii": 500000,
+    "locuri": null,
+    "text": "Longboat transfers between Yenros Homestay and Waisai cost IDR 500,000 for 1-5 passengers. (Cost shared by passengers.) Starting May 18 2026, and until further notice, all bookings will receive a free Waisai pickup. (Return to Waisai is not free.)"
+   }
   },
   {
    "nume": "Kafdarun Homestay",
@@ -1833,7 +2123,12 @@
    ],
    "pareriScrise": 1,
    "primaParere": "2025-05-07",
-   "ultimaParere": "2025-05-07"
+   "ultimaParere": "2025-05-07",
+   "barcaWaisai": {
+    "rupii": 2000000,
+    "locuri": null,
+    "text": "Kafdarun transfers are by longboat. The prices below are per trip, not per person. When requesting bookings, select your pickup location on the booking form above. Waisai transfer IDR 2,000,000 Yensawai transfer (to meet public boat): IDR 500,000 Sorong transfer: IDR 5,000,000 Public Boat to Batanta If you have plenty of time, you don’t mind a bit of discomfort, and you want spend as little as possible on transport costs, then there are cargo boats that you can use to get to Batanta. (If you are going to arrive on the cargo boat, then please select a Yensawai pickup when submitting the booking"
+   }
   },
   {
    "nume": "Aibaf Pam Dive Homestay",
@@ -1867,7 +2162,12 @@
    ],
    "pareriScrise": 63,
    "primaParere": "2020-01-31",
-   "ultimaParere": "2026-12-11"
+   "ultimaParere": "2026-12-11",
+   "barcaWaisai": {
+    "rupii": 3000000,
+    "locuri": null,
+    "text": "Waisai transfers cost IDR 3,000,000 Sorong transfers are also available. See Aibaf Pam's transfer pricelist here ."
+   }
   },
   {
    "nume": "Merpati Homestay",
@@ -1895,7 +2195,12 @@
    ],
    "pareriScrise": 3,
    "primaParere": "2026-03-26",
-   "ultimaParere": "2026-09-12"
+   "ultimaParere": "2026-09-12",
+   "barcaWaisai": {
+    "rupii": 1000000,
+    "locuri": 4,
+    "text": "Waisai transfers are by longboat, and cost IDR 1,000,000 for a single passenger IDR 1,300,000 for 2-3 passengers: IDR 1,500,000 for max 4 passengers"
+   }
   },
   {
    "nume": "Lukson Homestay",
@@ -1928,7 +2233,12 @@
    ],
    "pareriScrise": 30,
    "primaParere": "2017-12-19",
-   "ultimaParere": "2026-12-24"
+   "ultimaParere": "2026-12-24",
+   "barcaWaisai": {
+    "rupii": 1500000,
+    "locuri": 6,
+    "text": "Transfers between Lukson Homestay and Waisai are by speedboat. The cost is IDR 1,500,000 shared by passengers (max 6)."
+   }
   },
   {
    "nume": "Irene Homestay",
@@ -1955,7 +2265,12 @@
    ],
    "pareriScrise": 2,
    "primaParere": "2026-03-31",
-   "ultimaParere": "2026-09-29"
+   "ultimaParere": "2026-09-29",
+   "barcaWaisai": {
+    "rupii": 2500000,
+    "locuri": 4,
+    "text": "Waisai transfers are by longboat. A single transfer (from OR to Waisai) costs IDR 2,500,000 The cost is shared by passengers (max 4). Public Boat to the Fam Islands If you have plenty of time, you don’t mind a bit of discomfort, and you want spend as little as possible on transport costs, then there are cargo boats that you can use to get to the Fam Islands. (If you are going to arrive on the cargo boat, then please select a Pam harbour pickup when submitting the booking form above.) Here’s what you need to know (opens in a new window) about getting the cargo boat to Fam."
+   }
   },
   {
    "nume": "Warimpurem Homestay",
@@ -1993,7 +2308,12 @@
    ],
    "pareriScrise": 163,
    "primaParere": "2014-01-25",
-   "ultimaParere": "2026-12-25"
+   "ultimaParere": "2026-12-25",
+   "barcaWaisai": {
+    "rupii": 300000,
+    "locuri": 4,
+    "text": "Warimpurem is connected by sealed road to Waisai and transfers from the ferry harbour cost IDR 300,000 each way. Price is per journey and can be shared among the vehicle passengers (the cars used can easily accommodate four passengers and baggage)."
+   }
   },
   {
    "nume": "Raja 4 Nature Lodge",
@@ -2023,7 +2343,12 @@
    ],
    "pareriScrise": 8,
    "primaParere": "2025-05-07",
-   "ultimaParere": "2026-10-31"
+   "ultimaParere": "2026-10-31",
+   "barcaWaisai": {
+    "rupii": null,
+    "locuri": null,
+    "text": "See Raja 4 Nature’s August 2025 transfer price list for transfer prices. Raja 4 Nature Lodge offers pickups from both Waisai and Sorong. Select the appropriate pickup location when submitting the booking request form. (Leave empty if you will be coming from another homestay.) Public Boat to Batanta If you have plenty of time, you don’t mind a bit of discomfort, and you want spend as little as possible on transport costs, then there are cargo boats that you can use to get to Batanta. (If you are going to arrive on the cargo boat, then please select a Yensawai pickup when submitting the booking "
+   }
   },
   {
    "nume": "Adefiro Homestay",
@@ -2052,7 +2377,12 @@
    ],
    "pareriScrise": 22,
    "primaParere": "2024-03-14",
-   "ultimaParere": "2026-11-29"
+   "ultimaParere": "2026-11-29",
+   "barcaWaisai": {
+    "rupii": 1200000,
+    "locuri": null,
+    "text": "Transport between Waisai and Adefiro Homestay is by longboat and costs IDR 1,200,000. The cost is shared by passengers (4 max.)"
+   }
   },
   {
    "nume": "Papuani Homestay",
@@ -2080,7 +2410,12 @@
    ],
    "pareriScrise": 5,
    "primaParere": "2024-05-21",
-   "ultimaParere": "2026-07-16"
+   "ultimaParere": "2026-07-16",
+   "barcaWaisai": {
+    "rupii": 600000,
+    "locuri": 4,
+    "text": "Waisai transfers cost IDR 600,000 each way. The transfer price is shared by passengers. The boat used can carry up to 4 people."
+   }
   },
   {
    "nume": "Gloria Dive Homestay",
@@ -2109,7 +2444,12 @@
    ],
    "pareriScrise": 89,
    "primaParere": "2023-03-03",
-   "ultimaParere": "2026-09-10"
+   "ultimaParere": "2026-09-10",
+   "barcaWaisai": {
+    "rupii": 3000000,
+    "locuri": null,
+    "text": "Waisai transfers cost IDR 3,000,000. Transfer cost is shared by passengers."
+   }
   },
   {
    "nume": "Ormandira Homestay",
@@ -2141,7 +2481,12 @@
    ],
    "pareriScrise": 11,
    "primaParere": "2024-03-16",
-   "ultimaParere": "2026-08-07"
+   "ultimaParere": "2026-08-07",
+   "barcaWaisai": {
+    "rupii": 2500000,
+    "locuri": 4,
+    "text": "Transfers between Waisai and Ormandira Homestay are by longboat which can carry up to 4 people. The trip cost is IDR 2,500,000 and is shared by passengers. A transfers for 2 people to Gam cost IDR 1,500,000 (shared)."
+   }
   },
   {
    "nume": "Naviza Homestay",
@@ -2166,7 +2511,12 @@
    ],
    "pareriScrise": 5,
    "primaParere": "2026-03-31",
-   "ultimaParere": "2026-12-17"
+   "ultimaParere": "2026-12-17",
+   "barcaWaisai": {
+    "rupii": 2500000,
+    "locuri": 3,
+    "text": "Waisai transfers are by longboat. A single transfer (from OR to Waisai) costs IDR 2,500,000 The cost is shared by passengers (max 3). Public Boat to the Fam Islands If you have plenty of time, you don’t mind a bit of discomfort, and you want spend as little as possible on transport costs, then there are cargo boats that you can use to get to the Fam Islands. (If you are going to arrive on the cargo boat, then please select a Pam harbour pickup when submitting the booking form above.) Here’s what you need to know (opens in a new window) about getting the cargo boat to Fam."
+   }
   },
   {
    "nume": "Batanta Paradise Homestay",
@@ -2195,7 +2545,12 @@
    ],
    "pareriScrise": 6,
    "primaParere": "2026-03-26",
-   "ultimaParere": "2026-12-23"
+   "ultimaParere": "2026-12-23",
+   "barcaWaisai": {
+    "rupii": null,
+    "locuri": null,
+    "text": "Batanta Paradise Homestay offers transfers by speedboat or longboat. Contact the homestay to specify a preference. (Contact details are provided in booking confirmation emails.) See Batanta Paradise 2026 transfer prices here . Select the appropriate pickup location when submitting the booking request form. (Leave empty if you will be coming from another homestay.) Public Boat to Batanta If you have plenty of time, you don’t mind a bit of discomfort, and you want spend as little as possible on transport costs, then there are cargo boats that you can use to get to Batanta. (If you are going to a"
+   }
   },
   {
    "nume": "Yefkabu Homestay",
@@ -2225,7 +2580,12 @@
    ],
    "pareriScrise": 5,
    "primaParere": "2023-07-17",
-   "ultimaParere": "2026-01-24"
+   "ultimaParere": "2026-01-24",
+   "barcaWaisai": {
+    "rupii": 2000000,
+    "locuri": 4,
+    "text": "A one way transfer between Yefkabu Homestay and Waisai costs IDR 2,000,000 Transport is by longboat that can carry four passengers. Trip cost is shared by passengers. Reaching West Waigeo is not cheap, but the remote region’s unique attractions and wild nature justify the expense. You’ll also see a lot of Raja Ampat on the way, including Kabui Bay and the famed Kabui Passage."
+   }
   },
   {
    "nume": "Jou Suba Homestay",
@@ -2257,7 +2617,12 @@
    ],
    "pareriScrise": 104,
    "primaParere": "2019-08-31",
-   "ultimaParere": "2026-12-17"
+   "ultimaParere": "2026-12-17",
+   "barcaWaisai": {
+    "rupii": 2500000,
+    "locuri": null,
+    "text": "Transfers between Waisai and Jou Suba Homestay cost IDR 2,500,000 each way for 1-2 passengers, IDR 3,500,000 for 3-4 passengers and IDR 4,500,000 for 5-6 passengers. Cost is shared by passengers. See Jou Suba's November 2026 pricelist for transfer prices to other locations. Total trip cost is shared by passengers. Reaching West Waigeo is not cheap, but the remote region's unique attractions and wild nature justify the expense. You'll also see a lot of Raja Ampat on the way, including Kabui Bay and the famed Kabui Passage."
+   }
   },
   {
    "nume": "Raja Ampat Kalabia Homestay",
@@ -2290,7 +2655,12 @@
    ],
    "pareriScrise": 105,
    "primaParere": "2018-04-06",
-   "ultimaParere": "2026-06-07"
+   "ultimaParere": "2026-06-07",
+   "barcaWaisai": {
+    "rupii": 1000000,
+    "locuri": 4,
+    "text": "Transport between Waisai and Raja Ampat Kalabia Homestay costs IDR 1,000,000 each way. A longboat that can carry a maximum of 4 passengers is used, and the trip price is shared by passengers."
+   }
   },
   {
    "nume": "Novella Homestay",
@@ -2316,7 +2686,12 @@
    ],
    "pareriScrise": 2,
    "primaParere": "2026-01-31",
-   "ultimaParere": "2026-02-25"
+   "ultimaParere": "2026-02-25",
+   "barcaWaisai": {
+    "rupii": 2500000,
+    "locuri": 2,
+    "text": "A one way transfer between Novella Homestay and Waisai costs IDR 2,500,000 Transport is by longboat that can carry two passengers. Trip cost is shared by passengers. Reaching West Waigeo is not cheap, but the remote region’s unique attractions and wild nature justify the expense. You’ll also see a lot of Raja Ampat on the way, including Kabui Bay and the famed Kabui Passage."
+   }
   },
   {
    "nume": "Tanjung Mansuar Homestay",
@@ -2346,7 +2721,12 @@
    ],
    "pareriScrise": 83,
    "primaParere": "2020-01-30",
-   "ultimaParere": "2026-12-20"
+   "ultimaParere": "2026-12-20",
+   "barcaWaisai": {
+    "rupii": 1200000,
+    "locuri": null,
+    "text": "Transfers between Waisai and Tanjung Mansuar homestay cost IDR 1,200,000 each way. A long boat capable of carrying 5 passengers is used, and the cost is shared among passengers. Transfer prices (shared by boat passengers) to/from other locations are quoted below. TRANSFER PRICE Sawandarek 450,000 Arborek 500,000 Kri 700,000 Sawinggrai 800,000 Friwen 1,000,000 Piaynemo 2,000,000 Batanta 2,000,000"
+   }
   },
   {
    "nume": "Kri Guesthouse",
@@ -2377,7 +2757,12 @@
    ],
    "pareriScrise": 135,
    "primaParere": "2023-04-27",
-   "ultimaParere": "2026-12-20"
+   "ultimaParere": "2026-12-20",
+   "barcaWaisai": {
+    "rupii": 800000,
+    "locuri": 4,
+    "text": "Transport between Waisai and Kri Guesthouse costs IDR 800,000. The longboat used can carry up to 4 passengers, and the trip cost is shared by passengers."
+   }
   },
   {
    "nume": "Gibran Divers Guest House",
@@ -2412,7 +2797,12 @@
    ],
    "pareriScrise": 28,
    "primaParere": "2020-01-17",
-   "ultimaParere": "2026-01-17"
+   "ultimaParere": "2026-01-17",
+   "barcaWaisai": {
+    "rupii": 1000000,
+    "locuri": 8,
+    "text": "One way transfers between Gibran Divers Guest House and Waisai cost IDR 1,000,000. A speedboat capable of carrying up to 8 passengers is used, and the total cost is shared by passengers."
+   }
   },
   {
    "nume": "Bin Meos Homestay",
@@ -2446,7 +2836,12 @@
    ],
    "pareriScrise": 25,
    "primaParere": "2017-11-29",
-   "ultimaParere": "2025-04-22"
+   "ultimaParere": "2025-04-22",
+   "barcaWaisai": {
+    "rupii": 800000,
+    "locuri": 4,
+    "text": "Transport between Waisai and Bin Meos Homestay is by a longboat capable of carrying up to four passengers. The trip cost of IDR 800,000 is shared among passengers."
+   }
   },
   {
    "nume": "Anno Homestay",
@@ -2479,7 +2874,12 @@
    ],
    "pareriScrise": 35,
    "primaParere": "2023-11-28",
-   "ultimaParere": "2026-03-23"
+   "ultimaParere": "2026-03-23",
+   "barcaWaisai": {
+    "rupii": 1000000,
+    "locuri": 4,
+    "text": "Transfers between Waisai and Anno Homestay cost IDR 1,000,000. The cost is for a one way transfer, and is shared by boat passengers. (Maximum of 4 people.)"
+   }
   },
   {
    "nume": "Mandum Stay",
@@ -2508,7 +2908,12 @@
    ],
    "pareriScrise": 39,
    "primaParere": "2024-05-22",
-   "ultimaParere": "2026-12-20"
+   "ultimaParere": "2026-12-20",
+   "barcaWaisai": {
+    "rupii": 500000,
+    "locuri": 4,
+    "text": "Transfers between Waisai and Mandum Stay cost IDR 500,000. Transfers are by longboat, and can carry up to four passengers. Cost is shared by passengers."
+   }
   },
   {
    "nume": "Kasumasa Homestay",
@@ -2538,7 +2943,12 @@
    ],
    "pareriScrise": 2,
    "primaParere": "2025-06-04",
-   "ultimaParere": "2026-03-15"
+   "ultimaParere": "2026-03-15",
+   "barcaWaisai": {
+    "rupii": 2000000,
+    "locuri": null,
+    "text": "Transfers between Waisai and Kasumasa Homestay are by longboat. Transfers cost IDR 2,000,000. The cost is shared by the longboat passengers (3 max). Transfers for more than 3 guests can be arranged. There may be additional cost. Alternatively, you can get the weekly cargo boat from Sorong or Batanta as below. (It's a short walk from the harbour to Kasumasa Homestay.)"
+   }
   },
   {
    "nume": "Corepen Dive Homestay",
@@ -2573,7 +2983,12 @@
    ],
    "pareriScrise": 275,
    "primaParere": "2016-01-03",
-   "ultimaParere": "2026-11-28"
+   "ultimaParere": "2026-11-28",
+   "barcaWaisai": {
+    "rupii": 600000,
+    "locuri": null,
+    "text": "Waisai - Corepen Dive Homestay longboat transfers cost IDR 600,000 each way. Cost is shared by passengers. Speedboat transfers cost IDR 1,000,000 (shared by passengers). Boat used will depend on number of guests and sea conditions on the day."
+   }
   },
   {
    "nume": "Mesly Homestay",
@@ -2601,7 +3016,12 @@
    ],
    "pareriScrise": 4,
    "primaParere": "2026-03-30",
-   "ultimaParere": "2026-11-16"
+   "ultimaParere": "2026-11-16",
+   "barcaWaisai": {
+    "rupii": 1300000,
+    "locuri": 4,
+    "text": "Waisai transfers are by longboat. A single transfer (from OR to Waisai) costs IDR 1,300,000 The cost is shared by passengers (max 4)."
+   }
   },
   {
    "nume": "Efenli Arnes Homestay",
@@ -2633,7 +3053,12 @@
    ],
    "pareriScrise": 28,
    "primaParere": "2016-02-17",
-   "ultimaParere": "2026-08-17"
+   "ultimaParere": "2026-08-17",
+   "barcaWaisai": {
+    "rupii": 800000,
+    "locuri": null,
+    "text": "Transport between Efenli Arnes Homestay and Waisai is by twin-engine longboat. Transfers cost IDR 800,000 for 1 or 2 passengers, or IDR 1,000,000 for 3-4 passengers. Transfer cost is shared by passengers."
+   }
   },
   {
    "nume": "Ayau Homestay",
@@ -2662,7 +3087,12 @@
    ],
    "pareriScrise": 11,
    "primaParere": "2024-06-01",
-   "ultimaParere": "2026-12-07"
+   "ultimaParere": "2026-12-07",
+   "barcaWaisai": {
+    "rupii": 13000000,
+    "locuri": 6,
+    "text": "Transfers between Waisai and Ayau Homestay cost IDR 13,000,000. Depending on sea conditions, it's a five hour trip by twin engined longboat. The cost is shared by passengers. (Maximum of six.) Alternatively, you can fly Susi Air (opens in a new window) from Sorong or Waisai to Kabare, and have Pak Risyard pick you up from there. Transfers between Kabare and Ayau cost IDR 3,000,000. Cost is shared by up to six passengers. Sorong transfers are also available. The cost is IDR 16,000,000 shared by up to six passengers. Please note that Kabare and Ayau often suffer from fuel shortages. Because of t"
+   }
   },
   {
    "nume": "Shady Sea Raja Ampat",
@@ -2687,7 +3117,12 @@
    ],
    "pareriScrise": 1,
    "primaParere": "2026-03-30",
-   "ultimaParere": "2026-03-30"
+   "ultimaParere": "2026-03-30",
+   "barcaWaisai": {
+    "rupii": 1000000,
+    "locuri": null,
+    "text": "Waisai transfers are by longboat. Trip price, shared by passengers is - IDR 1,000,000 for 1 or two passengers IDR 1,500,000 for 3-4 passengers"
+   }
   },
   {
    "nume": "Walking Shark Guest House",
@@ -2717,7 +3152,12 @@
    ],
    "pareriScrise": 1,
    "primaParere": "2025-10-31",
-   "ultimaParere": "2025-10-31"
+   "ultimaParere": "2025-10-31",
+   "barcaWaisai": {
+    "rupii": 800000,
+    "locuri": null,
+    "text": "Waisai transfers are by longboat. Transfer for 1-2 people costs IDR 800,000 Transfer for 3-4 people costs IDR 1,200,000 (shared by passengers) See Walking Shark's September 2025 transfer and trip pricelists for transfers to/from other destinations."
+   }
   },
   {
    "nume": "Imuri Homestay",
@@ -2749,7 +3189,12 @@
    ],
    "pareriScrise": 7,
    "primaParere": "2025-05-15",
-   "ultimaParere": "2026-02-27"
+   "ultimaParere": "2026-02-27",
+   "barcaWaisai": {
+    "rupii": 1000000,
+    "locuri": 4,
+    "text": "Transport between Imuri Homestay and Waisai costs IDR 1,000,000 each way. The longboat used can carry up to 4 passengers, and the total trip price is shared by passengers."
+   }
   },
   {
    "nume": "Rosye Homestay",
@@ -2779,7 +3224,12 @@
    ],
    "pareriScrise": 12,
    "primaParere": "2024-03-16",
-   "ultimaParere": "2026-11-06"
+   "ultimaParere": "2026-11-06",
+   "barcaWaisai": {
+    "rupii": 2500000,
+    "locuri": 4,
+    "text": "Transfers between Waisai and Rosye Homestay are by longboat which can carry up to 4 people. The trip cost is IDR 2,500,000 and is shared by passengers."
+   }
   },
   {
    "nume": "Mawar Dive Homestay",
@@ -2814,7 +3264,12 @@
    ],
    "pareriScrise": 127,
    "primaParere": "2016-11-26",
-   "ultimaParere": "2026-12-11"
+   "ultimaParere": "2026-12-11",
+   "barcaWaisai": {
+    "rupii": 1000000,
+    "locuri": null,
+    "text": "Transport between Waisai and Mawar Dive Homestay costs between IDR 1,000,000 and 3,000,000 depending on the boat used. For more information, see Mawar's February 2024 pricelist (PDF 448KB)"
+   }
   },
   {
    "nume": "Napoleon Sawandarek Homestay",
@@ -2847,7 +3302,12 @@
    ],
    "pareriScrise": 25,
    "primaParere": "2020-01-17",
-   "ultimaParere": "2026-10-15"
+   "ultimaParere": "2026-10-15",
+   "barcaWaisai": {
+    "rupii": 1200000,
+    "locuri": null,
+    "text": "Transport between Napoleon Sawandarek Homestay and Waisai is as below. 1 to 4 passengers:Longboat, IDR 1,200,000 shared by passengers 5 to 10 passengers: Speedboat, IDR 2,500,000 shared by passengers"
+   }
   },
   {
    "nume": "Junior Homestay",
@@ -2881,7 +3341,12 @@
    ],
    "pareriScrise": 41,
    "primaParere": "2023-05-15",
-   "ultimaParere": "2026-12-14"
+   "ultimaParere": "2026-12-14",
+   "barcaWaisai": {
+    "rupii": 800000,
+    "locuri": 4,
+    "text": "Transport between Waisai and Junior Homestay costs IDR 800,000. The longboat used can carry up to 4 passengers, and the trip cost is shared by passengers."
+   }
   },
   {
    "nume": "Karangkary Homestay",
@@ -2912,7 +3377,12 @@
    ],
    "pareriScrise": 1,
    "primaParere": "2024-03-13",
-   "ultimaParere": "2024-03-13"
+   "ultimaParere": "2024-03-13",
+   "barcaWaisai": {
+    "rupii": 2000000,
+    "locuri": 4,
+    "text": "Transport between Waisai and Karangkary Homestay costs IDR 2,000,000. The boat used can carry a maximum of four passengers, and the trip cost is shared by passengers. If you have plenty of time, you don’t mind a bit of discomfort, and you want spend as little as possible on transport costs, then there are cargo boats that you can use to get to Batanta. (If you are going to arrive on the cargo boat, then please select a Yensawai pickup when submitting the booking form above.) Here’s what you need to know (opens in a new window) about getting the cargo boat to Batanta."
+   }
   },
   {
    "nume": "Boryomggung Homestay",
@@ -2944,7 +3414,12 @@
    ],
    "pareriScrise": 4,
    "primaParere": "2024-05-12",
-   "ultimaParere": "2025-03-04"
+   "ultimaParere": "2025-03-04",
+   "barcaWaisai": {
+    "rupii": 2000000,
+    "locuri": 4,
+    "text": "Waisai to Boryomggung Homestay transfers are by longboat that can carry up to four passengers and cost IDR 2,000,000 each way. Journey time is about two hours and cost is shared by passengers."
+   }
   },
   {
    "nume": "Welem Homestay",
@@ -2973,7 +3448,12 @@
    ],
    "pareriScrise": 1,
    "primaParere": "2026-09-29",
-   "ultimaParere": "2026-09-29"
+   "ultimaParere": "2026-09-29",
+   "barcaWaisai": {
+    "rupii": 2500000,
+    "locuri": 2,
+    "text": "A one way transfer between Welem Homestay and Waisai costs IDR 2,500,000. Trip cost is shared by passengers. Transport is by longboat that can carry two passengers. (A larger boat can be arranged if needed.) Reaching West Waigeo is not cheap, but the remote region’s unique attractions and wild nature justify the expense. You’ll also see a lot of Raja Ampat on the way, including Kabui Bay and the famed Kabui Passage."
+   }
   },
   {
    "nume": "Coconut Homestay",
@@ -3002,7 +3482,12 @@
    ],
    "pareriScrise": 20,
    "primaParere": "2024-05-21",
-   "ultimaParere": "2026-02-25"
+   "ultimaParere": "2026-02-25",
+   "barcaWaisai": {
+    "rupii": 600000,
+    "locuri": 4,
+    "text": "Transfers between Waisai and Coconut Homestay cost IDR 600,000 each way. The transfer price is shared by passengers. The boat used can carry up to 4 people."
+   }
   },
   {
    "nume": "Yenkangkanes Homestay",
@@ -3039,7 +3524,12 @@
    ],
    "pareriScrise": 72,
    "primaParere": "2014-02-10",
-   "ultimaParere": "2026-10-11"
+   "ultimaParere": "2026-10-11",
+   "barcaWaisai": {
+    "rupii": 300000,
+    "locuri": 4,
+    "text": "A sealed road connects Yenkangkanes to Waisai. Transfers by car cost IDR 300,000 each way. Vehicles used can easily accommodate 4 guests and baggage."
+   }
   },
   {
    "nume": "Moria Homestay",
@@ -3070,7 +3560,12 @@
    ],
    "pareriScrise": 10,
    "primaParere": "2025-07-19",
-   "ultimaParere": "2026-12-14"
+   "ultimaParere": "2026-12-14",
+   "barcaWaisai": {
+    "rupii": 800000,
+    "locuri": 4,
+    "text": "Transfers between the Moria Homestay and Waisai cost IDR 800,000 The longboat used can carry up to 4 passengers. (A larger boat will be arranged at extra cost if need be.)"
+   }
   },
   {
    "nume": "Yenanas Paradise Homestay",
@@ -3105,7 +3600,12 @@
    ],
    "pareriScrise": 62,
    "primaParere": "2015-02-28",
-   "ultimaParere": "2026-11-30"
+   "ultimaParere": "2026-11-30",
+   "barcaWaisai": {
+    "rupii": 600000,
+    "locuri": 5,
+    "text": "Waisai transfers cost IDR 600,000 each way and are by longboat which can carry a maximum of five passengers. Total trip cost is shared by passengers."
+   }
   },
   {
    "nume": "Myosmkun Homestay",
@@ -3136,7 +3636,12 @@
    ],
    "pareriScrise": 11,
    "primaParere": "2024-05-23",
-   "ultimaParere": "2025-11-09"
+   "ultimaParere": "2025-11-09",
+   "barcaWaisai": {
+    "rupii": 400000,
+    "locuri": 4,
+    "text": "Transfers between Waisai and Myosmkun Homestay cost IDR 400,000. Transfers are by longboat, which can carry up to four passengers. Cost is shared by passengers."
+   }
   },
   {
    "nume": "Sariani Homestay",
@@ -3161,7 +3666,12 @@
    ],
    "pareriScrise": 1,
    "primaParere": "2026-09-29",
-   "ultimaParere": "2026-09-29"
+   "ultimaParere": "2026-09-29",
+   "barcaWaisai": {
+    "rupii": 2500000,
+    "locuri": 3,
+    "text": "Transport between Waisai and Sariani Homestay is by longboat. Cost is IDR 2,500,000 shared by passengers (max 3). Public Boat to Batanta If you have plenty of time, you don't mind a bit of discomfort, and you want spend as little as possible on transport costs, then there are cargo boats that you can use to get to Batanta from Sorong. (If you are going to arrive on the cargo boat, then please select a Yensawai pickup when submitting the booking form above.) Here's what you need to know about getting the cargo boat to Batanta."
+   }
   },
   {
    "nume": "Miguel Homestay",
@@ -3190,7 +3700,12 @@
    ],
    "pareriScrise": 2,
    "primaParere": "2026-05-06",
-   "ultimaParere": "2026-07-03"
+   "ultimaParere": "2026-07-03",
+   "barcaWaisai": {
+    "rupii": 1200000,
+    "locuri": 4,
+    "text": "Transfers between Waisai and Miguel Homestay cost IDR 1,200,000. The cost is for a one way transfer, and is shared by boat passengers. The boat used can carry a maximum of four passengers. (A larger boat can be provided for larger groups.)"
+   }
   },
   {
    "nume": "Kombrof Dive Homestay",
@@ -3217,7 +3732,12 @@
    ],
    "pareriScrise": 4,
    "primaParere": "2024-03-14",
-   "ultimaParere": "2026-04-24"
+   "ultimaParere": "2026-04-24",
+   "barcaWaisai": {
+    "rupii": 1200000,
+    "locuri": null,
+    "text": "Transport between Waisai and Kombrof Dive Homestay is by longboat and costs IDR 1,200,000. The cost is shared by passengers (4 max.)"
+   }
   },
   {
    "nume": "Yenaduak Homestay",
@@ -3252,7 +3772,12 @@
    ],
    "pareriScrise": 70,
    "primaParere": "2015-01-25",
-   "ultimaParere": "2026-03-21"
+   "ultimaParere": "2026-03-21",
+   "barcaWaisai": {
+    "rupii": 2000000,
+    "locuri": null,
+    "text": "Transfers from Waisai to Yenaduak Homestay cost IDR 2,000,000 each way. Transfers are by longboat capable of carrying four passengers. Trip cost is shared by passengers. Transfers to/from other locations are as below. When requesting bookings, select the appropriate pickup location on the booking request form. Yensawai (opens in a new window) : IDR 400,000 Kri/Mansuar: IDR 1,000,000 West Waigeo/Manyaifun (opens in a new window) : IDR 5,000,000 Sorong: IDR 5,000,000"
+   }
   },
   {
    "nume": "Delvin Homestay",
@@ -3288,7 +3813,12 @@
    ],
    "pareriScrise": 91,
    "primaParere": "2015-07-30",
-   "ultimaParere": "2026-08-08"
+   "ultimaParere": "2026-08-08",
+   "barcaWaisai": {
+    "rupii": 800000,
+    "locuri": 8,
+    "text": "Transport from Waisai to Delvin Homestay is by speedboat and costs IDR 800,000 each way. The cost is shared by passengers (Maximum of eight.) See Delvin's tour and transfer pricelist for transfer prices to other destinations."
+   }
   },
   {
    "nume": "Ellsa Homestay",
@@ -3314,7 +3844,12 @@
    ],
    "pareriScrise": 5,
    "primaParere": "2025-05-06",
-   "ultimaParere": "2026-10-20"
+   "ultimaParere": "2026-10-20",
+   "barcaWaisai": {
+    "rupii": 2500000,
+    "locuri": 4,
+    "text": "One way transfers between Waisai and Ellsa Homestay cost IDR 2,500,000. The longboat used can carry a maximum of 4 passengers."
+   }
   },
   {
    "nume": "Warfanin Homestay",
@@ -3342,7 +3877,12 @@
    ],
    "pareriScrise": 3,
    "primaParere": "2025-05-05",
-   "ultimaParere": "2026-12-18"
+   "ultimaParere": "2026-12-18",
+   "barcaWaisai": {
+    "rupii": 600000,
+    "locuri": 4,
+    "text": "Transport between Warfanin Homestay and Waisai costs IDR 600,000 each way. The longboat used can carry up to 4 passengers, and the total trip price is shared by passengers."
+   }
   },
   {
    "nume": "Wesano Homestay",
@@ -3371,7 +3911,12 @@
    ],
    "pareriScrise": 8,
    "primaParere": "2025-06-06",
-   "ultimaParere": "2026-11-09"
+   "ultimaParere": "2026-11-09",
+   "barcaWaisai": {
+    "rupii": 2500000,
+    "locuri": 4,
+    "text": "Transfers between Waisai and Wesano Homestay are by longboat. The boat can carry up to 4 passengers. Prices quoted are shared by passengers. Transfers between Waisai and Wesano Homestay cost IDR 2,500,000. Pickups from the public boat harbour at Pambemuk (see below) cost IDR 200,000"
+   }
   },
   {
    "nume": "Yengkawe Birdwatching Homestay",
@@ -3406,7 +3951,12 @@
    ],
    "pareriScrise": 135,
    "primaParere": "2014-11-02",
-   "ultimaParere": "2026-12-22"
+   "ultimaParere": "2026-12-22",
+   "barcaWaisai": {
+    "rupii": 500000,
+    "locuri": 4,
+    "text": "Wasai transfers are by speedboat and cost IDR 500,000 each way. The boat used can carry 4 guests, and trip cost is shared by passengers."
+   }
   },
   {
    "nume": "Amfriwen Homestay",
@@ -3435,7 +3985,12 @@
    ],
    "pareriScrise": 20,
    "primaParere": "2024-05-22",
-   "ultimaParere": "2026-12-24"
+   "ultimaParere": "2026-12-24",
+   "barcaWaisai": {
+    "rupii": 600000,
+    "locuri": 4,
+    "text": "Transfers between Amfriwen Homestay and Waisai IDR 600,000 (Cost shared by max 4 passengers)"
+   }
   },
   {
    "nume": "Mikael Homestay",
@@ -3466,7 +4021,12 @@
    ],
    "pareriScrise": 2,
    "primaParere": "2025-05-28",
-   "ultimaParere": "2026-12-07"
+   "ultimaParere": "2026-12-07",
+   "barcaWaisai": {
+    "rupii": null,
+    "locuri": 15,
+    "text": "Mikael Homestay guests need to fly from Sorong, via Waisai, to Kabare. (Note that Susi Air flights to Waisai/Kabare have a maximum of 15kg baggage allowance!) Mikael Homestay does not offer Waisai pickups. If you select the booking form Waisai pickup checkbox, then Mikael will assume that you are requesting a pickup from Kabare. Rather than select the Waisai pickup checkbox, contact Mikael after booking to arrange your Kabare pickup. (Contact details will be provided in your booking confirmation email.) Longboat transfers between Kabare and Mikael Homestay cost IDR 500,000 for 1 or 2 people, o"
+   }
   },
   {
    "nume": "Dugong Homestay",
@@ -3500,7 +4060,12 @@
    ],
    "pareriScrise": 86,
    "primaParere": "2016-08-02",
-   "ultimaParere": "2026-11-24"
+   "ultimaParere": "2026-11-24",
+   "barcaWaisai": {
+    "rupii": 2000000,
+    "locuri": 4,
+    "text": "Transport between Waisai and Dugong Homestay costs IDR 2,000,000 each way and is by longboat capable of carrying up to 4 passengers. The trip cost is shared by passengers. See Dugong's October 2025 transfer pricelist for transfer prices to/from other locations. If arriving on the cargo boat below, Yensawai pickups cost IDR 300,000 and are also by longboat with maximum capacity of four passengers. Select Yensawai as your pickup location when submitting the booking form above. Sorong transfers: Pickups from Sorong can be arranged via twin engine longboat. The boat used can carry up to 4 passenge"
+   }
   },
   {
    "nume": "Bongso Homestay",
@@ -3527,7 +4092,12 @@
    ],
    "pareriScrise": 5,
    "primaParere": "2026-05-08",
-   "ultimaParere": "2026-12-22"
+   "ultimaParere": "2026-12-22",
+   "barcaWaisai": {
+    "rupii": 800000,
+    "locuri": 4,
+    "text": "Transfers between Waisai and Bongso Homestay cost IDR 800,000. Transfers are by longboat, and the trip price is shared by passengers. (Maximum of four.)"
+   }
   },
   {
    "nume": "Saubaryam Homestay",
@@ -3557,7 +4127,12 @@
    ],
    "pareriScrise": 11,
    "primaParere": "2024-04-10",
-   "ultimaParere": "2026-12-19"
+   "ultimaParere": "2026-12-19",
+   "barcaWaisai": {
+    "rupii": 2500000,
+    "locuri": 4,
+    "text": "Longboat transfers between Saubaryam Homestay and Waisai cost IDR 2,500,000 each way, shared by passengers (max 4). Speedboat transfers between Saubaryam Homestay and Waisai cost IDR 4,500,000 each way, shared by passengers (max 7). The boat used for Waisai transfers will depend on number of passengers and availability on the day. (If you want to request a preference, then you will need to contact Saubaryam after booking.) Sorong transfers by speedboat are also available. Cost is IDR 8,000,000"
+   }
   },
   {
    "nume": "Bon Wauw Homestay",
@@ -3590,7 +4165,12 @@
    ],
    "pareriScrise": 58,
    "primaParere": "2016-07-11",
-   "ultimaParere": "2026-02-02"
+   "ultimaParere": "2026-02-02",
+   "barcaWaisai": {
+    "rupii": 2500000,
+    "locuri": 4,
+    "text": "Transport between Bon Wauw Homestay and Waisai costs IDR 2,500,000 each way. Trip cost is shared by passengers and the boat can carry a maximum of four passengers. It's a long trip (about 2.5 hours), but you'll see a lot of Raja Ampat on the way. The route passes through Kabui Bay and Kabui Passage, then past a number of uninhabited cays with white sand beaches and turquoise waters between Kabui and Manyaifun. Boat transfers are also available to other islands if you are planning to stay at other homestays as well. The transfers are also by longboat as above, and the links are to descriptions "
+   }
   },
   {
    "nume": "Manggara Homestay",
@@ -3622,7 +4202,12 @@
    ],
    "pareriScrise": 16,
    "primaParere": "2019-11-21",
-   "ultimaParere": "2026-08-01"
+   "ultimaParere": "2026-08-01",
+   "barcaWaisai": {
+    "rupii": 3000000,
+    "locuri": 4,
+    "text": "Transport between Manggara Homestay and Waisai is by longboat capable of carrying up to four passengers. The one way trip price is IDR 3,000,000. The cost is shared by passengers. See Manggara's July 2026 transfer and tour pricelist for transfer prices to/from other locations. Reaching West Waigeo is not cheap, but the remote region's unique attractions and wild nature justify the expense. You'll also see a lot of Raja Ampat on the way, including Kabui Bay and the famed Kabui Passage."
+   }
   },
   {
    "nume": "Raja Ampat Holidays Homestay",
@@ -3651,7 +4236,12 @@
    ],
    "pareriScrise": 3,
    "primaParere": "2026-02-02",
-   "ultimaParere": "2026-11-19"
+   "ultimaParere": "2026-11-19",
+   "barcaWaisai": {
+    "rupii": 1000000,
+    "locuri": 6,
+    "text": "Longboat transfers between Waisai and Raja Ampat Holidays Homestay are available for 4 people max. Longboat transfers cost IDR 1,000,000 shared by passengers. Speedboat transfers are also available for a shared price of IDR 1,500,000. The speedboat can carry up to 6 passengers. If you want to specify a preference, then you will need to contact the homestay. (Contact details are provided in booking confirmation emails.)"
+   }
   },
   {
    "nume": "Kordiris Dive Homestay",
@@ -3687,7 +4277,12 @@
    ],
    "pareriScrise": 256,
    "primaParere": "2013-03-12",
-   "ultimaParere": "2026-11-12"
+   "ultimaParere": "2026-11-12",
+   "barcaWaisai": {
+    "rupii": 500000,
+    "locuri": 4,
+    "text": "Kordiris' Waisai transfers are by speedboat, and cost IDR 500,000 shared by passengers. The boat can carry 4 passengers max."
+   }
   },
   {
    "nume": "Damai Homestay",
@@ -3712,7 +4307,12 @@
    ],
    "pareriScrise": 1,
    "primaParere": "2026-05-05",
-   "ultimaParere": "2026-05-05"
+   "ultimaParere": "2026-05-05",
+   "barcaWaisai": {
+    "rupii": 2500000,
+    "locuri": 3,
+    "text": "A one way transfer between Damai Homestay and Waisai costs IDR 2,500,000 Transport is by longboat that can carry three passengers. Trip cost is shared by passengers. Reaching West Waigeo is not cheap, but the remote region’s unique attractions and wild nature justify the expense. You’ll also see a lot of Raja Ampat on the way, including Kabui Bay and the famed Kabui Passage."
+   }
   },
   {
    "nume": "Koridek Homestay",
@@ -3741,7 +4341,12 @@
    ],
    "pareriScrise": 7,
    "primaParere": "2025-05-05",
-   "ultimaParere": "2026-12-08"
+   "ultimaParere": "2026-12-08",
+   "barcaWaisai": {
+    "rupii": 600000,
+    "locuri": 4,
+    "text": "Transport between Koridek Homestay and Waisai costs IDR 600,000 each way. The longboat used can carry up to 4 passengers, and the total trip price is shared by passengers."
+   }
   },
   {
    "nume": "Yenwar Homestay",
@@ -3772,7 +4377,12 @@
    ],
    "pareriScrise": 12,
    "primaParere": "2023-12-10",
-   "ultimaParere": "2025-12-06"
+   "ultimaParere": "2025-12-06",
+   "barcaWaisai": {
+    "rupii": 600000,
+    "locuri": 4,
+    "text": "One way transfers between Yenwar Homestay and Waisai cost IDR 600,000. Transfers are by longboat that can carry a maximum of 4 people. Cost is shared by boat passengers."
+   }
   },
   {
    "nume": "Nyanse Homestay",
@@ -3809,7 +4419,12 @@
    ],
    "pareriScrise": 21,
    "primaParere": "2023-12-10",
-   "ultimaParere": "2026-12-03"
+   "ultimaParere": "2026-12-03",
+   "barcaWaisai": {
+    "rupii": 800000,
+    "locuri": 4,
+    "text": "Transfers between Nyanse Homestay and Waisai is by twin-engine longboat which can carry up to four passengers. For a single passenger travelling alone, the transfer cost is IDR 800,000 1-2 passengers, the transfer cost is IDR 1,000,000 shared by passengers. 3-4 passengers, the transfer cost is IDR 1,500,000 shared by passengers."
+   }
   },
   {
    "nume": "Manyaifun Homestay",
@@ -3839,7 +4454,12 @@
    ],
    "pareriScrise": 2,
    "primaParere": "2024-06-16",
-   "ultimaParere": "2025-03-10"
+   "ultimaParere": "2025-03-10",
+   "barcaWaisai": {
+    "rupii": 3000000,
+    "locuri": 4,
+    "text": "Transport between Manyaifun Homestay and Waisai costs IDR 3,000,000 each way. Trip cost is shared by passengers. The boat used can carry up to four passengers. It's a long trip (about 2.5 hours), but you'll see a lot of Raja Ampat on the way. The route passes through Kabui Bay and Kabui Passage, then past a number of uninhabited cays with white sand beaches and turquoise waters between Kabui and Manyaifun."
+   }
   },
   {
    "nume": "Sawedi Homestay",
@@ -3871,7 +4491,12 @@
    ],
    "pareriScrise": 64,
    "primaParere": "2023-03-16",
-   "ultimaParere": "2026-10-03"
+   "ultimaParere": "2026-10-03",
+   "barcaWaisai": {
+    "rupii": 1000000,
+    "locuri": 4,
+    "text": "Transfers between Waisai and Sawedi Homestay (or vice versa) cost IDR 1,000,000. The longboat used can carry up to four passengers and the trip cost is shared. Arborek transfers are also available at a shared cost of IDR 600,000."
+   }
   },
   {
    "nume": "Moana Homestay",
@@ -3903,7 +4528,12 @@
    ],
    "pareriScrise": 6,
    "primaParere": "2025-05-06",
-   "ultimaParere": "2026-08-04"
+   "ultimaParere": "2026-08-04",
+   "barcaWaisai": {
+    "rupii": 1000000,
+    "locuri": 4,
+    "text": "Transport between Moana Homestay and Waisai costs IDR 1,000,000 each way. The longboat used can carry up to 4 passengers, and the total trip price is shared by passengers."
+   }
   },
   {
    "nume": "Warahnus Dive Homestay",
@@ -3942,7 +4572,12 @@
    ],
    "pareriScrise": 158,
    "primaParere": "2016-09-04",
-   "ultimaParere": "2026-12-04"
+   "ultimaParere": "2026-12-04",
+   "barcaWaisai": {
+    "rupii": 1300000,
+    "locuri": null,
+    "text": "Transfers between Warahnus Dive Homestay and Waisai are by speedboat, and cost IDR 1,300,000 The cost is shared by passengers (6 pax max)"
+   }
   },
   {
    "nume": "Byuk Beya Homestay",
@@ -3976,7 +4611,12 @@
    ],
    "pareriScrise": 102,
    "primaParere": "2016-08-05",
-   "ultimaParere": "2026-09-08"
+   "ultimaParere": "2026-09-08",
+   "barcaWaisai": {
+    "rupii": 800000,
+    "locuri": 6,
+    "text": "Transport between Byuk Beya Homestay and Waisai is by speedboat and costs IDR 800,000 each way. The boat can carry up to six passengers and trip price is shared. Arborek Transfers: Byuk Beya also provides a transfer service for guests staying at Arborek homestays . A longboat pickup from or dropoff to Arborek will cost IDR 500,000. The longboat used can carry two passengers maximum (IDR 250,000 each)."
+   }
   },
   {
    "nume": "Blacktip Homestay",
@@ -4005,7 +4645,12 @@
    ],
    "pareriScrise": 9,
    "primaParere": "2025-06-12",
-   "ultimaParere": "2026-11-30"
+   "ultimaParere": "2026-11-30",
+   "barcaWaisai": {
+    "rupii": 800000,
+    "locuri": 4,
+    "text": "Waisai transfers cost IDR 800,000. Transfers are by longboat, and the trip price is shared by passengers. (Maximum of four.)"
+   }
   },
   {
    "nume": "Yenbainus Homestay",
@@ -4035,7 +4680,12 @@
    ],
    "pareriScrise": 36,
    "primaParere": "2018-03-12",
-   "ultimaParere": "2026-11-09"
+   "ultimaParere": "2026-11-09",
+   "barcaWaisai": {
+    "rupii": 600000,
+    "locuri": null,
+    "text": "Transfers between Yenbainus Homestay and Waisai are by longboat and cost IDR 600,000 each way if less than 3 passengers, or IDR 700,000 for 3 to 5 passengers. The transfer cost is shared among boat passengers (5 max)."
+   }
   },
   {
    "nume": "Raja Ampat Sunrise Homestay",
@@ -4069,7 +4719,12 @@
    ],
    "pareriScrise": 74,
    "primaParere": "2017-04-18",
-   "ultimaParere": "2026-04-23"
+   "ultimaParere": "2026-04-23",
+   "barcaWaisai": {
+    "rupii": null,
+    "locuri": 4,
+    "text": "Transport between Waisai and Raja Ampat Sunrise Homestay is by either longboat or speedboat. Both boats carry a maximum of four people. You will need to contact Sunrise if you want to specify a preference. (Contact details are provided in booking confirmation emails.) See Sunrise's 2026 transfer and trip pricelist for details."
+   }
   },
   {
    "nume": "Lalosi Homestay",
@@ -4104,7 +4759,12 @@
    ],
    "pareriScrise": 37,
    "primaParere": "2014-05-11",
-   "ultimaParere": "2026-09-25"
+   "ultimaParere": "2026-09-25",
+   "barcaWaisai": {
+    "rupii": 1500000,
+    "locuri": 4,
+    "text": "Lalosi Homestays offers transfers by longboat or speedboat. To specify a preference, you will need to contact Lalosi. (Contact details are provided in booking confirmation emails.) Waisai transfers By longboat (max 4 pax) IDR 1,500,000 By speedboat (max 8 pax) IDR 3,000,000 Sorong transfers By longboat (max 4 pax) IDR 4,000,000 By speedboat (max 8 pax) IDR 8,000,000."
+   }
   },
   {
    "nume": "Erens Guest House",
@@ -4137,7 +4797,12 @@
    ],
    "pareriScrise": 31,
    "primaParere": "2019-11-30",
-   "ultimaParere": "2026-11-11"
+   "ultimaParere": "2026-11-11",
+   "barcaWaisai": {
+    "rupii": 1000000,
+    "locuri": 4,
+    "text": "One way transfers between Waisai and Erens Guest House cost IDR 1,000,000 Transfers are by longboat which can carry up to 4 passengers, and the total cost is shared by passengers."
+   }
   },
   {
    "nume": "Sampari Paradise Homestay",
@@ -4167,7 +4832,12 @@
    ],
    "pareriScrise": 8,
    "primaParere": "2025-05-09",
-   "ultimaParere": "2026-10-11"
+   "ultimaParere": "2026-10-11",
+   "barcaWaisai": {
+    "rupii": 2500000,
+    "locuri": 5,
+    "text": "Sampari Paradise Homestay transfers are by longboat. The boat used can carry up to five passengers. (if there are more than four of you, then a larger boat will be used, and an extra fee may apply.) The transfer prices below are per trip, not per person. Waisai transfer IDR 2,500,000 Public Boat to Batanta If you have plenty of time, you don’t mind a bit of discomfort, and you want spend as little as possible on transport costs, then there are cargo boats that you can use to get to Batanta. (If you are going to arrive on the cargo boat, then please select a Yensawai pickup when submitting the "
+   }
   },
   {
    "nume": "Mares Homestay",
@@ -4195,7 +4865,12 @@
    ],
    "pareriScrise": 15,
    "primaParere": "2025-06-06",
-   "ultimaParere": "2026-12-20"
+   "ultimaParere": "2026-12-20",
+   "barcaWaisai": {
+    "rupii": 2500000,
+    "locuri": 4,
+    "text": "Transfers between Waisai and Mares Homestay are by longboat. The boat can carry up to 4 passengers. Prices quoted are shared by passengers. Transfers between Waisai and Mares Homestay cost IDR 2,500,000. Pickups from the public boat harbour at Pambemuk (see below) cost IDR 200,000"
+   }
   },
   {
    "nume": "Yenaiwon Homestay",
@@ -4227,7 +4902,12 @@
    ],
    "pareriScrise": 2,
    "primaParere": "2024-07-30",
-   "ultimaParere": "2024-11-22"
+   "ultimaParere": "2024-11-22",
+   "barcaWaisai": {
+    "rupii": 2000000,
+    "locuri": 3,
+    "text": "Transfers between Waisai and Yensaiwon Homestay are by longboat. The boat is capable of carrying a maximum of three passengers, and prices quoted below are for one-way transfers, with the cost shared by passengers. Select the appropriate pickup location when submitting the booking form above. (Leave blank if coming from another homestay.) Waisai transfer: IDR 2,000,000 Yensawai transfer: (opens in a new window) IDR 400,000 Sorong transfer: IDR 5,000,000 Transfer to/from Gam: IDR 2,000,000 Transfer to/from Kri or Mansuar: IDR 1,500,000"
+   }
   },
   {
    "nume": "Ayem Homestay",
@@ -4257,7 +4937,12 @@
    ],
    "pareriScrise": 4,
    "primaParere": "2025-05-07",
-   "ultimaParere": "2026-08-17"
+   "ultimaParere": "2026-08-17",
+   "barcaWaisai": {
+    "rupii": 3000000,
+    "locuri": 4,
+    "text": "Ayem Homestay's longboat can carry up to 4 passengers. Transfer costs quoted below are per trip, not per person. (For groups larger than 4, a different boat will be used.) Select the appropriate pickup location when submitting the booking request form above. (leave empty if you will be coming from another homestay.) Waisai transfer: IDR 3,000,000 Sorong transfer: IDR 3,000,000 Dayan transfer: IDR 3,000,000 Arefi transfer: IDR 2,500,000 Public Boat to Batanta If you have plenty of time, you don’t mind a bit of discomfort, and you want spend as little as possible on transport costs, then there a"
+   }
   },
   {
    "nume": "Lumba Lumba Guesthouse",
@@ -4291,7 +4976,12 @@
    ],
    "pareriScrise": 279,
    "primaParere": "2013-03-26",
-   "ultimaParere": "2026-12-19"
+   "ultimaParere": "2026-12-19",
+   "barcaWaisai": {
+    "rupii": 800000,
+    "locuri": 4,
+    "text": "Waisai transfers cost IDR 800,000. The cost is shared between passengers. (Maximum of 4.) See Lumba Lumba's December 2025 transfer and trip pricelist for transfer costs to other destinations."
+   }
   },
   {
    "nume": "Saudori Homestay",
@@ -4325,7 +5015,12 @@
    ],
    "pareriScrise": 162,
    "primaParere": "2014-11-02",
-   "ultimaParere": "2026-03-03"
+   "ultimaParere": "2026-03-03",
+   "barcaWaisai": {
+    "rupii": null,
+    "locuri": null,
+    "text": "It's a long trip (about 2.5 hours) between Waisai and Saudori, but you'll see a lot of Raja Ampat on the way. The route passes through Kabui Bay and Kabui Passage, then past the white sand beaches and turquoise waters of the Meos Manggara cays. Transfer prices in the table below are IDR, and are shared by passengers. FROM/TO PRICE WAISAI (1-2 passengers) 1,900,000 WAISAI (3-6 passengers) 2,500,000 Kri 2,500,000 Gam 2,200,000 Pam 2,000,000 Piaynemo 1,800,000"
+   }
   },
   {
    "nume": "Tara Fudin Homestay",
@@ -4352,7 +5047,12 @@
    ],
    "pareriScrise": 4,
    "primaParere": "2025-05-15",
-   "ultimaParere": "2026-01-01"
+   "ultimaParere": "2026-01-01",
+   "barcaWaisai": {
+    "rupii": 2500000,
+    "locuri": 4,
+    "text": "Transfers between Waisai and Tara Fudin Homestay are by longboat which can carry up to 4 people. The trip cost is IDR 2,500,000 and is shared by passengers. Pam harbour transfers (for the public boat below) cost IDR 250,000"
+   }
   },
   {
    "nume": "Senja Homestay",
@@ -4382,7 +5082,12 @@
    ],
    "pareriScrise": 6,
    "primaParere": "2025-05-13",
-   "ultimaParere": "2026-04-04"
+   "ultimaParere": "2026-04-04",
+   "barcaWaisai": {
+    "rupii": 3000000,
+    "locuri": 4,
+    "text": "Transfers between Waisai and Senja Homestay are by longboat which can carry up to 4 people. The trip cost is IDR 3,000,000 and is shared by passengers. Pam harbour transfers (for the public boat below) cost IDR 200,000"
+   }
   },
   {
    "nume": "Mandarin Homestay",
@@ -4419,7 +5124,12 @@
    ],
    "pareriScrise": 266,
    "primaParere": "2016-08-05",
-   "ultimaParere": "2026-11-08"
+   "ultimaParere": "2026-11-08",
+   "barcaWaisai": {
+    "rupii": 800000,
+    "locuri": null,
+    "text": "Transfers between Mandarin Homestay and Waisai take about 50 minutes. One way transfer cost (shared by passengers) is IDR 800,000 for 1 or 2 people, and IDR 1,000,000 for three passengers. For 4 or more passengers, a Waisai transfer will cost IDR 300,000 per person May 2026: Sorong transfers are available at a cost of IDR 8,000,000. The covered speedboat has a maximum capacity of 10 passengers. Cost is shared by passengers. See Mandarin's July 2025 transfer prices for other destinations here . (PDF 119KB)"
+   }
   },
   {
    "nume": "Binn Betew Homestay",
@@ -4454,7 +5164,12 @@
    ],
    "pareriScrise": 26,
    "primaParere": "2023-04-10",
-   "ultimaParere": "2026-12-11"
+   "ultimaParere": "2026-12-11",
+   "barcaWaisai": {
+    "rupii": 1000000,
+    "locuri": 4,
+    "text": "One way transfers between Binn Betew Homestay and Waisai cost IDR 1,000,000 for 1 or 2 passengers, or 1,300,000 for 3 to 4 passengers. Transfers are by a longboat capable of carrying up to 4 people, and the cost is per trip, shared by passengers."
+   }
   },
   {
    "nume": "Yenbeyar Homestay",
@@ -4484,7 +5199,12 @@
    ],
    "pareriScrise": 23,
    "primaParere": "2017-11-25",
-   "ultimaParere": "2026-08-12"
+   "ultimaParere": "2026-08-12",
+   "barcaWaisai": {
+    "rupii": 2000000,
+    "locuri": 4,
+    "text": "Transport from Waisai to Yenbeyar Homestay costs IDR 2,000,000 each way. The trip cost is shared by passengers and is in a longboat that can carry up to 4 guests. Transfers between Yenbeyar Homestay and anywhere else you're headed for are available. Prices of common destinations below are in IDR, for a one way trip, shared by boat passengers. PICK UP / DROP OFF PRICE Sorong 4,000,000 Gam (opens in a new window) 1,500,000 Saporkren (opens in a new window) 1,500,000 Kri (opens in a new window) 1,000,000"
+   }
   },
   {
    "nume": "Angga Homestay",
@@ -4509,7 +5229,12 @@
    ],
    "pareriScrise": 2,
    "primaParere": "2026-01-30",
-   "ultimaParere": "2026-05-15"
+   "ultimaParere": "2026-05-15",
+   "barcaWaisai": {
+    "rupii": 2500000,
+    "locuri": 2,
+    "text": "A one way transfer between Angga Homestay and Waisai costs IDR 2,500,000 Transport is by longboat that can carry two passengers. Trip cost is shared by passengers. Reaching West Waigeo is not cheap, but the remote region’s unique attractions and wild nature justify the expense. You’ll also see a lot of Raja Ampat on the way, including Kabui Bay and the famed Kabui Passage."
+   }
   },
   {
    "nume": "Wapnansan Homestay",
@@ -4540,7 +5265,12 @@
    ],
    "pareriScrise": 55,
    "primaParere": "2017-10-16",
-   "ultimaParere": "2026-10-25"
+   "ultimaParere": "2026-10-25",
+   "barcaWaisai": {
+    "rupii": 300000,
+    "locuri": null,
+    "text": "Transport between Wapnansan Homestay and Waisai is by car and costs IDR 300,000 each way. Depending on luggage, you can fit up to five passengers in the car. Trip price is shared by passengers."
+   }
   },
   {
    "nume": "Waisai Blessing Homestay",
@@ -4567,7 +5297,12 @@
    ],
    "pareriScrise": 1,
    "primaParere": "2025-12-11",
-   "ultimaParere": "2025-12-11"
+   "ultimaParere": "2025-12-11",
+   "barcaWaisai": {
+    "rupii": 100000,
+    "locuri": null,
+    "text": "Transport from the harbour to Waisai Blessing Homestay costs IDR 100,000 by car. If you are travelling light, there is also the cheaper option of taking an ojek (motorbike taxi)."
+   }
   },
   {
    "nume": "Binkyor Homestay",
@@ -4595,7 +5330,8 @@
    ],
    "pareriScrise": 1,
    "primaParere": "2026-09-29",
-   "ultimaParere": "2026-09-29"
+   "ultimaParere": "2026-09-29",
+   "barcaWaisai": null
   },
   {
    "nume": "Dayan Dive Homestay Raja Ampat",
@@ -4631,7 +5367,12 @@
    ],
    "pareriScrise": 198,
    "primaParere": "2018-01-21",
-   "ultimaParere": "2026-12-20"
+   "ultimaParere": "2026-12-20",
+   "barcaWaisai": {
+    "rupii": null,
+    "locuri": null,
+    "text": "See Dayan's transfer pricelist here. Dayan Dive Homestay Raja Ampat offers pickups from both Waisai and Sorong. Select the appropriate pickup location when submitting the booking request form. (Leave empty if you will be coming from another homestay.) Public Boat to Batanta If you have plenty of time, you don't mind a bit of discomfort, and you want spend as little as possible on transport costs, then there are cargo boats that you can use to get to Batanta. (If you are going to arrive on the cargo boat, then please select a Yensawai pickup when submitting the booking form above.) Here's what "
+   }
   },
   {
    "nume": "Kriss Iba Homestay",
@@ -4667,7 +5408,12 @@
    ],
    "pareriScrise": 112,
    "primaParere": "2016-08-02",
-   "ultimaParere": "2026-12-02"
+   "ultimaParere": "2026-12-02",
+   "barcaWaisai": {
+    "rupii": null,
+    "locuri": null,
+    "text": "Transport between Waisai and Kriss Iba Homestay can be by speedboat or longboat. You will need to contact Kriss Iba to nominate a preference. (Contact details are provided in booking confirmation emails.) See Kriss Iba's transfer pricelist here . Sorong transfers If you want to be picked up from Sorong, then select the Sorong pickup option on the booking form above. See this pricelist for transfer prices to other destinations."
+   }
   },
   {
    "nume": "Tanjung Karang Homestay",
@@ -4693,7 +5439,12 @@
    ],
    "pareriScrise": 2,
    "primaParere": "2025-05-06",
-   "ultimaParere": "2026-10-18"
+   "ultimaParere": "2026-10-18",
+   "barcaWaisai": {
+    "rupii": 6000000,
+    "locuri": null,
+    "text": "Sorong pickups are avaible by longboat. Cost is IDR 4,000,000, shared by passengers (max 4.) To arrange a Sorong pickup, select Sorong pickup on the booking form above. Pickups from other locations are as below. Transfers to and from Waisai cost IDR 6,000,000 Transfers to and from Yensawai (where the Batanta cargo ferry docks) cost IDR 4,000,000 To be picked up from there, select Yensawai as the pickup location on the booking form above. Transfers to Dayan Homestay cost IDR 6,000,000"
+   }
   },
   {
    "nume": "Feey Yef Homestay",
@@ -4723,7 +5474,12 @@
    ],
    "pareriScrise": 10,
    "primaParere": "2017-10-31",
-   "ultimaParere": "2026-04-11"
+   "ultimaParere": "2026-04-11",
+   "barcaWaisai": {
+    "rupii": 1250000,
+    "locuri": 2,
+    "text": "Transfers between Waisai and Feey Yef Homestay cost IDR 1,250,000 each way. The trip cost is shared by boat passengers (max 2)."
+   }
   },
   {
    "nume": "Mangkur Kodon Homestay",
@@ -4757,7 +5513,12 @@
    ],
    "pareriScrise": 104,
    "primaParere": "2013-01-02",
-   "ultimaParere": "2026-11-02"
+   "ultimaParere": "2026-11-02",
+   "barcaWaisai": {
+    "rupii": 800000,
+    "locuri": 4,
+    "text": "Waisai pickups and drop-offs cost IDR 800,000. The cost is shared by passengers, and the boat can carry up to four people."
+   }
   },
   {
    "nume": "Stingray Homestay",
@@ -4780,7 +5541,12 @@
    ],
    "pareriScrise": 2,
    "primaParere": "2026-05-07",
-   "ultimaParere": "2026-10-06"
+   "ultimaParere": "2026-10-06",
+   "barcaWaisai": {
+    "rupii": 1200000,
+    "locuri": null,
+    "text": "Transfers between Stingray Homestay and Waisai cost IDR 1,200,000."
+   }
   },
   {
    "nume": "Indos Dive Homestay",
@@ -4816,7 +5582,12 @@
    ],
    "pareriScrise": 17,
    "primaParere": "2024-05-06",
-   "ultimaParere": "2026-06-04"
+   "ultimaParere": "2026-06-04",
+   "barcaWaisai": {
+    "rupii": 1000000,
+    "locuri": null,
+    "text": "Transport from Waisai to Indos Dive Homestay costs IDR 1,000,000 and is by longboat capable of carrying four passengers. Trip cost is shared by passengers."
+   }
   }
  ]
 }

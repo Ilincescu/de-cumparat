@@ -118,7 +118,7 @@ function tabelZona(nume, lamurire) {
 
   let h = `<h3 id="zona-${curata(nume) || 'x'}">${esc(nume)} — ${lista.length} cazări</h3>\n`;
   h += `<p>${lamurire} Prețurile merg de la <b>${min} €</b> la <b>${max} € pe noapte</b>, pentru doi, cu trei mese pe zi. Primele din tabel sunt cele despre care au scris cei mai mulți oameni.</p>\n`;
-  h += '<table class="t3tab">\n<tr><th>Cazarea</th><th>Păreri scrise</th><th>Stele</th><th>Pe noapte</th><th>Pe Booking</th><th>Ce are</th></tr>\n';
+  h += '<table class="t3tab">\n<tr><th>Cazarea</th><th>Păreri scrise</th><th>Stele</th><th>Pe noapte</th><th>Barca de la Waisai</th><th>Pe Booking</th><th>Ce are</th></tr>\n';
   for (const c of lista) {
     const ps = c.pareriScrise
       ? `<b>${c.pareriScrise}</b><br><span class="muted">${an(c.primaParere)}–${an(c.ultimaParere)}</span>`
@@ -136,11 +136,28 @@ function tabelZona(nume, lamurire) {
     h += `<td class="n" data-l="Păreri scrise">${ps}</td>`;
     h += `<td class="n" data-l="Stele">${stele}</td>`;
     h += `<td class="n" data-l="Pe noapte">${pret}</td>`;
+    h += `<td class="n" data-l="Barca de la Waisai">${barca(c)}</td>`;
     h += `<td class="n" data-l="Pe Booking">${b}</td>`;
     h += `<td data-l="Ce are">${esc(dotariScurt(c.dotari))}</td></tr>\n`;
   }
   h += '</table>\n';
   return h;
+}
+
+// Cursul cu care se trec in euro preturile scrise in rupii pe paginile
+// asociatiei. Luat de la Banca Centrala Europeana pe 24 decembrie 2026.
+const RUPII_PE_EURO = 19709.66;
+
+// Pretul barcii de la Waisai pina la cazare, asa cum il scrie pagina ei.
+// E pretul pe barca, nu pe om: se imparte intre cei care urca in ea, deci
+// pentru doi oameni singuri in barca e intreg. Dus simplu.
+function barca(c) {
+  const b = c.barcaWaisai;
+  if (!b || !b.rupii) return '<span class="muted">nu dă cifră</span>';
+  const euro = Math.round(b.rupii / RUPII_PE_EURO);
+  const rupii = b.rupii.toLocaleString('ro-RO');
+  const locuri = b.locuri ? `, max ${b.locuri}` : '';
+  return `<b>${euro} €</b><br><span class="muted">${rupii} rupii${locuri}</span>`;
 }
 
 // anul dintr-o data "2016-12-03"
@@ -193,7 +210,23 @@ function tabelDoarBooking() {
   return { html: h, n: doar.length };
 }
 
-module.exports = { dir, bkg, ZONE, tabelZona, tabelComparatie, tabelDoarBooking, esc, curata };
+// Cifrele despre pretul barcii, folosite in textul de deasupra tabelelor.
+// Mediana, nu media: citeva cazari foarte departe (Ayau, 13 milioane) ar trage
+// media in sus si ar spune ceva fals despre cazarea obisnuita.
+const barcaCifre = (() => {
+  const cu = dir.cazari.filter((c) => c.barcaWaisai && c.barcaWaisai.rupii);
+  const r = cu.map((c) => c.barcaWaisai.rupii).sort((a, b) => a - b);
+  const eur = (x) => Math.round(x / RUPII_PE_EURO);
+  return {
+    cu: cu.length,
+    fara: dir.cazari.length - cu.length,
+    minEuro: eur(r[0]),
+    medianaEuro: eur(r[Math.floor(r.length / 2)]),
+    maxEuro: eur(r[r.length - 1]),
+  };
+})();
+
+module.exports = { dir, bkg, ZONE, tabelZona, tabelComparatie, tabelDoarBooking, esc, curata, barca: barcaCifre };
 
 if (require.main === module) {
   const comp = tabelComparatie();

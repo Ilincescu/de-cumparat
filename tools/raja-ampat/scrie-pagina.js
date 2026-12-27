@@ -186,7 +186,8 @@ ${comp.html}
 </table>
 
 <h2 id="toate">Toate cele ${m.dir.cazari.length} de cazări, pe zone</h2>
-<p>Din directorul asociației. <b>„Păreri scrise"</b> e câte texte au lăsat oaspeții, cu anul primului și al ultimului — acolo se vede dacă locul e vechi și ținut, sau nou. <b>„Stele"</b> e nota din 5 și, sub ea, de la câți oameni vine; sunt mereu mult mai puțini decât cei care scriu. Prețul e pe noapte, pentru doi, cu trei mese. Coloana <b>„Pe Booking"</b> arată prețul pe noapte acolo și duce direct la pagina de pe Booking, când cazarea e și acolo.</p>
+<p>Din directorul asociației. <b>„Păreri scrise"</b> e câte texte au lăsat oaspeții, cu anul primului și al ultimului — acolo se vede dacă locul e vechi și ținut, sau nou. <b>„Stele"</b> e nota din 5 și, sub ea, de la câți oameni vine; sunt mereu mult mai puțini decât cei care scriu. Prețul e pe noapte, pentru doi, cu trei mese. <b>„Barca de la Waisai"</b> e cât costă drumul cu barca de la portul în care vă lasă feribotul până la cazare, dus: e prețul <b>pe barcă</b>, nu pe om, și se împarte între cei care urcă în ea — dacă sunteți singuri, îl plătiți întreg. Coloana <b>„Pe Booking"</b> arată prețul pe noapte acolo și duce direct la pagina de pe Booking, când cazarea e și acolo.</p>
+<p><b>Barca e banul ascuns al acestei vacanțe.</b> Nu intră în prețul pe noapte și nu intră nici în taxe, dar la Fam costă cât trei nopți de cazare. ${m.barca.cu} din cele ${m.dir.cazari.length} de cazări scriu o cifră pe pagina lor; restul de ${m.barca.fara} trimit la o listă de prețuri sau spun să întrebați gazda. Unde scriu, se vede o regulă simplă: <b>cu cât e mai departe de Waisai, cu atât mai scump</b> — ${m.barca.minEuro} € lângă Waisai, ${m.barca.medianaEuro} € la mijloc, ${m.barca.maxEuro} € la Ayau, în nordul îndepărtat, unde drumul ține cinci ore.</p>
 ${zone}
 
 <h2 id="doar-booking">Cele ${doar.n} care sunt doar pe Booking</h2>
