@@ -122,7 +122,7 @@ ${stil}
 <p class="sub">${m.dir.cazari.length} de cazări din directorul asociației locale și ${m.bkg.cazari.length} de pe Booking, citite pe 26 și 27 decembrie 2026 · prețurile de pe Booking sunt pentru <b>11–14 februarie 2027</b>, doi adulți · partea de plan e pe <a href="raja-ampat-bali-2027.html">pagina călătoriei</a></p>
 <p class="stamp"><!--stampila-->Actualizat<!--/stampila--></p>
 <nav>
-  <a href="#verdict">Verdictul</a><a href="#trei-feluri">Trei feluri de a rezerva</a><a href="#acelasi-loc">Același loc, două prețuri</a><a href="#pret-calitate">Preț–calitate, pe zone</a><a href="#toate">Toate, pe zone</a>${nav}<a href="#doar-booking">Doar pe Booking</a><a href="#de-citit">De citit</a><a href="#de-vazut">De văzut</a><a href="#nestiute">Ce nu știu</a>
+  <a href="#verdict">Verdictul</a><a href="#trei-feluri">Trei feluri de a rezerva</a><a href="#acelasi-loc">Același loc, două prețuri</a><a href="#pret-calitate">Preț–calitate, pe zone</a><a href="#toate">Toate, pe zone</a>${nav}<a href="#doar-booking">Doar pe Booking</a><a href="#de-luat">Ce luăm cu noi</a><a href="#de-citit">De citit</a><a href="#de-vazut">De văzut</a><a href="#nestiute">Ce nu știu</a>
 </nav>
 
 <div class="warn" id="verdict">
@@ -192,6 +192,41 @@ ${zone}
 <h2 id="doar-booking">Cele ${doar.n} care sunt doar pe Booking</h2>
 <p>Nu sunt membre ale asociației, deci nu apar în tabelele de mai sus. Prețul e totalul pe trei nopți, 11–14 februarie 2027.</p>
 ${doar.html}
+
+<h2 id="de-luat">Ce luăm cu noi: șobolani și țânțari</h2>
+<p>Totul de aici e citit pe 27 decembrie 2026 în părerile oaspeților de pe paginile pensiunilor și pe paginile de informații ale asociației, nu din amintire.</p>
+
+<h3 id="de-luat-sobolani">Șobolanii: cutia o dau ei, dar trebuie cerută</h3>
+<p><b>Da, cele mai multe pensiuni de pe Kri dau o cutie de plastic</b> pentru mâncare și cosmetice. Problema e alta: nu toți oaspeții află de ea. La Yenbuba, cineva scrie că a descoperit cutia abia în ultima zi și că gazda și-a cerut scuze fiindcă lipsea din bungalou. La Lumba Lumba, gazda răspunde unei păreri din decembrie 2026 cu „nu ne-ați spus nimic despre șobolani, noi vă punem la dispoziție cutia — am uitat să vă spun, îmi cer scuze". <b>Deci se cere din prima zi, nu se așteaptă.</b></p>
+<table class="t3tab">
+  <tr><th>Pensiunea</th><th>Dă cutie?</th><th>Din ce părere</th></tr>
+  <tr><td data-l="Pensiunea"><a href="https://www.stayrajaampat.com/accommodation/kri-guesthouse/">Kri Guesthouse</a></td><td data-l="Dă cutie?"><b>Da</b></td><td data-l="Din ce părere">„În fiecare seară puneam mâncarea, săpunul și crema într-o cutie de plastic dată de Alex". Altcineva: „cereți-i lui Alex o cutie și țineți mâncarea în sala de mese"</td></tr>
+  <tr><td data-l="Pensiunea"><a href="https://www.stayrajaampat.com/accommodation/yenbuba-homestay/">Yenbuba</a></td><td data-l="Dă cutie?"><b>Da</b>, dar poate lipsi</td><td data-l="Din ce părere">„o cutie ermetică e pusă la dispoziție". Alt oaspete: „am aflat de ea din întâmplare în ultima zi, iar Roky și-a cerut scuze că lipsea din bungalou"</td></tr>
+  <tr><td data-l="Pensiunea"><a href="https://www.stayrajaampat.com/accommodation/turtle-homestay/">Turtle</a></td><td data-l="Dă cutie?"><b>Da</b>, cu încuietoare</td><td data-l="Din ce părere">„camera avea o cutie care se încuie, pentru mâncare și lucruri de valoare"</td></tr>
+  <tr><td data-l="Pensiunea"><a href="https://www.stayrajaampat.com/accommodation/lumba-lumba-guesthouse/">Lumba Lumba</a></td><td data-l="Dă cutie?"><b>Da</b>, dacă întrebi</td><td data-l="Din ce părere">Gazda, pe 19 decembrie 2026: „noi vă punem la dispoziție cutia, am uitat să vă spun"</td></tr>
+  <tr><td data-l="Pensiunea"><a href="https://www.stayrajaampat.com/accommodation/gloria-dive-homestay/">Gloria Dive</a>, pe Fam</td><td data-l="Dă cutie?"><b>Da</b>, la cerere</td><td data-l="Din ce părere">„am cerut gazdelor o cutie de plastic pentru mâncare și mi-au dat una; n-am văzut niciun semn de șobolani"</td></tr>
+  <tr><td data-l="Pensiunea"><a href="https://www.stayrajaampat.com/accommodation/warimpurem-homestay/">Warimpurem</a>, lângă Waisai</td><td data-l="Dă cutie?">Dulap, nu cutie</td><td data-l="Din ce părere">„un dulap, în care trebuie ținute toate lichidele și gelurile, altfel sunt roase de șobolanii care încearcă tot ce lași la vedere"</td></tr>
+  <tr><td data-l="Pensiunea"><a href="https://www.stayrajaampat.com/accommodation/brar-homestay/">Brar</a></td><td data-l="Dă cutie?">Nu scrie nimeni</td><td data-l="Din ce părere">În schimb mai multe păreri spun că e cea mai curată de pe Kri și că n-au văzut niciun șobolan</td></tr>
+</table>
+<p><b>De ce nu e de ajuns cutia lor.</b> Șobolanii nu umblă numai după mâncare. Oaspeții scriu că le-au mâncat <b>săpunul</b>, <b>crema</b>, <b>pasta de dinți</b>, <b>șamponul solid</b>, ba chiar și țigările. La Kri Guesthouse, cuiva i-au ros un rucsac Osprey în jurul fermoarelor până a trebuit să cumpere altul, <b>fără să aibă mâncare în cameră</b>. La Lumba Lumba au ros sacul impermeabil al unui cuplu. Asociația spune limpede: <i>cutiile etanșe și rezistente sunt singurul lucru care îi oprește</i>, iar la ideea de a atârna mâncarea de o sfoară răspunde că <i>grinzile și frânghiile sunt autostrăzi pentru cei mai mulți dintre ei</i>.</p>
+<table class="t3tab">
+  <tr><th>De luat</th><th>Pentru ce</th></tr>
+  <tr><td data-l="De luat"><b>Două cutii etanșe tari</b>, de plastic rigid cu clipsuri</td><td data-l="Pentru ce">Una pentru mâncare, una pentru săpun, pastă de dinți, cremă și tot ce miroase. Cea de la pensiune e pentru mâncare; restul rămâne descoperit</td></tr>
+  <tr><td data-l="De luat"><b>Lanternă frontală</b></td><td data-l="Pentru ce">Curentul se oprește pe la miezul nopții. Un oaspete scrie direct: „luați lanternă și nu lăsați niciodată mâncare în cameră"</td></tr>
+  <tr><td data-l="De luat"><b>Pungi cu fermoar</b></td><td data-l="Pentru ce">Pentru ce nu încape în cutii. Cineva de la Kri Guesthouse scrie că a ținut mâncarea și cosmeticele în pungi cu fermoar, în rucsacul închis, și n-a avut vizitatori</td></tr>
+</table>
+<p class="muted"><b>Regula care apare în zeci de păreri:</b> nimic cu miros în bungalou. Mâncarea proprie se lasă în sala de mese, în cutie. Pensiunea dă oricum trei mese pe zi, deci nu e nevoie să ținem provizii la noi — afară de proteina pentru Raluca.</p>
+
+<h3 id="de-luat-tantari">Țânțarii: plasa există, dar nu peste tot e întreagă</h3>
+<p><b>Plasă de țânțari peste pat au aproape toate pensiunile</b> — la Lumba Lumba scrie în descriere „paturi înălțate cu așternuturi, perne și plase de țânțari; ventilatoare electrice și prosoape". Dar nu toate sunt întregi: la Lumba Lumba cineva scrie că plasele au găuri și atârnă atât de jos încât o ai în față când dormi, iar la Kri Guesthouse că plasa avea găuri. La Turtle, dimpotrivă: „plasele sunt de bună calitate, dormi liniștit". <b>La sosire se verifică plasa și, dacă are găuri, se cere alt bungalou.</b> Un oaspete de la Yenbuba dă un sfat care ajută de două ori: <i>bagă marginea plasei sub saltea</i> — ține afară și țânțarii, și șobolanii care sar pe pat.</p>
+<p><b>Cât de mulți sunt.</b> Depinde de loc și de lună. Cineva care a fost în <b>noiembrie 2026</b> scrie pe pagina medicală a asociației că erau mulți țânțari Aedes <b>ziua</b> — cei care duc dengue, nu malarie — <b>mai ales pe Gam</b>, dimineața și după-amiaza, sub masa de la micul dejun, în baie și pe terasa bungaloului. Răspunsul asociației: <i>spray-ul de insecte e întotdeauna recomandat</i>. Pe Kri, mai multe păreri spun că țânțari aproape nu sunt.</p>
+<table class="t3tab">
+  <tr><th>De luat</th><th>Pentru ce</th></tr>
+  <tr><td data-l="De luat"><b>Spray cu DEET</b>, pentru amândoi</td><td data-l="Pentru ce">Pentru zi, nu doar pentru seară: țânțarii de dengue înțeapă ziua. Pe insule nu se găsește</td></tr>
+  <tr><td data-l="De luat"><b>Cremă pentru după înțepături</b></td><td data-l="Pentru ce">Pagina medicală a asociației spune că insectele care mușcă, ustură sau lasă erupții sunt multe, și că merită luat ceva pentru simptome</td></tr>
+  <tr><td data-l="De luat"><b>Bandă adezivă lată</b></td><td data-l="Pentru ce">Pentru o gaură în plasă, dacă nu se poate schimba bungaloul</td></tr>
+</table>
+<p class="muted"><b>Ce scrie asociația despre boli, pe pagina lor medicală.</b> Malaria există în insule, dar riscul la pensiunile de pe <b>Mansuar, Kri, Gam și Arborek e relativ mic</b>, fiindcă nu sunt mulți purtători și sunt surprinzător de puțini țânțari. <b>Dengue și encefalita japoneză</b> au fost raportate; împotriva dengue nu există decât evitarea înțepăturilor, pentru encefalită există vaccin. Despre tratamentul preventiv de malarie ei spun doar că mulți care stau puțin aleg să nu-l ia și n-au pățit nimic — <b>asta e o întrebare pentru un medic de medicina călătoriei, nu pentru pagina asta.</b></p>
 
 <h2 id="de-citit">De citit înainte de hotărâre</h2>
 <p>${BLOGURI.length} de articole, deschise și verificate pe 26 decembrie 2026. Unde data nu se vede pe pagină, am scris de unde am luat-o. „Are linkuri din care câștigă" înseamnă că site-ul ia un comision dacă rezervi prin el, fără să vândă el însuși excursii.</p>
