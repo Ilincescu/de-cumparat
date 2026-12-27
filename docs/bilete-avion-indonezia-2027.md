@@ -268,20 +268,38 @@ programul se poate schimba oricând; bagajul e de **15 kg** de persoană, mai pu
 cere **buletin indonezian** la rezervare, nu știu dacă pașaportul ține loc. Deci e o variantă de
 întrebat, nu una pe care s-o socotiți sigură.
 
-### Vapoarele spre Misool: asociația nu mai publică niciun orar
+### Vapoarele spre Misool: orarul vine de pe afișul armatorului, din noiembrie 2026
 
-Pagina lor despre Misool, [actualizată pe 8 octombrie 2026](https://www.stayrajaampat.com/ultimate-raja-ampat-guide/raja-ampat-islands/misool-kofiau-salawati/),
-**nu mai are tabel cu orarul**. Scrie doar să sunați pensiunile din Misool sau ghizii din Sorong
-pentru orarul la zi. Singurele ore scrise acolo azi sunt într-un răspuns al lor din **3 octombrie 2023**:
+Asociația [nu mai publică niciun orar](https://www.stayrajaampat.com/ultimate-raja-ampat-guide/raja-ampat-islands/misool-kofiau-salawati/)
+pe pagina ei despre Misool, actualizată pe 8 octombrie 2026: scrie doar să sunați pensiunile din
+Misool sau ghizii din Sorong. Orele de mai jos le-am citit azi pe **afișul firmei care ține vasul**,
+PT Fajar Indah Lines, fotografiat pe 4 noiembrie 2026 și pus pe
+[blogul a doi oameni care au făcut chiar drumul pe 24 noiembrie 2026](https://maiandchristravel.com/sorong-to-misool-ferry-km-fajar-indah-2/).
+Ei scriu că au plecat marți la 22:00 și au ajuns miercuri pe la 07:30 — adică exact ce scrie afișul.
 
-| Sens | Când | Durata |
-|---|---|---|
-| Sorong → Misool (Yellu), vapor lent Fajar Indah sau Fajar Mulia | în fiecare luni, plecare 23:00, sosire marți 07:00 | 8 ore |
-| Misool (Yellu) → Sorong | în fiecare joi, plecare 18:00, sosire vineri 03:00 | 9 ore |
+Vasul e **KM Fajar Indah II** și nu face dus-întors simplu: merge mai departe până la Gorom și se
+întoarce, un tur pe săptămână.
 
-**Asta e o singură cursă dus-întors pe săptămână, nu două.** Pagina călătoriei scrie KM Terubuk lunea
-și KM Fajar Indah II marțea, adică două curse — varianta aia nu apare pe pagina asociației așa cum e
-ea azi, iar numele „KM Terubuk" nu apare deloc. Le scriu pe amândouă cu datele lor, nu aleg.
+| Ziua | Ce se întâmplă |
+|---|---|
+| **Marți** | 22:00 pleacă din Sorong (portul Rakyat) spre Misool |
+| **Miercuri** | 06:00 ajunge la Misool (Yellu); 11:00 pleacă spre Bula; 17:00 la Bula; 22:00 spre Geser |
+| **Joi** | 03:00 la Geser; 05:00 spre Gorom; 09:00 la Gorom; 11:00 spre Bula; 17:00 la Bula; 23:00 spre Misool |
+| **Vineri** | 04:00 ajunge iar la Misool; **08:00 pleacă din Misool spre Sorong**; **16:00 ajunge în Sorong** |
+
+Prețurile de pe același afiș: Sorong–Misool **250.000 Rp = 12,68 €** (68 lei) pentru localnici și
+**350.000 Rp = 17,76 €** (95 lei) pentru străini. Cei doi au mai plătit **600.000 Rp = 30,44 €**
+(163 lei) pe o cabină cu aer condiționat, 500.000 fără. Afișul scrie el însuși că orarul se poate
+schimba din cauza vremii sau a motivelor de operare, și are pe el un număr de telefon pentru
+rezervări. Blogul spune că nu există ghișeu în Sorong și că biletul se face prin WhatsApp.
+
+**Un lucru de reținut dacă s-ar pune problema:** întoarcerea ajunge în Sorong la **16:00**, deci
+într-o vineri nu prinde niciun zbor de după-amiază.
+
+**Orarul vechi, pe care nu se pune plan:** asociația mai are într-un răspuns din **3 octombrie 2023**
+plecarea lunea la 23:00 și întoarcerea joia la 18:00. E depășit — afișul din noiembrie 2026 spune
+marți și vineri. Îl scriu aici doar ca să se știe de unde venea, fiindcă aceleași ore circulă și
+azi prin ghiduri.
 
 **Vasul rapid spre Misool e oprit de la 10 aprilie 2026, fără dată de reluare.** Am citit azi
 anunțul la radioul din Sorong, [rri.co.id, 10 aprilie 2026](https://rri.co.id/sorong/regional/2323243/operasional-dihentikan-sementara-pelayaran-km-express-bahari-99-ditunda):

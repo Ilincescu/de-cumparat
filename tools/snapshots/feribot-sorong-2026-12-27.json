@@ -148,18 +148,39 @@
   "url": "https://www.stayrajaampat.com/ultimate-raja-ampat-guide/raja-ampat-islands/misool-kofiau-salawati/",
   "actualizata": "2026-10-08",
   "ce_scrie_acum": "nu mai publica niciun orar; scrie sa suni pensiunile din Misool sau ghizii din Sorong pentru orarul la zi",
-  "cel_mai_nou_orar_gasit": {
+  "orarul_bun_km_fajar_indah_ii": {
+   "citit_de_mine": "2026-12-27",
+   "sursa": "afisul oficial PT Fajar Indah Lines, fotografiat 2026-11-04, publicat pe blogul maiandchristravel",
+   "url_articol": "https://maiandchristravel.com/sorong-to-misool-ferry-km-fajar-indah-2/",
+   "url_afis": "https://maiandchristravel.com/wp-content/uploads/2026/11/IMG-20261104-WA0000.jpg",
+   "ruta_completa": "Sorong - Misool - Bula - Geser - Gorom - Bula - Misool - Sorong, un tur pe saptamana",
+   "marti": "22:00 pleaca din Sorong spre Misool",
+   "miercuri": "06:00 ajunge la Misool; 11:00 pleaca spre Bula; 17:00 la Bula; 22:00 spre Geser",
+   "joi": "03:00 la Geser; 05:00 spre Gorom; 09:00 la Gorom; 11:00 spre Bula; 17:00 la Bula; 23:00 spre Misool",
+   "vineri": "04:00 ajunge la Misool; 08:00 pleaca din Misool spre Sorong; 16:00 ajunge in Sorong",
+   "preturi_de_pe_afis": {
+    "sorong_misool_localnici": "250.000 IDR",
+    "sorong_misool_straini": "350.000 IDR",
+    "cabina_cu_aer_conditionat": "600.000 IDR camera (din blog)",
+    "cabina_fara_aer_conditionat": "500.000 IDR camera (din blog)"
+   },
+   "confirmat_de_calatori": "au plecat marti 24 noiembrie 2026 la 22:00 din portul Rakyat si au ajuns la Yellu miercuri 25 pe la 07:30",
+   "avertismentul_de_pe_afis": "Jadwal dapat berubah karena faktor cuaca dan operasional - orarul se poate schimba din cauza vremii si a motivelor de operare",
+   "telefon": "pe afis e un numar de rezervari; nu il scriu aici, repo-ul e public",
+   "fara_ghiseu": "blogul scrie ca nu exista ghiseu in Sorong si ca biletul si cabina se fac prin WhatsApp"
+  },
+  "orar_vechi_depasit": {
    "din_raspunsul_sitului": "2023-10-03",
    "nava": "Fajar Indah sau Fajar Mulia (vapor lent)",
    "sorong_misool": "in fiecare luni seara, plecare 23:00, sosire la Misool (Yellu) marti 07:00",
    "misool_sorong": "in fiecare joi dupa-amiaza, plecare 18:00 din Yellu, sosire la Sorong vineri 03:00",
-   "cate_curse": "una dus-intors pe saptamana"
+   "de_ce_nu_se_foloseste": "e din 2023, iar afisul armatorului din noiembrie 2026 da marti si vineri; REGULI.md, 'Orarele se iau numai din surse din 2025 sau 2026'"
   },
   "marina_express": {
    "din_raspunsul_sitului": "2018-04-14",
    "ce_scrie": "un vas Marina Express face Sorong - Misool (porturile 35, Foley, Yellu, Fafanlap); orarele nu sunt publicate online si se schimba fara anunt"
   },
-  "contrazicere_fata_de_pagina_calatoriei": "Pagina scrie KM Terubuk luni seara si KM Fajar Indah II martea, adica doua curse pe saptamana. Pe pagina asociatiei, asa cum e azi, nu apare KM Terubuk si nu apar doua curse: singurul orar scris acolo e cel din 2023, cu o singura cursa dus-intors pe saptamana.",
+  "fata_de_pagina_calatoriei": "Pagina scrie KM Terubuk luni seara si KM Fajar Indah II martea. Partea cu Fajar Indah II martea se confirma pe afisul armatorului din noiembrie 2026. KM Terubuk nu apare pe pagina asociatiei si nu l-am verificat eu.",
   "vasul_rapid_km_express_bahari_99_oprit": {
    "citit_de_mine": "2026-12-27",
    "sursa": "RRI Sorong (radioul public), articol din 2026-04-10 10:23 WIB",
