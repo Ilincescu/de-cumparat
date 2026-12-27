@@ -701,3 +701,21 @@ Guesthouse stau la 10 %. **Brar, prima pe care i-o propusesem, are o singură la
 66 de păreri.** Toate plângerile despre corali albiți sau distruși în fața casei sunt de
 pe Kri. Se potrivește cu albirea din 2024–2025, care a lovit cel mai tare strâmtoarea
 Dampier (Birds Head Seascape, 23 decembrie 2024, citat verificat în pagină).
+
+**Baza principală s-a mutat de pe Kri pe Gam, 7 nopți (2026-12-27).** Mihai: „Da, mută pe
+Gam", după clasamentul reciful-de-la-mal de mai sus. **Planul pe zile e acum: Gam 7 nopți
+(4–11 februarie), Fam 3 (11–14), Mansuar 4 (14–18).** Trei baze în loc de patru, deci două
+mutări în loc de trei. **Kri nu mai e loc de dormit, ci excursie de o zi din Mansuar**
+(marți 16): pontonul Yenbuba, peretele de recif, Cape Kri.
+
+Cazarea aleasă pe Gam e **Yengkris** (59 €, barca de la Waisai 700.000 de rupii = 36 €,
+longboat de 6 locuri), nu Avinsea, deși Avinsea are reciful cel mai lăudat din toată Raja
+Ampat (36,7 %): Avinsea stă retrasă în vestul insulei și barca ei costă 2.000.000 (101 €)
+la fiecare drum. Yengkris e a doua la recif (29,3 %, nicio plângere adevărată din 58 de
+păreri) și e așezată lângă Friwen Wall și golful Kabui.
+
+Costul schimbării, de spus pe față: **duminica 7 februarie cade acum în mijlocul șederii
+pe Gam**, nu într-o zi de mutare, iar duminica bărcile de excursie nu ies. E o zi întreagă
+pe loc. Prețurile de barcă pentru ieșirile care pleacă acum din altă insulă (Friwen,
+Mioskon, Pasir Timbul, Cape Kri) **nu se mai scriu cu cifra veche de pe Kri**: stau ca „de
+cerut" până le spune gazda.
