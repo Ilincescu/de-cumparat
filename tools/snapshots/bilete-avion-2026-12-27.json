@@ -1,0 +1,120 @@
+{
+  "citit": "2026-12-27",
+  "curs": {
+    "sursa": "Banca Centrala Europeana, prin api.frankfurter.app",
+    "data_cursului": "2026-12-24",
+    "EUR_IDR": 19709.66,
+    "EUR_RON": 5.3489
+  },
+  "pasageri": 2,
+  "note": [
+    "Preturile din 'pret_idr_om' sunt tariful normal pe persoana, inainte de reducerile care cer aplicatia sau contul.",
+    "Site-ul Garuda (garuda-indonesia.com) da 403 cu verificare anti-bot; nu l-am putut citi azi.",
+    "Linkul meu construit pentru Google Flights nu a dus itinerariul; n-am verificat acolo azi.",
+    "Biletul lung Bucuresti -> Jakarta / Bali -> Bucuresti e cumparat pe 22 decembrie 2026, deci nu l-am mai comparat."
+  ],
+  "zboruri": [
+    {
+      "ruta": "CGK-SOQ",
+      "data_plecarii": "2027-02-04",
+      "noaptea": "miercuri 3 spre joi 4 februarie",
+      "companie": "Garuda Indonesia",
+      "avion": "Boeing 737-800",
+      "plecare": "00:10",
+      "sosire": "06:20",
+      "durata": "4h10m",
+      "escale": 0,
+      "bagaj_cala_kg": 23,
+      "pret_idr_om": 5351720,
+      "pret_idr_om_dupa_reducere": { "tiket_cashback": 5266797, "traveloka_app": 5271445 },
+      "surse": ["tiket.com", "traveloka.com"]
+    },
+    {
+      "ruta": "CGK-SOQ",
+      "data_plecarii": "2027-02-04",
+      "noaptea": "miercuri 3 spre joi 4 februarie",
+      "companie": "Batik Air Indonesia",
+      "avion": "Airbus A320",
+      "plecare": "00:30",
+      "sosire": "06:30",
+      "durata": "4h00m",
+      "escale": 0,
+      "bagaj_cala_kg": 20,
+      "pret_idr_om": 5302880,
+      "surse": ["tiket.com", "traveloka.com (Rp 5.302.900)"]
+    },
+    {
+      "ruta": "CGK-SOQ",
+      "data_plecarii": "2027-02-04",
+      "companie": "Sriwijaya Air",
+      "plecare": "22:15",
+      "sosire": "07:00 (+1 zi, vineri 5)",
+      "durata": "6h45m",
+      "escale": 1,
+      "escala": "Makassar (UPG), 2h05m",
+      "bagaj_cala_kg": 15,
+      "pret_idr_om": 3687869,
+      "nu_se_potriveste": "ajunge vineri 5 dimineata, adica o zi mai tarziu decat planul",
+      "surse": ["tiket.com", "traveloka.com"]
+    },
+    {
+      "ruta": "CGK-SOQ",
+      "data_plecarii": "2027-02-04",
+      "companie": "Lion Air",
+      "plecare": "21:30",
+      "sosire": "06:00 (+1 zi)",
+      "durata": "6h30m",
+      "escale": 1,
+      "escala": "Makassar (UPG), 1h45m",
+      "bagaj_cala_kg": 10,
+      "pret_idr_om": 4506909,
+      "surse": ["tiket.com", "traveloka.com (Rp 4.507.000)"]
+    },
+    {
+      "ruta": "CGK-SOQ",
+      "data_plecarii": "2027-02-05",
+      "rezultat": "niciun zbor direct, cu filtrul 'Penerbangan Langsung' pus",
+      "surse": ["tiket.com"]
+    },
+    {
+      "ruta": "SOQ-DPS",
+      "data_plecarii": "2027-02-18",
+      "companie": "Garuda Indonesia",
+      "avion": "Boeing 737-800",
+      "plecare": "13:30",
+      "sosire": "15:35",
+      "durata": "3h05m",
+      "escale": 0,
+      "bagaj_cala_kg": 23,
+      "pret_idr_om": 3497000,
+      "pret_idr_om_dupa_reducere": { "tiket_cashback": 3408637, "traveloka_app": 3403993 },
+      "surse": ["tiket.com", "traveloka.com"]
+    },
+    {
+      "ruta": "SOQ-DPS",
+      "data_plecarii": "2027-02-18",
+      "companie": "Lion Air",
+      "plecare": "15:30",
+      "sosire": "19:55",
+      "durata": "5h25m",
+      "escale": 1,
+      "escala": "Makassar (UPG), 2h00m",
+      "bagaj_cala_kg": 10,
+      "pret_idr_om": 3986500,
+      "surse": ["tiket.com", "traveloka.com"]
+    },
+    {
+      "ruta": "SOQ-DPS",
+      "data_plecarii": "2027-02-19",
+      "companie": "Garuda Indonesia",
+      "plecare": "13:30",
+      "sosire": "15:35",
+      "durata": "3h05m",
+      "escale": 0,
+      "bagaj_cala_kg": 23,
+      "pret_idr_om": 3497000,
+      "pret_idr_om_dupa_reducere": { "tiket_cashback": 3470260 },
+      "surse": ["tiket.com"]
+    }
+  ]
+}
