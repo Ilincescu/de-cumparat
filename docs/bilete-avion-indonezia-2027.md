@@ -237,9 +237,10 @@ Peste bilet se mai plătește o taxă de îmbarcare: 12.000 de rupii la Sorong �
 
 ### Ce s-a schimbat sau se contrazice față de ce scrie pe pagina călătoriei
 
-1. **„Bahari Express nu mai circulă" nu se mai confirmă.** Ocean Earth Travels, actualizat în
-   noiembrie 2026, scrie că **Express Bahari este chiar nava** care face ruta în fiecare zi. Nu pot
-   spune care are dreptate; le dau pe amândouă.
+1. **„Bahari Express nu mai circulă": contradicția s-a lămurit, erau două nave cu nume aproape la
+   fel.** Pe ruta voastră, Sorong ↔ Waisai, circulă **Express Bahari**, zilnic, și asta scrie și
+   Ocean Earth Travels în noiembrie 2026. Oprită e **KM Express Bahari 99**, alt vas, pe altă rută,
+   Sorong ↔ Misool. Vezi mai jos; pagina călătoriei a fost deja îndreptată.
 2. **Prețul biletului** diferă între cele două surse, vezi tabelul de mai sus. Pagina are cifrele de
    pe stayrajaampat.
 3. **Restul se confirmă:** zilnic la 09:00 și 14:00, două ore de drum, numai 14:00 pe sărbători,
@@ -282,6 +283,13 @@ pentru orarul la zi. Singurele ore scrise acolo azi sunt într-un răspuns al lo
 și KM Fajar Indah II marțea, adică două curse — varianta aia nu apare pe pagina asociației așa cum e
 ea azi, iar numele „KM Terubuk" nu apare deloc. Le scriu pe amândouă cu datele lor, nu aleg.
 
+**Vasul rapid spre Misool e oprit de la 10 aprilie 2026, fără dată de reluare.** Am citit azi
+anunțul la radioul din Sorong, [rri.co.id, 10 aprilie 2026](https://rri.co.id/sorong/regional/2323243/operasional-dihentikan-sementara-pelayaran-km-express-bahari-99-ditunda):
+PT Belibis — aceeași firmă care face și feribotul vostru spre Waisai — a oprit **KM Express Bahari
+99** „din motive operaționale" și spune că anunță când repornește. Până atunci mergea o dată pe
+săptămână: Sorong → Misool **lunea la 10:00**, Misool → Sorong **joia la 08:00**. Articolul nu
+spune nimic despre feribotul Sorong ↔ Waisai, care e alt vas și merge mai departe.
+
 Despre vasul rapid **Marina Express**: singura mențiune e într-un răspuns din **14 aprilie 2018**, iar
 în același răspuns asociația spune că orarele spre Misool nu sunt publicate nicăieri online și se
 schimbă fără anunț. Deci nu e o sursă pe care se poate pune bază în 2027.
@@ -311,7 +319,6 @@ Fiecare întrebare de aici închide o nelămurire care a rămas deschisă după 
 | Se poate rezerva locul pe WhatsApp, sau biletul se ia doar la ghișeu în ziua călătoriei? | Aici sursele se bat cap în cap: Ocean Earth scrie că nu există rezervare, pagina de contact a operatorului spune că se rezervă pe WhatsApp |
 | Cât costă acum biletul normal și cel VIP? | Două prețuri diferite în două surse: 200.000 / 300.000 de rupii față de 137.000 / 262.000 |
 | Cu cât timp înainte trebuie să fiu în port ca să prind sigur cursa de 09:00 într-o zi de sărbătoare? | Nu există rezervare, iar în weekend și de sărbători se poate umple |
-| Nava e tot Express Bahari? | Pagina călătoriei scrie că „Bahari Express nu mai circulă", iar Ocean Earth scrie invers |
 
 **Pensiunii de pe Gam** (ea știe realitatea de pe loc, nu orarul oficial):
 

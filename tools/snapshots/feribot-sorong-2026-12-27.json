@@ -159,7 +159,16 @@
    "din_raspunsul_sitului": "2018-04-14",
    "ce_scrie": "un vas Marina Express face Sorong - Misool (porturile 35, Foley, Yellu, Fafanlap); orarele nu sunt publicate online si se schimba fara anunt"
   },
-  "contrazicere_fata_de_pagina_calatoriei": "Pagina scrie KM Terubuk luni seara si KM Fajar Indah II martea, adica doua curse pe saptamana. Pe pagina asociatiei, asa cum e azi, nu apare KM Terubuk si nu apar doua curse: singurul orar scris acolo e cel din 2023, cu o singura cursa dus-intors pe saptamana."
+  "contrazicere_fata_de_pagina_calatoriei": "Pagina scrie KM Terubuk luni seara si KM Fajar Indah II martea, adica doua curse pe saptamana. Pe pagina asociatiei, asa cum e azi, nu apare KM Terubuk si nu apar doua curse: singurul orar scris acolo e cel din 2023, cu o singura cursa dus-intors pe saptamana.",
+  "vasul_rapid_km_express_bahari_99_oprit": {
+   "citit_de_mine": "2026-12-27",
+   "sursa": "RRI Sorong (radioul public), articol din 2026-04-10 10:23 WIB",
+   "url": "https://rri.co.id/sorong/regional/2323243/operasional-dihentikan-sementara-pelayaran-km-express-bahari-99-ditunda",
+   "ce_scrie": "PT Belibis a oprit temporar KM Express Bahari 99 din motive operationale; seful de sucursala Tito Subroto spune ca anunta oficial cand repornesc si cere pasagerilor sa amane plecarea sau sa caute alt transport",
+   "orarul_de_dinainte_de_oprire": "Sorong -> Misool in fiecare luni la 10:00 WIT; Misool -> Sorong in fiecare joi la 08:00 WIT, deci o singura cursa dus-intors pe saptamana",
+   "data_de_repornire": "nu e data in articol",
+   "nu_e_acelasi_vas": "KM Express Bahari 99 face Sorong - Misool si e oprit. Express Bahari, feribotul rapid Sorong - Waisai, e alt vas si circula. Acelasi operator, PT Belibis. Articolul nu spune nimic despre ruta Waisai."
+  }
  },
  "vineri_nu_e_zi_speciala": {
   "verificat": "2026-12-27",
