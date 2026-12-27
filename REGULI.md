@@ -719,3 +719,20 @@ pe Gam**, nu într-o zi de mutare, iar duminica bărcile de excursie nu ies. E o
 pe loc. Prețurile de barcă pentru ieșirile care pleacă acum din altă insulă (Friwen,
 Mioskon, Pasir Timbul, Cape Kri) **nu se mai scriu cu cifra veche de pe Kri**: stau ca „de
 cerut" până le spune gazda.
+
+**Prețurile de excursii se caută în lista publicată a pensiunii, nu se presupun (2026-12-27).**
+Mihai: „si ai calculat si cu excursiile cu barca?". Întâi am răspuns că nu se poate ști,
+fiindcă nici Yengkris, nici Lumba Lumba nu publică o listă — **și asta a fost o căutare
+prea scurtă.** Unele pensiuni leagă un PDF cu prețurile lor în blocul „Activities" de pe
+pagina de la asociație. Yenros, de pe aceeași coastă de est a insulei Gam, are una:
+`Yenros-Homestay-Trip-Pricelist-October-2026.pdf` (textul dinăuntru e datat august 2026).
+Deci **înainte să scriu „nu se poate ști", caut linkurile de PDF din pagina cazării și din
+cele vecine de pe aceeași insulă.**
+
+Ce a ieșit, prețuri pe barcă de maximum 4 locuri, plecare de pe Gam: Cape Kri + bancul de
+nisip + pontonul Yenbuba **1.300.000 (66 €)**; Arborek Manta Point **1.500.000 (76 €)**;
+pasajul Kabui + belvedere Wauyai **1.700.000 (86 €)**; Piaynemo + laguna-stea + Melissa's
+Garden + Rufas, cu taxă și prânz, **5.000.000 (254 €)**; echipament închiriat 50.000 pe zi.
+Două urmări: cifra de 2.000.000–3.500.000 pentru Kabui care era pe pagină **era greșită**
+(venea din lista unei pensiuni de pe altă insulă), iar **Piaynemo într-o zi de pe Gam costă
+254 €, ceea ce plătește singur cele trei nopți de pe Fam**.
