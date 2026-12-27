@@ -55,16 +55,26 @@ const DOTARI = {
   'has-ensuite-bathroomtoilet': 'baie proprie',
   'western-style-toilet': 'toaletă cu vas',
   'has-raised-beds': 'paturi înălțate',
-  'electricity-all-night': 'curent toată noaptea',
-  'good-4g-signal': 'semnal 4G bun',
-  'free-wifi': 'internet gratuit',
-  'has-dive-center': 'centru de scufundări',
-  'snorkelling-gear-for-hire': 'echipament de închiriat',
+  seagrass: 'iarbă de mare',
+  // numele de mai jos sint luate din clasele cardurilor de pe site (vezi lista
+  // scoasa cu cazari.js). Pina pe 27 decembrie 2026 scriam aici nume ghicite
+  // - 'electricity-all-night', 'free-wifi', 'has-dive-center' - care nu exista
+  // in date, deci coloana "Ce are" tacea despre internet, semnal si scufundari.
+  'wifi-available': 'internet',
+  'good-phone-signal-strength': 'semnal bun la telefon',
+  'on-site-dive-centre-equipment-hire': 'centru de scufundări',
+  'diving-available': 'se poate face scufundare',
+  'snorkeling-equipment': 'echipament de snorkeling',
+  'english-speaking': 'se vorbește engleza',
+  'can-pay-by-credit-card': 'se plătește cu cardul',
+  'near-village': 'lângă sat',
+  'in-village': 'în sat',
+  'birds-of-paradise': 'păsări-ale-paradisului',
   mangroves: 'mangrove',
   'quiet-hideaway': 'loc liniștit',
+  'busy-homestay': 'aglomerată',
   'remoteisolated': 'izolat',
   'women-led': 'ținut de femei',
-  hiking: 'de umblat pe jos',
   'hiking-available': 'de umblat pe jos',
 };
 
