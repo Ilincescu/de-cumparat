@@ -1,0 +1,33 @@
+{
+  "cautat": "2026-12-27",
+  "intrebarea": "Ce cazari sint pe Misool pentru februarie 2027, cu pret si cu felul in care se ajunge la ele",
+  "de_stiut": "Asociatia pensiunilor din Raja Ampat nu acopera sudul: din 155 de cazari din director, zero sint pe Misool. Deci nu exista pareri numarate la fel ca in nord.",
+  "curs": { "EUR_IDR": 19709.66, "EUR_USD": 1.0695, "sursa": "ECB prin frankfurter.app", "publicat": "2026-12-24" },
+  "zilele_preturilor": {
+    "airbnb": "9-12 februarie 2027",
+    "booking": "9-11 februarie 2027",
+    "de_stiut": "planul cere noptile de miercuri 10 si joi 11, deci preturile se recer pe zilele alea"
+  },
+  "cazari": [
+    { "nume": "Yapap, direct", "unde": "Yapap, estul insulei", "canal": "prin ghid, fara link direct", "link": "https://attheedgeofthemap.blog/misool-indonesia-raja-ampat-guide/", "pe_noapte_doi_idr": 1200000, "pe_noapte_doi_eur": 61, "include": "trei mese pe zi", "transfer": "barca de la portul Yellu, 750.000 IDR (38 EUR) de om", "pareri_scrise": null },
+    { "nume": "Yapap, pe Airbnb", "unde": "Misool est", "canal": "Airbnb", "link": "https://www.airbnb.com/rooms/1331415695248578984", "pe_noapte_doi_idr": 2800000, "pe_noapte_doi_eur": 142, "include": "toate mesele", "transfer": "barca 1.000.000 IDR (51 EUR) pe sens", "pareri_scrise": 2 },
+    { "nume": "Bungalou pe apa, aceeasi gazda", "unde": "Misool est", "canal": "Airbnb", "link": "https://www.airbnb.com/rooms/1480870337267529752", "pe_noapte_doi_idr": 1868000, "pe_noapte_doi_eur": 95, "include": "toate mesele", "transfer": "la fel", "pareri_scrise": 2 },
+    { "nume": "Cabana cu ventilator, aceeasi gazda", "unde": "vest de Yapap", "canal": "Airbnb", "link": "https://www.airbnb.com/rooms/1337169874711209301", "pe_noapte_doi_idr": 2200000, "pe_noapte_doi_eur": 112, "include": "mesele, dupa textul gazdei", "transfer": "la fel", "pareri_scrise": 1 },
+    { "nume": "Insula privata, aceeasi gazda", "unde": "Misool sud", "canal": "Airbnb", "link": "https://www.airbnb.com/rooms/1254708696439708037", "pe_noapte_doi_idr": 4787000, "pe_noapte_doi_eur": 243, "include": "mese, preluare de la aeroport, odihna la hotel, drum pina la vas", "transfer": "vasul public; nu reiese daca biletul intra in pret", "pareri_scrise": 0 },
+    { "nume": "Batulaga, doua dormitoare", "unde": "Misool est", "canal": "Airbnb", "link": "https://www.airbnb.com/rooms/572367204679017095", "pe_noapte_doi_idr": 1533000, "pe_noapte_doi_eur": 78, "include": "mesele nu apar in anunt", "transfer": "30 de minute de la port", "pareri_scrise": 0 },
+    { "nume": "Papua Homestay", "unde": "Misool est", "canal": "Airbnb", "link": "https://www.airbnb.com/rooms/1500740493486890930", "pe_noapte_doi_idr": 4600000, "pe_noapte_doi_eur": 233, "include": "trei mese, aer conditionat, internet Starlink", "transfer": "Yellu 1.000.000, Folley 1.300.000 IDR pe barca, pe sens", "pareri_scrise": 2 },
+    { "nume": "Nuttonton, cu toate mesele", "unde": "Papas", "canal": "Booking", "link": "https://www.booking.com/hotel/id/nuttonton-homes-kabupaten-raja-ampat.en-gb.html", "pe_noapte_doi_idr": 2727000, "pe_noapte_doi_eur": 138, "include": "toate mesele", "transfer": null, "pareri_scrise": 5, "nota": "7,4 din 6 note" },
+    { "nume": "Nuttonton, cu mic dejun", "unde": "Papas", "canal": "Booking", "link": "https://www.booking.com/hotel/id/nuttonton-homes.en-gb.html", "pe_noapte_doi_idr": 2476000, "pe_noapte_doi_eur": 126, "include": "micul dejun", "transfer": null, "pareri_scrise": 1, "nota": "10 dintr-o singura nota" },
+    { "nume": "Panun Paradise", "unde": "insula Efna", "canal": "Booking", "link": "https://www.booking.com/hotel/id/panun-paradise-misool.en-gb.html", "pe_noapte_doi_idr": 4410000, "pe_noapte_doi_eur": 224, "varianta_mic_dejun": { "idr": 3608000, "eur": 183 }, "include": "toate mesele", "transfer": "contra cost, fara zile scrise", "pareri_scrise": 0, "de_stiut": "n-are camere libere exact pe 9-11 februarie; are pe 7-11" },
+    { "nume": "Harfat Jaya", "unde": "Harapan Jaya", "canal": "catalogul Jadesta", "link": "https://pbd.jadesta.com/homestay/harfat_jaya_home_stay_1", "pret_scris": "de la 500.000 IDR (25 EUR), nu scrie daca e de om", "pareri_scrise": 5, "nota": "3,2 pe TripAdvisor", "link_pareri": "https://www.tripadvisor.com/Hotel_Review-g2303999-d8445412-Reviews-Harfat_Jaya_Homestay_Misool-Raja_Ampat_West_Papua.html" },
+    { "nume": "Yalapale", "unde": "Harapan Jaya", "canal": "numai TripAdvisor", "link": "https://www.tripadvisor.com/Hotel_Review-g2303999-d12287160-Reviews-Yalapale_Homestay_Misool-Raja_Ampat_West_Papua.html", "pret_scris": null, "pareri_scrise": 5, "nota": "4,0 pe TripAdvisor" },
+    { "nume": "Misool Resort", "unde": "insula Batbitim", "canal": "direct", "link": "https://www.misool.info/rates-and-schedule", "pret": "12.700 USD (11.875 EUR) pentru 9+1 nopti, in total", "include": "patru mese pe zi, barca proprie, o noapte in Sorong", "transfer": "barca lui, marti 9 februarie 08:00 -> joi 18 februarie 13:30, circa 5 ore", "de_ce_nu_merge": "intoarcerea e joi 18 la 13:30 din Misool, iar zborul spre Bali e in aceeasi zi la 13:30" }
+  ],
+  "fara_pret_gasit": ["Yamnini", "Wayaplyan", "Lalelkai", "Berdikari", "Mira", "Nada", "Soasiu", "Syifa", "Fatanon", "Binyomat"],
+  "unde_sint_numerele": "pe pagina asociatiei despre Misool; nu se scriu in repo, care e public",
+  "indreptari_fata_de_ce_scria_pagina": [
+    "Scria 'pe Agoda si pe Airbnb n-am gasit nimic'. Fals: pe Airbnb sint cinci anunturi, patru de la aceeasi gazda.",
+    "Scria ca pe Booking e o singura cazare. Mai e si Nuttonton, cu doua anunturi (cu mese si fara)."
+  ],
+  "nu_s_a_putut_citi": ["pesonapapua.com (403)", "TripAdvisor a raspuns 403, desi pagina Harfat s-a afisat", "Agoda", "grupurile de Facebook"]
+}

@@ -500,21 +500,19 @@ ${videoTabel()}
 `;
 
 function plieaza(s) {
-  // Se pliaza numai listele de cautat in ele, nu si tabelele pe care se sprijina
-  // recomandarea: alea trebuie sa se vada fara click.
-  var LISTE = ["toate", "doar-booking", "acelasi-loc", "de-citit", "de-vazut", "altii", "locuri-harta"];
-  var PRAG = 12;
+  // Orice tabel de la 12 rinduri in sus se inchide sub un rind pe care se da click,
+  // ca sa se poata trece peste el. Textul din jur ramine mereu la vedere, deci
+  // verdictul si motivele se citesc fara niciun click; numai dovada se pliaza.
+  // Tabelul hotaririi face exceptie: el e lucrul pentru care se deschide pagina.
+  var PRAG = 12, NEPLIAT = ["doua-planuri"];
   var sectiuni = s.split(/(?=<h2[ >])/);
   return sectiuni.map(function (sec) {
     var id = (sec.match(/^<h2[^>]* id="([^"]+)"/) || [])[1];
-    if (LISTE.indexOf(id) < 0) return sec;
-    var titlu = "";
-    return sec.replace(/<h[234][^>]*>([\s\S]*?)<\/h[234]>|<table[^>]*>[\s\S]*?<\/table>/g, function (b, t) {
-      if (t !== undefined) { titlu = t.replace(/<[^>]*>/g, "").replace(/\s+/g, " ").trim(); return b; }
+    if (NEPLIAT.indexOf(id) >= 0) return sec;
+    return sec.replace(/<table[^>]*>[\s\S]*?<\/table>/g, function (b) {
       var n = (b.match(/<tr/g) || []).length - 1;
       if (n < PRAG) return b;
-      var e = "Arată cele " + n + " rânduri";
-      return "<details class=\"pliat\"><summary>" + e + "</summary>" + b + "</details>";
+      return "<details class=\"pliat\"><summary>Arată cele " + n + " rânduri</summary>" + b + "</details>";
     });
   }).join("");
 }
