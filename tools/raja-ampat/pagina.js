@@ -37,7 +37,7 @@ const ZONE = [
   ['Friwen', ['Friwen'], 'Insuliță cu un perete de corali chiar lângă mal — Friwen Wall.'],
   ['Pam (Fam)', ['Pam (Fam) Islands'], 'Arhipelagul din vest, cu Piaynemo și Melissa\u2019s Garden. Departe de Waisai, deci transferul costă mult, dar e singura zonă din plan unde dormi lângă locurile din poze.'],
   ['Batanta', ['Batanta'], 'Insula mare din sud-vest. Cascade, păsări, recifuri bune, aproape nimeni.'],
-  ['Waigeo și Waisai', ['Waigeo', 'North Waigeo', 'West Waigeo/Manyaifun', 'Near Waisai', 'Kabui Bay', 'Mayalibit Bay/East'], 'Insula principală și portul. Ultima noapte se face aici, ca să nu prinzi feribotul în dimineața zborului.'],
+  ['Waigeo și Waisai', ['Waigeo', 'North Waigeo', 'West Waigeo/Manyaifun', 'Near Waisai', 'Kabui Bay', 'Mayalibit Bay/East'], 'Insula principală și portul. Cine doarme aici ultima noapte nu mai depinde de o barcă în dimineața plecării; în planul de acum nu dormiți aici.'],
   ['Manyaifun și vestul', ['Manyaifun', 'West end', 'Boni'], 'Departe, spre nord-vest. De aici se pleacă spre Wayag — care e închis.'],
   ['Insulițe răzlețe', ['Yef Kabu', 'Yefnabi Kecil', 'Pulau Merpati', 'South coast'], 'Câte una-două cazări pe insuliță, foarte izolate.'],
 ];

@@ -215,7 +215,7 @@ ${detaliiPlan}
     <td data-l="Felul"><b>Aceleași pensiuni, pe Booking</b></td>
     <td data-l="Cât costă"><b>16–183 € pe noapte</b><br><span class="muted">cele din tabelele de mai jos</span></td>
     <td data-l="Ce iei"><b>Vezi pe loc dacă e liber</b>, fără să aștepți 48 de ore. Plătești și anulezi după regulile Booking, nu prin SMS-uri. Raja Ampat Blue Sea are 184 de păreri aici și nu e deloc în directorul asociației</td>
-    <td data-l="Ce te enervează">${m.bkg.cazari.length} de cazări față de ${m.dir.cazari.length}, deci multe lipsesc — pe Kri, unde stăm 7 nopți, <b>niciuna</b> dintre cele 17 ale asociației nu e pe Booking. Nu scrie mereu limpede dacă mesele sunt incluse. Booking ia comision de la gazdă, nu de la tine, dar gazda îl pune în preț</td>
+    <td data-l="Ce te enervează">${m.bkg.cazari.length} de cazări față de ${m.dir.cazari.length}, deci multe lipsesc — pe Kri <b>niciuna</b> dintre cele 17 ale asociației nu e pe Booking. Nu scrie mereu limpede dacă mesele sunt incluse. Booking ia comision de la gazdă, nu de la tine, dar gazda îl pune în preț</td>
   </tr>
   <tr>
     <td data-l="Felul"><b>Resort</b><br><span class="muted">Meridian, Andau, Bakoeria, Korpak, Raflow, Hamueco, Amoryg, Coriana</span></td>
