@@ -1,0 +1,90 @@
+{
+  "cautat": "2026-12-27",
+  "intrebarea": "Ce feluri exista de a ajunge Sorong -> Misool in februarie 2027, in afara vasului de luni noaptea",
+  "regula_lui_mihai": "Pentru orare conteaza numai sursele din 2025 si 2026; restul nu se pun in plan (2026-12-27).",
+  "curs": { "EUR_IDR": 19709.66, "sursa": "ECB prin frankfurter.app", "publicat": "2026-12-24" },
+  "vase": [
+    {
+      "nume": "KM Fajar Indah II",
+      "fel": "vas lent de pasageri",
+      "durata_ore": "9-10",
+      "dus": "marti 22:00 din Sorong, la Yellu miercuri dimineata",
+      "intors": "vineri 07:00 sau 08:00 din Yellu",
+      "pret_idr": { "loc": 350000, "cabina": [500000, 600000] },
+      "pret_eur": { "loc": 17.76, "cabina": [25.37, 30.44] },
+      "plata": "numerar, in ziua plecarii",
+      "surse": [
+        { "url": "https://maiandchristravel.com/sorong-to-misool-ferry-km-fajar-indah-2/", "ce": "doi calatori care au facut chiar drumul asta", "data": "2026-11-24" },
+        { "url": "https://www.mytrip.co.id/article/cara-ke-raja-ampat", "data": "2026-08-22" }
+      ],
+      "siguranta": "plecarea e destul de sigura; ora intoarcerii e mai slab sustinuta"
+    },
+    {
+      "nume": "KMP Terubuk I",
+      "fel": "feribot de stat (ASDP), se ia bilet pe Ferizy",
+      "durata_ore": "~11",
+      "dus": "in iunie 2026: luni 17:00 din Sorong, la Folley marti 04:00, apoi Waigama",
+      "intors": "orarul pe februarie 2027 nu e publicat",
+      "pret_idr": { "loc": 88000, "pat": 400000 },
+      "pret_eur": { "loc": 4.46, "pat": 20.29 },
+      "surse": [
+        { "url": "https://www.fajarpendidikan.co.id/jadwal-kmp-terubuk-i-juni-2026-rute-sorong-waigama-folley-wejim-kofiau-arefi-dan-pam/", "ce": "orarul pe iunie 2026", "data": "2026-06-04" },
+        { "url": "https://papuatengah.antaranews.com/berita/95453/asdp-sorong-optimalkan-empat-kapal-layani-18-lintasan-perintis-di-pbd-hingga-maluku", "ce": "confirma ca ruta functioneaza", "data": "2026-12-21" }
+      ],
+      "siguranta": "ruta e sigura, orarul pe februarie 2027 lipseste"
+    },
+    {
+      "nume": "KM Sabuk Nusantara 75",
+      "fel": "vas subventionat, operat de Pelni",
+      "durata_ore": "~13",
+      "dus": "fara zi fixa, cam o data la doua saptamini",
+      "pret_idr": { "loc": 25000, "cabina_6_paturi": 400000 },
+      "pret_eur": { "loc": 1.27, "cabina_6_paturi": 20.29 },
+      "surse": [{ "url": "https://maiandchristravel.com/sabuk-nusantara-75-misool-sorong/", "ce": "drum facut Yellu -> Sorong", "data": "2026-12-14" }],
+      "siguranta": "exista, dar nu se poate pune plan pe el"
+    },
+    {
+      "nume": "KM Express Bahari 99",
+      "fel": "vas rapid",
+      "durata_ore": "~6",
+      "stare": "SUSPENDAT din aprilie 2026, fara data de reluare",
+      "orar_cind_circula": "luni 10:00 din Sorong, intors joi 08:00",
+      "pret_idr": { "loc": 600000, "vip": 700000 },
+      "pret_eur": { "loc": 30.44, "vip": 35.52 },
+      "surse": [
+        { "url": "https://rri.co.id/sorong/regional/2323243/operasional-dihentikan-sementara-pelayaran-km-express-bahari-99-ditunda", "ce": "anuntul suspendarii", "data": "2026-04-10" },
+        { "url": "https://www.mytrip.co.id/article/cara-ke-raja-ampat", "ce": "confirma ca e oprit", "data": "2026-08-22" }
+      ],
+      "de_stiut": "e alt vas decit Express Bahari de pe ruta Waisai, care circula in fiecare zi"
+    },
+    {
+      "nume": "Marina Express 3B",
+      "fel": "vas rapid",
+      "stare": "nicio dovada ca mai circula; toate mentiunile sint din 2017-2018",
+      "de_ce_nu_intra": "regula lui Mihai: numai surse din 2025-2026 pentru orare"
+    },
+    {
+      "nume": "Barca privata (speedboat)",
+      "durata_ore": "4-6",
+      "dus": "orice zi, daca marea permite",
+      "pret_idr": { "dus": 18000000, "intors": 19000000, "dus_intors_cu_asteptare_de_la": 40000000 },
+      "pret_eur": { "dus": 913.26, "intors": 963.99, "dus_intors_cu_asteptare_de_la": 2029.45 },
+      "de_stiut": "pretul e pe barca, nu de om; se aranjeaza prin pensiune",
+      "surse": [{ "url": "https://attheedgeofthemap.blog/misool-indonesia-raja-ampat-guide/", "data": "2026-12-21" }]
+    }
+  ],
+  "avion": {
+    "zbor_de_linie": "nu exista; nu exista aeroport pe Misool",
+    "sursa": { "url": "https://misooltrip.com/cara-ke-misool-raja-ampat/", "an": 2026 },
+    "charter": "o pagina pretinde 1.200 USD de om, minimum 4 oameni; neverificat"
+  },
+  "transferul_resortului": {
+    "cine": "Misool Resort",
+    "orar_2027": "https://www.misool.info/s/2027-Schedule-and-Rates.pdf",
+    "cursele_din_jur": ["28 ianuarie -> 9 februarie", "9 februarie -> 18 februarie"],
+    "de_ce_nu_merge": "intoarcerea e pe 18 februarie, 13:30 din Misool, Sorong pe la 18:30 - dupa zborul spre Bali din 18",
+    "pret": "inclus in pachet; pachetul de 7 nopti de la 5.065 USD"
+  },
+  "pensiuni_cu_transfer_propriu": "nu s-a gasit niciuna cu zile fixe din Sorong; Yapap aranjeaza barca privata si preluare din Yellu la 300.000-750.000 IDR (15-38 EUR) de om",
+  "nu_s_a_putut_citi": ["pesonapapua.com (403)", "foaia Google de impartit barci", "gotriprajaampat.com (nu raspunde)", "Traveloka, tiket.com si grupurile Facebook nu au fost deschise direct"]
+}

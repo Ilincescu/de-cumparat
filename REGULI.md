@@ -825,6 +825,39 @@ joia. Dacă vasul de joi 11 nu pleacă, următorul e joi 18 la 18:00, deci Soron
 vineri 19 la 03:00 — **o zi după zborul spre Bali**. Planul ajunge să atârne de
 barca privată de rezervă (760–1.520 €). Asta se scrie pe pagină, nu se ascunde.
 
+> **Înlocuită în aceeași zi de regula de mai jos, „Orarele se iau numai din
+> 2025–2026".** Orele asociației sunt dintr-un răspuns din **2023**, deci cad
+> chiar ele sub regula aia. Rămâne aici fiindcă explică de unde venea orarul
+> vechi de pe pagină.
+
+## Orarele se iau numai din surse din 2025 sau 2026 (2026-12-27)
+
+Mihai, după ce a văzut pe pagină un rând de orar sprijinit pe 2017:
+**„daca te uiti la surse din 2017 nu e okay trebuie sa fie din 2026 sau 2025
+maxim restul nu ar trebui sa conteze pentru orar"**.
+
+Un orar de vas din Papua se schimbă de la an la an: vase se opresc, se schimbă
+ziua, se schimbă operatorul. O sursă veche nu e „mai bine decât nimic", e mai
+rău decât nimic, fiindcă arată ca un fapt și intră în plan.
+
+**Regula:** zilele și orele se scriu numai dacă sursa e din 2025 sau 2026.
+Ce e mai vechi se poate pomeni ca istorie, spus pe față („în 2018 exista un vas
+rapid"), dar **nu intră în niciun tabel de orar și nu se pune plan pe el**.
+Dacă pentru un vas nu am nimic din 2025–2026, scriu că nu am, nu umplu cu vechi.
+
+**Ce a căzut la regula asta, pe 27 decembrie 2026:** rândul cu „un ghid
+indonezian din 2017" și orele lui (Marina Express 3B, miercuri 12:00, vineri
+14:00). Sursa nu era nici ghid indonezian, nici din 2017: era un răspuns de pe
+`stayrajaampat.com` din **14 aprilie 2018**, iar în el scrie chiar că orarele
+spre Misool **nu se publică nicăieri și se schimbă fără anunț** — deci orele
+alea nu veneau de nicăieri. Tot atunci au căzut și orele asociației, din 2023.
+
+**Ce a rămas, din 2026:** KM Fajar Indah II, **marți 22:00** din Sorong, întors
+**vineri 07:00–08:00** din Yellu, 350.000 IDR (18 €) de om — de la doi oameni
+care au făcut chiar drumul pe **24 noiembrie 2026**. Plus feribotul de stat
+KMP Terubuk I și vasul subvenționat Sabuk Nusantara 75. Toate în
+`tools/snapshots/misool-transport-2026-12-27.json`.
+
 ## Express Bahari e feribotul de Waisai, nu un vas de Misool (2026-12-27)
 
 Pe pagină scria „Expresul rapid Bahari Express **nu mai circulă**". Fals.
@@ -840,3 +873,10 @@ De acolo venea confuzia.
 
 **Regula:** când o sursă pomenește un vas, se scrie și ruta lui. „Expresul" de pe
 ruta Waisai și „expresul" de pe ruta Misool sunt două lucruri diferite.
+
+**Completare, 27 decembrie 2026:** erau într-adevăr două. Pe ruta Misool a
+existat **KM Express Bahari 99**, care făcea Sorong–Misool lunea și se întorcea
+joia, în ~6 ore. A fost **oprit în aprilie 2026**, fără dată de reluare
+(`rri.co.id`, 10 aprilie 2026; `mytrip.co.id`, 22 august 2026, confirmă că e
+tot oprit). Deci regula de sus ține — sunt două vase diferite — dar „nu un vas
+de Misool" era prea tare: era și unul de Misool, numai că nu mai circulă.
