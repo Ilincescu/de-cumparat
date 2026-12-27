@@ -156,6 +156,31 @@ const html = `<!doctype html>
 <meta property="og:title" content="Raja Ampat: unde dormi și ce trebuie știut înainte">
 <meta property="og:description" content="Unde dormi în nordul arhipelagului, cât costă pe fiecare canal, cât de bun e reciful de la mal, ce iei cu tine și ce spun sursele. Fără Misool: acolo asociația nu ajunge.">
 ${stil}
+<style>
+  /* sariturile pe ancora: meniul e lipit sus, deci titlul ramine sub el */
+  h2[id], h3[id], h4[id] { scroll-margin-top: calc(var(--meniu, 0px) + 1rem); }
+  /* tabelele lungi stau pliate, ca sa se poata trece peste ele */
+  details.pliat { margin: .6rem 0 1.2rem; }
+  details.pliat > summary { cursor: pointer; padding: .55rem .9rem; border: 1px solid #d8d4cc;
+    border-radius: .5rem; background: #f6f4f0; font-weight: 600; width: fit-content; max-width: 100%; }
+  details.pliat > summary:hover { background: #efece6; }
+  details.pliat[open] > summary { margin-bottom: .8rem; }
+</style>
+<script>
+  (function () {
+    function masoara() {
+      var n = document.querySelector("nav");
+      if (n) document.documentElement.style.setProperty("--meniu", n.getBoundingClientRect().height + "px");
+    }
+    addEventListener("load", masoara); addEventListener("resize", masoara);
+    // daca se sare pe o ancora dintr-un tabel pliat, se deschide intii tabelul
+    function deschide() {
+      var t = location.hash && document.querySelector(location.hash);
+      while (t) { if (t.tagName === "DETAILS") t.open = true; t = t.parentElement; }
+    }
+    addEventListener("hashchange", deschide); addEventListener("load", deschide);
+  })();
+</script>
 </head>
 <body>
 <main>
@@ -474,7 +499,26 @@ ${videoTabel()}
 </html>
 `;
 
-const pagina = aseaza(html);
+function plieaza(s) {
+  // Se pliaza numai listele de cautat in ele, nu si tabelele pe care se sprijina
+  // recomandarea: alea trebuie sa se vada fara click.
+  var LISTE = ["toate", "doar-booking", "acelasi-loc", "de-citit", "de-vazut", "altii", "locuri-harta"];
+  var PRAG = 12;
+  var sectiuni = s.split(/(?=<h2[ >])/);
+  return sectiuni.map(function (sec) {
+    var id = (sec.match(/^<h2[^>]* id="([^"]+)"/) || [])[1];
+    if (LISTE.indexOf(id) < 0) return sec;
+    var titlu = "";
+    return sec.replace(/<h[234][^>]*>([\s\S]*?)<\/h[234]>|<table[^>]*>[\s\S]*?<\/table>/g, function (b, t) {
+      if (t !== undefined) { titlu = t.replace(/<[^>]*>/g, "").replace(/\s+/g, " ").trim(); return b; }
+      var n = (b.match(/<tr/g) || []).length - 1;
+      if (n < PRAG) return b;
+      var e = "Arată cele " + n + " rânduri";
+      return "<details class=\"pliat\"><summary>" + e + "</summary>" + b + "</details>";
+    });
+  }).join("");
+}
+const pagina = plieaza(aseaza(html));
 fs.writeFileSync(path.join(RAD, 'raja-ampat.html'), pagina);
 console.log('scris raja-ampat.html,', pagina.length, 'de octeti');
 console.log('tr', (pagina.match(/<tr/g) || []).length, (pagina.match(/<\/tr>/g) || []).length);
