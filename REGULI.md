@@ -896,3 +896,28 @@ buton si textelor de link, nu doar propozitiilor.
 
 Un titlu bun se poate citi cu voce tare unui om care n-a vazut pagina si el intelege din prima
 despre ce e sectiunea. Daca trebuie sa adaug „adica..." dupa el, e gresit.
+
+## Cabina de pe vas se plateste pe cabina, nu de om (2026-12-27)
+
+Pagina punea pretul cabinei de pe KM Fajar Indah II intr-o coloana scrisa "Cat
+costa de om", si-l aduna de doua ori in socoteala Misool. Sursa, blogul celor
+doi care au facut drumul pe 24 noiembrie 2026
+(https://maiandchristravel.com/sorong-to-misool-ferry-km-fajar-indah-2/), scrie
+altceva, citat: "Passenger ticket (foreigners): IDR 350,000 per person /
+Air-conditioned cabin: IDR 600,000 per room / Non-air-conditioned cabin: IDR
+500,000 per room. We booked an air-conditioned cabin for IDR 600,000." Doi
+oameni, o cabina, 600.000 cu totul.
+
+Biletul si cabina sint doua plati diferite: 350.000 de om PLUS 500.000-600.000
+pe cabina. Pe sens, pentru doi, iese 1.200.000-1.300.000, nu 1.000.000-1.200.000.
+
+**Regula:** inainte de a pune un pret intr-o coloana "de om" sau "pentru doi",
+se cauta in sursa cuvintul care spune pe ce se plateste - "per person", "per
+room", "per boat", "max 4". Daca sursa nu-l spune, se scrie in celula ca nu-l
+spune, nu se presupune. O cifra pusa in coloana gresita nu se vede ca greseala:
+tabelul aduna fara sa se plinga.
+
+**Si:** cind se schimba un pret dintr-un tabel de costuri, se cauta in tot
+repo-ul fiecare cifra scoasa din el - totalul, diferenta fata de cealalta
+varianta, propozitiile din alte pagini. Aici o singura celula gresita tinea pe
+ea alte sase cifre, pe doua pagini.
