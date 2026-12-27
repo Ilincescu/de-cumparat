@@ -897,6 +897,24 @@ buton si textelor de link, nu doar propozitiilor.
 Un titlu bun se poate citi cu voce tare unui om care n-a vazut pagina si el intelege din prima
 despre ce e sectiunea. Daca trebuie sa adaug „adica..." dupa el, e gresit.
 
+## Mesajele catre gazde intreaba, nu anunta (2026-12-27)
+
+Scrisesem un mesaj pentru pensiunea Yengkris care incepea "My wife and I have
+booked 7 nights at your homestay, 4 to 11 February 2027". Mihai: "dar de ce zici
+Hello. My wife and I have booked 7 nights at your homestay, 4 to 11 February
+2027. , inca nu m-am deciz ce sa fac, cate zile de ce sa trimit mesajul asta ?"
+
+Nimic nu e rezervat si impartirea zilelor nu e hotarita. Un mesaj care anunta o
+rezervare care nu exista il pune intr-o pozitie falsa si il leaga de un plan pe
+care inca il cintareste - si tocmai preturile pe care le cere sint ce l-ar ajuta
+sa hotarasca.
+
+Deci: mesajele catre gazde spun ce planuim si intreaba, fara numar fix de nopti
+si fara rezervare presupusa. "Plan to visit Raja Ampat between 4 and 18 February
+2027 and are considering staying with you - before we book, we would like to
+know what the boat trips cost." La fel la orice mesaj scris in numele lui: nu
+presupun nici o hotarire pe care nu mi-a spus-o.
+
 ## Sursa pusa linga o cifra trebuie sa contina chiar cifra aia (2026-12-27)
 
 Pe rindul feribotului de stat KMP Terubuk I scria "88.000 IDR (4 €), pat 400.000

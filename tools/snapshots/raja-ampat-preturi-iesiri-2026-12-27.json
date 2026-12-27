@@ -1,0 +1,149 @@
+{
+ "data": "2026-12-27",
+ "ce_e": "Pretul fiecarei iesiri din planul de 14 zile, luat din listele pensiunilor vecine. Pensiunile unde dorm ei - Yengkris pe Gam, Gloria Dive pe Fam, Sawedi pe Mansuar - nu publica niciun pret de barca, deci fiecare cifra vine de la o vecina de pe aceeasi insula, si asta scrie linga ea.",
+ "cum_s_a_facut": "Cele 47 de liste PDF aduse de preturi-excursii.js au fost transformate in text cu pdftotext, apoi citite de trei agenti, cite o insula fiecare. Unde textul iesea decalat - Erens, Yenros, Moria, Mandarin, Mawar, Sunrise - preturile au fost citite din PDF ca imagine. De aceea fiecare rind poarta linia din lista si, unde e cazul, nota ca textul era decalat.",
+ "curs": "1 € = 19.709,66 rupii, Banca Centrala Europeana, 24 decembrie 2026",
+ "de_stiut": "Pretul e pe barca intreaga si se imparte intre pasageri, afara de unde scrie deOm: true. Ei sint doi, deci intr-o barca de patru ar plati jumatate daca mai urca cineva; singuri, platesc tot.",
+
+ "gam": {
+  "baza": "Yengkris, Gam de est, 4-11 februarie 2027",
+  "vecine_citite": ["Yenros (august 2026)", "Yendebabo (ianuarie 2025)", "Warfanin (octombrie 2025)", "Walking Shark (septembrie 2025)", "Mandarin (fara data)", "Tapor Aikos (2026/2027)"],
+  "iesiri": [
+   { "loc": "Peretele Friwen", "zi": "vineri 5 februarie",
+     "preturi": [
+      { "idr": 300000, "eur": 15, "cazare": "Warfanin", "data": "octombrie 2025", "peBarca": true, "maxPasageri": 4, "linie": "Friwen Wall                   300,000" },
+      { "idr": 600000, "eur": 30, "cazare": "Mandarin", "data": null, "peBarca": true, "pentru": "1-2 oameni", "nota": "textul din PDF era decalat; cifra e citita din imagine" },
+      { "idr": 800000, "eur": 41, "cazare": "Walking Shark", "data": "septembrie 2025", "peBarca": true, "maxPasageri": 4, "linie": "Friwen                        800,000" }
+     ] },
+   { "loc": "Strimtoarea Kabui", "zi": "simbata 6 februarie",
+     "preturi": [
+      { "idr": 1700000, "eur": 86, "cazare": "Yenros", "data": "august 2026", "peBarca": true, "maxPasageri": 4, "pachet": "Kabui Passage si belvederea Wauyai", "nota": "textul era decalat; in lista pretul statea pe rindul Arborek" },
+      { "idr": 2500000, "eur": 127, "cazare": "Mandarin", "data": null, "peBarca": true, "pentru": "1-2 oameni", "pachet": "ocolul insulei Gam prin golful si strimtoarea Kabui" },
+      { "idr": 3000000, "eur": 152, "cazare": "Walking Shark", "data": "septembrie 2025", "peBarca": true, "maxPasageri": 4, "linie": "Kabui Hidden Bay              3,000,000" }
+     ] },
+   { "loc": "Sawinggrai, pasarile paradisului", "zi": "luni 8 februarie",
+     "preturi": [
+      { "idr": 300000, "eur": 15, "cazare": "Mandarin", "data": null, "deOm": true, "nota": "scrie 'Bird of Paridise (star 5.00 am)', fara numele satului; pentru doi ies 600.000 (30 €)" }
+     ],
+     "de_stiut": "Tapor Aikos e chiar in Sawinggrai, dar lista lui n-are pret pentru pasari." },
+   { "loc": "Coasta de sud a insulei Gam", "zi": "luni 8 februarie, dupa-amiaza",
+     "preturi": [], "nu_se_stie": "niciuna dintre cele sase liste n-are pretul pentru coasta de sud" },
+   { "loc": "Batu Lima", "zi": "luni 8 februarie",
+     "preturi": [
+      { "idr": 900000, "eur": 46, "cazare": "Walking Shark", "data": "septembrie 2025", "peBarca": true, "maxPasageri": 4, "linie": "Batu Lima                     900,000" },
+      { "idr": 350000, "eur": 18, "cazare": "Yendebabo", "data": "ianuarie 2025", "peBarca": true, "nota": "e barca de scufundari si cere minimum 3 oameni, deci nu li se potriveste" }
+     ] },
+   { "loc": "Citrus", "zi": "marti 9 februarie",
+     "preturi": [
+      { "idr": 800000, "eur": 41, "cazare": "Walking Shark", "data": "septembrie 2025", "peBarca": true, "maxPasageri": 4, "linie": "Citrus Spot                   800,000" },
+      { "idr": 800000, "eur": 41, "cazare": "Mandarin", "data": null, "peBarca": true, "pentru": "1-2 oameni", "nota": "scrie 'Jungelo Island (Citrus Reef)'" }
+     ],
+     "de_stiut": "Numele 'Citrus Ridge' nu apare in nicio lista. Exista 'Citrus Spot' si 'Citrus Reef'; ca e acelasi loc nu e dovedit." },
+   { "loc": "Transferul Waisai - Gam", "zi": "joi 4 februarie",
+     "preturi": [
+      { "idr": 800000, "eur": 41, "cazare": "Walking Shark", "data": "septembrie 2025", "peBarca": true, "pentru": "1-2 oameni", "linie": "Waisai       800,000 (for 1-2 people)" },
+      { "idr": 800000, "eur": 41, "cazare": "Mandarin", "data": null, "peBarca": true, "pentru": "1-2 oameni" },
+      { "idr": 1000000, "eur": 51, "cazare": "Tapor Aikos", "data": "2026/2027", "peBarca": true, "pentru": "1-2 oameni, apoi +100.000 de fiecare om in plus" }
+     ],
+     "de_stiut": "Yengkris scrie pe pagina ei 700.000 (36 €), si asta e pretul lor, nu al vecinelor." },
+   { "loc": "Transferul Gam - insulele Fam", "zi": "joi 11 februarie",
+     "preturi": [
+      { "idr": 1700000, "eur": 86, "cazare": "Mandarin", "data": null, "peBarca": true, "pentru": "1-2 oameni", "nota": "textul era decalat; cifra e citita din imagine" },
+      { "idr": 2000000, "eur": 101, "cazare": "Tapor Aikos", "data": "2026/2027", "peBarca": true, "pentru": "1-2 oameni", "nota": "scrie 'Pam/Pyaneimo'" }
+     ] }
+  ]
+ },
+
+ "fam": {
+  "baza": "Gloria Dive, insulele Fam, 11-14 februarie 2027",
+  "vecine_citite": ["Saukabu (fara data)", "Tanjung Mefiyai (fara data, lista e o tabla pictata)", "Sunrise (noiembrie 2026)", "Aibaf Pam (septembrie 2026)", "Fam Wall (septembrie 2025)", "Rufas (octombrie 2025)"],
+  "iesiri": [
+   { "loc": "Piaynemo, Telaga Bintang, Fam Wall si Rufas, intr-o zi", "zi": "vineri 12 februarie",
+     "preturi": [
+      { "idr": 1000000, "eur": 51, "cazare": "Saukabu", "data": null, "peBarca": true, "maxPasageri": 4, "fel": "barca lunga", "linie": "Long Boat               Rp 1.000.000       Kapasitas Maksimal" },
+      { "idr": 1500000, "eur": 76, "cazare": "Saukabu", "data": null, "peBarca": true, "maxPasageri": 4, "fel": "barca rapida", "linie": "Speed Boat              Rp 1.500.000       4 orang" },
+      { "idr": 1500000, "eur": 76, "cazare": "Tanjung Mefiyai", "data": null, "peBarca": true, "maxPasageri": 4, "nota": "plus 150.000 intrarea, pe barca; lista e o tabla pictata, citita din poza" }
+     ] },
+   { "loc": "Melissa's Garden, cu Napoleon", "zi": "vineri 12 februarie",
+     "preturi": [
+      { "idr": 800000, "eur": 41, "cazare": "Saukabu", "data": null, "peBarca": true, "maxPasageri": 4, "fel": "barca lunga" },
+      { "idr": 1000000, "eur": 51, "cazare": "Saukabu", "data": null, "peBarca": true, "maxPasageri": 4, "fel": "barca rapida" },
+      { "idr": 400000, "eur": 20, "cazare": "Fam Wall", "data": "septembrie 2025", "peBarca": true, "maxPasageri": 3, "nota": "numai Melissa's Garden, fara Napoleon" }
+     ],
+     "de_stiut": "La Saukabu, Melissa's Garden NU intra in pretul de la Piaynemo: e o iesire a doua, platita separat." },
+   { "loc": "Rufas, singur", "zi": "simbata 13 februarie",
+     "preturi": [
+      { "idr": 400000, "eur": 20, "cazare": "Fam Wall", "data": "septembrie 2025", "peBarca": true, "maxPasageri": 3 },
+      { "idr": 1000000, "eur": 51, "cazare": "Aibaf Pam", "data": "septembrie 2026", "peBarca": true, "maxPasageri": 4, "nota": "sta in tabelul de scufundari" }
+     ] },
+   { "loc": "Keruo", "zi": "simbata 13 februarie",
+     "preturi": [], "nu_se_stie": "niciuna dintre cele opt liste de pe Fam n-are Keruo; numele apare la Jou Suba, care e pe alta insula si n-a fost citita" },
+   { "loc": "Transferul insulele Fam - Mansuar", "zi": "duminica 14 februarie",
+     "preturi": [
+      { "idr": 1800000, "eur": 91, "cazare": "Fam Wall", "data": "septembrie 2025", "peBarca": true, "maxPasageri": 3, "linie": "Mansuar              1,800,000" },
+      { "idr": 2000000, "eur": 101, "cazare": "Aibaf Pam", "data": "septembrie 2026", "peBarca": true, "maxPasageri": 4, "nota": "un singur sens" },
+      { "idr": 1800000, "eur": 91, "cazare": "Tanjung Mefiyai", "data": null, "peBarca": true, "maxPasageri": 4 }
+     ] }
+  ]
+ },
+
+ "mansuar": {
+  "baza": "Sawedi, Mansuar, 14-18 februarie 2027",
+  "vecine_citite": ["Erens (martie 2025)", "Lumba Lumba (decembrie 2025)", "Gibran (fara data)", "Arborek Dive (septembrie 2025)", "Mawar (februarie 2025)", "Kombrof (octombrie 2026)", "Moria (decembrie 2026)"],
+  "de_stiut": "Niciuna din liste nu spune ca pleaca din Mansuar. Erens e cea mai apropiata ca loc si e pe barca, max 4, deci de la ea sint luate cifrele de pe pagina. Lumba Lumba si Moria sint pe Kri, Arborek Dive pleaca din Arborek.",
+  "iesiri": [
+   { "loc": "Manta Sandy si pontonul Arborek, intr-o iesire", "zi": "luni 15 februarie",
+     "preturi": [
+      { "idr": 1500000, "eur": 76, "cazare": "Erens", "data": "martie 2025", "peBarca": true, "maxPasageri": 4, "pachet": "Manta Sandy si pontonul Arborek", "nota": "textul era decalat; numele statea pe alt rind" },
+      { "idr": 1500000, "eur": 76, "cazare": "Moria", "data": "decembrie 2026", "peBarca": true, "pentru": "3 oameni", "pachet": "Manta Point si Arborek" },
+      { "idr": 600000, "eur": 30, "cazare": "Lumba Lumba", "data": "decembrie 2025", "deOm": true, "nota": "de om, deci 1.200.000 (61 €) pentru doi; si e de pe Kri" },
+      { "idr": 600000, "eur": 30, "cazare": "Arborek Dive", "data": "septembrie 2025", "maxPasageri": 4, "pachet": "Manta Sandy si Manta Ridge", "nota": "pleaca din Arborek" }
+     ] },
+   { "loc": "Pontonul Yenbuba", "zi": "marti 16 februarie",
+     "preturi": [
+      { "idr": 700000, "eur": 36, "cazare": "Erens", "data": "martie 2025", "peBarca": true, "maxPasageri": 4, "nota": "textul era decalat" },
+      { "idr": 500000, "eur": 25, "cazare": "Moria", "data": "decembrie 2026", "peBarca": true, "pentru": "3 oameni" },
+      { "idr": 100000, "eur": 5, "cazare": "Lumba Lumba", "data": "decembrie 2025", "deOm": true, "nota": "de om, de pe Kri, care e chiar linga Yenbuba" }
+     ] },
+   { "loc": "Cape Kri", "zi": "marti 16 februarie",
+     "preturi": [
+      { "idr": 750000, "eur": 38, "cazare": "Erens", "data": "martie 2025", "peBarca": true, "maxPasageri": 4, "nota": "textul era decalat; numele CAPE KRI statea pe rindul de 6.000.000 al lui Piaynemo" },
+      { "idr": 300000, "eur": 15, "cazare": "Moria", "data": "decembrie 2026", "peBarca": true, "pentru": "3 oameni" },
+      { "idr": 300000, "eur": 15, "cazare": "Lumba Lumba", "data": "decembrie 2025", "deOm": true, "nota": "de om, de pe Kri" },
+      { "idr": 250000, "eur": 13, "cazare": "Brar", "data": "pagina cazarii, citita pe 27 decembrie 2026", "peBarca": true, "maxPasageri": 4, "nota": "de pe Kri; 'the total cost is shared by passengers (maximum of 4)'" }
+     ] },
+   { "loc": "Sauwandarek", "zi": "miercuri 17 februarie",
+     "preturi": [
+      { "idr": 500000, "eur": 25, "cazare": "Erens", "data": "martie 2025", "peBarca": true, "maxPasageri": 4, "nota": "sta in lista de scufundari" },
+      { "idr": 800000, "eur": 41, "cazare": "Moria", "data": "decembrie 2026", "peBarca": true, "pentru": "3 oameni" },
+      { "idr": 600000, "eur": 30, "cazare": "Brar", "data": "pagina cazarii, citita pe 27 decembrie 2026", "peBarca": true, "maxPasageri": 4 },
+      { "idr": 350000, "eur": 18, "cazare": "Lumba Lumba", "data": "decembrie 2025", "deOm": true }
+     ],
+     "de_stiut": "De la Sawedi se ajunge pe jos la Sauwandarek, deci barca poate sa nu fie nevoie." },
+   { "loc": "Transferul Mansuar - Waisai", "zi": "joi 18 februarie",
+     "preturi": [],
+     "nu_se_stie": "nicio lista vecina n-are drumul asta. Sawedi scrie pe pagina ei 1.000.000 (51 €), maximum 4 locuri." }
+  ]
+ },
+
+ "brar": {
+  "ce_e": "Lista lui Brar, de pe Kri, nu e un PDF: e scrisa pe pagina cazarii de la asociatie. 'Snorkelling and sightseeing trips can be arranged as required... the trips are by longboat and the total cost is shared by passengers (maximum of 4).'",
+  "url": "https://www.stayrajaampat.com/accommodation/brar-homestay/",
+  "citita": "2026-12-27",
+  "preturi": [
+   { "loc": "Cape Kri", "idr": 250000, "eur": 13 },
+   { "loc": "Pontonul Yenbuba", "idr": 300000, "eur": 15 },
+   { "loc": "Sauwandarek", "idr": 600000, "eur": 30 },
+   { "loc": "Peretele Friwen", "idr": 600000, "eur": 30 },
+   { "loc": "Transferul Waisai - Brar", "idr": 800000, "eur": 41, "maxPasageri": 5 }
+  ]
+ },
+
+ "ce_nu_se_stie": [
+  "coasta de sud a insulei Gam",
+  "Keruo",
+  "transferul insulele Fam - Mansuar de la Gloria Dive insasi (exista numai preturile vecinelor)",
+  "transferul Mansuar - Waisai de la vecine (Sawedi scrie 1.000.000 pe pagina ei)",
+  "daca 'Citrus Spot' si 'Citrus Reef' din liste sint acelasi loc cu 'Citrus Ridge' din plan"
+ ]
+}
