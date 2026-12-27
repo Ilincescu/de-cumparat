@@ -229,7 +229,7 @@ ${comp.html}
 </table>
 <p class="muted"><b>Pe 27 decembrie ai scos baza de lângă Waisai</b> („Scoate Waisai"), așa că nu mai are rând aici. <a href="https://www.stayrajaampat.com/accommodation/warimpurem-homestay/">Warimpurem</a>, cea pe care o aveam acolo, rămâne în tabelul mare de mai jos.</p>
 
-<h2 id="recif-de-la-mal">Reciful la care ajungi fără barcă: unde chiar e bun</h2>
+<h2 id="recif-de-la-mal"><span id="top-cazari"></span>Reciful la care ajungi fără barcă: unde chiar e bun</h2>
 <p>Până acum pagina se bizuia pe semnul „recif bun" pe care asociația îl pune în fișa fiecărei cazări. Semnul ăsta e doar da sau nu, și îl dă gazda despre propria ei plajă. Pe 27 decembrie am citit în schimb <b>textele oaspeților de la toate cele 67 de cazări din zonele planului care au cel puțin 15 păreri scrise</b> și am numărat, pentru fiecare, de câte ori lumea laudă anume apa din fața casei și de câte ori se plânge de ea. <span class="muted">Scriptul e <code>tools/raja-ampat/recif.js</code> și păstrează toate părerile întregi în <code>tools/snapshots/</code>, ca data viitoare să nu mai fie nevoie să deschidă nimeni site-ul.</span></p>
 <p><b>Procentul din tabel e: din câte păreri scrise are cazarea, în câte se laudă apa la care se ajunge fără barcă.</b> Asta cuprinde reciful din față, dar și <b>jurul insulei și ce e la câteva minute pe jos</b> — la o insulă mică, „reciful din jurul insulei" chiar e reciful de acasă. Ieșirile cu barca nu se numără. Nu e o notă, e cât de des îi vine lumii să pomenească asta neîntrebată. O cazare cu 20 de păreri și 8 laude stă mai bine decât una cu 200 de păreri și 20.</p>
 <table class="t3tab">
