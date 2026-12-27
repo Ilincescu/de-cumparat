@@ -101,7 +101,7 @@ function videoTabel() {
 }
 
 // ---------------------------------------------------------------- pagina
-const nav = m.ZONE.map(([n]) => `<a href="#zona-${m.curata(n) || 'x'}">${n}</a>`).join('');
+const nav = m.ZONE.map(([n]) => `<a href="#zona-${m.curata(n) || 'x'}">${n}</a>`).join(' · ');
 
 let zone = '';
 for (const [nume, , lamurire] of m.ZONE) zone += m.tabelZona(nume, lamurire);
@@ -124,7 +124,12 @@ ${stil}
 <p class="warn"><b>Ce acoperă pagina asta și ce nu.</b> Tot ce urmează e despre <b>nordul arhipelagului</b> — strâmtoarea Dampier și împrejurimile: Waigeo, Gam, Kri, Mansuar, Arborek, Batanta, insulele Fam, Friwen. <b>Misool, în sud, are secțiunea lui la sfârșit</b> — <b>e una dintre cele patru insule mari care dau arhipelagului numele</b> (Waigeo, Batanta, Salawati, Misool — „cei patru regi") — dar <b>nu intră în niciun tabel și în niciun clasament de aici</b>, fiindcă <b>asociația pensiunilor nu acoperă sudul</b>: din cele ${m.dir.cazari.length} de cazări din director, <b>zero sunt pe Misool</b>. Deci n-am pentru ele nici prețuri comparabile, nici păreri numărate la fel. Ce am găsit e la <a href="#misool">Wayag și Misool</a>.</p>
 <p class="stamp"><!--stampila-->Actualizat<!--/stampila--></p>
 <nav>
-  <a href="#verdict">Verdictul</a><a href="#doua-planuri">Două forme</a><a href="#ore-raja">Cele 14 zile</a><a href="#de-ce-atatea">De ce atâtea nopți</a><a href="#aceeasi-iesire">Prețul ieșirilor</a><a href="#locuri-harta">Harta</a><a href="#trei-feluri">Trei feluri de a rezerva</a><a href="#acelasi-loc">Același loc, două prețuri</a><a href="#pret-calitate">Preț–calitate, pe zone</a><a href="#toate">Toate, pe zone</a>${nav}<a href="#doar-booking">Doar pe Booking</a><a href="#recif-de-la-mal">Reciful de la mal</a><a href="#ce-spun-sursele">Ce spun sursele</a><a href="#de-luat">Ce luăm cu noi</a><a href="#pranz">Prânzul pe barcă</a><a href="#de-citit">De citit</a><a href="#de-vazut">De văzut</a><a href="#misool">Misool</a><a href="#nestiute">Ce nu știu</a>
+  <span class="g"><b>Planul</b><a href="#verdict">Verdictul</a><a href="#doua-planuri">Două forme</a><a href="#ore-raja">Cele 14 zile</a><a href="#de-ce-atatea">De ce atâtea nopți</a></span>
+  <span class="g"><b>Unde dormi</b><a href="#pret-calitate">Cele mai bune, pe zone</a><a href="#toate">Toate cele ${m.dir.cazari.length}</a><a href="#doar-booking">Doar pe Booking</a><a href="#acelasi-loc">Același loc, două prețuri</a><a href="#trei-feluri">Cum rezervi</a></span>
+  <span class="g"><b>Apa și ieșirile</b><a href="#recif-de-la-mal">Reciful de la mal</a><a href="#aceeasi-iesire">Prețul ieșirilor</a><a href="#locuri-harta">Harta</a></span>
+  <span class="g"><b>Sudul</b><a href="#misool">Misool și Wayag</a></span>
+  <span class="g"><b>De pregătit</b><a href="#de-luat">Ce luăm cu noi</a><a href="#pranz">Prânzul pe barcă</a></span>
+  <span class="g"><b>Pe ce mă sprijin</b><a href="#ce-spun-sursele">Ce spun sursele</a><a href="#de-citit">De citit</a><a href="#de-vazut">De văzut</a><a href="#nestiute">Ce nu știu</a></span>
 </nav>
 
 <div class="warn" id="verdict">
@@ -230,6 +235,7 @@ ${comp.html}
 <p class="muted">Ce <b>nu</b> spune tabelul ăsta: nu măsoară cât de buni sunt coralii, ci cât de des scrie lumea despre ei. O cazare nouă, cu puține păreri, poate avea un recif grozav și un procent mic. Și numărătoarea e făcută de un script care caută cuvinte, deci greșește uneori în ambele sensuri — de pildă la Yengkris a numărat ca plângere o frază care laudă plaja și pomenește plasticul. De aceea fiecare rând de sus are și citatul, nu doar cifra.</p>
 
 <h2 id="toate">Toate cele ${m.dir.cazari.length} de cazări, pe zone</h2>
+<p class="muted"><b>Sari la insulă:</b> ${nav}</p>
 <p>Din directorul asociației. <b>„Păreri scrise"</b> e câte texte au lăsat oaspeții, cu anul primului și al ultimului — acolo se vede dacă locul e vechi și ținut, sau nou. <b>„Stele"</b> e nota din 5 și, sub ea, de la câți oameni vine; sunt mereu mult mai puțini decât cei care scriu. Prețul e pe noapte, pentru doi, cu trei mese. <b>„Barca de la Waisai"</b> e cât costă drumul cu barca de la portul în care vă lasă feribotul până la cazare, dus: e prețul <b>pe barcă</b>, nu pe om, și se împarte între cei care urcă în ea — dacă sunteți singuri, îl plătiți întreg. Coloana <b>„Pe Booking"</b> arată prețul pe noapte acolo și duce direct la pagina de pe Booking, când cazarea e și acolo.</p>
 <p><b>Barca e banul ascuns al acestei vacanțe.</b> Nu intră în prețul pe noapte și nu intră nici în taxe, dar la Fam costă cât trei nopți de cazare. ${m.barca.cu} din cele ${m.dir.cazari.length} de cazări scriu o cifră pe pagina lor; restul de ${m.barca.fara} trimit la o listă de prețuri sau spun să întrebați gazda. Unde scriu, se vede o regulă simplă: <b>cu cât e mai departe de Waisai, cu atât mai scump</b> — ${m.barca.minEuro} € lângă Waisai, ${m.barca.medianaEuro} € la mijloc, ${m.barca.maxEuro} € la Ayau, în nordul îndepărtat, unde drumul ține cinci ore.</p>
 ${zone}
