@@ -106,6 +106,45 @@ const nav = m.ZONE.map(([n]) => `<a href="#zona-${m.curata(n) || 'x'}">${n}</a>`
 let zone = '';
 for (const [nume, , lamurire] of m.ZONE) zone += m.tabelZona(nume, lamurire);
 
+// Ordinea paginii si meniul, intr-un singur loc: fiecare intrebare are un singur
+// grup, iar sectiunile din el vin una dupa alta. Daca adaugi o sectiune, pune-i
+// id-ul aici, altfel generatorul se opreste si-ti spune.
+const GRUPURI = [
+  ['Planul', [['verdict','Verdictul'],['zone','Ce e Raja Ampat'],['planul','Unde dormim'],['ore-raja','Cele 14 zile'],['aceeasi-iesire','Prețul ieșirilor'],['doua-planuri','Două forme']]],
+  ['Reciful de la mal', [['recif-de-la-mal','Unde chiar e bun']]],
+  ['Ce vezi acolo', [['cele-mai-bune','Cele mai bune locuri'],['ce-vedeti','Ce vezi sub apă'],['animale','Rechini și crocodili'],['locuri-harta','Harta']]],
+  ['Unde dormi', [['unde-stai','Cum aleg'],['pret-calitate','Cele mai bune, pe zone'],['trei-feluri','Cum rezervi'],['acelasi-loc','Același loc, două prețuri']]],
+  ['Toate cazările', [['toate','Din directorul asociației'],['doar-booking','Doar pe Booking']]],
+  ['Pe ce mă sprijin', [['ce-spun-sursele','Ce spun sursele'],['ce-spun-cei','Ce spun cei care au fost'],['altii','Cât stau alții'],['de-citit','De citit'],['de-vazut','De văzut']]],
+  ['Misool și Wayag', [['misool','De ce nu încap']]],
+  ['De pregătit', [['de-luat','Ce luăm cu noi'],['pranz','Prânzul pe barcă'],['telefon','Telefon și internet'],['pregatit','De acasă']]],
+  ['Ce nu știu', [['nestiute','Ce nu știu']]],
+];
+const ORDINE = GRUPURI.flatMap(([,l]) => l.map(([id]) => id)).filter(id => id !== 'verdict');
+
+// Aseaza sectiunile mari in ordinea de mai sus. Se opreste daca o sectiune
+// lipseste din lista sau daca lista cere una care nu exista in pagina.
+function aseaza(html) {
+  const i0 = html.indexOf('<h2');
+  const i1 = html.lastIndexOf('</main>');
+  if (i0 < 0 || i1 < 0) throw new Error('nu gasesc corpul paginii');
+  const corp = html.slice(i0, i1);
+  const bucati = corp.split(/(?=<h2[ >])/).filter(x => x.trim());
+  const dupaId = {};
+  for (const b of bucati) {
+    const id = (b.match(/<h2[^>]*? id="([^"]+)"/) || [])[1];
+    if (!id) throw new Error('o sectiune mare nu are id: ' + b.slice(0, 90));
+    if (dupaId[id]) throw new Error('doua sectiuni cu acelasi id: ' + id);
+    dupaId[id] = b;
+  }
+  const inPagina = Object.keys(dupaId);
+  const lipsaDinLista = inPagina.filter(id => !ORDINE.includes(id));
+  const lipsaDinPagina = ORDINE.filter(id => !inPagina.includes(id));
+  if (lipsaDinLista.length) throw new Error('sectiuni care nu sint in GRUPURI: ' + lipsaDinLista.join(', '));
+  if (lipsaDinPagina.length) throw new Error('GRUPURI cere sectiuni care nu exista: ' + lipsaDinPagina.join(', '));
+  return html.slice(0, i0) + ORDINE.map(id => dupaId[id]).join('') + html.slice(i1);
+}
+
 const html = `<!doctype html>
 <html lang="ro">
 <head>
@@ -124,12 +163,7 @@ ${stil}
 <p class="warn"><b>Ce acoperă pagina asta și ce nu.</b> Tot ce urmează e despre <b>nordul arhipelagului</b> — strâmtoarea Dampier și împrejurimile: Waigeo, Gam, Kri, Mansuar, Arborek, Batanta, insulele Fam, Friwen. <b>Misool, în sud, are secțiunea lui la sfârșit</b> — <b>e una dintre cele patru insule mari care dau arhipelagului numele</b> (Waigeo, Batanta, Salawati, Misool — „cei patru regi") — dar <b>nu intră în niciun tabel și în niciun clasament de aici</b>, fiindcă <b>asociația pensiunilor nu acoperă sudul</b>: din cele ${m.dir.cazari.length} de cazări din director, <b>zero sunt pe Misool</b>. Deci n-am pentru ele nici prețuri comparabile, nici păreri numărate la fel. Ce am găsit e la <a href="#misool">Wayag și Misool</a>.</p>
 <p class="stamp"><!--stampila-->Actualizat<!--/stampila--></p>
 <nav>
-  <span class="g"><b>Planul</b><a href="#verdict">Verdictul</a><a href="#doua-planuri">Două forme</a><a href="#ore-raja">Cele 14 zile</a><a href="#de-ce-atatea">De ce atâtea nopți</a></span>
-  <span class="g"><b>Unde dormi</b><a href="#pret-calitate">Cele mai bune, pe zone</a><a href="#toate">Toate cele ${m.dir.cazari.length}</a><a href="#doar-booking">Doar pe Booking</a><a href="#acelasi-loc">Același loc, două prețuri</a><a href="#trei-feluri">Cum rezervi</a></span>
-  <span class="g"><b>Apa și ieșirile</b><a href="#recif-de-la-mal">Reciful de la mal</a><a href="#aceeasi-iesire">Prețul ieșirilor</a><a href="#locuri-harta">Harta</a></span>
-  <span class="g"><b>Sudul</b><a href="#misool">Misool și Wayag</a></span>
-  <span class="g"><b>De pregătit</b><a href="#de-luat">Ce luăm cu noi</a><a href="#pranz">Prânzul pe barcă</a></span>
-  <span class="g"><b>Pe ce mă sprijin</b><a href="#ce-spun-sursele">Ce spun sursele</a><a href="#de-citit">De citit</a><a href="#de-vazut">De văzut</a><a href="#nestiute">Ce nu știu</a></span>
+  ${GRUPURI.map(([t,l]) => `<span class="g"><b>${t}</b>${l.map(([id,e]) => `<a href="#${id}">${e}</a>`).join('')}</span>`).join('\n  ')}
 </nav>
 
 <div class="warn" id="verdict">
@@ -397,6 +431,32 @@ ${blogTabel()}
 <p>20 de videoclipuri, toate verificate pe 26 decembrie 2026 — titlul și data sunt citite de pe pagina fiecăruia, nu din rezultatul căutării. <b>Nu le-am urmărit</b>: ce scrie în coloana din dreapta vine din titlu, descriere și capitole.</p>
 ${videoTabel()}
 
+<h3 id="video">Filme de văzut înainte de plecare</h3>
+<p>Alese pe locurile din plan. Fiecare link a fost deschis pe 26 decembrie 2026, ca să-i verific titlul și data; titlurile sunt în engleză sau franceză, coloana din mijloc spune în română ce se vede.</p>
+<table class="t3tab">
+  <tr><th>Unde</th><th>Ce se vede</th><th>Pus online</th><th>Link</th></tr>
+  <tr><td data-l="Unde">Insula Kri</td><td data-l="Ce se vede">Reciful din fața pensiunii Yenkoranu, chiar pe Kri</td><td data-l="Pus online">mart. 2024</td><td data-l="Link"><a href="https://www.youtube.com/watch?v=_Wa32o_gIWc">vezi</a></td></tr>
+  <tr><td data-l="Unde">Insula Kri</td><td data-l="Ce se vede">Înot de pe Kri până la pontonul Yenbuba</td><td data-l="Pus online">ian. 2025</td><td data-l="Link"><a href="https://www.youtube.com/watch?v=ovnKKYHKYQg">vezi</a></td></tr>
+  <tr><td data-l="Unde">Insula Kri</td><td data-l="Ce se vede">Același recif noaptea</td><td data-l="Pus online">oct. 2024</td><td data-l="Link"><a href="https://www.youtube.com/watch?v=035yxgLpWng">vezi</a></td></tr>
+  <tr><td data-l="Unde">Insula Kri</td><td data-l="Ce se vede">Coasta de nord a insulei Kri</td><td data-l="Pus online">mai 2025</td><td data-l="Link"><a href="https://www.youtube.com/watch?v=GXSdfQ-OBz4">vezi</a></td></tr>
+  <tr><td data-l="Unde">Insula Kri</td><td data-l="Ce se vede">Bancuri uriașe de pește și corali, filmat în 2025</td><td data-l="Pus online">mai 2025</td><td data-l="Link"><a href="https://www.youtube.com/watch?v=ZNdTdr17_l4">vezi</a></td></tr>
+  <tr><td data-l="Unde">Mansuar</td><td data-l="Ce se vede">Manta Sandy și reciful de la Arborek, cele două locuri de luni 15</td><td data-l="Pus online">apr. 2024</td><td data-l="Link"><a href="https://www.youtube.com/watch?v=6u99ZsFQSLs">vezi</a></td></tr>
+  <tr><td data-l="Unde">Mansuar</td><td data-l="Ce se vede">Manta Sandy, Sauwandarek și Arborek, toate trei într-un film</td><td data-l="Pus online">mart. 2026</td><td data-l="Link"><a href="https://www.youtube.com/watch?v=Si5AQhy0jFA">vezi</a></td></tr>
+  <tr><td data-l="Unde">Mansuar</td><td data-l="Ce se vede">Mantele dansând lângă Arborek</td><td data-l="Pus online">febr. 2023</td><td data-l="Link"><a href="https://www.youtube.com/watch?v=3UEcHMuxdzQ">vezi</a></td></tr>
+  <tr><td data-l="Unde">Mansuar</td><td data-l="Ce se vede">Insula Arborek văzută cu drona, cu prețuri, cazare și mâncare</td><td data-l="Pus online">mart. 2021</td><td data-l="Link"><a href="https://www.youtube.com/watch?v=Th-sDG8opWo">vezi</a></td></tr>
+  <tr><td data-l="Unde">Insulele Fam</td><td data-l="Ce se vede">Reciful de la Piaynemo, exact unde mergeți pe 12</td><td data-l="Pus online">apr. 2026</td><td data-l="Link"><a href="https://www.youtube.com/watch?v=9gwIRmuYJq8">vezi</a></td></tr>
+  <tr><td data-l="Unde">Insula Gam</td><td data-l="Ce se vede">Șase zile petrecute pe Gam, filmate ca jurnal</td><td data-l="Pus online">mai 2023</td><td data-l="Link"><a href="https://www.youtube.com/watch?v=nFUN2KjvHvY">vezi</a></td></tr>
+  <tr><td data-l="Unde">Insula Gam</td><td data-l="Ce se vede">Reciful pensiunii Avinsea de pe Gam</td><td data-l="Pus online">iun. 2025</td><td data-l="Link"><a href="https://www.youtube.com/watch?v=UsPRUBPiapM">vezi</a></td></tr>
+  <tr><td data-l="Unde">Insula Gam</td><td data-l="Ce se vede">Reciful pensiunii Methos, tot pe Gam</td><td data-l="Pus online">apr. 2025</td><td data-l="Link"><a href="https://www.youtube.com/watch?v=kUOTcvGNuQ0">vezi</a></td></tr>
+  <tr><td data-l="Unde">Pe uscat</td><td data-l="Ce se vede">Pasărea paradisului roșie, cea pe care o vedeți pe 16</td><td data-l="Pus online">mart. 2011</td><td data-l="Link"><a href="https://www.youtube.com/watch?v=yYYQ2ZALgnk">vezi</a></td></tr>
+  <tr><td data-l="Unde">Pe uscat</td><td data-l="Ce se vede">Pasărea lui Wilson, filmată pe Waigeo</td><td data-l="Pus online">dec. 2017</td><td data-l="Link"><a href="https://www.youtube.com/watch?v=C9mi9GKxgk4">vezi</a></td></tr>
+  <tr><td data-l="Unde">Pe uscat</td><td data-l="Ce se vede">Amândouă păsările, într-o prezentare mai lungă</td><td data-l="Pus online">sept. 2025</td><td data-l="Link"><a href="https://www.youtube.com/watch?v=g5yK_iyiapk">vezi</a></td></tr>
+  <tr><td data-l="Unde">Orașul Waisai</td><td data-l="Ce se vede">Waisai văzut cu drona, filmat în 2026</td><td data-l="Pus online">mart. 2026</td><td data-l="Link"><a href="https://www.youtube.com/watch?v=mO5T1bueEsE">vezi</a></td></tr>
+  <tr><td data-l="Unde">De toate</td><td data-l="Ce se vede">Kali Biru, Piaynemo și o broască țestoasă, într-un singur film</td><td data-l="Pus online">sept. 2018</td><td data-l="Link"><a href="https://www.youtube.com/watch?v=-jh_REkxNIg">vezi</a></td></tr>
+  <tr><td data-l="Unde">De toate</td><td data-l="Ce se vede">Raja Ampat, filmat în 2026</td><td data-l="Pus online">febr. 2026</td><td data-l="Link"><a href="https://www.youtube.com/watch?v=X6RuI7o_10o">vezi</a></td></tr>
+</table>
+<p class="muted">De pe Instagram sunt cele trei postări din tabelul „Ce spun cei care au fost acolo" de mai sus — șobolanii, insula Rufas și bătaia de pe Fam. N-am căutat sistematic pe Instagram, fiindcă acolo căutarea nu merge fără cont.</p>
+
 <h2 id="nestiute">Ce nu știu</h2>
 <ul>
   <li><b>Dacă cei 15% comision ai asociației sunt deja în prețul afișat.</b> Am socotit peste tot că se adaugă, adică varianta mai scumpă pentru ei. Dacă sunt incluși, asociația câștigă teren în tabelul comparativ.</li>
@@ -412,8 +472,9 @@ ${videoTabel()}
 </html>
 `;
 
-fs.writeFileSync(path.join(RAD, 'raja-ampat-cazari.html'), html);
-console.log('scris raja-ampat-cazari.html,', html.length, 'de octeti');
-console.log('tr', (html.match(/<tr/g) || []).length, (html.match(/<\/tr>/g) || []).length);
-console.log('td', (html.match(/<td/g) || []).length, (html.match(/<\/td>/g) || []).length);
-console.log('a ', (html.match(/<a /g) || []).length, (html.match(/<\/a>/g) || []).length);
+const pagina = aseaza(html);
+fs.writeFileSync(path.join(RAD, 'raja-ampat-cazari.html'), pagina);
+console.log('scris raja-ampat-cazari.html,', pagina.length, 'de octeti');
+console.log('tr', (pagina.match(/<tr/g) || []).length, (pagina.match(/<\/tr>/g) || []).length);
+console.log('td', (pagina.match(/<td/g) || []).length, (pagina.match(/<\/td>/g) || []).length);
+console.log('a ', (pagina.match(/<a /g) || []).length, (pagina.match(/<\/a>/g) || []).length);
