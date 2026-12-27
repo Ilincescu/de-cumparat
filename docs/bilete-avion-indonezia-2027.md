@@ -297,6 +297,32 @@ Partea care se poate citi și fără WhatsApp: suspendările de sărbători apar
 înainte. Dacă varianta cu sosirea pe 5 februarie rămâne în discuție, acolo se vede pe la sfârșitul
 lui ianuarie dacă se taie ceva în zilele de Anul Nou Chinezesc.
 
+### Ce merită întrebat, dincolo de „merge cursa de 09:00"
+
+Fiecare întrebare de aici închide o nelămurire care a rămas deschisă după căutarea din 27 decembrie.
+Întrebările se pun **înainte de a cumpăra biletul de avion**, nu după.
+
+**Operatorului feribotului** (PT Belibis Papua Mandiri, pe WhatsApp):
+
+| Întrebarea | De ce o pui |
+|---|---|
+| Merge cursa de 09:00 Sorong → Waisai pe 4 și pe 5 februarie 2027? | 5 februarie e zi liberă legată, iar pe sărbători merge de obicei doar cea de 14:00 |
+| Merge cursa de 09:00 Waisai → Sorong pe 18 februarie? | E singura care prinde avionul de 13:30; cu cea de 14:00 se pierde ziua |
+| Se poate rezerva locul pe WhatsApp, sau biletul se ia doar la ghișeu în ziua călătoriei? | Aici sursele se bat cap în cap: Ocean Earth scrie că nu există rezervare, pagina de contact a operatorului spune că se rezervă pe WhatsApp |
+| Cât costă acum biletul normal și cel VIP? | Două prețuri diferite în două surse: 200.000 / 300.000 de rupii față de 137.000 / 262.000 |
+| Cu cât timp înainte trebuie să fiu în port ca să prind sigur cursa de 09:00 într-o zi de sărbătoare? | Nu există rezervare, iar în weekend și de sărbători se poate umple |
+| Nava e tot Express Bahari? | Pagina călătoriei scrie că „Bahari Express nu mai circulă", iar Ocean Earth scrie invers |
+
+**Pensiunii de pe Gam** (ea știe realitatea de pe loc, nu orarul oficial):
+
+| Întrebarea | De ce o pui |
+|---|---|
+| Barca voastră prinde feribotul de 09:00 la Waisai? Cât costă drumul și cât ține? | Pagina dă 800.000–1.000.000 de rupii pe drum, împărțit, dar nu e dintr-o rezervare făcută |
+| Dacă ajung cu feribotul de 14:00, deci la Waisai pe la 16:00, mai veniți după mine? Se circulă și pe întuneric? | Asta e exact ce s-ar întâmpla dacă pe 5 februarie merge doar cursa de după-amiază |
+| Pe 18 februarie dimineața, la ce oră plecăm de la voi ca să prindem feribotul de 09:00? | E ziua plecării spre Bali, fără rezervă de timp |
+| Dacă feribotul nu merge deloc, aveți o barcă directă din Sorong și cât costă? | Singura variantă de avarie pe care n-am putut-o afla din afară |
+| Vă prinde ceva din Ramadan sau din Anul Nou Chinezesc, 5–6 februarie — mese, bărci, program? | Pagina călătoriei ridică întrebarea cu Ramadanul, dar n-am găsit niciun anunț care s-o lămurească |
+
 ## Surse
 
 | Ce am luat de acolo | Unde |
