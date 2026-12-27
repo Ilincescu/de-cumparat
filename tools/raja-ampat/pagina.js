@@ -69,7 +69,7 @@ const DOTARI = {
   'can-pay-by-credit-card': 'se plătește cu cardul',
   'near-village': 'lângă sat',
   'in-village': 'în sat',
-  'birds-of-paradise': 'păsări-ale-paradisului',
+  'birds-of-paradise': 'păsări ale paradisului',
   mangroves: 'mangrove',
   'quiet-hideaway': 'loc liniștit',
   'busy-homestay': 'aglomerată',
