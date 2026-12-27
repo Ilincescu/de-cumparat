@@ -759,3 +759,25 @@ corali albiți sau distruși din fața casei vin de pe Kri, niciuna de pe Gam". 
 reciful din față sunt și pe Gam de sud (Mandarin, Binn Betew, Beser Bay), pe Fam și pe
 Mansuar. Numai cele două care zic pe nume „bleaching" sunt de pe Kri. **Regula: o afirmație
 de felul „toate / niciuna" se numără în date înainte de a fi scrisă.**
+
+## Reciful care contează: fără barcă, nu „în fața cazării" (2026-12-27)
+
+Mihai, după ce clasamentul pe cazări dădea Rufas Homestay la 5,2 % iar el văzuse
+într-un videoclip corali buni acolo: **„cum adica are 4,4 din 295 de păreri, ca
+din ceva video am inteles ca e fain cu niste corali chiar faini"**, apoi, când
+i-am arătat de ce: **„da, nu trebuie sa fie neaparat in fata cazarii ci si din
+jurul cazarii, sau in apropiere pe jos"**.
+
+Deci măsura care hotărăște clasamentul cazărilor este **apa în care se intră
+fără barcă**: din fața casei, din jurul insulei, sau la câteva minute pe jos.
+Frazele despre ieșiri cu barca (Manta Sandy, Piaynemo, Cape Kri, „day trip",
+„we went to") rămân aruncate.
+
+Unde stă: `tools/raja-ampat/recif.js`, în `DESPRE_APA_LARG`. Câmpurile din
+instantaneu sunt `laudeLarg` și `plingeriLarg`; `laude` și `plingeri` păstrează
+măsura strictă, doar ca termen de comparație. Pagina se face pe cea largă.
+
+Și de scris pe pagină de fiecare dată: **un procent mic poate să însemne că
+nimeni nu scrie despre recif, nu că reciful e slab.** La Rufas, 14 laude din 153
+de păreri — dar zero plângeri despre recif: oamenii scriau despre cum au fost
+primiți. Fără propoziția asta, tabelul minte.

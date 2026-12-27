@@ -48,6 +48,21 @@ function altundeva(insula) {
   return new RegExp(lista.join('|') + '|' + MERSUL_ACOLO.source, 'i');
 }
 
+// Masura stricta de mai sus ("house reef", "in front of the homestay") raspunde
+// la "pot sa intru in apa de pe mal?". Dar nu raspunde la "sint coralii buni?":
+// pe o insula mica oamenii scriu "the reef around the island", si fraza aceea
+// era aruncata. S-a vazut pe 27 decembrie 2026 la Rufas, unde masura stricta
+// dadea 5,2 % desi 133 de fraze laudau coralii si numai 3 se plingeau de ei.
+// Mihai: "cum adica are 4,4 din 295 de pareri, ca din ceva video am inteles ca
+// e fain cu niste corali chiar faini". De aceea numaram si larg, separat.
+// Mihai, 27 decembrie 2026: "da, nu trebuie sa fie neaparat in fata cazarii ci
+// si din jurul cazarii, sau in apropiere pe jos". Deci masura care conteaza nu e
+// cea stricta de mai sus, ci asta: apa in care se intra fara barca - din fata,
+// din jurul insulei, sau la citeva minute pe jos. Clasamentul de pe pagina se
+// face pe ea. Cea stricta ramine numarata, ca termen de comparatie.
+const DESPRE_APA_LARG =
+  /house ?reef|home ?reef|reef in front|in front of the (?:homestay|house|bungalow|jetty|guesthouse)|snorkel\w* (?:in front|from the (?:beach|jetty|shore|pier))|off the (?:beach|jetty)|coral garden|reef drop ?off|at (?:the|our) (?:jetty|doorstep|door ?step)|right (?:in front|outside) (?:of )?(?:the|our)|around the (?:island|homestay|bungalow|corner)|a short (?:swim|walk)|(?:\d+|a few|five|ten|fifteen|twenty) minutes?'?s? (?:walk|swim)|(?:walking|swimming) distance|(?:a few )?steps (?:from|away)|just (?:outside|next to)|next to the (?:homestay|bungalow)/i;
+
 const LAUDA =
   /\b(amazing|incredible|stunning|spectacular|fantastic|best|beautiful|pristine|healthy|rich|abundant|colou?rful|paradise|unbelievable|breathtaking|superb|excellent|great|wonderful|perfect|untouched|thriving)\b/i;
 const PLINGERE =
@@ -100,9 +115,15 @@ function frazeDespreRecif(texte, insula) {
   const ALTUNDEVA = altundeva(insula);
   const laude = [];
   const plingeri = [];
+  let laudeLarg = 0;
+  let plingeriLarg = 0;
   for (const t of texte) {
     for (const f of t.split(/(?<=[.!?])\s+/)) {
       if (f.length < 25 || f.length > 320) continue;
+      if (DESPRE_APA_LARG.test(f) && !ALTUNDEVA.test(f)) {
+        if (PLINGERE.test(f)) plingeriLarg++;
+        else if (LAUDA.test(f)) laudeLarg++;
+      }
       if (!DESPRE_RECIF.test(f)) continue;
       if (ALTUNDEVA.test(f)) continue;
       const bun = LAUDA.test(f);
@@ -113,7 +134,7 @@ function frazeDespreRecif(texte, insula) {
       else if (bun) laude.push(f.trim());
     }
   }
-  return { laude, plingeri };
+  return { laude, plingeri, laudeLarg, plingeriLarg };
 }
 
 async function ia(url) {
@@ -162,7 +183,7 @@ async function ia(url) {
         continue;
       }
       const texte = pareri(html);
-      const { laude, plingeri } = frazeDespreRecif(texte, c.insula || c.zona);
+      const { laude, plingeri, laudeLarg, plingeriLarg } = frazeDespreRecif(texte, c.insula || c.zona);
       rezultat.push({
         nume: c.nume,
         url: c.url,
@@ -173,6 +194,10 @@ async function ia(url) {
         texteCitite: texte.length,
         laude,
         plingeri,
+        // Numaratoarea larga: orice fraza despre corali, snorkeling sau laguna,
+        // nu doar cele despre apa din fata. Raspunde la "sint coralii buni?".
+        laudeLarg,
+        plingeriLarg,
         // Parerile intregi, nu doar frazele alese. Asa o sesiune viitoare poate
         // cauta altceva in ele (mincare, baie, curent) fara sa mai deschida
         // site-ul. Mihai, 27 decembrie 2026: "salveaza asta undeva la tine in
