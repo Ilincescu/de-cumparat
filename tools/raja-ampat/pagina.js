@@ -1,4 +1,4 @@
-// Construieste pagina raja-ampat-cazari.html din cele doua instantanee:
+// Construieste pagina raja-ampat.html din cele doua instantanee:
 // directorul asociatiei (155 de cazari) si Booking (133, cu preturile pe
 // 11-14 februarie 2027).
 //
@@ -18,7 +18,7 @@
 // date, nu de mina: altfel o cifra schimbata intr-un loc ramine veche in altul.
 //
 // Rulare:  node tools/raja-ampat/pagina.js
-// Scrie:   raja-ampat-cazari.html  (sectiunile de date; textul scris de mina
+// Scrie:   raja-ampat.html  (sectiunile de date; textul scris de mina
 //          sta in tools/raja-ampat/text.html si e lipit la locul lui)
 
 const fs = require('fs');

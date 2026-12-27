@@ -1,8 +1,8 @@
-// Scrie raja-ampat-cazari.html, pagina cu toate cazarile din Raja Ampat.
+// Scrie raja-ampat.html, pagina cu toate cazarile din Raja Ampat.
 // Datele vin din cele doua instantanee; textul e aici, ca sa se refaca pagina
 // intreaga dintr-o comanda cind preturile se schimba.
 //
-// Rulare: node tools/raja-ampat/scrie-pagina.js && node tools/stampila.js raja-ampat-cazari.html
+// Rulare: node tools/raja-ampat/scrie-pagina.js && node tools/stampila.js raja-ampat.html
 
 const fs = require('fs');
 const path = require('path');
@@ -473,8 +473,8 @@ ${videoTabel()}
 `;
 
 const pagina = aseaza(html);
-fs.writeFileSync(path.join(RAD, 'raja-ampat-cazari.html'), pagina);
-console.log('scris raja-ampat-cazari.html,', pagina.length, 'de octeti');
+fs.writeFileSync(path.join(RAD, 'raja-ampat.html'), pagina);
+console.log('scris raja-ampat.html,', pagina.length, 'de octeti');
 console.log('tr', (pagina.match(/<tr/g) || []).length, (pagina.match(/<\/tr>/g) || []).length);
 console.log('td', (pagina.match(/<td/g) || []).length, (pagina.match(/<\/td>/g) || []).length);
 console.log('a ', (pagina.match(/<a /g) || []).length, (pagina.match(/<\/a>/g) || []).length);
