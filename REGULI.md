@@ -897,6 +897,28 @@ buton si textelor de link, nu doar propozitiilor.
 Un titlu bun se poate citi cu voce tare unui om care n-a vazut pagina si el intelege din prima
 despre ce e sectiunea. Daca trebuie sa adaug „adica..." dupa el, e gresit.
 
+## Sursa pusa linga o cifra trebuie sa contina chiar cifra aia (2026-12-27)
+
+Pe rindul feribotului de stat KMP Terubuk I scria "88.000 IDR (4 €), pat 400.000
+(20 €)", iar linga el, ca dovada, articolul cu orarul pe iunie 2026 de pe
+fajarpendidikan.co.id. Articolul ala n-are niciun pret in el: are numai ore si
+date, si o singura propozitie despre bilete, "Tiket hanya dapat dibeli secara
+online melalui Ferizy dan mitra resmi" - biletele se cumpara numai online, prin
+Ferizy. A doua sursa din instantaneu confirma doar ca ruta functioneaza. Deci
+doua cifre stateau pe pagina cu o dovada care nu le dovedea.
+
+Un link pus ca sursa nu e o sursa pina nu scrie acolo chiar cifra de pe pagina.
+Inainte sa pun un pret, deschid sursa si caut suma in ea. Daca nu e acolo, scriu
+"nu se stie" si spun unde s-ar afla (la Terubuk: pe Ferizy, de unde se cumpara
+biletul). O sursa care confirma altceva - ca ruta exista, ca vasul pleaca marti -
+ramine linga ce confirma ea, nu linga pret.
+
+La fel si cind sursa da suma dar nu spune pe ce se plateste. Blogul despre KM
+Sabuk Nusantara 75 scrie ca au luat "a six-berth room" tocmindu-se de la 600.000
+la 400.000, cu biletele incluse, dar nu scrie nici "per room", nici "per bed",
+nici citi erau. Atunci asta se scrie in celula, cu tocmeala cu tot, nu o cifra
+care pare sigura.
+
 ## Cabina de pe vas se plateste pe cabina, nu de om (2026-12-27)
 
 Pagina punea pretul cabinei de pe KM Fajar Indah II intr-o coloana scrisa "Cat
