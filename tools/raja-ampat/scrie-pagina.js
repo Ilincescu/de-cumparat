@@ -162,6 +162,7 @@ ${stil}
 <h1>Raja Ampat: unde dormi și ce trebuie știut înainte</h1>
 <p class="sub">${m.dir.cazari.length} de cazări din directorul asociației locale și ${m.bkg.cazari.length} de pe Booking, citite pe 26 și 27 decembrie 2026 · prețurile de pe Booking sunt pentru <b>11–14 februarie 2027</b>, doi adulți · partea de plan e pe <a href="raja-ampat-bali-2027.html">pagina călătoriei</a></p>
 <p class="warn"><b>Ce acoperă pagina asta și ce nu.</b> Tot ce urmează e despre <b>nordul arhipelagului</b> — strâmtoarea Dampier și împrejurimile: Waigeo, Gam, Kri, Mansuar, Arborek, Batanta, insulele Fam, Friwen. <b>Misool, în sud, are secțiunea lui la sfârșit</b> — <b>e una dintre cele patru insule mari care dau arhipelagului numele</b> (Waigeo, Batanta, Salawati, Misool — „cei patru regi") — dar <b>nu intră în niciun tabel și în niciun clasament de aici</b>, fiindcă <b>asociația pensiunilor nu acoperă sudul</b>: din cele ${m.dir.cazari.length} de cazări din director, <b>zero sunt pe Misool</b>. Deci n-am pentru ele nici prețuri comparabile, nici păreri numărate la fel. Ce am găsit e la <a href="#misool">Wayag și Misool</a>.</p>
+<p class="warn"><b>👉 Dacă ați venit să hotărâți dacă mergeți și la Misool, săriți direct la <a href="#doua-planuri">Cu Misool sau fără</a></b> — cele două variante sunt acolo una lângă alta, cu ce câștigați și ce pierdeți la fiecare.</p>
 <p class="stamp"><!--stampila-->Actualizat<!--/stampila--></p>
 <nav>
   ${GRUPURI.map(([t,l]) => `<span class="g"><b>${t}</b>${l.map(([id,e]) => `<a href="#${id}">${e}</a>`).join('')}</span>`).join('\n  ')}
