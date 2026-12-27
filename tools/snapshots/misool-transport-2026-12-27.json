@@ -13,7 +13,7 @@
    "fel": "vas lent de pasageri",
    "durata_ore": "9-10",
    "dus": "marti 22:00 din Sorong, la Yellu miercuri dimineata",
-   "intors": "vineri 07:00 sau 08:00 din Yellu",
+   "intors": "vineri 08:00 din Yellu, in Sorong pe la 16:00 (citit de pe afis pe 27 decembrie 2026: 08.00 Berangkat Misool, 16.00 Tiba Sorong). Ora 04:00 de pe afis NU e plecarea: atunci se intoarce vasul la Misool venind de la Bula, fiindca face un tur pe saptamina Sorong-Misool-Bula-Geser-Gorom-Bula-Misool-Sorong",
    "pret_idr": {
     "loc": 350000,
     "cabina": [
@@ -45,7 +45,7 @@
      "data": "2026-11-04"
     }
    ],
-   "siguranta": "plecarea e destul de sigura; ora intoarcerii e mai slab sustinuta",
+   "siguranta": "si plecarea si intoarcerea sint de pe afisul armatorului, citit direct din poza",
    "orar_anterior": {
     "afis": "https://attheedgeofthemap.blog/wp-content/uploads/2026/10/sorong-misool-ferry-schedule-effective-june-22.png",
     "valabil_din": "2026-06-22",
