@@ -740,3 +740,22 @@ Garden + Rufas, cu taxă și prânz, **5.000.000 (254 €)**; echipament închir
 Două urmări: cifra de 2.000.000–3.500.000 pentru Kabui care era pe pagină **era greșită**
 (venea din lista unei pensiuni de pe altă insulă), iar **Piaynemo într-o zi de pe Gam costă
 254 €, ceea ce plătește singur cele trei nopți de pe Fam**.
+
+**Nu insula, ci fâșia de recif din fața casei (2026-12-27).**
+Mihai: „deci se pare ca gam e mai bun loc de baza mai mare decat kri dar nu se merita de
+stat deloc in kri ? asta din cauza ca celelalte regiuni sunt mai faine ?". Adunând pe zone
+procentele din `raja-ampat-recif-2026-12-27.json`: Gam de est 22,3 % (273 păreri), Gam nord
+și vest 21,6 % (287), Friwen 14,5 % (124), Fam 12,1 % (387), Mansuar 10,6 % (199),
+**Kri 10,1 % (1.234)**, **Gam de sud 6,9 % (1.135)**.
+
+**Deci „Gam bate Kri" e o concluzie falsă** — sudul aceleiași insule stă mai prost decât Kri,
+cu un eșantion la fel de mare. Cea adevărată: contează fâșia de recif, nu insula. Iar Kri nu
+pierde fiindcă ar fi rea, ci fiindcă **n-are niciun loc care să iasă în evidență**: cele nouă
+cazări stau toate între 1,5 % și 11,4 %, la cele mai mari prețuri din plan (Turtle 94 €),
+în timp ce pe fiecare altă insulă există măcar una peste 28 %.
+
+**Îndreptată tot atunci o afirmație falsă de pe pagină:** scria „toate plângerile despre
+corali albiți sau distruși din fața casei vin de pe Kri, niciuna de pe Gam". Plângeri despre
+reciful din față sunt și pe Gam de sud (Mandarin, Binn Betew, Beser Bay), pe Fam și pe
+Mansuar. Numai cele două care zic pe nume „bleaching" sunt de pe Kri. **Regula: o afirmație
+de felul „toate / niciuna" se numără în date înainte de a fi scrisă.**
