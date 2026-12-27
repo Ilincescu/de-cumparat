@@ -781,3 +781,18 @@ măsura strictă, doar ca termen de comparație. Pagina se face pe cea largă.
 nimeni nu scrie despre recif, nu că reciful e slab.** La Rufas, 14 laude din 153
 de păreri — dar zero plângeri despre recif: oamenii scriau despre cum au fost
 primiți. Fără propoziția asta, tabelul minte.
+
+## Pagina nu explică ce am schimbat eu în ea (2026-12-27)
+
+Mihai, despre o frază în care scriam pe pagină că până atunci numisem cele două
+planuri „varianta A" și „varianta B" în discuție: **„scoate partea cu … nu e
+nevoie de asemenea explicatii pe pagina, doar face pagina mai mare"**.
+
+Deci pe pagină scriu lucrul, nu istoria lui. Fără „până acum îi ziceam altfel",
+fără „am schimbat măsura", fără „corectez ce ți-am spus". Cine deschide pagina
+vrea răspunsul, nu drumul meu până la el.
+
+Ce rămâne totuși: **un fapt corectat se scrie corect, pur și simplu** — numărul
+nou, nu numărul vechi plus explicația. Și rămâne ce spune cât de sigur e un
+lucru („neconfirmat", „o singură relatare", „n-am găsit"), fiindcă aia e despre
+date, nu despre mine. Istoria corecturii stă în commit, unde îi e locul.
