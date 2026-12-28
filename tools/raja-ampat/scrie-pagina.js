@@ -111,7 +111,7 @@ for (const [nume, , lamurire] of m.ZONE) zone += m.tabelZona(nume, lamurire);
 // id-ul aici, altfel generatorul se opreste si-ti spune.
 const GRUPURI = [
   ['👉 Acum', [['acum','Unde suntem azi']]],
-  ['👉 De hotărât', [['doua-planuri','Cu Misool sau fără']]],
+  ['👉 De hotărât', [['a-sau-b','Zi cu zi: A sau B'],['doua-planuri','Cu Misool sau fără']]],
   ['Planul', [['verdict','Verdictul'],['zone','Ce e Raja Ampat'],['planul','Unde dormim'],['ore-raja','Cele 14 zile'],['aceeasi-iesire','Prețul ieșirilor']]],
   ['Reciful de la mal', [['recif-de-la-mal','Unde chiar e bun']]],
   ['Ce vezi acolo', [['cele-mai-bune','Cele mai bune locuri'],['ce-vedeti','Ce vezi sub apă'],['animale','Rechini și crocodili'],['locuri-harta','Harta']]],
