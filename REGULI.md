@@ -982,3 +982,33 @@ proiectului.
 Ce se invata din asta: **cind o intrebare primeste raspuns doar in parte, pe
 pagina se scrie si ce a ramas fara raspuns**, nu doar ce s-a aflat. Altfel pagina
 arata ca stim orarul, cind de fapt numai camera s-a lamurit.
+
+## Preturile se scriu direct in euro (2026-12-28)
+
+Mihai: „nu mai afisa in 500.000 ca mie greu sa convertesc pune direct in euro
+preturile".
+
+Pe pagini nu se mai scriu sume in rupii, nici macar alaturi de euro intr-o a
+doua coloana. Se scrie numai euro: „25 € de om pe noapte", nu „500.000 de om pe
+noapte (25 €)". Cursul se ia in acelasi turn de la Banca Centrala Europeana
+(`curl -sL "https://api.frankfurter.app/latest?from=EUR&to=IDR,RON"`), niciodata
+din memorie. Suma in moneda locala are voie sa apara doar acolo unde Mihai chiar
+o plateste in numerar si trebuie s-o ceara la pretul ala, si atunci dupa euro.
+
+Aceeasi regula pentru orice alta moneda a locului unde mergem.
+
+**Cand convertesti pe o pagina, nu atinge niciodata textul din atribute.**
+Un `\d{1,3}(\.\d{3})+` pe tot fisierul prinde si coordonatele din linkurile de
+harta: `query=-0.55620%2C130.60284` a devenit `6.6 €0284` in 23 de linkuri.
+Se taie fisierul pe taguri (`d.split(/(<[^>]*>)/)`) si se inlocuieste numai in
+bucatile care nu incep cu `<`.
+
+## Pagina nu scrie istoricul corecturilor, nici sub forma de tabel (2026-12-28)
+
+Mihai: „nu vreau sa pui ce se credea. nu vreau istoric vreau statusul actual".
+
+Am pus un tabel „Ce se credea / Ce s-a aflat pe 28 decembrie / De unde" ca sa se
+vada cat de mult se schimbase hotararea intr-o zi. E tot istoric, doar asezat in
+coloane. Pagina scrie ce e adevarat acum: pretul de acum, vasele de acum, ce e
+tinut acum. De unde vine cifra se scrie intr-o propozitie langa ea, nu intr-o
+coloana care o compara cu ce credeam ieri. Istoria corecturii sta in commit.
