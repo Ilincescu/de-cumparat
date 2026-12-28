@@ -1012,3 +1012,29 @@ vada cat de mult se schimbase hotararea intr-o zi. E tot istoric, doar asezat in
 coloane. Pagina scrie ce e adevarat acum: pretul de acum, vasele de acum, ce e
 tinut acum. De unde vine cifra se scrie intr-o propozitie langa ea, nu intr-o
 coloana care o compara cu ce credeam ieri. Istoria corecturii sta in commit.
+
+## Nu scriu „incape" si nici alte cuvinte figurate pe post de termen (2026-12-28)
+
+Mihai: „nu mai folosii cuvantul incape ca nu se potriveste fa o regula ca ti-am
+tot zis".
+
+Scrisesem „Misool nu mai incape peste ce e tinut". „A incapea" e o imagine —
+ceva pus intr-o cutie — nu lucrul despre care vorbesc. Lucrul era: ca sa mearga
+la Misool trebuie sa anuleze Fam si Mansuar si sa ceara din nou pe alte zile.
+Asta se scrie, cu verbul care se potriveste: „inseamna sa renuntati la", „il
+inlocuieste in parte", „nu se adauga la plan".
+
+Aceeasi regula ca in `~/.claude/CLAUDE.md`, „No metaphors used as technical
+terms" (rigla, lentila). Cind ma prind ca am ales un cuvant fiindca suna bine,
+il inlocuiesc cu ce se intimpla de fapt.
+
+## Nu spun ca ceva e imposibil cind e doar neplatit (2026-12-28)
+
+Mihai: „Nu am platit si pot da cancel oricand la acele rezervari, deci nu e
+problema asta ca nu incape".
+
+Scrisesem ca Misool „nu incape peste ce e tinut", ca si cum rezervarile ar fi
+batute in cuie. Nu erau: nicio plata nu fusese facuta, iar o rezervare neplatita
+se anuleaza singura in 48 de ore. Inainte sa scriu ca ceva blocheaza altceva,
+verific daca e chiar blocat sau doar costa ceva sa-l desfaci — si atunci scriu
+costul, nu imposibilitatea.
