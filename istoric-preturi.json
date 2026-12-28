@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-26",
+ "actualizat": "2026-12-28",
  "note": "Istoric de preturi. Cheia e ID-ul de la capatul linkului. Fiecare intrare are linkul, titlul si lista de preturi observate, cu data. Se scrie o valoare noua doar cand pretul se schimba.",
  "anunturi": {
   "IDIFiL": {
@@ -7741,6 +7741,10 @@
     {
      "d": "2026-09-21",
      "p": 220000
+    },
+    {
+     "d": "2026-12-28",
+     "p": 213000
     }
    ]
   },
@@ -26823,6 +26827,10 @@
     {
      "d": "2026-10-17",
      "p": 120000
+    },
+    {
+     "d": "2026-12-26",
+     "p": 110000
     }
    ]
   },
@@ -26833,6 +26841,10 @@
     {
      "d": "2026-10-17",
      "p": 120000
+    },
+    {
+     "d": "2026-12-26",
+     "p": 110000
     }
    ]
   },
@@ -27643,6 +27655,10 @@
     {
      "d": "2026-10-17",
      "p": 212000
+    },
+    {
+     "d": "2026-12-26",
+     "p": 205000
     }
    ]
   },
@@ -55747,6 +55763,216 @@
     {
      "d": "2026-12-25",
      "p": 597
+    }
+   ]
+  },
+  "IDJAXF": {
+   "u": "https://www.storia.ro/ro/oferta/casa-cu-4-camere-3-bai-teren-de-241-mp-2-locuri-de-parcare-IDJAXF",
+   "t": "Casa cu 4 camere, 3 bai, teren de 241 mp, 2 locuri de parcare",
+   "preturi": [
+    {
+     "d": "2026-12-28",
+     "p": 225000
+    }
+   ]
+  },
+  "IDJAX3": {
+   "u": "https://www.storia.ro/ro/oferta/casa-de-vanzare-lupeni-sibiu-curte-296-mp-pivnita-IDJAX3",
+   "t": "Casa de vanzare, Lupeni Sibiu - curte 296 mp, pivnita",
+   "preturi": [
+    {
+     "d": "2026-12-28",
+     "p": 180000
+    }
+   ]
+  },
+  "IDJAMH": {
+   "u": "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-cu-gradina-acces-auto-si-garaj-terezian-IDJAMH",
+   "t": "Casa individuala de vanzare cu gradina acces auto si garaj Terezian",
+   "preturi": [
+    {
+     "d": "2026-12-28",
+     "p": 219000
+    }
+   ]
+  },
+  "IDJAXo": {
+   "u": "https://www.storia.ro/ro/oferta/ap-2-camere-logie-incalzire-in-pardoseala-ansamblul-davinci-IDJAXo",
+   "t": "Ap 2 camere + logie, incalzire in pardoseala - Ansamblul DaVinci",
+   "preturi": [
+    {
+     "d": "2026-12-28",
+     "p": 105000
+    }
+   ]
+  },
+  "IDJARi": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-2-camere-turnior-61-mp-2-balcoane-IDJARi",
+   "t": "Apartament 2 camere – Turni?or, 61 mp + 2 balcoane",
+   "preturi": [
+    {
+     "d": "2026-12-28",
+     "p": 107000
+    }
+   ]
+  },
+  "IDJAO7": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-de-vanzare-2-camere-balcon-decomandat-renovat-rahovei-sibiu-IDJAO7",
+   "t": "Apartament de vanzare 2 camere balcon decomandat renovat Rahovei Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-28",
+     "p": 101000
+    }
+   ]
+  },
+  "IDJANh": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-de-vanzare-cu-2-camere-in-piata-schiller-sibiu-IDJANh",
+   "t": "Apartament de vanzare cu 2 camere in Piata Schiller Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-28",
+     "p": 69999
+    }
+   ]
+  },
+  "IDJALv": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-3-camere-de-vanzare-semidecomandat-45-mp-zona-vasile-aaron-IDJALv",
+   "t": "Apartament 3 camere de vanzare semidecomandat 45 mp zona Vasile Aaron",
+   "preturi": [
+    {
+     "d": "2026-12-28",
+     "p": 102000
+    }
+   ]
+  },
+  "IDJAGK": {
+   "u": "https://www.storia.ro/ro/oferta/garsoniera-loc-parcare-inclus-comision-0-zona-vasile-aaron-sibiu-IDJAGK",
+   "t": "Garsoniera loc parcare inclus Comision 0% zona Vasile Aaron Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-28",
+     "p": 48500
+    }
+   ]
+  },
+  "IDJAGM": {
+   "u": "https://www.storia.ro/ro/oferta/garsoniera-renovata-complet-comision-0-parcare-in-vasile-aaron-sibiu-IDJAGM",
+   "t": "Garsoniera renovata complet Comision 0% parcare in Vasile Aaron Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-28",
+     "p": 48500
+    }
+   ]
+  },
+  "IDJAyu": {
+   "u": "https://www.storia.ro/ro/oferta/apartament-de-vanzare-2-camere-strada-tipografilor-din-sibiu-IDJAyu",
+   "t": "Apartament de vanzare 2 camere strada Tipografilor din Sibiu",
+   "preturi": [
+    {
+     "d": "2026-12-28",
+     "p": 99000
+    }
+   ]
+  },
+  "https://www.maac.ro/casa-vila-4-camere-de-vanzare-central-sibiu-cp3187566/": {
+   "u": "https://www.maac.ro/casa-vila-4-camere-de-vanzare-central-sibiu-cp3187566/",
+   "t": "Casă de vânzare Sibiu 4 camere | Central | 115 mp utili, curte privată",
+   "preturi": [
+    {
+     "d": "2026-12-26",
+     "p": 135900
+    }
+   ]
+  },
+  "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-orasul-de-jos-3-camere-276331738": {
+   "u": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-orasul-de-jos-3-camere-276331738",
+   "t": "Proprietate de vanzare in Orasul de Jos",
+   "preturi": [
+    {
+     "d": "2026-12-26",
+     "p": 120000
+    }
+   ]
+  },
+  "ID7HReAD": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/ford-puma-ver-1-0-ecoboost-mhev-titanium-ID7HReAD.html",
+   "t": "Ford Puma 1.0 EcoBoost MHEV Titanium",
+   "preturi": [
+    {
+     "d": "2026-12-26",
+     "p": 10699
+    }
+   ]
+  },
+  "https://www.autovit.ro/autoturisme/anunt/hyundai-kona-OLX_ID7HRexD.html": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/hyundai-kona-OLX_ID7HRexD.html",
+   "t": "Hyundai KONA",
+   "preturi": [
+    {
+     "d": "2026-12-26",
+     "p": 11990
+    }
+   ]
+  },
+  "ID7HReAl": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/ssangyong-tivoli-ver-1-5-t-gdi-2wd-automatik-sapphire-ID7HReAl.html",
+   "t": "SsangYong Tivoli 1.5 T-GDi 2WD Automatik Sapphire",
+   "preturi": [
+    {
+     "d": "2026-12-26",
+     "p": 12741
+    }
+   ]
+  },
+  "ID7HRexk": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/peugeot-3008-ver-1-2-puretech-130-eat8-allure-pack-ID7HRexk.html",
+   "t": "Peugeot 3008 1.2 PureTech 130 EAT8 Allure Pack",
+   "preturi": [
+    {
+     "d": "2026-12-26",
+     "p": 15725
+    }
+   ]
+  },
+  "ID7HRerL": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/suzuki-sx4-s-cross-ver-1-5-allgrip-hev-luxus-ID7HRerL.html",
+   "t": "Suzuki S-Cross 1.5 AllGrip HEV Luxus",
+   "preturi": [
+    {
+     "d": "2026-12-26",
+     "p": 15900
+    }
+   ]
+  },
+  "ID7HReAY": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/hyundai-kona-ver-1-6-gdi-141-cp-2wd-6dct-highway-ID7HReAY.html",
+   "t": "Hyundai KONA 1.6 GDI 141 CP 2WD 6DCT Highway",
+   "preturi": [
+    {
+     "d": "2026-12-26",
+     "p": 15990
+    }
+   ]
+  },
+  "ID7HRewN": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/mg-hs-ver-1-5t-gdi-aut-luxury-ID7HRewN.html",
+   "t": "MG HS 1.5T-GDI Aut. Luxury",
+   "preturi": [
+    {
+     "d": "2026-12-26",
+     "p": 16599
+    }
+   ]
+  },
+  "ID7HRckW": {
+   "u": "https://www.autovit.ro/autoturisme/anunt/opel-mokka-ver-1-2l-turbo-start-stop-elegance-ID7HRckW.html",
+   "t": "Opel Mokka 1.2L Turbo Start/Stop Elegance",
+   "preturi": [
+    {
+     "d": "2026-12-26",
+     "p": 16900
     }
    ]
   }
