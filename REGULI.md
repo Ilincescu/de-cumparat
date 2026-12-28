@@ -1079,3 +1079,18 @@ paragraf. Asta nu ajuta pe nimeni care citeste rindul.
 Deci: linga cifra, in aceeasi propozitie sau la un click, scriu ce e numarat si
 de unde vine. Si cind sursele nu se pot renumara (sint amestecate intr-o lista
 mare, nemarcate), scriu si asta, ca sa stie cit de tare se poate baza pe ea.
+
+## Cind socotesc cit stau undeva, numar zilele, nu noptile (2026-12-28)
+
+Mihai, despre Misool: "pai in modul asta ma duc pentru un drum atat de
+lung doar pentru 2 zile si nici alea full".
+
+Ii scrisesem "doua nopti pe Misool" si o variantaa intreaga construita pe
+ele. Doua nopti suna a doua zile, dar una se dormea pe vas, iar ziua
+plecarii incepea la 08:00 in port. Ce ramasese de fapt: o zi intreaga si
+una pe jumatate, pentru trei zile de drum.
+
+Deci pentru orice bucata de calatorie scriu de la prima ora pe loc pina
+la ultima, si spun pe fata cite zile intregi ies si cite se duc pe drum.
+Noptile petrecute intr-un vas, intr-un aeroport sau intr-un hotel de
+tranzit nu se numara ca zile acolo.
