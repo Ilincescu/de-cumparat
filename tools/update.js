@@ -157,8 +157,25 @@ function numara() {
   // nimeni nu-l vede; push-ul statea pana la timeout. Tokenul il are gh.
   process.env.GIT_TERMINAL_PROMPT = '0';
   process.env.GCM_INTERACTIVE = 'never';
-  ruleaza('git', ['-c', 'credential.helper=', '-c', 'credential.helper=!gh auth git-credential',
-    'push', '-q', 'origin', 'HEAD:main']);
+  const gh = ['-c', 'credential.helper=', '-c', 'credential.helper=!gh auth git-credential'];
+  // Pe 28 decembrie raportul de pe site a ramas doua zile la cel din 26: scanarea
+  // rulase in fiecare zi, dar push-ul era respins fiindca intre timp main primise
+  // doua commituri dintr-o alta sesiune, iar aici se impingea direct HEAD:main.
+  // Esecul se vedea doar in tools/ultima-rulare.json, la "esuate". Deci aduc intai
+  // ce e nou pe main si ma pun peste; daca rebase-ul da conflict, il las asa si
+  // spun, nu fortez nimic peste munca altcuiva.
+  // ruleaza() intoarce '' si la reusita cu -q, si la esec cand e optional, deci
+  // esecul se vede numai dupa ce a crescut ESUATE.
+  const inainteDeRebase = ESUATE.length;
+  ruleaza('git', [...gh, 'fetch', '-q', 'origin', 'main'], true);
+  ruleaza('git', ['rebase', '-q', 'origin/main'], true);
+  if (ESUATE.length > inainteDeRebase) {
+    ruleaza('git', ['rebase', '--abort'], true);
+    console.log('\nNu am putut pune munca de azi peste ce e pe main: fetch sau rebase a esuat.');
+    console.log('Commitul e facut local, dar NU e publicat. Rezolva si da push.');
+  } else {
+    ruleaza('git', [...gh, 'push', '-q', 'origin', 'HEAD:main']);
+  }
 
   console.log('\n=== gata ===');
   console.log(`case ${inainte.case_} -> ${dupa.case_}, apartamente ${inainte.ap} -> ${dupa.ap}, `
