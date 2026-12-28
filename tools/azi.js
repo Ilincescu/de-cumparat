@@ -638,7 +638,11 @@ function indexeazaGrupuri(toate) {
 function separa(y, dupaUrl) {
   const g = dupaUrl.get(y.url);
   if (!g || g.anunturi.length < 2) return;
-  g.anunturi = g.anunturi.filter(a => a !== y);
+  // Dupa link, nu dupa obiect: acelasi anunt poate fi de doua ori in lista, iar copia
+  // ramasa tinea casa insiruita IDJAXF lipita de Celibidache 4, desi era la "nu" (2026-12-28).
+  const rest = g.anunturi.filter(a => a.url !== y.url);
+  if (!rest.length) return;
+  g.anunturi = rest;
   g.sef = g.anunturi.reduce((s, x) => ((x.pret || 1e9) < (s.pret || 1e9) ? x : s));
   dupaUrl.set(y.url, { anunturi: [y], motive: [], sef: y });
 }
