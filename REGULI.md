@@ -1038,3 +1038,16 @@ batute in cuie. Nu erau: nicio plata nu fusese facuta, iar o rezervare neplatita
 se anuleaza singura in 48 de ore. Inainte sa scriu ca ceva blocheaza altceva,
 verific daca e chiar blocat sau doar costa ceva sa-l desfaci — si atunci scriu
 costul, nu imposibilitatea.
+
+## Nu citesc mai mult decit scrie in mesaj (2026-12-28)
+
+Berdikari a scris: „Biaya perahu perhari ke spot wisata 2000.000 untuk 2 orang,
+perjalanan bisa di bagi menjadi 2 orang". Am tradus ultima parte ca „se imparte
+daca se aduna si alti oaspeti" si am pus-o pe pagina ca pe o reducere posibila.
+Scrie altceva: costul se imparte intre cei doi, adica exact cei 2.000.000
+pentru amindoi, inca o data. Despre alti oameni nu a zis nimic.
+
+Cind traduc un raspuns scurt, scriu numai ce e in el. Daca o propozitie poate fi
+citita in doua feluri, intreb, nu aleg varianta care-mi convine. La fel pentru
+ce *nu* scrie: „spot wisata" inseamna „locurile turistice", nu Balbulol si lacul
+cu meduze — alea erau in intrebarea mea, nu in raspunsul lui.
