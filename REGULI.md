@@ -1051,3 +1051,18 @@ Cind traduc un raspuns scurt, scriu numai ce e in el. Daca o propozitie poate fi
 citita in doua feluri, intreb, nu aleg varianta care-mi convine. La fel pentru
 ce *nu* scrie: „spot wisata" inseamna „locurile turistice", nu Balbulol si lacul
 cu meduze — alea erau in intrebarea mea, nu in raspunsul lui.
+
+## Un argument despre ce am prins deja nu e un argument despre lucrul in sine (2026-12-28)
+
+Mihai: „asta nu e argument (...) eu sunt optimist ca mai gasesc la fam sau alte
+cazari, vreau sa vad optiunile pro si contra la misool".
+
+Ii recomandasem sa ramina in nord fiindca „singurul loc in care ar incapea e
+tocmai cel pe care l-ati prins deja". Aia nu spune nimic despre Misool: spune
+doar ca mi-e frica sa desfac o rezervare. Nu e platita, se poate cere din nou,
+iar el e optimist ca gaseste.
+
+Cind recomand, argumentul trebuie sa fie despre lucrul in sine — ce ciștiga, ce
+pierde, ce nu se poate dovedi — nu despre efortul de a reface un pas. Si cind
+imi cere pro si contra, ii dau amindoua partile si regula dupa care alege el,
+nu o singura varianta imbracata in motive.
