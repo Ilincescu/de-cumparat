@@ -1066,3 +1066,16 @@ Cind recomand, argumentul trebuie sa fie despre lucrul in sine — ce ciștiga, 
 pierde, ce nu se poate dovedi — nu despre efortul de a reface un pas. Si cind
 imi cere pro si contra, ii dau amindoua partile si regula dupa care alege el,
 nu o singura varianta imbracata in motive.
+
+## O cifra folosita ca dovada spune, acolo unde e folosita, ce numara (2026-12-28)
+
+Mihai: „iar din 36 de relatari doar 4 sunt ale unor oameni care au dormit acolo.
+Ce relatari ?".
+
+Cifra aparea de trei ori pe pagina Raja Ampat ca argument, si nicaieri pe acea
+pagina nu scria ce numara. Explicatia exista — pe cealalta pagina, la alt
+paragraf. Asta nu ajuta pe nimeni care citeste rindul.
+
+Deci: linga cifra, in aceeasi propozitie sau la un click, scriu ce e numarat si
+de unde vine. Si cind sursele nu se pot renumara (sint amestecate intr-o lista
+mare, nemarcate), scriu si asta, ca sa stie cit de tare se poate baza pe ea.
