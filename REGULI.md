@@ -961,3 +961,24 @@ tabelul aduna fara sa se plinga.
 repo-ul fiecare cifra scoasa din el - totalul, diferenta fata de cealalta
 varianta, propozitiile din alte pagini. Aici o singura celula gresita tinea pe
 ea alte sase cifre, pe doua pagini.
+
+## Pensiunea de pe Misool a raspuns ca in februarie e plin (2026-12-27)
+
+Mihai a scris pe WhatsApp, in indoneziana, unei pensiuni de pe Misool, intrebind
+de vase, de barca de la portul Yellu si de o camera pentru doi intre 9 si 12
+februarie 2027. Raspunsul, la 23:15:
+
+> „Maaf tetapi untuk bulan Februari kamar full"
+
+adica „Imi pare rau, dar pentru luna februarie camerele sunt pline". La 00:57 a
+adaugat: „I'll let you know later there are interesting guests".
+
+La intrebarile despre vase si despre barca nu a raspuns, deci orarul ramine
+neconfirmat de armator.
+
+Numarul de telefon nu intra in repo, fiindca repo-ul e public. Sta in memoria
+proiectului.
+
+Ce se invata din asta: **cind o intrebare primeste raspuns doar in parte, pe
+pagina se scrie si ce a ramas fara raspuns**, nu doar ce s-a aflat. Altfel pagina
+arata ca stim orarul, cind de fapt numai camera s-a lamurit.
