@@ -155,9 +155,8 @@ function barca(c) {
   const b = c.barcaWaisai;
   if (!b || !b.rupii) return '<span class="muted">nu dă cifră</span>';
   const euro = Math.round(b.rupii / RUPII_PE_EURO);
-  const rupii = b.rupii.toLocaleString('ro-RO');
-  const locuri = b.locuri ? `, max ${b.locuri}` : '';
-  return `<b>${euro} €</b><br><span class="muted">${rupii} rupii${locuri}</span>`;
+  const locuri = b.locuri ? `max ${b.locuri} locuri` : '';
+  return `<b>${euro} €</b>${locuri ? `<br><span class="muted">${locuri}</span>` : ''}`;
 }
 
 // anul dintr-o data "2016-12-03"
