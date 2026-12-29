@@ -1,12 +1,12 @@
 {
- "actualizat": "2026-12-28",
+ "actualizat": "2026-12-29",
  "grupuri": [
   {
    "id": "ford-verde",
    "nume": "Ford SUV verde",
    "nota": "Urmarit din 4 noiembrie (\"Ford verde, daca vezi ceva sa imi zici\"). Puma si Kuga: motoarele 1.0 si 1.5 EcoBoost au cureaua in baie de ulei.",
    "reper": null,
-   "total": 23,
+   "total": 24,
    "anunturi": [
     {
      "m": "Ford Kuga",
@@ -58,7 +58,7 @@
      "km": 39000,
      "cp": 187,
      "f": "Benzina",
-     "p": 22650,
+     "p": 22450,
      "z": "Bucuresti",
      "u": "https://www.autovit.ro/autoturisme/anunt/ford-kuga-ID7HQX18.html",
      "d": "2026-12-22"

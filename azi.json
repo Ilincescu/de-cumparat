@@ -1,16 +1,16 @@
 {
- "generat": "2026-12-28 09:09",
- "de_la": "2026-12-26",
- "pana_la": "2026-12-28",
- "case_noi": 4,
- "case_trec": 1,
+ "generat": "2026-12-29 09:15",
+ "de_la": "2026-12-28",
+ "pana_la": "2026-12-29",
+ "case_noi": 14,
+ "case_trec": 3,
  "din_rezerva": true,
  "din_tot_lista": true,
- "masini_din_rezerva": false,
- "ap_noi": 6,
+ "masini_din_rezerva": true,
+ "ap_noi": 0,
  "ap_trec": 0,
  "ap_din_rezerva": false,
- "chirii_din": "2026-12-28",
+ "chirii_din": "2026-12-29",
  "apartamente": [
   {
    "alte": [
@@ -54,7 +54,7 @@
    "creat": "2024-08-22",
    "chirie": 350,
    "chirie_din": "oras",
-   "chirie_n": 65,
+   "chirie_n": 63,
    "chirie_mp": [
     31,
     41
@@ -119,31 +119,25 @@
   {
    "nume": "Storia",
    "pentru": "case",
-   "cand": "2026-12-28 08:57",
+   "cand": "2026-12-29 09:07",
    "ce": "case și apartamente în orașul Sibiu, sub 250.000 €",
-   "gasite": 1226,
-   "potrivite": 217,
+   "gasite": 1270,
+   "potrivite": 234,
    "stare": "azi",
    "veche": false
   },
   {
    "nume": "Autovit",
    "pentru": "mașini",
-   "cand": "2026-12-28 08:59",
+   "cand": "2026-12-29 09:08",
    "ce": "2020+, sub 17500 €, sub 100000 km, toată țara",
-   "gasite": 2519,
-   "potrivite": 390,
+   "gasite": 2525,
+   "potrivite": 391,
    "stare": "azi",
    "veche": false
   }
  ],
- "nu_am_cautat": [
-  {
-   "nume": "Grupul Facebook de case",
-   "pentru": "case",
-   "motiv": "nu le-am citit azi"
-  }
- ],
+ "nu_am_cautat": [],
  "case_demisol": [
   "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-cu-gradina-acces-auto-si-garaj-terezian-IDJAMH",
   "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-in-sibiu-teren-428-mp-IDHW2K",
@@ -164,7 +158,7 @@
   "https://www.azura-estate.ro/casa-vila-3-camere-de-vanzare-tiglari-sibiu-cp3236391/"
  ],
  "punctaje": {
-  "din": 16,
+  "din": 19,
   "case": {
    "IDJfcc": {
     "s": 82,
@@ -301,9 +295,25 @@
      "preț cu comision mai mare (−1 punct)"
     ]
    },
+   "https://www.facebook.com/groups/673147667311690/posts/1795097015116744/": {
+    "s": 59,
+    "loc": 8,
+    "top": null,
+    "m": [
+     "168 mp utili, peste 160 (−15 puncte)"
+    ]
+   },
+   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-mobilata-2-camere-276147340": {
+    "s": 59,
+    "loc": 9,
+    "top": null,
+    "m": [
+     "curte ~104 mp, sub 150 (−18 puncte)"
+    ]
+   },
    "IDJAse": {
     "s": 56,
-    "loc": 8,
+    "loc": 10,
     "top": null,
     "m": [
      "preț pe metru, cu comision, mai mare: 2.727 €/mp (−12 puncte)",
@@ -312,7 +322,7 @@
    },
    "IDJAX3": {
     "s": 56,
-    "loc": 8,
+    "loc": 10,
     "top": null,
     "m": [
      "preț pe metru, cu comision, mai mare: 2.727 €/mp (−12 puncte)",
@@ -322,7 +332,7 @@
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-3-camere-262683078": {
     "s": 56,
-    "loc": 9,
+    "loc": 11,
     "top": null,
     "m": [
      "preț pe metru, cu comision, mai mare: 2.678 €/mp (−12 puncte)"
@@ -330,7 +340,7 @@
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-4-camere-271227357": {
     "s": 53,
-    "loc": 10,
+    "loc": 12,
     "top": null,
     "m": [
      "curte ~725 mp, peste 450 (−12 puncte)",
@@ -339,25 +349,35 @@
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-5-camere-248802588": {
     "s": 52,
-    "loc": 11,
+    "loc": 13,
     "top": null,
     "m": [
      "240 mp utili, peste 160 (−15 puncte)",
      "curte ~500 mp, peste 450 (−12 puncte)"
     ]
    },
-   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-arhitectilor-calea-cisnadiei-3-camere-273002167": {
-    "s": 47,
-    "loc": 12,
+   "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-lupeni-2-camere-276334039": {
+    "s": 46,
+    "loc": 14,
     "top": null,
     "m": [
-     "Cartierul Arhitecților: trafic și aglomerație (−15 puncte)",
-     "preț pe metru, cu comision, mai mare: 2.125 €/mp (−7 puncte)"
+     "preț pe metru, cu comision, mai mare: 2.782 €/mp (−12 puncte)",
+     "66 mp utili, sub 70 (−11 puncte)"
+    ]
+   },
+   "IDEpQI": {
+    "s": 44,
+    "loc": 15,
+    "top": null,
+    "m": [
+     "preț pe metru, cu comision, mai mare: 4.590 €/mp (−12 puncte)",
+     "50 mp utili, sub 70 (−11 puncte)",
+     "preț cu comision mai mare (−1 punct)"
     ]
    },
    "https://www.maac.ro/casa-vila-2-camere-de-vanzare-piata-cluj-sibiu-cp2650412/": {
     "s": 44,
-    "loc": 13,
+    "loc": 16,
     "top": null,
     "m": [
      "preț pe metru, cu comision, mai mare: 4.590 €/mp (−12 puncte)",
@@ -367,7 +387,7 @@
    },
    "IDJyVW": {
     "s": 32,
-    "loc": 14,
+    "loc": 17,
     "top": null,
     "m": [
      "curte ~133 mp, sub 150 (−18 puncte)",
@@ -377,7 +397,7 @@
    },
    "IDJyDD": {
     "s": 32,
-    "loc": 14,
+    "loc": 17,
     "top": null,
     "m": [
      "curte ~133 mp, sub 150 (−18 puncte)",
@@ -388,7 +408,7 @@
    },
    "IDFPwD": {
     "s": 31,
-    "loc": 15,
+    "loc": 18,
     "top": null,
     "m": [
      "curte ~112 mp, sub 150 (−18 puncte)",
@@ -398,12 +418,50 @@
    },
    "https://www.maac.ro/casa-vila-2-camere-de-vanzare-ultracentral-sibiu-cp2850584/": {
     "s": 31,
-    "loc": 16,
+    "loc": 19,
     "top": null,
     "m": [
      "curte ~112 mp, sub 150 (−18 puncte)",
      "55 mp utili, sub 70 (−11 puncte)",
      "preț pe metru, cu comision, mai mare: 2.392 €/mp (−10 puncte)"
+    ]
+   },
+   "IDJBq9": {
+    "s": 80,
+    "scoasa": true,
+    "m": [
+     "e în lista ta de respinse"
+    ]
+   },
+   "IDJBaM": {
+    "s": 56,
+    "scoasa": true,
+    "m": [
+     "peste 230.000 €",
+     "curte ~83 mp, sub 100"
+    ]
+   },
+   "IDJB3V": {
+    "s": 95,
+    "scoasa": true,
+    "m": [
+     "în afara orașului",
+     "două corpuri, duplex sau garsonieră"
+    ]
+   },
+   "IDJatI": {
+    "s": 46,
+    "scoasa": true,
+    "m": [
+     "curte comună",
+     "curte ~74 mp, sub 100"
+    ]
+   },
+   "IDJAXY": {
+    "s": 59,
+    "scoasa": true,
+    "m": [
+     "două corpuri, duplex sau garsonieră (în alt anunț al aceleiași case)"
     ]
    },
    "IDJAXF": {
@@ -790,14 +848,6 @@
      "are demisol"
     ]
    },
-   "IDJatI": {
-    "s": 46,
-    "scoasa": true,
-    "m": [
-     "curte comună",
-     "curte ~74 mp, sub 100"
-    ]
-   },
    "IDJk3U": {
     "s": 42,
     "scoasa": true,
@@ -946,21 +996,6 @@
     "scoasa": true,
     "m": [
      "e în lista ta de respinse"
-    ]
-   },
-   "IDJ2FY": {
-    "s": 54,
-    "scoasa": true,
-    "m": [
-     "curte comună",
-     "peste 230.000 €"
-    ]
-   },
-   "IDJ2Ez": {
-    "s": 59,
-    "scoasa": true,
-    "m": [
-     "curte comună"
     ]
    },
    "IDJ2hG": {
@@ -1359,6 +1394,31 @@
      "are demisol"
     ]
    },
+   "IDHZxy": {
+    "s": 40,
+    "scoasa": true,
+    "m": [
+     "curte comună",
+     "sub 50 mp utili"
+    ]
+   },
+   "IDHZsz": {
+    "s": 39,
+    "scoasa": true,
+    "m": [
+     "clădire comună (apartament la casă sau etaj de vilă)",
+     "două corpuri, duplex sau garsonieră",
+     "curte ~60 mp, sub 100"
+    ]
+   },
+   "IDHVAq": {
+    "s": 66,
+    "scoasa": true,
+    "m": [
+     "în afara orașului",
+     "două corpuri, duplex sau garsonieră"
+    ]
+   },
    "IDHVgo": {
     "s": 37,
     "scoasa": true,
@@ -1416,6 +1476,13 @@
     "scoasa": true,
     "m": [
      "două corpuri, duplex sau garsonieră"
+    ]
+   },
+   "IDHI3s": {
+    "s": 56,
+    "scoasa": true,
+    "m": [
+     "curte ~52 mp, sub 100"
     ]
    },
    "IDHEy5": {
@@ -1539,6 +1606,21 @@
      "curte ~16 mp, sub 100"
     ]
    },
+   "IDGPlk": {
+    "s": 69,
+    "scoasa": true,
+    "m": [
+     "e în lista ta de respinse"
+    ]
+   },
+   "IDGNpb": {
+    "s": 45,
+    "scoasa": true,
+    "m": [
+     "nefinisată",
+     "două corpuri, duplex sau garsonieră"
+    ]
+   },
    "IDGKQt": {
     "s": 62,
     "scoasa": true,
@@ -1562,6 +1644,13 @@
      "curte ~74 mp, sub 100"
     ]
    },
+   "IDGrIn": {
+    "s": 65,
+    "scoasa": true,
+    "m": [
+     "peste 230.000 €"
+    ]
+   },
    "IDFhBe": {
     "s": 64,
     "scoasa": true,
@@ -1574,6 +1663,13 @@
     "scoasa": true,
     "m": [
      "e în lista ta de respinse"
+    ]
+   },
+   "IDGgCF": {
+    "s": 75,
+    "scoasa": true,
+    "m": [
+     "două corpuri, duplex sau garsonieră"
     ]
    },
    "IDGgfJ": {
@@ -1666,11 +1762,28 @@
      "în afara orașului"
     ]
    },
+   "IDFDW4": {
+    "s": 56,
+    "scoasa": true,
+    "m": [
+     "curte comună",
+     "acces prin curtea altuia"
+    ]
+   },
    "IDFsCl": {
     "s": 58,
     "scoasa": true,
     "m": [
      "e în lista ta de respinse"
+    ]
+   },
+   "IDFp8E": {
+    "s": 62,
+    "scoasa": true,
+    "m": [
+     "clădire comună (apartament la casă sau etaj de vilă)",
+     "nefinisată",
+     "două corpuri, duplex sau garsonieră"
     ]
    },
    "IDFmsN": {
@@ -1686,6 +1799,14 @@
     "m": [
      "clădire comună (apartament la casă sau etaj de vilă)",
      "curte ~26 mp, sub 100"
+    ]
+   },
+   "IDENEF": {
+    "s": 92,
+    "scoasa": true,
+    "m": [
+     "e în lista ta de respinse",
+     "curte comună"
     ]
    },
    "IDEnVY": {
@@ -1711,6 +1832,13 @@
      "două corpuri, duplex sau garsonieră",
      "peste 230.000 €",
      "curte ~80 mp, sub 100"
+    ]
+   },
+   "IDDYKC": {
+    "s": 60,
+    "scoasa": true,
+    "m": [
+     "curte comună"
     ]
    },
    "IDDPow": {
@@ -1871,11 +1999,25 @@
      "două corpuri, duplex sau garsonieră"
     ]
    },
+   "IDAvzd": {
+    "s": 70,
+    "scoasa": true,
+    "m": [
+     "clădire comună (apartament la casă sau etaj de vilă)"
+    ]
+   },
    "IDA40b": {
     "s": 82,
     "scoasa": true,
     "m": [
      "două corpuri, duplex sau garsonieră"
+    ]
+   },
+   "IDA3Z5": {
+    "s": 57,
+    "scoasa": true,
+    "m": [
+     "curte comună"
     ]
    },
    "IDzTAq": {
@@ -2612,6 +2754,13 @@
      "e în lista ta de respinse"
     ]
    },
+   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-arhitectilor-calea-cisnadiei-3-camere-273002167": {
+    "s": 47,
+    "scoasa": true,
+    "m": [
+     "e în lista ta de respinse"
+    ]
+   },
    "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-arhitectilor-calea-cisnadiei-4-camere-275493905": {
     "s": 36,
     "scoasa": true,
@@ -2940,12 +3089,29 @@
     "m": [
      "anunțul nu scrie terenul"
     ]
+   },
+   "https://www.facebook.com/groups/673147667311690/": {
+    "s": 46,
+    "scoasa": true,
+    "m": [
+     "sub 50 mp utili",
+     "anunțul nu scrie terenul"
+    ]
+   },
+   "https://www.facebook.com/groups/673147667311690/posts/1806458200647292/": {
+    "s": 25,
+    "scoasa": true,
+    "m": [
+     "două corpuri, duplex sau garsonieră",
+     "peste 230.000 €",
+     "anunțul nu scrie mp utili"
+    ]
    }
   }
  },
  "case": [
   {
-   "pret": 223300,
+   "pret": 222900,
    "mpu": 104,
    "curte": 192,
    "curte_sigura": true,
@@ -2999,9 +3165,9 @@
      "creat": "2026-11-19"
     },
     {
-     "pret": 229900,
-     "url": "https://www.storia.ro/ro/oferta/cas-4-camere-de-vnzare-sibiu-guteria-120-mp-IDJdeG",
-     "creat": "2026-11-12"
+     "pret": 223700,
+     "url": "https://www.storia.ro/ro/oferta/casa-individuala-cu-4-camere-si-teren-300-mp-gusterita-sibiu-IDJibH",
+     "creat": "2026-11-19"
     },
     {
      "pret": 229900,
@@ -3066,37 +3232,37 @@
  ],
  "masini": [
   {
-   "pret": 16000,
-   "model": "Volkswagen Tiguan",
-   "an": 2021,
-   "km": 33000,
-   "zona": "Voluntari",
+   "pret": 15499,
+   "model": "MG HS 1.5T-GDI Aut. Comfort",
+   "an": 2024,
+   "km": 58000,
+   "zona": "Satu Mare",
    "warn": null,
-   "url": "https://www.autovit.ro/autoturisme/anunt/volkswagen-tiguan-OLX_ID7HReIs.html",
-   "scor": 38,
-   "nou": true
+   "url": "https://www.autovit.ro/autoturisme/anunt/mg-hs-ver-1-5t-gdi-aut-comfort-ID7HR8NW.html",
+   "scor": 56,
+   "nou": false
   },
   {
-   "pret": 16500,
-   "model": "Peugeot 2008 PureTech 130 EAT8 Active",
+   "pret": 16251,
+   "model": "Mitsubishi ASX",
    "an": 2023,
-   "km": 46193,
-   "zona": "Bucuresti",
-   "warn": "Motor cu curea de distributie in baie de ulei (PureTech sau 1.0 EcoBoost) - cere dovada schimbarii ei.",
-   "url": "https://www.autovit.ro/autoturisme/anunt/peugeot-2008-ver-puretech-130-eat8-active-ID7HReHD.html",
-   "scor": 24,
-   "nou": true
+   "km": 26223,
+   "zona": "Pitesti",
+   "warn": null,
+   "url": "https://www.autovit.ro/autoturisme/anunt/mitsubishi-asx-ID7HRcph.html",
+   "scor": 56,
+   "nou": false
   },
   {
-   "pret": 13000,
-   "model": "Mazda CX-3",
-   "an": 2020,
-   "km": 83350,
-   "zona": "Bucuresti",
+   "pret": 16920,
+   "model": "Suzuki S-Cross 1.4 Boosterjet MHEV Cool",
+   "an": 2025,
+   "km": 76724,
+   "zona": "Brasov",
    "warn": null,
-   "url": "https://www.autovit.ro/autoturisme/anunt/mazda-cx-3-OLX_ID7HReKD.html",
-   "scor": 19,
-   "nou": true
+   "url": "https://www.autovit.ro/autoturisme/anunt/suzuki-sx4-s-cross-ver-1-4-boosterjet-mhev-cool-ID7HRcis.html",
+   "scor": 56,
+   "nou": false
   }
  ]
 }
