@@ -1333,3 +1333,39 @@ sesizare de acelasi fel e scoasa de pe site.
 
 Sta linga Lagoon Homestay de pe Fam, care se evita din acelasi fel de
 motiv. Mihai merge cu Raluca, deci asta cintareste mai mult decit reciful.
+
+## Mihai vrea cercetate Kri, Arborek si Fam, in locul lui Gam (2026-12-29)
+
+Mihai: "nu pare asa fain pe gam, mai degraba mai intai pe kri apoi pe arborek
+si apoi pe fam si inapoi cauta din nou legat de cazari sa faci topuri in zonele
+astea", apoi "poti sa te uiti si pe maps ? sa vezi unde sunt ?".
+
+Nu e o hotarire, e o directie de cercetat. Topurile si drumurile sint pe
+pagina, in sectiunile "top-kri-arborek-fam" si "drumuri-km".
+
+Ce au aratat, ca sa nu se refaca degeaba:
+
+- Pe masura ceruta de el pe 27 decembrie (apa in care se intra fara barca),
+  Gam ramine zona cea mai buna din nord: Yengkris 32,8 % din 58 de pareri,
+  Efenli Arnes 32,1 %, Yenros 24,2 % din 190. Pe Kri cea mai buna e Iko cu
+  20 %, pe Arborek Kayafyof cu 15,1 %.
+- Impresia lui despre Gam vine, cred, de acolo ca Yengkris e plin pe februarie
+  si cele ramase libere acolo sint mai slabe decit ea.
+- Arborek e cea mai slaba zona la apa de linga casa, si 14 din cele 21 de
+  laude strinse pe insula vorbesc de ponton, nu de plaja.
+- Pe Fam stau cele mai bune doua din drumul asta, Gloria Dive 31,5 % si Fam
+  Homestay 26,1 %, dar barca de la Waisai costa 127 € (152 € la Gloria Dive),
+  fiindca Fam e la 64 km de port.
+- Cele doua drumuri sint la fel de lungi, 130 km fata de 131, fiindca in
+  amindoua intra o data dusul pina pe Fam si o data intorsul. Ce schimba
+  varianta noua e ca drumurile dinainte de Fam devin mici: Kri-Arborek 18 km
+  si Arborek-Fam 27, in loc de un salt de 44 de km de pe Gam pe Fam.
+
+Pozitiile insulelor s-au luat de pe OpenStreetMap, nu din memorie. Doua
+capcane: "Pulau Gam" cautat fara margini da o alta insula, la -1,64 / 129,92,
+departe spre sud-vest; si Arborek e trecut in OpenStreetMap ca "Pulau Air
+Beroi". Deci cautarea se face marginita la dreptunghiul 130,10 / -0,20 pina la
+131,00 / -0,90.
+
+Ce nu s-a citit: calendarul pe februarie la niciuna din cele trei zone, si
+preturile de azi. Se citesc dupa ce alege el unde sta.
