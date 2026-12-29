@@ -1094,3 +1094,27 @@ Deci pentru orice bucata de calatorie scriu de la prima ora pe loc pina
 la ultima, si spun pe fata cite zile intregi ies si cite se duc pe drum.
 Noptile petrecute intr-un vas, intr-un aeroport sau intr-un hotel de
 tranzit nu se numara ca zile acolo.
+
+## Misool intra in plan, cu trei zile intregi (2026-12-29)
+
+Mihai, intrebat daca Misool intra in plan sau plateste zilele de acum:
+"da, cer zilele noi".
+
+Deci calatoria din februarie 2027 e: Gam 4-8, Misool 8-12 (intrare luni 8
+cu feribotul de stat Terubuk, iesire vineri 12 cu Fajar Indah), Fam 13-16,
+Mansuar 16-18. Trei zile intregi pe Misool.
+
+Cele doua rezervari tinute prin agentie se muta: Gloria Dive pe Fam de pe
+11-14 pe 13-16 (SRA-84665), Sawedi pe Mansuar de pe 14-18 pe 16-18
+(SRA-84666). Niciuna nu era platita pe 29 decembrie, cind expirau
+ferestrele.
+
+Ramin nerezervate: Gam 4-8 (Yengkris e plin) si cazarea pe Misool 9-12.
+Ramin neaflate: cit costa barca de la portul Folley pina la pensiune, si
+orarul lui Terubuk pe februarie 2027.
+
+Zilele platite nu atirna de Terubuk: de el atirna doar ziua de intrare pe
+Misool. Iesirea e pe Fajar Indah vineri 12, vasul sigur, iar Fam 13-16 si
+Mansuar 16-18 se sprijina pe vinerea aia. Daca Terubuk nu merge luni 8,
+se intra marti 9 cu Fajar Indah si zilele din nord ramin neatinse.
+Singurul lucru care le-ar strica e anularea lui Fajar Indah pe 12.
