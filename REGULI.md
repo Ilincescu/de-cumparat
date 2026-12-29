@@ -1533,3 +1533,45 @@ decembrie 2026, "a fantastic healthy reef a few meters from the shoreline" si
 **Regula: cind doua surse par sa se bata cap in cap, intii arat ce masoara
 fiecare si unde s-a uitat fiecare, abia apoi spun ce reiese.** Un "nu stiu pe
 cine sa cred" de la Mihai inseamna ca i-am dat doua cifre si nicio cheie.
+
+## Criteriul nu e coralul, e apa (2026-12-29)
+
+Mihai: "dar nu vreau doar corali si pesti sa fie apa faina in principal", si
+imediat dupa: "nu doar coralul conteaza".
+
+Masurasem tot drumul pe coral - procentul din pareri, apoi cercetarea pe
+teren. Gresit. **Criteriul lui e apa in sine:** sa poata intra in ea cind
+vrea, sa fie destul de adinca, limpede, fara curent care il ia, si sa iasa pe
+nisip, nu pe pietre.
+
+Ce strica apa in Raja Ampat, mai mult decit orice: **refluxul.** Pe multe
+insule apa se retrage atit de tare incit dimineata nu ai unde inota. Un ponton
+lung rezolva, fiindca sari de pe el direct in apa adinca. Deci intrebarea nu e
+"e frumos reciful", ci "pot sa intru in apa oricind".
+
+Numarat din toate parerile celor 85 de cazari cu cel putin 15 pareri scrise,
+despartind plingerea ("difficult", "impossible", "no beach") de rezolvare
+("from the jetty, at any tide"):
+
+- **Cele mai bune ape:** Yengkris (Gam) 0 plingeri, 9 laude de plaja, 2 de apa
+  limpede din 58; Raja Ampat Sunrise (Fam) 0 din 74, 10 laude de plaja; Yenros
+  (Gam) o singura plingere din 190, cu 17 laude de plaja si 9 de apa limpede -
+  cele mai multe din tot arhipelagul; Yendebabo (Gam) 0 din 28.
+- **Cele mai proaste:** Beser Bay (Gam), 5 plingeri din 215 - "the water
+  remains very shallow close to shore"; gazdele construiesc un ponton tocmai
+  pentru asta. Warahnus (Kri): "It is difficult to swim at low tide, there is
+  no beach", dar pontonul lung salveaza.
+
+Si curentul, din cercetarea pe teren din decembrie 2025, care il da la fiecare
+loc:
+- Laguna Piaynemo: fara curent, vizibilitate mereu mare.
+- Pontonul Sawandarek (Mansuar): curent slab spre inexistent, vizibilitate
+  mereu mare - apa cea mai blinda din Dampier, desi coralul e distrus.
+- Coasta de nord a insulei Kri: de la puternic la inexistent.
+- **Nordul insulei Arborek: de la foarte puternic la moderat** - adica tocmai
+  singurul loc cu coral bun are apa in care nu plutesti linistit.
+
+**Regula: inainte de orice clasament, intreb pe ce se face.** Trei masuri
+diferite au dat trei ordini diferite (procentul din pareri, coralul pe teren,
+apa in sine), si eu i le-am dat pe rind ca si cum fiecare ar fi raspunsul.
+Criteriul lui a fost tot timpul apa.
