@@ -1,0 +1,23 @@
+{
+  "data_citirii": "2026-12-29",
+  "site_sursa": "booking.com, citit cu Playwright. Agoda a redirectionat pe pagina principala, fara rezultate. Google Maps nefolosit.",
+  "cautare": { "oras": "Sorong, Papua de Vest", "check_in": "2027-02-19", "check_out": "2027-02-20", "adulti": 2, "camere": 1 },
+  "curs": { "eur_idr": 19696.93, "sursa": "Banca Centrala Europeana", "publicat": "2026-12-28" },
+  "de_ce": "In planul cu Misool la sfirsit, vasul Fajar Indah ajunge in Sorong vineri 19 februarie la 16:00, iar avionul spre Bali e a doua zi. Pina acum nu se cautase niciun hotel in Sorong.",
+  "hoteluri": [
+    { "nume": "Rumah Marianne", "nota": 9.2, "pareri": 363, "pret_noapte_idr": 360000, "pret_noapte_eur": 18, "aeroport": "-", "port": "-", "mic_dejun": "nu scrie", "transfer_aeroport": "-", "pagina_deschisa": false, "nota_card": "6,7 km de centru", "link": "https://www.booking.com/hotel/id/rumah-marianne.en-gb.html" },
+    { "nume": "Penginapan Kifiyau", "nota": 8.1, "pareri": 43, "pret_noapte_idr": 320000, "pret_noapte_eur": 16, "aeroport": "-", "port": "-", "mic_dejun": "da, de pe card", "transfer_aeroport": "-", "pagina_deschisa": false, "nota_card": "1,3 km de centru", "link": "https://www.booking.com/hotel/id/penginapan-kifiyau.en-gb.html" },
+    { "nume": "RedDoorz at Hotel Rumberpon Sorong", "nota": 6.1, "pareri": 56, "pret_noapte_idr": 415520, "pret_noapte_eur": 21, "aeroport": "1 km, scris de Booking", "port": "2,3 km pina la Parkiran Pelabuhan Rakyat Sorong, dintr-o lista de locuri din apropiere, nu dintr-o distanta scrisa de hotel", "mic_dejun": "nu scrie", "transfer_aeroport": "nu scrie", "pagina_deschisa": true, "link": "https://www.booking.com/hotel/id/reddoorz-near-dermaga-pelabuhan-rakyat-kota-sorong.en-gb.html" },
+    { "nume": "Vega Prime Hotel & Convention", "nota": 8.1, "pareri": 800, "pret_noapte_idr": 720000, "pret_noapte_eur": 37, "aeroport": "1 km, scris de Booking; parerile spun across from the airport si walking distance", "port": "nu scrie", "mic_dejun": "da", "transfer_aeroport": "scrie ca are shuttle, fara pret", "pagina_deschisa": true, "link": "https://www.booking.com/hotel/id/vega.en-gb.html" },
+    { "nume": "Rylich Panorama Hotel", "nota": 8.0, "pareri": 280, "pret_noapte_idr": 792000, "pret_noapte_eur": 40, "aeroport": "-", "port": "-", "mic_dejun": "nu scrie", "transfer_aeroport": "-", "pagina_deschisa": false, "nota_card": "0,7 km de centru", "link": "https://www.booking.com/hotel/id/rylich-panorama.en-gb.html" },
+    { "nume": "favehotel Sorong", "nota": 8.2, "pareri": 344, "pret_noapte_idr": 853303, "pret_noapte_eur": 43, "aeroport": "fara cifra scrisa; parerile spun close to the airport", "port": "nu scrie", "mic_dejun": "da, de pe card", "transfer_aeroport": "shuttle contra cost", "pagina_deschisa": true, "link": "https://www.booking.com/hotel/id/favehotel-sorong.en-gb.html" },
+    { "nume": "Swiss-Belhotel Sorong", "nota": 8.2, "pareri": 2396, "pret_noapte_idr": 1168200, "pret_noapte_eur": 59, "aeroport": "10 minute cu masina, scris de Booking", "port": "10 minute cu masina pina la Nusamina Harbour, care nu e portul de pasageri", "mic_dejun": "da, de pe card", "transfer_aeroport": "are o sectiune Transfers, necitita", "pagina_deschisa": true, "link": "https://www.booking.com/hotel/id/swiss-belhotel-sorong.en-gb.html" },
+    { "nume": "Aston Sorong Hotel & Conference Center", "nota": 8.3, "pareri": 235, "pret_noapte_idr": 5299667, "pret_noapte_eur": 269, "aeroport": "1 km, scris de Booking; parerile spun right across the road from the airport", "port": "nu scrie", "mic_dejun": "da", "transfer_aeroport": "shuttle contra cost", "pagina_deschisa": true, "pret_de_verificat": "Pretul e de sapte ori mai mare decit al celorlalte hoteluri de aceeasi nota. Poate fi o camera scumpa aleasa de site, nu tariful obisnuit. De recitit inainte sa fie folosit.", "link": "https://www.booking.com/hotel/id/aston-sorong-amp-conference-center.en-gb.html" }
+  ],
+  "ce_nu_s_a_aflat": [
+    "Nicio distanta scrisa de la vreun hotel pina la portul de pasageri Pelabuhan Rakyat, unde acosteaza vasul de pe Misool.",
+    "Daca preturile de pe cardurile de cautare includ taxele.",
+    "Daca vreun hotel tine bagajul dupa ora de eliberare a camerei.",
+    "Agoda nu s-a deschis, deci nu exista comparatie de pret intre site-uri."
+  ]
+}

@@ -1135,3 +1135,22 @@ Si, in aceeasi propozitie:
 Deci nu scriu "Misool intra in plan", "X intra", "a intrat in plan". Scriu
 ce se face: "mergeti si pe Misool", "pe Misool mergeti", "Misool e in plan".
 "Intrati pe Misool" ramine bun - acolo chiar se intra pe insula, cu vasul.
+
+## Misool se muta la sfirsit, si avionul dupa el (2026-12-29)
+
+Mihai, dupa ce a vazut ca Misool la mijloc cere trei treceri prin Sorong:
+"se poate face cumva sa nu am atatea drumuri, din sorong spre nord si apoi
+inapoi spre misol si apoi inapoi spre nord ?", apoi "da ar merge mutat pe
+20 februarie".
+
+Deci Misool se face la sfirsit, iar nordul ramine o bucata intreaga.
+Misool se intra numai din Sorong, si vasul sigur iese de acolo numai
+vinerea, deci zborul spre Bali trebuie sa fie dupa vineri 19 februarie.
+
+Dar sambata 20 februarie NU are zbor direct Sorong - Bali: Garuda zboara
+direct joi, vineri si duminica, nu sambata (citit 29 decembrie pe
+tiket.com si Traveloka, vezi docs/bilete-avion-indonezia-2027.md,
+sectiunea 3). Deci ziua pe care a aprobat-o nu exista ca zbor direct, si
+alegerea reala e intre Lion Air sambata 20 (202 euro de om, escala la
+Makassar, 10 kg) si Garuda direct duminica 21 (178 euro de om, 23 kg,
+acelasi pret ca pe 18). Planul de pe pagina nu s-a schimbat pina nu alege.

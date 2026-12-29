@@ -359,3 +359,43 @@ Fiecare întrebare de aici închide o nelămurire care a rămas deschisă după 
 | Cursul euro – rupie – leu | `api.frankfurter.app`, cursul Băncii Centrale Europene din 24 decembrie 2026 |
 | Că biletul lung e cumpărat | `raja-ampat-bali-2027.html`, secțiunea de sus și tabelul de zboruri |
 | Datele brute, toate rândurile citite | `tools/snapshots/bilete-avion-2026-12-27.json` |
+
+## 3. Dacă Misool se mută la sfârșit: zborul de sâmbătă 20 sau duminică 21 februarie
+
+Căutat pe **29 decembrie 2026, ora 15:10**, pe tiket.com și Traveloka, doi adulți, clasa economic.
+Motivul: dacă Misool se face la sfârșitul călătoriei, vasul sigur iese de acolo **numai vinerea**,
+deci vineri 19 februarie, iar zborul spre Bali trebuie să fie după ziua aia, nu pe joi 18.
+
+**Rezultatul care schimbă planul: sâmbătă 20 februarie nu există niciun zbor direct Sorong → Bali.**
+Pe tiket.com filtrul de zboruri directe e dezactivat în ziua aia, iar pe Traveloka lista filtrată e
+goală. Garuda zboară direct pe ruta asta joi, vineri și duminică — sâmbăta, nu.
+
+| Ziua | Companie | Pleacă | Ajunge | Cum | Bagaj | De om | Pentru doi |
+|---|---|---|---|---|---|---|---|
+| **Sâmbătă 20** | Lion Air | 15:30 | 19:55 | escală la Makassar, 5 h 25 min | **10 kg** | 3.986.500 Rp = **202 €** | **405 €** |
+| Sâmbătă 20 | Garuda, prin Jakarta | 08:15 | 15:20 | escală la Jakarta, 2 h 05 min | 23 kg | 7.189.423 Rp = **365 €** | **730 €** |
+| **Duminică 21** | **Garuda GA687** | 13:30 | 15:35 | **direct**, 3 h 05 min | 23 kg | 3.497.000 Rp = **178 €** | **355 €** |
+| Duminică 21 | Sriwijaya Air | 08:00 | 17:55 | escală la Makassar, 10 h 55 min | 15 kg | 3.100.680 Rp = **157 €** | **315 €** |
+| Duminică 21 | Lion Air | 15:30 | 19:55 | escală la Makassar, 5 h 25 min | 10 kg | 3.986.500 Rp = **202 €** | **405 €** |
+
+Linkurile: [tiket.com 20 februarie](https://www.tiket.com/id-id/flights/search?d=SOQ&dType=AIRPORT&a=DPS&aType=AIRPORT&class=economy&adult=2&child=0&infant=0&type=depart&date=2027-02-20&sort=cheapest) ·
+[tiket.com 21 februarie](https://www.tiket.com/id-id/flights/search?d=SOQ&dType=AIRPORT&a=DPS&aType=AIRPORT&class=economy&adult=2&child=0&infant=0&type=depart&date=2027-02-21&sort=cheapest) ·
+[Traveloka 21 februarie](https://www.traveloka.com/en-id/flight/fullsearch?ap=SOQ.DPS&dt=21-02-2027.null&ps=2.0.0&sc=ECONOMY)
+
+**Prețul de duminică e identic cu cel de joi 18 și vineri 19**: 3.497.000 de rupii de persoană. Deci
+mutarea zborului mai departe cu trei zile nu costă nimic în plus la bilet.
+
+Garuda prin Jakarta, sâmbătă, nu e o variantă: zboară înapoi spre vest ca să vină iar spre est, ține
+șapte ore și costă dublu.
+
+**Sriwijaya de duminică e cu 40 € mai ieftin pentru amândoi** și dă 15 kg, dar pleacă la 08:00 și
+ajunge la 17:55 — aproape unsprezece ore, cu schimbare de avion la Makassar, într-o zi în care
+Garuda face același drum în trei ore. Cei 40 de euro costă o zi întreagă.
+
+### Ce n-am putut verifica
+
+- Pe pagina Lion Air nu scrie dacă suma e de persoană sau pe amândoi; cifra pentru doi e înmulțită
+  de mine, nu citită de pe site.
+- Traveloka pe 20 februarie s-a încărcat doar pe jumătate, și a dat 403 la prima încercare.
+- Site-ul Garuda nu s-a deschis, ca și data trecută.
+- Google Flights și Skyscanner, neverificate.
