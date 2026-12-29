@@ -1181,3 +1181,22 @@ acum feribotul de 09:00 din Waisai, nu cel de 14:00.
 Regula: cind o sursa e trecuta in insemnari pentru un singur lucru, nu
 inseamna ca despre restul nu spune nimic. Se deschide si se citeste intreaga.
 Datele: tools/snapshots/misool-orar-decembrie-2026-12-29.json
+
+## Permisele nu atirna de ghiseul inchis (2026-12-29)
+
+Intrebarea a venit din mutarea sosirii pe vineri 5 februarie, zi libera
+legata. Paragraful despre sarbatori spunea ca ghiseele stau inchise de joi
+seara pina luni 8 si deci permisele se iau joi 4. Se contrazicea cu propria
+sectiune de taxe a paginii, care scria deja, din 27 decembrie, ca sint doua
+taxe: cardul parcului se cumpara online pe kkprajaampat.id, iar biletul
+judetului se ia de la ghiseul din portul Waisai, deschis 7 zile pe
+saptamina la 11:00 si 16:00.
+
+Regula: cind doua sectiuni ale aceleiasi pagini spun lucruri care nu se
+potrivesc, una e veche. Se citesc amindoua inainte sa dau un verdict, nu
+numai cea care raspunde la intrebarea pusa. Eu am dat verdictul "ajungi
+fara permis trei zile" citind un singur paragraf.
+
+Ce ramine nesigur: daca ghiseul din port isi tine orarul si de sarbatoare
+nationala. Nicio sursa nu spune. Datele:
+tools/snapshots/permise-raja-ampat-2026-12-29.json

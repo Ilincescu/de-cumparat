@@ -1,0 +1,56 @@
+{
+  "data_citirii": "2026-12-29",
+  "intrebarea": "De unde se iau permisele de Raja Ampat daca se ajunge vineri 5 februarie 2027, cind ghiseele statului sint inchise (zi libera legata de Anul Nou Chinezesc)?",
+  "verdict": "Sint DOUA taxe, nu una, fiecare cu vinzatorul ei. Cardul parcului marin se poate plati online dinainte, deci ghiseul inchis nu mai conteaza pentru el. Biletul de turist al judetului se ia de la ghiseul din portul Waisai, despre care o sursa spune ca e deschis in fiecare zi la sosirea feriboturilor - dar sursa aia e din 2024.",
+  "curs": { "EUR_IDR": 19696.93, "sursa": "Banca Centrala Europeana prin frankfurter.app", "publicat": "2026-12-28" },
+  "taxele": [
+    {
+      "care": "Cardul parcului marin (PIN, oficial TLPJL)",
+      "pret_idr": 1000000,
+      "pret_eur": 50.8,
+      "de_cind": "3 august 2026",
+      "valabil": "12 luni",
+      "de_unde": [
+        { "unde": "Online, pe site-ul autoritatii parcului", "url": "https://kkprajaampat.id/en/layanan/marine-park-fee/", "cine_poate": "si strainii: incarci pasaportul, are selector de tara pentru telefon si bilete International", "plata": "card de debit, card de credit, cont virtual, transfer bancar, sau terminal la ghiseu. Nu scrie nicaieri ca ar trebui cont sau numar indonezian", "ce_primesti": "card electronic pe e-mail; unul fizic se tipareste la ghiseu" },
+        { "unde": "Biroul central din Waisai, Jl. Yos Sudarso", "program": "luni-vineri 08:00-16:00, inchis simbata si duminica", "sursa": "autoritatea parcului" },
+        { "unde": "Ghiseul din portul Falaya, Waisai", "program": "nescris" },
+        { "unde": "Biroul din Sorong, in complexul portului de pescuit, Jl. Bubara", "program": "nescris" }
+      ]
+    },
+    {
+      "care": "Biletul de turist al judetului",
+      "pret_idr": 1000000,
+      "pret_eur": 50.8,
+      "de_cind": "1 ianuarie 2026",
+      "valabil": "disputat: un articol spune un an, un raspuns al asociatiei din martie 2024 spune per vizita",
+      "de_unde": [
+        { "unde": "Ghiseul Directiei de Turism din cladirea mare a portului Waisai", "program": "o sursa din 4 iulie 2024 spune deschis 7 zile pe saptamina, la orele de sosire a feriboturilor, 11:00 si 16:00. Despre sarbatori nu scrie nimic", "plata": "se accepta carduri" },
+        { "unde": "Online, prin SIPARI", "url": "https://sipari-rajaampat.id", "plata": "numai transfer bancar, deci greu din strainatate" }
+      ]
+    }
+  ],
+  "total_pe_om_idr": 2000000,
+  "total_doi_oameni_eur": 203,
+  "copiii": "sub 12 ani sint scutiti",
+  "ce_ramine_nesigur": [
+    "Daca ghiseul judetului din portul Waisai chiar e deschis vineri 5 februarie, zi libera legata. Singura sursa care spune ca e deschis in fiecare zi e un comentariu din iulie 2024.",
+    "Daca biroul parcului sau ghiseul din portul Falaya deschid de sarbatori: nu scrie nicaieri.",
+    "Un comentariu din 24 decembrie 2026 spune ca site-ul de plata online da eroare cind incarci pasaportul. Asociatia a raspuns ca amindoua site-urile de permise au des probleme.",
+    "O circulara a prefectului din 24 august 2026 (nr. 900.1.13.3/315/SETDA) ar fi aminat incasarea tarifelor noi ale parcului; unele pagini scriu inca 700.000 de rupii. Nu s-a putut afla daca aminarea mai e in vigoare.",
+    "Nicio relatare de dupa 2024 a cuiva care sa fi ajuns intr-un weekend sau de sarbatoare. Relatarea din 19 mai 2017 spune ca a gasit totul inchis, si pe drumul spre casa."
+  ],
+  "controlul": {
+    "cum": "Patrule comunitare de cel putin opt ori pe luna, care urmaresc activitatea turistica (pagina autoritatii, fara data). Un site comercial actualizat pe 24 decembrie 2026 spune ca se verifica la locurile de scufundare, la pontoane si la belvederi, si ca gazdele cer deseori cardul.",
+    "ce_pateste_cine_n_are": "dupa acelasi site, de obicei e trimis sa plateasca, nu amendat. Suma unei amenzi nu scrie nicaieri."
+  },
+  "feribotul_de_sarbatoare": {
+    "ce_scrie": "De sarbatorile nationale circula numai cursa de 14:00, in amindoua sensurile",
+    "sursa": "https://www.paparisahomestay.com/post/how-to-take-the-public-ferry-from-sorong-to-raja-ampat-updated-july-2026, actualizata septembrie 2026",
+    "de_stiut": "E pagina unei pensiuni, nu a armatorului. Confirma acelasi lucru ca pagina asociatiei."
+  },
+  "surse": [
+    { "nume": "Autoritatea parcului", "url": "https://kkprajaampat.id/en/", "data": "subsol 2026" },
+    { "nume": "Asociatia pensiunilor, pagina despre cardul parcului", "url": "https://www.stayrajaampat.com/ultimate-raja-ampat-guide/information/raja-ampat-marine-park-entry-permit/", "data": "actualizata 29 septembrie 2026" },
+    { "nume": "Asociatia pensiunilor, pagina despre biletul judetului", "url": "https://www.stayrajaampat.com/ultimate-raja-ampat-guide/information/raja-ampat-tourist-entry-pass-2/", "data": "actualizata 3 octombrie 2026" }
+  ]
+}
