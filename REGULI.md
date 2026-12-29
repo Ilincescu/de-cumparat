@@ -1369,3 +1369,37 @@ Beroi". Deci cautarea se face marginita la dreptunghiul 130,10 / -0,20 pina la
 
 Ce nu s-a citit: calendarul pe februarie la niciuna din cele trei zone, si
 preturile de azi. Se citesc dupa ce alege el unde sta.
+
+## Yengkris nu era plina; calendarele celor 20, citite (2026-12-29)
+
+Mihai: "vreau dupa cele care sunt disponibile, te-ai uitat si la calendar sa
+vezi ?", si inainte "dar yengris nu e disponibila nu ?".
+
+Nu. Pagina scria ca Yengkris e plina pe februarie si eu am repetat-o. I-am
+deschis calendarul: toate cele 28 de zile din februarie 2027 sint libere, si
+formularul n-are niciun avertisment. Afirmatia venea dintr-o nota veche despre
+4-8 februarie, zilele planului dinainte, si nu fusese verificata niciodata in
+calendar. Scoasa de pe pagina.
+
+Asta e a doua oara in aceeasi zi cind o propozitie nescrisa din calendar duce
+raspunsul gresit; prima a fost cererea trimisa la Corepen Dive. Regula ramine:
+calendarul se citeste inainte, nu dupa.
+
+Calendarele a 20 de pensiuni, citite pe 29 decembrie, sint in
+tools/snapshots/raja-ampat-calendare-2026-12-29.json, iar pe pagina in
+sectiunea "liber-februarie". Pline chiar pe 5-11 februarie: Corepen Dive,
+Kri Guesthouse, Yenbuba, Fam Wall. Necitite: Gloria Dive (deja tinuta),
+Junior (lasata deoparte din cauza parerii din august 2025) si Kalabia.
+
+Raspunsul la "unde sa stau cele mai multe nopti": pe Gam. Dintre cele libere,
+cele mai bune doua sint tot acolo - Yengkris 32,8 % din 58 de pareri si Efenli
+Arnes 32,1 % - iar pe Kri cea mai buna libera e la 20 % si pe Arborek la
+15,1 %. Yengkris are si una din cele mai ieftine barci de la Waisai, 36 €.
+Impartirea: sase nopti pe Gam, trei pe Fam, doua pe Kri sau Mansuar. Arborek
+nu e baza, e o oprire de o zi.
+
+Cum se citeste un calendar, ca sa nu se mai caute: pe pagina pensiunii se apasa
+butonul "Calendar", apoi sageata ">" pina scrie "February 2027", si se iau
+celulele taiate cu linie (line-through), nu clasa, fiindca toate au aceeasi
+clasa "ipie-avail-day". Zilele galbene din ianuarie sint intervalul ales in
+formular, nu rezervari.

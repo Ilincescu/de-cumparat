@@ -1,0 +1,28 @@
+{
+  "citit": "2026-12-29",
+  "luna": "februarie 2027",
+  "cazari": {
+    "Yengkris Homestay":        { "zona": "Gam",     "ocupate": [] },
+    "Efenli Arnes Homestay":    { "zona": "Gam",     "ocupate": [] },
+    "Yenros Homestay":          { "zona": "Gam",     "ocupate": [] },
+    "Yenanas Paradise Homestay":{ "zona": "Gam",     "ocupate": [] },
+    "Yenbainus Homestay":       { "zona": "Gam",     "ocupate": [] },
+    "Tapor Aikos Homestay":     { "zona": "Gam",     "ocupate": [] },
+    "Corepen Dive Homestay":    { "zona": "Gam",     "ocupate": [3,4,5,6,7,8,9,13,14,15] },
+    "Iko Homestay":             { "zona": "Kri",     "ocupate": [11,12] },
+    "Bin Meos Homestay":        { "zona": "Kri",     "ocupate": [] },
+    "Delvin Homestay":          { "zona": "Kri",     "ocupate": [] },
+    "Warahnus Dive Homestay":   { "zona": "Kri",     "ocupate": [12,14,15,21,22,23,24,25] },
+    "Turtle Homestay":          { "zona": "Kri",     "ocupate": [] },
+    "Yenbuba Homestay":         { "zona": "Kri",     "ocupate": [6,7,10,22,23] },
+    "Lumba Lumba Guesthouse":   { "zona": "Kri",     "ocupate": [2,16,17] },
+    "Kri Guesthouse":           { "zona": "Kri",     "ocupate": [1,2,3,4,5,6,7,8,9,10,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28] },
+    "Kayafyof Homestay":        { "zona": "Arborek", "ocupate": [] },
+    "Mawar Dive Homestay":      { "zona": "Arborek", "ocupate": [] },
+    "Fam Homestay":             { "zona": "Fam",     "ocupate": [] },
+    "Mandarou Homestay":        { "zona": "Fam",     "ocupate": [] },
+    "Fam Wall Homestay":        { "zona": "Fam",     "ocupate": [1,2,7,8,9,11,12,15,16,17,18,20,21,22,23,24,25,26,27] }
+  },
+  "necitite": ["Junior Homestay", "Gloria Dive Homestay", "Raja Ampat Kalabia Homestay"],
+  "nota": "Calendarul asociatiei arata numai rezervarile facute pe site-ul lor. Liber in calendar nu e o garantie; ocupat in calendar inseamna ocupat."
+}
