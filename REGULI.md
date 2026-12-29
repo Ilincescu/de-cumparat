@@ -1240,3 +1240,20 @@ Doua lucruri aflate chiar din oferta, nu estimate:
   Cererea se poate trimite oricum.
 
 Pretul si totalul (1.208 euro) sint corectate pe pagina in acelasi turn.
+
+## Cererea de pe Gam e trimisa (2026-12-29)
+
+Mihai: "Am trimis-o". Confirmarea de pe site da referinta SRA-84837.
+Corepen Dive, 5-11 februarie, o camera, doi adulti, cu preluarea din
+Waisai ceruta. Pe pagina, Gam a trecut de la "Nerezervat" la "Cerere
+trimisa, se asteapta raspunsul".
+
+Referintele celor trei rezervari: SRA-84665 Fam, SRA-84666 Mansuar,
+SRA-84837 Gam.
+
+Site-ul mai spune despre Corepen Dive, citit pe 29 decembrie: sase
+bungalouri pe plaja, peste apa la maree inalta, femei la conducere, centru
+de scufundari pe loc, internet prin Starlink fara garantie, si curent de
+la generator de la apus pina pe la miezul noptii. Tariful listat e intre
+500.000 si 600.000 de rupii de persoana pe noapte, ceea ce se potriveste
+cu oferta de 350 de euro pe sase nopti pentru doi.
