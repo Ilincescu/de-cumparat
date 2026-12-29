@@ -1313,13 +1313,13 @@ Kri.
 
 Directorul asociatiei da doua etichete pentru fiecare cazare, iar ordinea
 lor nu e statornica: la unele insula e prima ("Gam" / "Eastern Gam"), la
-altele a doua ("North coast" / "Kri").  o lua pe pozitie, asa ca
-sapte cazari de pe Kri si doua de pe Mansuar ieseau toate ca "North
+altele a doua ("North coast" / "Kri"). Scriptul recif.js o lua pe pozitie,
+asa ca sapte cazari de pe Kri si doua de pe Mansuar ieseau toate ca "North
 coast", la gramada.
 
-Reparat in :  alege dintre
+Reparat in tools/raja-ampat/recif.js: functia insulaReala alege dintre
 etichete pe cea care numeste chiar o insula; coltul insulei ("North
-coast") se pastreaza separat, in cimpul . Cifrele nu se schimba,
+coast") se pastreaza separat, in cimpul "coltul". Cifrele nu se schimba,
 numai numele insulei: filtrul de fraze dadea acelasi rezultat.
 
 ## Junior Homestay, de pe Kri: o parere grea din august 2025 (2026-12-29)
