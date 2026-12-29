@@ -1403,3 +1403,47 @@ butonul "Calendar", apoi sageata ">" pina scrie "February 2027", si se iau
 celulele taiate cu linie (line-through), nu clasa, fiindca toate au aceeasi
 clasa "ipie-avail-day". Zilele galbene din ianuarie sint intervalul ales in
 formular, nu rezervari.
+
+## Calendarul nu e dovada; gazda e (2026-12-29)
+
+Mihai: "am trimis email la Yengkris nu ti minte ? si a zis ca e plina chiar
+azi".
+
+Eu citisem calendarul lui Yengkris in aceeasi zi si scria liber toate cele 28
+de zile din februarie, fara niciun avertisment pe formular. Gazda a raspuns pe
+e-mail ca e plina. Deci:
+
+**Liber in calendar nu inseamna nimic. Ocupat in calendar inseamna ocupat.**
+Singura dovada ca o pensiune e libera e raspunsul gazdei sau al asociatiei.
+Pe pagina si in orice raspuns, o pensiune se scrie "libera" numai cu sursa
+aia; altfel se scrie "liber in calendar", si se spune ca nu e o garantie.
+
+Asta nu scade regula de pe 29 decembrie despre citit calendarul inainte de
+cerere: calendarul tot se citeste, fiindca scuteste cererile trimise degeaba
+(Corepen Dive). Doar ca nu dovedeste reversul.
+
+## Raluca vrea nordul insulei Kri (2026-12-29)
+
+Mihai: "Raluca zice ca nu e asa fain pe gam, ti-am zis poate prin nordul la
+kri".
+
+Deci cautarea de cazare se muta pe coasta de nord a insulei Kri. Cele sapte de
+acolo sint pe pagina, in sectiunea "nord-kri", cu calendarele pe februarie
+citite pe 29 decembrie.
+
+Niciuna nu e si prima la apa, si fara probleme: Bin Meos are sobolani in pareri
+si ultima parere din aprilie 2025, Delvin are nota 2,83 pentru mincare si
+organizare, Junior are parerea din august 2025 despre proprietar. Cea mai
+echilibrata pare Byuk Beya: 102 pareri scrise, nota 4,13, parerile din 2026
+bune, februarie tot liber in calendar.
+
+## Procentul numara cine scrie, nu cit de faina e apa (2026-12-29)
+
+Mihai: "nu toti scriu comentarii legat de apa asta nu inseamna ca nu a fost
+faina", si "cum sa aflu si din video sau si din alte surse".
+
+Deci procentul nu mai sta singur. Linga el merg doua lucruri: numarul de
+plingeri despre apa (zero plingeri din 66 de pareri, ca la Brar, spune altceva
+decit zero mentiuni), si ce se vede in filmari si in relatarile de pe bloguri
+si de pe forumurile de scufundari. Asta e aceeasi lectie ca la Rufas pe 27
+decembrie, dar de data asta se aplica inainte sa intrebe el.
