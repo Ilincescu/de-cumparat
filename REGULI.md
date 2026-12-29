@@ -1501,3 +1501,35 @@ Canalul de YouTube "Snorkel lovers"
 (https://www.youtube.com/@Snorkellovers) are circa 39 de filmari cu recifuri
 de la mal - Kri 16, Mansuar 9, Gam 7, Fam 5, Arborek 2 - unele din acelasi loc
 inainte si dupa albirea din 2024. Nevazute inca; de folosit cind se alege.
+
+## Doua surse care par sa se bata cap in cap se impaca intii, nu se aleg (2026-12-29)
+
+Mihai: "pai din ce ai gasit nu pare sa fie fain dar din review-uri pare fain
+nu stiu pe cine sa cred".
+
+Eu ii dadusem doua surse care pareau sa se contrazica si l-am lasat sa aleaga
+intre ele. Gresit: intii se verifica daca chiar se contrazic. Nu se contrazic.
+
+**Masoara altceva.** Cercetarea numara coral viu, boala si mortalitate;
+oaspetii scriu ce au vazut - peste, rechini, testoase. In aceeasi fraza in
+care scrie ca reciful e distrus, autorul scrie ca pestele e mult: la Gloria
+"Fish life is very high", la Sawandarek "Despite high fish biomass", in nordul
+Arborekului "Fish life is great".
+
+**Se uita in locuri diferite.** Cele 42 de locuri cercetate nu cuprind niciun
+recif de linga o cazare de pe Gam; Gam apare acolo doar ca reper geografic. Eu
+scrisesem pe pagina ca ar acoperi nordul. Corectat.
+
+**Si laudele nu sint doar vechi.** Numarate inainte si dupa 1 ianuarie 2025:
+Yengkris 12 si 22, Gloria 32 si 16, Kayafyof 13 si 16, Delvin 19 si 11. Doar
+la Bin Meos s-au oprit: 10 inainte, niciuna dupa.
+
+Dar conteaza ce spun, nu cite sint. Cele mai multe de dupa albire laudauda
+snorkelingul si rechinii, nu starea coralului. Singurul loc unde oaspetii scriu
+chiar "healthy corals", si acum trei saptamini, e Yengkris, pe Gam: 21
+decembrie 2026, "a fantastic healthy reef a few meters from the shoreline" si
+"The house reef is exceptional, with healthy corals".
+
+**Regula: cind doua surse par sa se bata cap in cap, intii arat ce masoara
+fiecare si unde s-a uitat fiecare, abia apoi spun ce reiese.** Un "nu stiu pe
+cine sa cred" de la Mihai inseamna ca i-am dat doua cifre si nicio cheie.
