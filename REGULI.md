@@ -1223,3 +1223,20 @@ O varianta refuzata, de notat daca se razgindeste: Lion, plecare miercuri
 3 la 21:30, aterizare joi 4 la 06:00, 458 euro pentru amindoi - 85 euro
 economisiti fara sa se schimbe nimic altceva, dar numai 10 kg bagaj de
 cala.
+
+## Pretul de pe Gam e 350 euro, citit din oferta (2026-12-29)
+
+Mihai: "poti completa tu pentru corepen dive ?". Formularul de rezervare de
+pe pagina pensiunii a fost completat in panoul Browser: 5-11 februarie, o
+camera, doi adulti, bifa de preluare din Waisai. Bifa cu termenii si
+butonul Send request raman la el - nu accept termeni si nu trimit
+formulare in numele lui.
+
+Doua lucruri aflate chiar din oferta, nu estimate:
+- Sase nopti costa 350 de euro, nu 354 cit socotisem la 59 euro noaptea.
+  Plata se face in dolari neozeelandezi, suma in euro e doar afisata.
+- Site-ul arata un avertisment pe exact zilele alea: "Some dates in your
+  selected range have limited or no availability for this room type".
+  Cererea se poate trimite oricum.
+
+Pretul si totalul (1.208 euro) sint corectate pe pagina in acelasi turn.
