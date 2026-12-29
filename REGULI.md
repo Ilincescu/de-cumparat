@@ -1305,3 +1305,31 @@ Si doua cifre indreptate, amindoua citite azi de pe paginile lor:
   IDR/EUR, BCE, publicat pe 28 decembrie.
 
 Sase nopti la Yenbainus: 399 de euro. Totalul urca la 1.251.
+
+## Insula unei cazari se alege dupa nume, nu dupa pozitia etichetei (2026-12-29)
+
+Mihai: "Nyandesner e pe mansuard". Avea dreptate, si eu ii spusesem ca e pe
+Kri.
+
+Directorul asociatiei da doua etichete pentru fiecare cazare, iar ordinea
+lor nu e statornica: la unele insula e prima ("Gam" / "Eastern Gam"), la
+altele a doua ("North coast" / "Kri").  o lua pe pozitie, asa ca
+sapte cazari de pe Kri si doua de pe Mansuar ieseau toate ca "North
+coast", la gramada.
+
+Reparat in :  alege dintre
+etichete pe cea care numeste chiar o insula; coltul insulei ("North
+coast") se pastreaza separat, in cimpul . Cifrele nu se schimba,
+numai numele insulei: filtrul de fraze dadea acelasi rezultat.
+
+## Junior Homestay, de pe Kri: o parere grea din august 2025 (2026-12-29)
+
+Mihai: "junior homestay ce review-uri sunt ?". Pe linga apa laudata, are o
+parere pe care trebuie s-o stie: **Annette, 17 august 2025, scrie ca
+proprietarul a contactat-o dupa plecare, folosind datele din rezervare, si
+i-a cerut o intilnire romantica in Sorong.** Asociatia a raspuns a doua zi:
+"completely unacceptable behaviour", pensiunea a recunoscut, iar la inca o
+sesizare de acelasi fel e scoasa de pe site.
+
+Sta linga Lagoon Homestay de pe Fam, care se evita din acelasi fel de
+motiv. Mihai merge cu Raluca, deci asta cintareste mai mult decit reciful.

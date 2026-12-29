@@ -28,6 +28,36 @@ const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)';
 const ZONE_PLAN = /kri|mansuar|gam|fam|friwen|waigeo|batanta|arborek/i;
 const PRAG_PARERI = 15;
 
+// Pe ce insula e cazarea, de fapt.
+//
+// Directorul asociatiei da doua etichete, iar ordinea lor nu e statornica: la
+// unele cazari insula e prima ("Gam" / "Eastern Gam"), la altele a doua
+// ("North coast" / "Kri"). Luate pe pozitie, sapte cazari de pe Kri si doua de
+// pe Mansuar ieseau toate ca "North coast", amestecate la un loc. Asa am ajuns
+// sa-i spun lui Mihai pe 29 decembrie 2026 ca Nyandesner e pe Kri, cind ea e pe
+// Mansuar; el a prins greseala: "Nyandesner e pe mansuard".
+//
+// Deci nu se mai ia pe pozitie: dintre etichete se alege cea care numeste chiar
+// o insula. Restul ("North coast", "South coast", "West end") sint colturi ale
+// ei, bune de scris linga nume, dar nu tin loc de insula.
+const INSULE = [
+  'Kri', 'Mansuar', 'Gam', 'Arborek', 'Friwen', 'Batanta', 'Waigeo',
+  'Pam (Fam) Islands', 'Rufas', 'Piaynemo', 'Birie Island', 'Pulau Merpati',
+];
+function insulaReala(c) {
+  const etichete = [...(c.zone || []), c.insula, c.zona, c.zonaMare].filter(Boolean);
+  for (const ins of INSULE) {
+    const i = ins.toLowerCase();
+    if (etichete.some((e) => String(e).toLowerCase() === i)) return ins;
+  }
+  // "Eastern Gam", "Southern Gam": numele insulei e inauntru.
+  for (const ins of INSULE) {
+    const i = ins.toLowerCase();
+    if (etichete.some((e) => String(e).toLowerCase().includes(i))) return ins;
+  }
+  return c.insula || c.zona || c.zonaMare || '';
+}
+
 // Cuvinte care arata ca fraza e chiar despre apa din fata cazarii, nu despre
 // o iesire cu barca intr-alta parte.
 const DESPRE_RECIF =
@@ -183,11 +213,13 @@ async function ia(url) {
         continue;
       }
       const texte = pareri(html);
-      const { laude, plingeri, laudeLarg, plingeriLarg } = frazeDespreRecif(texte, c.insula || c.zona);
+      const insula = insulaReala(c);
+      const { laude, plingeri, laudeLarg, plingeriLarg } = frazeDespreRecif(texte, insula);
       rezultat.push({
         nume: c.nume,
         url: c.url,
-        insula: c.insula || c.zona || c.zonaMare,
+        insula,
+        coltul: [c.insula, c.zona].find((e) => e && e !== insula) || '',
         pareriScrise: c.pareriScrise,
         euroPeNoapte: c.euroPeNoapte,
         semnAsociatie: (c.dotari || []).includes('good-house-reef'),
