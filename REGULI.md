@@ -1257,3 +1257,20 @@ de scufundari pe loc, internet prin Starlink fara garantie, si curent de
 la generator de la apus pina pe la miezul noptii. Tariful listat e intre
 500.000 si 600.000 de rupii de persoana pe noapte, ceea ce se potriveste
 cu oferta de 350 de euro pe sase nopti pentru doi.
+
+## Pe pagina scrie acum la cine s-a trimis (2026-12-29)
+
+Mihai: "vreau sa pui in pagina in planul scurt la cine am trimis si la cine
+mai trebuie sa trimit". Tabelul nou, "La cine am scris, si la cine nu",
+sta in "Planul, pe scurt" si are pe fiecare rind locul, gazda, drumul pe
+care merge mesajul si daca e trimis sau nu.
+
+Si o greseala gasita scriind-o: pagina zicea in trei locuri ca Soasiu
+"n-a dat pret" pe Misool. Nu e adevarat. Pe 28 decembrie a raspuns la
+toate cele cinci intrebari, cu 500.000 de persoana pe noapte (51 de euro
+pentru amindoi, cu trei mese), transfer gratuit de la portul Yellu si o zi
+la Balbulol cu 127 de euro. Cele trei propozitii veneau de dinainte de
+raspunsul ei, iar tabelul de bani le contrazicea de atunci. Reparate.
+
+Ce lipseste la Misool nu e pretul, ci cererea: nu i s-au cerut zilele
+17-19.
