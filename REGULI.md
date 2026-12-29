@@ -1200,3 +1200,26 @@ fara permis trei zile" citind un singur paragraf.
 Ce ramine nesigur: daca ghiseul din port isi tine orarul si de sarbatoare
 nationala. Nicio sursa nu spune. Datele:
 tools/snapshots/permise-raja-ampat-2026-12-29.json
+
+## Sosirea in Raja Ampat s-a mutat pe vineri 5 februarie (2026-12-29)
+
+Mihai: "singura chestie era ca e un zbor mai scump cu 170 de euro joi
+dimineata, si e mai ieftin daca ajung vineri dimineata, nu pot ajunge de
+vineri la cazare ?", apoi "la ramja vroiam sa zic" si "Muta pe vineri 5".
+
+Zborul mai ieftin nu pleaca vineri: pleaca joi 4 la 22:15 cu Sriwijaya,
+prin Makassar, si ajunge vineri 5 la 07:00. 374 euro pentru amindoi, fata
+de 543 cu Garuda direct. Diferenta e 169 euro pentru amindoi.
+
+Gam devine 5-11 februarie, sase nopti in loc de sapte, 354 euro in loc de
+413. Totalul din ce are pret scade la 1.212 euro. Restul planului nu se
+misca: Fam 11-14, Mansuar 14-16, Misool 17-19, avionul duminica 21.
+
+Ce costa: ziua de aclimatizare, sapte ore de asteptat in Sorong (vineri 5
+e sarbatoare, deci circula doar feribotul de 14:00) si sosirea pe Gam pe
+la 17:00, aproape de apus.
+
+O varianta refuzata, de notat daca se razgindeste: Lion, plecare miercuri
+3 la 21:30, aterizare joi 4 la 06:00, 458 euro pentru amindoi - 85 euro
+economisiti fara sa se schimbe nimic altceva, dar numai 10 kg bagaj de
+cala.
