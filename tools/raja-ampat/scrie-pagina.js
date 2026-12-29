@@ -28,7 +28,7 @@ const GRUPURI = [
   ['👉 Acum', [['acum','Unde suntem azi'],['plan-pe-scurt','Planul, pe scurt'],['ore-raja','Cele 14 zile']]],
   ['👉 De făcut', [['de-rezervat','Ce mai e de rezervat'],['ce-lipseste','Ce nu știm încă']]],
   ['Drumul', [['vase','Vasele și feribotul'],['misool-maxim','Cât se stă pe Misool']]],
-  ['Ce vedeți', [['misool-ce-vezi','Pe Misool'],['ce-vedeti','Sub apă, loc cu loc'],['cele-mai-bune','Cele mai bune locuri'],['locuri-harta','Harta'],['animale','Rechini și crocodili']]],
+  ['Ce vedeți', [['misool-ce-vezi','Pe Misool'],['sorong','Cele două zile din Sorong'],['ce-vedeti','Sub apă, loc cu loc'],['cele-mai-bune','Cele mai bune locuri'],['locuri-harta','Harta'],['animale','Rechini și crocodili']]],
   ['De știut', [['zone','Ce e Raja Ampat'],['sarbatori','Sărbătorile'],['de-luat','Ce luăm cu noi'],['pranz','Prânzul pe barcă'],['telefon','Telefon și internet'],['pregatit','De acasă'],['bani-taxe','Banii și taxele']]],
 ];
 const ORDINE = GRUPURI.flatMap(([,l]) => l.map(([id]) => id));

@@ -1154,3 +1154,14 @@ sectiunea 3). Deci ziua pe care a aprobat-o nu exista ca zbor direct, si
 alegerea reala e intre Lion Air sambata 20 (202 euro de om, escala la
 Makassar, 10 kg) si Garuda direct duminica 21 (178 euro de om, 23 kg,
 acelasi pret ca pe 18). Planul de pe pagina nu s-a schimbat pina nu alege.
+
+## Ce se face in Sorong intre vas si avion (2026-12-29)
+
+Mihai, dupa ce a aflat ca simbata 20 nu are zbor direct:
+"pai ce am putea face pana duminica ?"
+
+Raspunsul e in docs/sorong-doua-zile.md: insula Doom dimineata, faleza
+Tembok Berlin seara, parcul cu mangrove sau pagoda, si piata Remu de
+linga aeroport duminica dimineata. Nu se iese din Sorong simbata: la
+Waisai se poate ajunge, dar duminica e o singura cursa care ajunge la
+timp pentru avionul de la 13:30, si daca intirzie se pierde avionul.

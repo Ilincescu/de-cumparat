@@ -1,0 +1,29 @@
+{
+  "data_citirii": "2026-12-29",
+  "de_ce": "In planul cu Misool la sfirsit, vasul ajunge in Sorong vineri 19 februarie la 16:00 iar avionul spre Bali e duminica 21 la 13:30. Deci o seara, o zi intreaga si o dimineata in Sorong, oras despre care pina acum nu se cautase nimic.",
+  "avertisment": "Aproape toate orele de mai jos vin dintr-o singura lista turistica de pe trip.com, scrisa in iunie 2026, nu de la locurile in sine. Pentru simbata si duminica nu exista nicio confirmare separata, si nu s-a gasit nicio relatare a cuiva care sa fi petrecut un weekend in Sorong.",
+  "locuri": [
+    { "loc": "Pulau Doom", "ce": "Insula peste apa fata de Sorong: cladiri din vremea olandezilor, biserica GKI Bethel pe deal, fosta inchisoare, bunkere si tuneluri japoneze. Fara masini, se merge pe jos sau cu ricsa", "acces": "10-15 minute cu barca pescareasca din portul Sorong", "pret": "necunoscut: sursele dau intre 4.000 si 30.000 de rupii, din 2015 si 2022, si se contrazic", "ore": "07:00-17:00, in fiecare zi (trip.com, iunie 2026)", "surse": ["https://www.inews.id/regional/papua/sejarah-pulau-doom-di-papua-barat-pernah-jadi-kota-belanda-hingga-pertahanan-jepang/all", "https://www.goodnewsfromindonesia.id/2026/01/22/pulau-doom-pulau-bintang-yang-pernah-jadi-ibu-kota-pusat-pemerintahan-sorong", "https://www.ursulasweeklywanders.com/?p=35522"] },
+    { "loc": "Pantai Tembok Berlin", "ce": "Faleza lunga cu zid, vinzatori de peste si mincare de strada seara, pictura papuasa", "acces": "10-15 minute de centru", "pret": "gratis", "ore": "16:30-18:30, in fiecare zi (trip.com)", "surse": ["https://id.trip.com/guide/attraction/tempat-wisata-di-sorong.html", "https://en.wikivoyage.org/wiki/Sorong"] },
+    { "loc": "Taman Wisata Mangrove Klawalu", "ce": "Parc cu mangrove, pasarele de lemn, pasari", "acces": "20-30 de minute de centru, la Klamana", "pret": "taxa locala mica, fara suma scrisa", "ore": "06:30-17:30, in fiecare zi (trip.com)", "surse": ["https://id.trip.com/guide/attraction/tempat-wisata-di-sorong.html"] },
+    { "loc": "Taman Wisata Alam Sorong", "ce": "Padure de conservare, trasee usoare, pasari", "acces": "20-40 de minute de centru", "pret": "gratis sau taxa foarte mica", "ore": "07:00-16:30, in fiecare zi (trip.com)", "surse": ["https://id.trip.com/guide/attraction/tempat-wisata-di-sorong.html"] },
+    { "loc": "Pasar Remu", "ce": "Piata orasului, linga aeroport", "acces": "linga aeroport", "pret": "-", "ore": "tarabele deschise toata ziua; ore oficiale negasite", "surse": ["https://www.traveloka.com/en-vn/destination/area/sorong-107180"] },
+    { "loc": "Vihara Buddha Jayanti", "ce": "Pagoda chinezeasca pe deal, cu clopot. Mai multe ghiduri o dau ca loc de apus", "acces": "taxi din port, drum abrupt si serpuit", "pret": "taxa mica, fara suma", "ore": "negasite", "surse": ["https://www.ursulasweeklywanders.com/?p=35972"] },
+    { "loc": "Pantai Tanjung Kasuari", "ce": "Plaja cu nisip alb, apa linistita, apus. Fara toalete si fara salvamari. Nota 3,8 din 5 din 40 de pareri", "acces": "7 km, 20-30 de minute, ojek circa 30.000 de rupii", "pret": "surse contradictorii: gratis, sau 10.000, sau 25.000-70.000 de rupii", "ore": "contradictoriu: una spune zilnic 16:00-18:30, alta 24/7, alta o da inchisa definitiv", "surse": ["https://id.trip.com/guide/attraction/tempat-wisata-di-sorong.html", "https://sandee.com/indonesia/west-papua/sorong/tanjung-kasuari-beach", "https://wanderlog.com/place/details/10188191"] },
+    { "loc": "Pasar Ikan Klademak", "ce": "Piata de peste din Sorong Manoi", "acces": "-", "pret": "-", "ore": "negasite; un blog nenumit spune ca pestele proaspat se vinde dimineata pina pe la 09:00", "surse": ["https://www.noonsite.com/?p=73347583"] }
+  ],
+  "iesit_din_sorong_simbata": {
+    "verdict": "Nu merita. Cele doua nopti se dorm in Sorong.",
+    "waisai": "Se poate: feribotul pleaca simbata la 09:00 si se intoarce duminica la 09:00, ajungind in Sorong pe la 11:00, pentru un avion la 13:30. Dar e singura cursa care ajunge la timp; urmatoarea, la 14:00, ajunge la 16:00 si avionul e pierdut. Dupa douasprezece zile petrecute chiar acolo, o noapte nu merita riscul. Orar de pe stayrajaampat.com, pagina actualizata 27 august 2026, si Ocean Earth Travels, noiembrie 2026.",
+    "batanta": "Niciun orar de vas gasit si nicio cazare cu nume. O singura mentiune, fara data: un vas public lent care merge saptaminal spre satele de pe coasta de nord.",
+    "salawati": "Niciun orar, nicio cazare cu nume.",
+    "doom": "10-15 minute cu barca, dar nicio cazare pe insula. Buna pentru o zi, nu pentru o noapte."
+  },
+  "ce_nu_s_a_aflat": [
+    "Ore de duminica pentru niciun loc.",
+    "Pretul barcii pina pe Doom, din sursa de incredere.",
+    "Orele pietelor.",
+    "Nicio relatare a cuiva care sa fi stat o simbata sau o duminica in Sorong.",
+    "Cit e de la portul de pasageri pina la hoteluri."
+  ]
+}
