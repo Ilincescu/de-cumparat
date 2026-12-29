@@ -1274,3 +1274,34 @@ raspunsul ei, iar tabelul de bani le contrazicea de atunci. Reparate.
 
 Ce lipseste la Misool nu e pretul, ci cererea: nu i s-au cerut zilele
 17-19.
+
+## Corepen Dive a refuzat; se trimite la Yenbainus (2026-12-29)
+
+E-mailul de la booking_support@stayrajaampat.com, ora 16:27: "Corepen Dive
+Homestay does not have availability for the dates and room type you
+requested", cererea SRA-84837.
+
+Mihai: "pai sa verifici in calendar". Calendarul de pe pagina fiecarei
+pensiuni spune de ce, si trebuia citit INAINTE de a trimite cererea:
+- Corepen Dive: 3-9 si 13-15 februarie ocupate. Deci 5-11 nu avea cum.
+- Yenbainus: tot februarie liber.
+- Tapor Aikos: tot februarie liber.
+- Yenanas Paradise si Efenli Arnes: necitite.
+
+**Regula: inainte de orice cerere de cazare, se deschide calendarul
+pensiunii pe luna ceruta si se citesc zilele taiate.** Avertismentul de
+sub formular ("limited or no availability") nu spune care zile; calendarul
+spune. Asociatia scrie ca el arata doar rezervarile facute pe site-ul lor,
+deci liber in calendar nu garanteaza, dar ocupat in calendar inseamna
+ocupat.
+
+Si doua cifre indreptate, amindoua citite azi de pe paginile lor:
+- Nota cu steluțe e media pe ultimele 12 luni, deci sta pe putine note:
+  Yenbainus 5,0 dintr-o singura nota, Tapor Aikos 5,0 din doua, Corepen
+  Dive 4,77 din 22. Parerile scrise sint altceva (36, 37, 275). Pagina le
+  confunda si scria "nota perfecta din 36 de pareri scrise".
+- Barca de la Waisai la Yenbainus: 600.000 de rupii pe sens pentru barca
+  intreaga pina la doi oameni, adica 30 de euro, nu 61. Curs 19.696,93
+  IDR/EUR, BCE, publicat pe 28 decembrie.
+
+Sase nopti la Yenbainus: 399 de euro. Totalul urca la 1.251.
