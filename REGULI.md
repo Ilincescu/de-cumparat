@@ -1447,3 +1447,57 @@ plingeri despre apa (zero plingeri din 66 de pareri, ca la Brar, spune altceva
 decit zero mentiuni), si ce se vede in filmari si in relatarile de pe bloguri
 si de pe forumurile de scufundari. Asta e aceeasi lectie ca la Rufas pe 27
 decembrie, dar de data asta se aplica inainte sa intrebe el.
+
+## Reciful se verifica si pe teren, nu numai in pareri (2026-12-29)
+
+Mihai: "Apa de lângă casă acele procentaje cum sa aflu si din video sau si din
+alte surse", si "nu toti scriu comentarii legat de apa asta nu inseamna ca nu
+a fost faina".
+
+Avea dreptate, si raspunsul l-a schimbat pe tot. Trei cautari in paralel au
+gasit o sursa pe care n-o aveam: **Raf's Reef Brief**
+(https://www.rafsreefbrief.com/indonesia), doi oameni care au inotat prin Raja
+Ampat in decembrie 2025 si au scris loc cu loc ce au vazut sub apa - 13 locuri
+in estul strimtorii Dampier (23-27 decembrie), 13 in vest (23-31) si 16 in
+insulele Fam (10-16). Spun ei insisi ca nu e cercetare stiintifica, ci un blog
+de calatorie. E singura descriere pe locuri, cu data, de dupa valul de albire
+din 2024. Verificat de mine pe pagini, nu luat din raportul agentului.
+
+Ce au gasit, si de ce conteaza:
+
+- **Nordul insulei Arborek, 29 decembrie 2025:** "Hard coral cover and
+  condition vary greatly but are generally good & diverse." Si: "The north
+  coast of Arborek pleasantly surprised me when compared to the hard coral
+  cover surrounding the jetties at Yenbuba, Sawandarek, & Kri."
+- **Coasta de nord a insulei Kri, 26 decembrie 2025:** "Both the flat &
+  especially the upper fore reef are degraded with significant disease,
+  nutrient indicators, recent mortality, and a minor COTS outbreak", si "this
+  is no longer true; there was a lot of devastation here".
+- **Pontonul Sawandarek, Mansuar, 29 decembrie 2025:** "the coral cover is
+  very degraded with large sections of recent mortality".
+- **Reciful Gloriei, Fam, 10 decembrie 2025:** "Live hard coral cover ranges
+  from totally devastated to somewhat intact but is usually the former",
+  "likely due to the open bottom septic tank right on the beach". Acolo sint
+  tinute trei nopti, SRA-84665.
+- **Sud-vestul insulei Arborek:** "The hard coral cover is abysmal."
+
+Deci clasamentul pe procente se rastoarna: Arborek, pe care il scosesem dintre
+baze fiindca avea cel mai mic procent, e singurul loc din tot drumul despre
+care cineva care a fost acolo scrie ca reciful e bun; iar nordul insulei Kri,
+pe care il cautam pentru Raluca, e tocmai cel devastat.
+
+**Regula: procentul din pareri nu hotaraste singur unde se doarme.** Linga el
+merg (1) numarul de plingeri despre apa, (2) descrierile pe teren cu data, si
+(3) filmarile. Procentul numara cine scrie, nu cum arata coralul.
+
+Si inca ceva: pe Arborek conteaza latura. Coralul bun e in nord, cazarile sint
+mai toate in sud. Pe nord sint Adefiro (59 €, 22 pareri, nota 4,44) si Kombrof
+Dive (47 €, 4 pareri). Insula e mica, deci se poate dormi in sud si intra in
+apa la pontonul din nord, pe jos. Curentul de la ponton e des puternic, iar
+coralul prins chiar de ponton s-a degradat, fiindca e unul din cele mai
+vizitate locuri.
+
+Canalul de YouTube "Snorkel lovers"
+(https://www.youtube.com/@Snorkellovers) are circa 39 de filmari cu recifuri
+de la mal - Kri 16, Mansuar 9, Gam 7, Fam 5, Arborek 2 - unele din acelasi loc
+inainte si dupa albirea din 2024. Nevazute inca; de folosit cind se alege.
