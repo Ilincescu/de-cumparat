@@ -1118,3 +1118,20 @@ Misool. Iesirea e pe Fajar Indah vineri 12, vasul sigur, iar Fam 13-16 si
 Mansuar 16-18 se sprijina pe vinerea aia. Daca Terubuk nu merge luni 8,
 se intra marti 9 cu Fajar Indah si zilele din nord ramin neatinse.
 Singurul lucru care le-ar strica e anularea lui Fajar Indah pe 12.
+
+## Hotarirea luata nu mai sta pe pagina ca intrebare (2026-12-29)
+
+Mihai, vazind pe pagina randul "Azi, intii / Hotariti daca Misool intra":
+"legat de pagina parca ti-am zis ca misol intra".
+
+Cind hotaraste ceva, pasul care cerea hotarirea se sterge din pagina in
+aceeasi tura, nu se lasa ca pas cu termen. La fel si varianta de rezerva
+("Daca Misool nu intra, pasii se scurteaza la doi"): e tot un drum care nu
+se mai face.
+
+Si, in aceeasi propozitie:
+"ti-am mai zis de exprimararea are cu intra ca nu e buna".
+
+Deci nu scriu "Misool intra in plan", "X intra", "a intrat in plan". Scriu
+ce se face: "mergeti si pe Misool", "pe Misool mergeti", "Misool e in plan".
+"Intrati pe Misool" ramine bun - acolo chiar se intra pe insula, cu vasul.
