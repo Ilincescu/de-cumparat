@@ -221,6 +221,12 @@
    "ce": "Arhitectilor, aceeasi casa, al doilea anunt Storia, 210.000 EUR",
    "zona": "Cartierul Arhitectilor",
    "sursa": "titlul anuntului scrie Arhitectilor, pinul Storia l-a pus in Valea Aurie. Mihai, 2026-12-20: \"nu e in valea aurie este in arhitectilor ... scrie in titlu\"."
+  },
+  {
+   "id": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-est-mobilata-5-camere-272475635",
+   "ce": "\"Est Sibiu\", casa noua 5 camere mobilata, teren 372 mp, 205.000 EUR, imobiliare.ro",
+   "zona": "Daia (ansamblul Bavaria)",
+   "sursa": "aceeasi casa pe Facebook, citita pe 2026-12-29: anuntul de pe Marketplace (https://www.facebook.com/marketplace/item/1178459897871317/, \"Ocazie! Casa Ansamblu Bavaria\", 205.000 EUR, 5 camere, teren 372 mp, \"la doar cateva minute de Sibiu, in directia Agnita\") si postarea din grupul de case (https://www.facebook.com/groups/673147667311690/posts/1800408684585577/, \"Casa individuala 5 camere de vanzare utilata Bavaria - teren 372mp\", 204.999 EUR, localitatea \"Daia, Sibiu\"). Acelasi pret, acelasi teren, aceleasi 5 camere, mobilata. imobiliare.ro scrie doar \"Est Sibiu\"; pozele de pe imobiliare.ro nu s-au putut vedea (403). In afara orasului, deci iese din top dupa regula care exista (Daia si Bavaria sunt in lista localitatilor excluse din tools/azi.js)."
   }
  ]
 }

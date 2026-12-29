@@ -171,6 +171,12 @@ singur pe cele salvate azi:
     2026-10-26, 2 cu mp scris) - daca nu merge, sari peste.
  g) Grup Facebook de case Sibiu -> tools/externe/facebook-grup-raw.json
     https://www.facebook.com/groups/673147667311690/
+    2026-12-29: browser_run_code_unsafe cu filename tools/externe/fb-grup.js
+    (pagina + cele 7 cartiere, ~3 minute pe apel, il rulezi pana are gata: 8),
+    apoi browser_evaluate "() => window.__fg" cu filename
+    tools/externe/fb-grup-brut.json si node tools/externe/fb-grup-proceseaza.js.
+    Doua scripturi sunt in tools/externe/ (nu in git): daca lipsesc, scrie-le din
+    nou dupa pasii de mai jos.
     Mihai, 2026-12-26: "salveaza si locul asta de cautat". Acolo posteaza
     pagina "Listari case Sibiu"
     (https://www.facebook.com/groups/673147667311690/user/61565829146479/),

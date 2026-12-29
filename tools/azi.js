@@ -155,7 +155,9 @@ function motivePicareCasa(x) {
     .sort((a, b) => Math.abs(x.pret - a.pret) - Math.abs(x.pret - b.pret))[0];
   if (r && !m.length) m.push(`respinsa deja, aceeasi proprietate ca ${r.id}`);
   if (x.exclus && x.exclus.length) m.push('exclusa automat: ' + [].concat(x.exclus).join(', '));
-  if (AFARA.test(t) || ALTA_LOCALITATE.test(x.titlu || '')) m.push('in afara orasului');
+  // Zona din tools/corectii.json conteaza si ea: casa din ansamblul Bavaria (Daia) a stat
+  // pe locul 3 ca "Est Sibiu", fiindca anuntul imobiliare.ro nu numeste localitatea (2026-12-29).
+  if (AFARA.test(t + ' ' + ((CORECTII.get(idAnunt(x.url)) || {}).zona || '')) || ALTA_LOCALITATE.test(x.titlu || '')) m.push('in afara orasului');
   if (COMUNA.test(t)) m.push('curte comuna');
   // Si in link: titlul duplexului din Gusterita scria doar "Casa cu etaj", linkul scria "duplex".
   if (CORPURI.test(t + ' ' + (x.url || ''))) m.push('doua corpuri sau garsoniera');
@@ -822,7 +824,20 @@ const UA_SIMPLU = { 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)' };
 // lor in date.json (surse-case.js).
 function caseExterne() {
   const nr = (re, s) => { const m = String(s || '').match(re); return m ? Number(m[1]) : null; };
-  return JSON.parse(fs.readFileSync(path.join(RADACINA, 'date.json'), 'utf8')).anunturi
+  const lista = JSON.parse(fs.readFileSync(path.join(RADACINA, 'date.json'), 'utf8')).anunturi;
+  // Dublura (dup) iese din lista, dar demisolul sau duplexul citit in textul ei e al
+  // casei: il trec pe anuntul la care trimite. Casa din Tiglari cu 29 mp la demisol
+  // (imobiliare 275859785, cardul fara text) a urcat pe locul 3, desi dublura ei
+  // 275767795 avea dm (2026-12-29).
+  const dupaU = new Map(lista.map(o => [o.u, o]));
+  lista.filter(o => o.dup && (o.dm || o.d2)).forEach(o => {
+    let t = dupaU.get(o.dup);
+    for (let i = 0; t && t.dup && i < 5; i++) t = dupaU.get(t.dup);
+    if (!t) return;
+    if (o.dm) t.dm = true;
+    if (o.d2) t.d2 = true;
+  });
+  return lista
     .filter(o => o.k === 'casa' && o.src && o.src !== 'storia' && !o.mort && !o.dup && !o.af && o.p && o.u)
     .map(o => ({
       // dm = demisol in textul intreg, citit de surse-case.js (Selimbar, Bujorului, 2026-12-16)

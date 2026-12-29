@@ -1,5 +1,5 @@
 {
- "generat": "2026-12-29 09:15",
+ "generat": "2026-12-29 09:19",
  "de_la": "2026-12-28",
  "pana_la": "2026-12-29",
  "case_noi": 14,
@@ -153,12 +153,13 @@
   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-4-camere-275857217",
   "https://www.olx.ro/d/oferta/casa-4-camere-individuala-cu-etaj-tiglari-IDiU322.html",
   "https://www.storia.ro/ro/oferta/cas-individual-p-1-137-mp-utili-4-camere-acces-auto-zona-lac-IDHZPP",
+  "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-3-camere-275859785",
   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-mobilata-3-camere-274166061",
   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-mobilata-3-camere-275767225",
   "https://www.azura-estate.ro/casa-vila-3-camere-de-vanzare-tiglari-sibiu-cp3236391/"
  ],
  "punctaje": {
-  "din": 19,
+  "din": 16,
   "case": {
    "IDJfcc": {
     "s": 82,
@@ -256,48 +257,23 @@
     "m": [],
     "aceeasi": "https://www.storia.ro/ro/oferta/cas-4-camere-guteria-sibiu-146-mp-teren-326-mp-IDI2JG"
    },
-   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-est-mobilata-5-camere-272475635": {
-    "s": 68,
+   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-3-camere-275493759": {
+    "s": 62,
     "loc": 3,
     "top": 3,
     "m": []
    },
-   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-4-camere-275493806": {
-    "s": 67,
+   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-sub-arini-3-camere-276201301": {
+    "s": 60,
     "loc": 4,
     "top": null,
     "m": [
-     "preț pe metru, cu comision, mai mare: 1.772 €/mp (−2 puncte)"
-    ]
-   },
-   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-3-camere-275859785": {
-    "s": 63,
-    "loc": 5,
-    "top": null,
-    "m": [
-     "preț pe metru, cu comision, mai mare: 2.051 €/mp (−6 puncte)"
-    ]
-   },
-   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-3-camere-275493759": {
-    "s": 62,
-    "loc": 6,
-    "top": null,
-    "m": [
-     "preț pe metru, cu comision, mai mare: 2.168 €/mp (−7 puncte)"
-    ]
-   },
-   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-sub-arini-3-camere-276201301": {
-    "s": 60,
-    "loc": 7,
-    "top": null,
-    "m": [
-     "preț pe metru, cu comision, mai mare: 2.163 €/mp (−7 puncte)",
-     "preț cu comision mai mare (−1 punct)"
+     "preț cu comision mai mare (−2 puncte)"
     ]
    },
    "https://www.facebook.com/groups/673147667311690/posts/1795097015116744/": {
     "s": 59,
-    "loc": 8,
+    "loc": 5,
     "top": null,
     "m": [
      "168 mp utili, peste 160 (−15 puncte)"
@@ -305,7 +281,7 @@
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-mobilata-2-camere-276147340": {
     "s": 59,
-    "loc": 9,
+    "loc": 6,
     "top": null,
     "m": [
      "curte ~104 mp, sub 150 (−18 puncte)"
@@ -313,43 +289,44 @@
    },
    "IDJAse": {
     "s": 56,
-    "loc": 10,
+    "loc": 7,
     "top": null,
     "m": [
-     "preț pe metru, cu comision, mai mare: 2.727 €/mp (−12 puncte)",
-     "66 mp utili, sub 70 (−11 puncte)"
+     "66 mp utili, sub 70 (−11 puncte)",
+     "preț pe metru, cu comision, mai mare: 2.727 €/mp (−5 puncte)"
     ]
    },
    "IDJAX3": {
     "s": 56,
-    "loc": 10,
+    "loc": 7,
     "top": null,
     "m": [
-     "preț pe metru, cu comision, mai mare: 2.727 €/mp (−12 puncte)",
-     "66 mp utili, sub 70 (−11 puncte)"
+     "66 mp utili, sub 70 (−11 puncte)",
+     "preț pe metru, cu comision, mai mare: 2.727 €/mp (−5 puncte)"
     ],
     "aceeasi": "https://www.storia.ro/ro/oferta/casa-2-camere-cu-gradina-si-pivnita-lupeni-sibiu-IDJAse"
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-3-camere-262683078": {
     "s": 56,
-    "loc": 11,
+    "loc": 8,
     "top": null,
     "m": [
-     "preț pe metru, cu comision, mai mare: 2.678 €/mp (−12 puncte)"
+     "preț pe metru, cu comision, mai mare: 2.678 €/mp (−5 puncte)",
+     "preț cu comision mai mare (−1 punct)"
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-4-camere-271227357": {
     "s": 53,
-    "loc": 12,
+    "loc": 9,
     "top": null,
     "m": [
      "curte ~725 mp, peste 450 (−12 puncte)",
-     "preț pe metru, cu comision, mai mare: 1.855 €/mp (−3 puncte)"
+     "preț cu comision mai mare (−1 punct)"
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-5-camere-248802588": {
     "s": 52,
-    "loc": 13,
+    "loc": 10,
     "top": null,
     "m": [
      "240 mp utili, peste 160 (−15 puncte)",
@@ -358,72 +335,72 @@
    },
    "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-lupeni-2-camere-276334039": {
     "s": 46,
-    "loc": 14,
+    "loc": 11,
     "top": null,
     "m": [
-     "preț pe metru, cu comision, mai mare: 2.782 €/mp (−12 puncte)",
-     "66 mp utili, sub 70 (−11 puncte)"
+     "66 mp utili, sub 70 (−11 puncte)",
+     "preț pe metru, cu comision, mai mare: 2.782 €/mp (−5 puncte)"
     ]
    },
    "IDEpQI": {
     "s": 44,
-    "loc": 15,
+    "loc": 12,
     "top": null,
     "m": [
-     "preț pe metru, cu comision, mai mare: 4.590 €/mp (−12 puncte)",
      "50 mp utili, sub 70 (−11 puncte)",
-     "preț cu comision mai mare (−1 punct)"
+     "preț pe metru, cu comision, mai mare: 4.590 €/mp (−5 puncte)",
+     "preț cu comision mai mare (−2 puncte)"
     ]
    },
    "https://www.maac.ro/casa-vila-2-camere-de-vanzare-piata-cluj-sibiu-cp2650412/": {
     "s": 44,
-    "loc": 16,
+    "loc": 13,
     "top": null,
     "m": [
-     "preț pe metru, cu comision, mai mare: 4.590 €/mp (−12 puncte)",
      "50 mp utili, sub 70 (−11 puncte)",
-     "preț cu comision mai mare (−1 punct)"
+     "preț pe metru, cu comision, mai mare: 4.590 €/mp (−5 puncte)",
+     "preț cu comision mai mare (−2 puncte)"
     ]
    },
    "IDJyVW": {
     "s": 32,
-    "loc": 17,
+    "loc": 14,
     "top": null,
     "m": [
      "curte ~133 mp, sub 150 (−18 puncte)",
      "Cartierul Arhitecților: trafic și aglomerație (−15 puncte)",
-     "preț pe metru, cu comision, mai mare: 1.831 €/mp (−3 puncte)"
+     "preț cu comision mai mare (−1 punct)"
     ]
    },
    "IDJyDD": {
     "s": 32,
-    "loc": 17,
+    "loc": 14,
     "top": null,
     "m": [
      "curte ~133 mp, sub 150 (−18 puncte)",
      "Cartierul Arhitecților: trafic și aglomerație (−15 puncte)",
-     "preț pe metru, cu comision, mai mare: 1.831 €/mp (−3 puncte)"
+     "preț cu comision mai mare (−1 punct)"
     ],
     "aceeasi": "https://www.storia.ro/ro/oferta/casa-mobilata-117-mp-utili-curte-proprie-arhitectilor-IDJyVW"
    },
    "IDFPwD": {
     "s": 31,
-    "loc": 18,
+    "loc": 15,
     "top": null,
     "m": [
      "curte ~112 mp, sub 150 (−18 puncte)",
      "55 mp utili, sub 70 (−11 puncte)",
-     "preț pe metru, cu comision, mai mare: 2.392 €/mp (−10 puncte)"
+     "preț pe metru, cu comision, mai mare: 2.392 €/mp (−3 puncte)"
     ]
    },
    "https://www.maac.ro/casa-vila-2-camere-de-vanzare-ultracentral-sibiu-cp2850584/": {
     "s": 31,
-    "loc": 19,
+    "loc": 16,
     "top": null,
     "m": [
      "curte ~112 mp, sub 150 (−18 puncte)",
      "55 mp utili, sub 70 (−11 puncte)",
-     "preț pe metru, cu comision, mai mare: 2.392 €/mp (−10 puncte)"
+     "preț pe metru, cu comision, mai mare: 2.392 €/mp (−3 puncte)"
     ]
    },
    "IDJBq9": {
@@ -2208,11 +2185,25 @@
      "anunțul nu scrie terenul"
     ]
    },
+   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-4-camere-275493806": {
+    "s": 67,
+    "scoasa": true,
+    "m": [
+     "e în lista ta de respinse"
+    ]
+   },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-2-camere-275737404": {
     "s": 46,
     "scoasa": true,
     "m": [
      "e în lista ta de respinse"
+    ]
+   },
+   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-3-camere-275859785": {
+    "s": 63,
+    "scoasa": true,
+    "m": [
+     "are demisol"
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-mobilata-4-camere-275535472": {
@@ -2292,6 +2283,13 @@
     "scoasa": true,
     "m": [
      "anunțul nu scrie terenul"
+    ]
+   },
+   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-est-mobilata-5-camere-272475635": {
+    "s": 68,
+    "scoasa": true,
+    "m": [
+     "în afara orașului"
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-mobilata-4-camere-274775351": {
@@ -3214,20 +3212,20 @@
    "scor": 82
   },
   {
-   "pret": 205000,
-   "mpu": 132,
-   "curte": 280,
+   "pret": 170000,
+   "mpu": 80,
+   "curte": 264,
    "curte_sigura": false,
-   "teren": 372,
+   "teren": 320,
    "demisol": false,
-   "zona": "Sibiu",
+   "zona": "Lazaret",
    "creat": "2026-10-17",
    "sursa": "imobiliare",
    "repostat": false,
    "alte": [],
-   "titlu": "Casa individuala 5 camere finalizata mobilata Est Sibiu teren 372mp",
-   "url": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-est-mobilata-5-camere-272475635",
-   "scor": 68
+   "titlu": "Casa individuala de Vanzare in Sibiu, 80 mp utili, teren de 320 mp",
+   "url": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-3-camere-275493759",
+   "scor": 62
   }
  ],
  "masini": [
