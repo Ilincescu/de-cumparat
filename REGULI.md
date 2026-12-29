@@ -1165,3 +1165,19 @@ Tembok Berlin seara, parcul cu mangrove sau pagoda, si piata Remu de
 linga aeroport duminica dimineata. Nu se iese din Sorong simbata: la
 Waisai se poate ajunge, dar duminica e o singura cursa care ajunge la
 timp pentru avionul de la 13:30, si daca intirzie se pierde avionul.
+
+## Orarul pe 21-31 decembrie, din grupul StayRajaAmpat (2026-12-29)
+
+Mihai a dat linkul si a avut dreptate sa insiste:
+"pai asta nu era bun https://www.facebook.com/groups/StayRajaAmpat/permalink/2075826149720308 ?"
+
+Eu ma uitasem la afisul din noiembrie fiindca in insemnari postarea aia
+era trecuta ca sursa doar pentru Terubuk. Citita in Chrome-ul lui (Facebook
+cere login), ea are amindoua vasele si e cea mai noua sursa. Contrazice
+pagina la ORA, nu la zi: Fajar Indah pleaca marti la 17:00, nu la 22:00,
+iar Terubuk se intoarce marti la 23:00, nu la 20:00. De aceea in plan se ia
+acum feribotul de 09:00 din Waisai, nu cel de 14:00.
+
+Regula: cind o sursa e trecuta in insemnari pentru un singur lucru, nu
+inseamna ca despre restul nu spune nimic. Se deschide si se citeste intreaga.
+Datele: tools/snapshots/misool-orar-decembrie-2026-12-29.json

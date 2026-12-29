@@ -1,0 +1,28 @@
+{
+  "data_citirii": "2026-12-29",
+  "sursa": "https://www.facebook.com/groups/StayRajaAmpat/permalink/2075826149720308",
+  "cine": "Postare de Futuristico Tony in grupul Stay Raja Ampat Travellers' Forum, 26 decembrie 2026, 05:03",
+  "ce_e": "Afis FERRY SCHEDULE Sorong - Misool - Sorong, 21-31 Decembrie 2026, citit direct din poza postarii, in Chrome-ul lui Mihai (Facebook cere login).",
+  "textul_postarii": "Here is the December ferry schedule I put together for anyone traveling between Sorong and Misool. However, if the ferry times don't fit your plans, you can also rent a TRUSTED private speedboat and share it to split the cost arranged through Lalelkai Nature Lodge.",
+  "de_ce_conteaza": "E mai noua decit afisul armatorului din 4 noiembrie 2026 si acopera amindoua vasele, nu doar Terubuk cum scria pe pagina. Contrazice pagina la ORA, nu la zi.",
+  "curse": [
+    { "data": "2026-12-21", "zi": "luni", "spre": "Misool", "vas": "KM Terubuk", "pleaca": "Pelabuhan Rakyat, Sorong, 17:00", "ajunge": "Pelabuhan Folley, Misool, 05:00 a doua zi" },
+    { "data": "2026-12-22", "zi": "marti", "spre": "Misool", "vas": "KM Fajar Indah II", "pleaca": "Pelabuhan Rakyat, Sorong, 17:00", "ajunge": "Pelabuhan Yellu, Misool, 06:00 a doua zi" },
+    { "data": "2026-12-22", "zi": "marti", "spre": "Sorong", "vas": "KM Terubuk", "pleaca": "Pelabuhan Folley, Misool, 23:00", "ajunge": "Pelabuhan Rakyat, Sorong, 11:00 a doua zi" },
+    { "data": "2026-12-25", "zi": "vineri", "spre": "Sorong", "vas": "KM Fajar Indah II", "pleaca": "Pelabuhan Yellu, Misool, 08:00", "ajunge": "Pelabuhan Rakyat, Sorong, 16:00 in aceeasi zi" },
+    { "data": "2026-12-26", "zi": "simbata", "spre": "Misool", "vas": "KM Sabuk Nusantara 61", "pleaca": "Pelabuhan Rakyat, Sorong, 20:00", "ajunge": "Pelabuhan Yellu, Misool, 08:00 a doua zi" },
+    { "data": "2026-12-31", "zi": "joi", "spre": "Sorong", "vas": "KM Sabuk Nusantara 61", "pleaca": "Pelabuhan Yellu, Misool, 01:00", "ajunge": "Pelabuhan Rakyat, Sorong, 13:00 in aceeasi zi" },
+    { "data": "2026-12-31", "zi": "joi", "spre": "Sorong", "vas": "KM Sabuk Nusantara 75", "pleaca": "Pelabuhan Yellu, Misool, 09:00", "ajunge": "Pelabuhan PELNI, Sorong, 22:00 in aceeasi zi" }
+  ],
+  "ce_contrazice": [
+    "Fajar Indah spre Misool: pagina scria marti 22:00, afisul de decembrie scrie marti 17:00. Ziua e aceeasi, ora difera cu cinci ore. Conteaza direct: in plan se lua feribotul de 14:00 din Waisai, care ajunge in Sorong la 16:00 - adica o ora inainte de 17:00. Prea strins. Se ia feribotul de 09:00.",
+    "Terubuk inapoi: pagina scria marti 20:00 din Folley, in Sorong miercuri 08:00. Afisul de decembrie scrie marti 23:00, in Sorong miercuri 11:00.",
+    "Apare KM Sabuk Nusantara 61, un vas care nu era deloc in tabelul nostru - aveam doar 75."
+  ],
+  "ce_confirma": [
+    "Terubuk spre Misool: luni 17:00, la Folley 05:00 a doua zi. La fel ca afisul ASDP din 22 iunie 2026.",
+    "Fajar Indah inapoi: vineri 08:00 din Yellu, in Sorong la 16:00. La fel ca afisul armatorului din 4 noiembrie 2026.",
+    "Ziua lui Fajar Indah spre Misool e martea, nu lunea cum era in iunie 2026."
+  ],
+  "de_stiut": "Afisul acopera zece zile anume, 21-31 decembrie 2026, nu o regula saptaminala. Pentru februarie 2027 nu exista inca niciun orar. Se cere acelasi lucru, pe zece zile, in ianuarie."
+}
