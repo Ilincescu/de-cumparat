@@ -1735,6 +1735,24 @@ pe bucati si spun ce acopera fiecare.** "Degradat" pus pe tot Kri dintr-o
 singura sectiune citita e o generalizare pe care el a prins-o imediat. Si
 spun ce NU acopera sursa, nu doar ce acopera.
 
+## Prima saptamina din Raja Ampat, impartita intre Gam si Kri (2026-12-30)
+
+Mihai: *"okay, treci planul pe 4 nopti gam si 3 kri ca sa vad cum ar fi si sa pui si ce pensiuni sa intreb"*.
+Planul de pe pagina: Gam 4-8 februarie, Kri 8-11 februarie. E de vazut, nu de trimis: cererile le trimite el.
+Pe Kri prima e Brar, nu Lumba Lumba: Brar e pe coasta de nord, pe care o vrea Raluca (29 decembrie), Lumba Lumba e pe cea de sud.
+
+**Regula:** pretul unei iesiri se ia din lista pensiunii unde se doarme. Golful Kabui scria 86 euro in plan,
+dar la Yenanas costa 5.000.000 de rupii, 254 euro. Tot acolo, transferurile de la Waisai pentru Efenli Arnes
+si Tapor Aikos erau trecute dublu fata de celelalte (dus-intors linga dus): toate se scriu pe un singur drum.
+
+## Un pret gasit de Raluca se cauta pe ziua ei, nu pe a planului (2026-12-30)
+
+Mihai: *"ce mi-a zis raluca despre avion pe booking de fapt era miercuri pe 3 februarie , poti compara miercuri cu joi ?"*.
+Scrisesem ca Raluca nu are dreptate, dupa ce cautasem numai 4 februarie. Zborul ei pleaca miercuri 3 la 21:30
+si ajunge tot joi dimineata, cu 48 de euro sub Garuda.
+
+**Regula:** la zborurile de noapte caut si ziua dinainte, iar inainte sa scriu ca cineva greseste intreb ce data si ce zbor a vazut.
+
 ## Mihai nu e inotator bun, deci curentul bate coralul (2026-12-30)
 
 **Precizat de el in aceeasi zi, mai tirziu:** *"inot binisor ma descurc , sunt okay si cu valuri

@@ -574,3 +574,20 @@ citite direct de pe paginile lor.
 si sint tocmai cele doua zboruri directe care ajung joi dimineata, la 540 € si 539 €
 pentru amindoi. Diferenta pina la Lion (458 €) e 82 €, iar pina la Sriwijaya (375 €)
 e 165 € - dar Sriwijaya va si face sa pierdeti o zi in Raja Ampat.
+
+
+## Recitit pe 30 decembrie 2026, seara: linkurile de cumparat
+
+| Zborul | Ora | Pret pentru doi | Link |
+|---|---|---|---|
+| Garuda, Jakarta - Sorong, joi 4 februarie | 00:10 - 06:20, direct, 23 kg | 2 x 5.315.020 Rp = **540 €** | [tiket.com](https://www.tiket.com/id-id/flights/search?d=CGK&dType=AIRPORT&a=SOQ&aType=AIRPORT&class=economy&adult=2&child=0&infant=0&type=depart&date=2027-02-04&others=DIRECT&sort=recommended) |
+| Garuda, Sorong - Bali, duminica 21 februarie | 13:30 - 15:35, direct, 23 kg | 2 x 3.472.500 Rp = **353 €** | [tiket.com](https://www.tiket.com/id-id/flights/search?d=SOQ&dType=AIRPORT&a=DPS&aType=AIRPORT&class=economy&adult=2&child=0&infant=0&type=depart&date=2027-02-21&others=DIRECT&sort=recommended) |
+
+### Miercuri 3 fata de joi 4, pentru doi
+
+| Zborul | tiket.com | Booking |
+|---|---|---|
+| Lion, miercuri 3, 21:30, ajunge joi 4, 06:00, 10 kg | 2 x 4.506.909 Rp = 458 € | 492 € |
+| Garuda, joi 4, 00:10, ajunge joi 4, 06:20, 23 kg | 540 € | nu apare |
+| Batik, joi 4, 00:30, ajunge joi 4, 06:30, 20 kg | 2 x 5.302.880 Rp = 539 € | 570 € |
+| Lion, joi 4, 21:30, ajunge vineri 5, 06:00, 10 kg | 458 € | 510 € |
