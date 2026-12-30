@@ -482,3 +482,50 @@ A320. Deci intrebarea cu MAX nu se pune la niciuna dintre cele doua directe.
 
 Fata de 27 decembrie, Garuda a scazut de la 5.351.720 la 5.315.020 rupii (272 € ->
 270 € de om). Restul sint neschimbate.
+
+## Sriwijaya are MAX? Nu - dar are altceva (verificat 2026-12-30)
+
+Mihai: "Sriwijaya e cu max ?"
+
+**Nu. Sriwijaya Air n-a avut niciodata un MAX.** In 2015 a semnat o optiune pentru
+pina la 20 de Boeing 737 MAX, care n-a fost niciodata exercitata, iar in 2019, in
+timpul interdictiei, si-a anulat inchirierea a doua MAX 9.
+
+Pe pagina de bilete scrie tipul pentru prima bucata:
+
+| Bucata | Zborul | Avionul |
+|---|---|---|
+| Jakarta 22:15 -> Makassar 01:40 | `SJ598` | **Boeing 737-800** (scrie pe tiket.com) |
+| Makassar 03:45 -> Sorong 07:00 | `SJ902` | nu scrie |
+
+Tariful de 187 € e `BASIC`, cu 15 kg cala, 7 kg cabina si **doua mese gratuite**.
+Mai sus e `BASIC PLUS`, 20 kg, 4.829.532 Rp = 245 € de om.
+
+### Ce conteaza de fapt la Sriwijaya, si nu e MAX-ul
+
+**Flota lor e batrina.** Wikipedia, tabel datat iulie 2026: **5 Boeing 737-500 si 3
+Boeing 737-800**, niciunul comandat. Deci mai mult de jumatate din avioanele lor
+sint 737-500, un model scos din productie in 1999.
+
+**Accidentul lor din ianuarie 2021, zborul `SJ182`, a fost cu un 737-500** -
+`PK-CLC`, primul zbor in mai 1994, deci avea 26 de ani. Au murit 62 de oameni.
+Avionul zburase inainte la Continental si United, si era la Sriwijaya din 2012.
+Bloomberg scria atunci ca media de virsta a flotei lor Boeing era pe la 17 ani.
+
+**Pe ruta voastra sansa de 737-500 e mica** - sint doua bucati lungi (3 h 25 si
+3 h 15), iar 737-500 se foloseste pe drumuri scurte. Dar cu 5 din 8 avioane de tipul
+ala, nu e zero.
+
+Pe celelalte variante, tipul scrie direct pe pagina de bilete:
+
+| Varianta | Avionul |
+|---|---|
+| **Garuda**, direct | **Boeing 737-800** |
+| **Batik**, direct | **Airbus A320** |
+| Lion `JT940` | 737-800 / 737-900ER, fara urma de MAX |
+| Sriwijaya `SJ598` | Boeing 737-800, dar flota are 5 din 8 avioane 737-500 din anii '90 |
+
+**De stiut:** numarul de avioane vine dintr-un tabel de pe Wikipedia datat iulie
+2026, iar sursele nu sint de acord intre ele pe cifre exacte. Tipul de avion pentru o
+zi aflata la 13 luni nu e repartizat oricum - se vede la cumparare si pe
+Flightradar24 cu citeva zile inainte.
