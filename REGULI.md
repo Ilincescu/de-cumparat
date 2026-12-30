@@ -1737,6 +1737,11 @@ spun ce NU acopera sursa, nu doar ce acopera.
 
 ## Mihai nu e inotator bun, deci curentul bate coralul (2026-12-30)
 
+**Precizat de el in aceeasi zi, mai tirziu:** *"inot binisor ma descurc , sunt okay si cu valuri
+sau cu curent asa si asa"*. Deci apa fara curent nu mai e pe primul loc la alegerea pensiunii.
+Conteaza la fel reciful, camera si cit de curata e apa. Un loc cu avertizari repetate de curent
+puternic chiar in fata plajei ramine un minus. Ce scrie mai jos se citeste asa.
+
 Mihai: "nu sunt asa bun inotator asa ca e dezavantaj curentul , e asa de mare
 curentul ?"
 
