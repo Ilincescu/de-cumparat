@@ -496,7 +496,7 @@ Pe pagina de bilete scrie tipul pentru prima bucata:
 | Bucata | Zborul | Avionul |
 |---|---|---|
 | Jakarta 22:15 -> Makassar 01:40 | `SJ598` | **Boeing 737-800** (scrie pe tiket.com) |
-| Makassar 03:45 -> Sorong 07:00 | `SJ902` | nu scrie |
+| Makassar 03:45 -> Sorong 07:00 | `SJ902` | **Boeing 737-500** ([AirNav Radar](https://www.airnavradar.com/data/flights/SJ902), citit pe 30 decembrie 2026 pentru zborul din noaptea aceea, acelasi orar; pe tiket.com nu scrie) |
 
 Tariful de 187 € e `BASIC`, cu 15 kg cala, 7 kg cabina si **doua mese gratuite**.
 Mai sus e `BASIC PLUS`, 20 kg, 4.829.532 Rp = 245 € de om.
@@ -512,9 +512,9 @@ sint 737-500, un model scos din productie in 1999.
 Avionul zburase inainte la Continental si United, si era la Sriwijaya din 2012.
 Bloomberg scria atunci ca media de virsta a flotei lor Boeing era pe la 17 ani.
 
-**Pe ruta voastra sansa de 737-500 e mica** - sint doua bucati lungi (3 h 25 si
-3 h 15), iar 737-500 se foloseste pe drumuri scurte. Dar cu 5 din 8 avioane de tipul
-ala, nu e zero.
+**Corectat pe 30 decembrie 2026:** scrisesem ca sansa de 737-500 pe ruta e mica, fiindca zborurile ar tine
+peste 3 ore. Gresit de doua ori: zborurile tin 2 h 25 si 2 h 15 (restul e diferenta de fus orar), iar bucata
+Makassar - Sorong se zboara chiar cu **737-500**, acelasi model ca la accidentul `SJ182`.
 
 Pe celelalte variante, tipul scrie direct pe pagina de bilete:
 
