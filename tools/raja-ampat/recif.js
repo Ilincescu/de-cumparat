@@ -20,6 +20,9 @@
 const fs = require('fs');
 const path = require('path');
 
+// Sub atitea pareri nu se poate clasa nimic, dar nici nu se trece tacut peste.
+const PRAG_TINERE = 15;
+
 const CORPUS = 'tools/snapshots/raja-ampat-pareri-toate.json';
 const PRETURI = 'tools/snapshots/raja-ampat-recif-2026-12-27.json';
 
@@ -98,8 +101,25 @@ function main() {
     }
     console.log('  (iesiri cu barca: ' + r.barca.length + ' propozitii, lasate deoparte - nu spun nimic despre reciful de acasa)');
   }
-  const fara = rezultat.filter(r => !r.pareri).map(r => r.nume);
-  if (fara.length) console.log('\nFARA NICIO PARERE IN CORPUS: ' + fara.join(', '));
+  // Mihai, 2026-12-30: "poate unele pensiuni sunt mai noi si de asta au pareri mai
+  // putine dar poate sunt mai faine". Avea dreptate: lasasem sase complet pe dinafara
+  // fiindca n-aveau pareri in corpus, si una dintre ele (Moana) era o varianta buna.
+  // Deci numarul mic de pareri nu mai e un motiv de tacere, e un motiv de citit.
+  const tinere = rezultat.filter(r => r.pareri < PRAG_TINERE);
+  if (tinere.length) {
+    console.log('');
+    console.log('===== PREA PUTINE PARERI CA SA FIE CLASATE: ' + tinere.map(r => r.nume + ' (' + r.pareri + ')').join(', '));
+    console.log('  Putine pareri inseamna de obicei ca pensiunea e noua, nu ca e slaba.');
+    console.log('  Pentru fiecare, inainte de orice verdict, citeste:');
+    console.log('   1. pagina ei de pe stayrajaampat.com/accommodation/<nume>/ — de cind e pe site');
+    console.log('      (prima "parere" e anuntul asociatiei, cu data) si daca are la Features');
+    console.log('      eticheta "Good house reef". Eticheta e a asociatiei, deci nu depinde de');
+    console.log('      citi oaspeti au scris.');
+    console.log('   2. Booking, care are alte pareri decit asociatia: Moria avea acolo 28, nu 10,');
+    console.log('      iar Nyanderos 4 desi pe site-ul asociatiei n-avea niciuna.');
+    console.log('      ATENTIE: Booking vinde si pensiuni pe care asociatia le-a scos pentru ca');
+    console.log('      nu indeplinesc standardele (Mambetron, Yenkoranu). Verifica pe asociatie.');
+  }
 }
 
 main();

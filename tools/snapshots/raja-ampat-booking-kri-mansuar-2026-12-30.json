@@ -1,0 +1,81 @@
+{
+ "citit": "2026-12-30",
+ "sursa": "booking.com, cautare Kri Island Raja Ampat, 4-11 februarie 2027, doi adulti, EUR",
+ "de_stiut": "Din cele 26 de pensiuni de pe Kri si Mansuar doar 7 sint pe Booking. Delvin, Warahnus, Kri Guesthouse, Erens si Moana nu sint deloc. Preturile sint din contul lui Mihai, deci cu reducerile Genius. Booking vinde si Mambetron si Yenkoranu, pe care asociatia le-a scos pentru ca nu indeplinesc standardele.",
+ "cazari": [
+  {
+   "nume": "Moria",
+   "insula": "Kri",
+   "nota": 7.6,
+   "pareri": 28,
+   "euroSapteNopti": 313,
+   "euroPeNoapteAsociatie": 65
+  },
+  {
+   "nume": "Firdas",
+   "insula": "Kri",
+   "nota": 7.6,
+   "pareri": 105,
+   "euroSapteNopti": 569,
+   "euroPeNoapteAsociatie": 71
+  },
+  {
+   "nume": "Sawedi",
+   "insula": "Mansuar",
+   "nota": null,
+   "pareri": 0,
+   "euroSapteNopti": 391,
+   "euroPeNoapteAsociatie": 71
+  },
+  {
+   "nume": "Nyanderos",
+   "insula": "Mansuar",
+   "nota": 8.7,
+   "pareri": 4,
+   "euroSapteNopti": 398,
+   "euroPeNoapteAsociatie": 59
+  },
+  {
+   "nume": "Tanjung Mansuar",
+   "insula": "Mansuar",
+   "nota": 8,
+   "pareri": 1,
+   "euroSapteNopti": 407,
+   "euroPeNoapteAsociatie": 55
+  },
+  {
+   "nume": "Napoleon Sawandarek",
+   "insula": "Mansuar",
+   "nota": 7,
+   "pareri": 1,
+   "euroSapteNopti": 616,
+   "euroPeNoapteAsociatie": 42
+  },
+  {
+   "nume": "Lukson",
+   "insula": "Kri",
+   "nota": 10,
+   "pareri": 2,
+   "euroSapteNopti": 640,
+   "euroPeNoapteAsociatie": 59
+  }
+ ],
+ "nyanderos_pareri": [
+  {
+   "cind": "1 noiembrie 2026",
+   "plus": "The homestay family looked after us very well and organised a boat tour to go snorkelling at a nearby island",
+   "minus": "Power is only available via a generator at night. Make sure you arrive by boat at high tide"
+  },
+  {
+   "cind": "1 aprilie 2026",
+   "plus": "Nice and quiet homestay. Not too many boats passing and a beautiful view! The food was very good",
+   "minus": ""
+  },
+  {
+   "cind": "24 noiembrie 2026",
+   "plus": "ideal situat pe o plaja la vest de Mansuar, unul dintre cele mai frumoase apusuri din Raja Ampat",
+   "minus": "Se loger a Mansuar et Kri est plus cher que dans le reste de Raja Ampat"
+  }
+ ],
+ "ce_nu_se_stie": "Niciuna dintre cele cinci recomandate nu e pe Booking, deci nu au nota de acolo. TripAdvisor si Agoda nu le au separat."
+}

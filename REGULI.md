@@ -2129,3 +2129,48 @@ toate, asta se scrie in raspuns, nu se trece sub tacere.
 Si cind o parere e foarte proasta, **caut raspunsul gazdei** sub ea. Aici il lamurea
 pe tot: reciful de linga mal e stricat de o furtuna, iar partea buna incepe mai
 incolo. Nici parerea, nici respingerea mea nu spuneau asta.
+
+---
+
+## Lista pe care o fac eu din etichete nu e lista. Fiecare lucru isi spune singur unde e (2026-12-30)
+
+Mihai: *"poti repeta acest proces cu toate pensiunile in mansuar si kri sa fiu sigur ca nu ai
+gresit sau omis vreo pensiune okay, si ai cautat si pe booking sau alte surse ?"*
+
+Bine ca a cerut. Grupasem pensiunile pe insule dupa etichete dintr-un snapshot vechi
+("North coast", "South coast", "West end") si iesisera trei feluri de greseli deodata:
+Ransiwor si Blacktip stateau in tabelul lui Mansuar desi sint pe Pulau Ransiwor, Merpati
+la fel desi e pe Pulau Merpati, iar de pe Kri lipseau Delvin, Lumba Lumba, Mangkur Kodon
+si Yenbuba. Kri are 17 pensiuni si Mansuar 9, nu cite credeam eu.
+
+**Nici lista oficiala pe insula a site-ului nu e completa** - pe pagina `/location/kri/`
+lipsesc patru care scriu Kri in titlul propriei pagini. Deci nicio lista gata facuta nu
+tine loc de verificare.
+
+Regula: cind grupez lucruri pe un criteriu (insula, cartier, marca), **iau criteriul din
+pagina fiecarui lucru in parte**, nu dintr-o lista sau o eticheta de altundeva. Pentru
+pensiuni, din titlul paginii: *"Delvin Homestay: Raja Ampat accommodation **on Kri Island**"*.
+Lista verificata asa sta acum in `tools/raja-ampat/recif.js`, cu data.
+
+---
+
+## Putine pareri inseamna ca e noua, nu ca e proasta (2026-12-30, aceeasi zi)
+
+Mihai: *"poate unele pensiuni sunt mai noi si de asta au pareri mai putine dar poate sunt
+mai faine"*.
+
+Avea dreptate. Clasasem dupa numarul de pareri si lasasem sase pensiuni complet pe dinafara
+fiindca n-aveau niciuna in ce strinsesem eu. Citite paginile lor: Moana are sase pareri,
+toate bune, sta linga pontonul Sawandarek - locul pe care oaspetii altor pensiuni il numesc
+cel mai bun la care au facut snorkel - si costa 65 de euro. N-o avusesem in nicio comparatie.
+
+Regula: inainte sa las deoparte ceva fiindca are putine pareri, **citesc de cind exista** si
+caut un semn care nu depinde de vechime. La pensiuni, asociatia pune pe pagina fiecareia,
+la *Features*, eticheta "Good house reef" - semnul ei, nu al oaspetilor - iar la Tanjung
+Mansuar si Nyanderos nu o pune, ceea ce se potriveste exact cu parerile lor impartite.
+Si verific pe Booking: Moria are acolo 28 de pareri, nu 10, iar Nyanderos are 4 desi pe
+site-ul asociatiei n-are niciuna.
+
+Si inca ceva gasit acolo: **Booking vinde si pensiuni pe care asociatia le-a scos** cu
+scrisul "pensiunea nu indeplineste standardele" (Mambetron, Yenkoranu). Booking nu verifica
+nimic; asociatia verifica.
