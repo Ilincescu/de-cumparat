@@ -452,3 +452,33 @@ Planespotters, Airfleets si Flightera cer verificare de browser si nu s-au desch
 vede pe Flightradar24 cu citeva zile inainte, cautind `JT940`. Daca iese MAX si nu
 vrei, alternativele care ajung tot vineri dimineata sint Sriwijaya Air (07:00, 187 €
 de om, **15 kg** cala) si Batik Air.
+
+## Preturile reverificate pe 30 decembrie 2026, si cine e de fapt cel ieftin
+
+Mihai: "cat era biletul in care ajungem joi dimineata ? si era lion cel care ajungeai
+vineri dimineata sau alta companie, parca era mai ieftin cu 170 de euro pentru
+amandaoi daca ajungeam vineri dimineta".
+
+**Cel ieftin care ajunge vineri nu e Lion, e Sriwijaya.** Lion costa la fel si joi si
+vineri. Curs: 1 € = 19.694,42 rupii, Banca Centrala Europeana, 29 decembrie 2026.
+
+| Zborul | Ajunge | Bagaj | De om | Pentru doi |
+|---|---|---|---|---|
+| **Garuda**, direct, Boeing 737-800 | **joi** 06:20 | 23 kg | 270 € | **540 €** (2.887 lei) |
+| **Batik**, direct, Airbus A320 | **joi** 06:30 | 20 kg | 269 € | **539 €** (2.881 lei) |
+| **Lion `JT940`** (pleaca miercuri 21:30) | **joi** 06:00 | 10 kg | 229 € | **458 €** (2.448 lei) |
+| Lion `JT940` (pleaca joi 21:30) | vineri 06:00 | 10 kg | 229 € | 458 € (2.448 lei) |
+| **Sriwijaya** | vineri 07:00 | 15 kg | 187 € | **375 €** (2.003 lei) |
+
+- Garuda(joi) − **Sriwijaya**(vineri) = **165 €**. Asta e cifra lui de 170 €.
+- Garuda(joi) − Lion(vineri) = 82 €. **Deci Lion nu e varianta ieftina**, nici pe joi
+  nici pe vineri.
+- Varianta cea mai ieftina care ajunge **joi dimineata**, la timp de feribotul de
+  09:00, ramine **Lion `JT940`, 458 €**, cu 82 € sub Garuda - dar cu 10 kg de cala in
+  loc de 23.
+
+**Garuda zboara Boeing 737-800, scrie pe pagina de bilete.** Batik zboara Airbus
+A320. Deci intrebarea cu MAX nu se pune la niciuna dintre cele doua directe.
+
+Fata de 27 decembrie, Garuda a scazut de la 5.351.720 la 5.315.020 rupii (272 € ->
+270 € de om). Restul sint neschimbate.
