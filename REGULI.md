@@ -1792,3 +1792,75 @@ chinui.
 dupa.** Trei raspunsuri la rind au dat trei ordini diferite (coral, apa mica,
 curent) fiindca de fiecare data masura o alegeam eu. Pentru orice activitate
 fizica - inot, drumetie, urcat - intreb de la inceput cit de bine o face.
+
+## Culoarea de pe harta din satelit nu bate ce scriu oamenii care au inotat acolo (2026-12-30)
+
+Scrisesem pe pagina ca la Yenros "apa se adinceste repede" si ca "n-are platoul
+lat de apa mica pe care il cauti". **Gresit.** Luasem asta de pe culoarea apei
+din imaginea din satelit. Din cele 190 de pareri, opt vorbesc despre adincime,
+si spun altceva:
+
+- "Yenros has good house reef right from the beach, you only have to be a bit
+  cautious at low tide as the coral begins in quite shallow water."
+- "Anemones and nemos are in shallow water around the bungalow also."
+
+**Coralul e in apa mica, de la plaja.** Fisia e mai ingusta decit la Kri, dar
+apa mica e acolo.
+
+**Regula: cind am si poze din satelit si pareri scrise de oameni care au fost
+in apa, parerile bat poza.** Imaginea arata adincimea si fundul, nu ce vezi cind
+intri. O citire a mea de pe o imagine nu e dovada cind exista marturii directe.
+
+## De ce Gam si nu Kri (2026-12-30)
+
+Mihai: "dar de ce in gam si nu in kri sau alt loc unde este apa mai mica", apoi
+"nu doar kri, sau mansuar ? sau altele".
+
+**Pe Kri apa mica si curentul vin la aceeasi ora.** Un oaspete de la Junior, pe
+coasta de nord: "beware low tide currents: the top reef on both sides of
+Ransiwor island is covered by really shallow water at low tide, with a strong
+north-east to south[-west current]". La Byuk Beya: la reflux apa e prea mica si
+"it is easier to walk up to a dive centre further up and snorkel from their
+jetty".
+
+**Si coralul din apa mica de pe Kri e tocmai cel distrus:** "As in many places
+around Kri and Mansuar the reef in the shallows is mainly destroyed or
+recovering from prior destruction" (Delvin). Deci platoul lat da mai mult
+spatiu ca sa vezi mai putin.
+
+**Toate zonele, numarate pe pareri** (cite pareri scriu ca a fost tare,
+periculos sau greu de inotat):
+
+| Pensiunea | Unde | Pareri | Se pling de curent |
+|---|---|---|---|
+| Yenros | estul Gam | 190 | **0** |
+| Korain | Friwen | 25 | **0** |
+| Sawedi | sudul Mansuar | 64 | **0** |
+| Raja Ampat Sunrise | Fam | 74 | 0 |
+| Biryei | Birie | 108 | 0 |
+| Warimpurem | linga Waisai | 163 | 0 |
+| Tanjung Mansuar | capul Mansuar | 83 | 1 (si 3 spun ca nu e) |
+| Yenanas Paradise | Gam | 62 | 1 (si 1 spune ca nu e) |
+| Kayafyof | Arborek | 73 | **3** |
+| Junior + vecinii | nordul Kri | 41+102+91 | 4 |
+| Lagoon | Rufas | 142 | 4 |
+| Beser Bay | sudul Gam | 215 | 2, plus 6 pling de reflux |
+| Mandarin | sudul Gam | 266 | **10** |
+| Kordiris | sudul Gam | 256 | **12** |
+
+**Gasit abia acum: Korain, pe insula Friwen, la 1,4 km de Yenros, 53 €.** Din 25
+de pareri niciuna nu se pling de curent, si una spune exact ce cauta el: "In
+front of the bungalows there is a beautiful reef with a very light current
+(easy)." Si forma de fund potrivita: "The shallow coral is followed by a sandy
+slope into the deep where larger animals can be seen as the visibility is
+excellent."
+
+**Atentie, doua insule cu nume asemanatoare:** cercetarea pe teren a cercetat
+**Friwinbonda** (-0.4781, 130.6973) si a gasit-o degradata. **Friwen**
+(-0.4730, 130.6913) e alta insula, la 900 de metri, si n-a cercetat-o nimeni.
+Verificat cu Nominatim pe 2026-12-30.
+
+**Regula: cind ma intreaba "de ce X si nu Y", raspund pe toate, nu doar pe Y.**
+A trebuit sa intrebe de doua ori ("nu doar kri, sau mansuar ? sau altele") ca sa
+ma uit la toate zonele. Daca am datele pentru 85 de pensiuni, tabelul le
+cuprinde pe toate de prima data.
