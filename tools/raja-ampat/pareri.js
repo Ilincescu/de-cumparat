@@ -53,6 +53,17 @@ function zonaLui(nume) {
 // ---------------------------------------------------------------- ce cautam in text
 // Fiecare masura are vorbele care o aprind. Le tinem aici, intr-un singur loc,
 // ca sa se vada din ce iese fiecare numar.
+// Numele pensiunii se scoate din text inainte de numaratoare.
+// Nascuta din 2026-12-30: "Dugong Homestay" era numarat drept dugong vazut in apa,
+// si scotea Batanta pe primul loc la animale mari (52,9%, din 85 de pareri ale ei).
+function faraNume(p) {
+  let t = p.text || '';
+  for (const w of (p.cazare || '').split(/\s+/)) {
+    if (w.length > 3) t = t.split(new RegExp('\\b' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\const MASURI') + '\\b', 'gi')).join(' ');
+  }
+  return t;
+}
+
 const MASURI = {
   curentTare: /(strong current|stong current|powerful current|ripping current|current[s]? (?:is|was|are|were|can be|could be) (?:very )?(?:strong|powerful)|fight(?:ing)? (?:with |against )?the current|swept|carried away|be careful (?:of|with) the current|beware of (?:the )?(?:very )?(?:strong|powerful)|hard to swim|difficult to swim)/i,
   curentSlab: /(no current|without (?:strong )?current|little in the way of current|current[s]? (?:is|was|are|were) (?:not )?(?:very )?(?:mild|gentle|weak|calm|light|slight)|never very strong|hardly any current|current.{0,20}\(easy\))/i,
@@ -120,7 +131,7 @@ function raport(c) {
     peZona[z] = peZona[z] || { pareri: 0, surse: {}, cazari: new Set() };
     const g = peZona[z];
     g.pareri++; g.surse[p.sursa] = (g.surse[p.sursa] || 0) + 1; g.cazari.add(p.cazare);
-    const m = masoara(p.text);
+    const m = masoara(faraNume(p));
     for (const [k, v] of Object.entries(m)) g[k] = (g[k] || 0) + v;
   }
   const randuri = Object.entries(peZona).map(([zona, g]) => {

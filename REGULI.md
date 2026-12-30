@@ -2024,3 +2024,38 @@ Pe acelasi cintar, curentul: Kri 12 avertismente din 1.298 (0,9%), Gam est 0 din
 La 250 de pareri, 0,9% ar da vreo doua - deci zero in loc de doua **e un semn slab,
 nu o dovada**. Am prezentat-o mai tare decit e.
 
+
+## Masor ce ii pasa lui, nu ce e usor de masurat (2026-12-30)
+
+Mihai: "imi plac mult pesti deci e suepr daca lauda pestii si altele pe kri".
+
+Tot ce construisem impotriva lui Kri masura **coralul**. El se uita la pesti. Si
+raportul pe care il foloseam ca dovada spune singur, la Yenbuba-Cape Mansuar:
+*"asta e naspa **din perspectiva coralului** - dar hei, asta e unghiul pentru care
+cititi rapoartele astea, nu?"*. La Cape Kri (24 dec) scrie *"mortalitate activa,
+albire si boala peste tot, **desi biomasa de peste e mare**"*, iar la Kri South
+*"viata piscicola era foarte bogata"*.
+
+**Regula: inainte de orice clasament, intreb ce masoara sursa si daca aia e ce il
+intereseaza pe el.** O sursa buna care masoara altceva nu e dovada, e schimbare de
+subiect.
+
+Clasamentul pe **pesti** (la suta de pareri): Gam est 46,0 si Mansuar 45,9 in frunte,
+**Kri al saptelea din opt, 27,7** - dar diferenta e mult mai mica decit la coral, iar
+Kri are cele mai multe pareri din toate.
+
+**Notele date de autor pe regiuni:** North Raja, West Waigeo si Fam sint toate
+"excelent - slab"; **Dampier est (Kri, Mansuar) e singura "bun - slab"**. La Fam,
+care e in plan 11-14 februarie, scrie ca se vede cel mai bine **prin scufundari in
+apa mica**, nu snorkeling, si rezistenta e mica.
+
+**Sursa noua, stiintifica:** Scientific Reports 2026, reciful de la Yenbuba (linga
+Kri): decembrie 2024 peste 70% colonii albite, noiembrie 2025 sub 20%, revenire.
+**Dar la 20-30 m adincime** - adincime de scufundare. Raf a masurat platoul si partea
+de sus, adica unde ar inota el. **Nu se contrazic, au masurat adincimi diferite.**
+
+**Doua bug-uri in `tools/raja-ampat/pareri.js`, reparate azi:** numele pensiunii era
+numarat ca observatie ("Dugong Homestay" = dugong vazut, scotea Batanta prima cu
+52,9% animale mari din 85 de pareri) - acum `faraNume()` il scoate din text inainte
+de numaratoare. Si Yenbuba e **pe Kri**, nu pe Mansuar - asociatia o scrie in titlul
+paginii ei; scosesem gresit 228 de pareri din Kri.
