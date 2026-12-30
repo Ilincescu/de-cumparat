@@ -1734,3 +1734,61 @@ una.
 pe bucati si spun ce acopera fiecare.** "Degradat" pus pe tot Kri dintr-o
 singura sectiune citita e o generalizare pe care el a prins-o imediat. Si
 spun ce NU acopera sursa, nu doar ce acopera.
+
+## Mihai nu e inotator bun, deci curentul bate coralul (2026-12-30)
+
+Mihai: "nu sunt asa bun inotator asa ca e dezavantaj curentul , e asa de mare
+curentul ?"
+
+**Asta e un criteriu de siguranta si trece inaintea coralului si a apei mici.**
+Il scriu aici fiindca schimba orice clasament facut de acum incolo.
+
+Ce scrie asociatia, in pagina lor despre sanatate si siguranta
+(stayrajaampat.com/.../raja-ampat-health-and-medical-faq/):
+
+> "Raja Ampat's tides create extremely strong currents in some locations.
+> These can be very close to the beach in some cases and nowhere in Raja
+> Ampat is completely free of them. Some currents are obvious, others can be
+> invisible until you realise you're moving quickly relative to the shore.
+> **The strongest currents are impossible to swim against, regardless of your
+> ability or whether you are wearing fins or not.**"
+
+Si ce e de facut:
+
+> "If you are not a confident swimmer and are not swimming/snorkelling with a
+> boat nearby, then it's safest to only enter the water on the slack of the
+> tide." Plus: "Never swim alone."
+
+**Schimbarea mareei pica bine peste orele de aici:** apa e mare intre 9 si 12
+dimineata, deci schimbarea de dimineata inseamna in acelasi timp apa cea mai
+adinca, curentul cel mai slab si lumina cea mai buna.
+
+**Loc cu loc, din pareri (citite propozitie cu propozitie, nu pe parere
+intreaga):**
+
+- **Yenros, Gam - cel mai bun.** Din 190 de pareri, niciuna nu se pling de
+  curent. "the current runs along the coast, not out to sea and is never very
+  strong"; "seemed a lot more protected from currents than the other places we
+  went which made it far more accessible at all tides"; "I felt very safe
+  because they first check the current before they let you go into the water".
+  **Un curent paralel cu malul te plimba pe linga plaja; unul care trage spre
+  larg e cel periculos.**
+- **Yenanas Paradise, Gam:** "there is very little in the way of currents";
+  "the sea was mostly calm, without strong current, so it was safe for
+  snorkelling".
+- **Kayafyof, Arborek - nu.** "currents can be very strong at certain tides
+  which made it hard work"; "Beware of the very powerful current that changes
+  direction depending on the tides".
+- **Kordiris, sudul Gam - nu.** "the house reef is not that good, and there
+  are strong currents just beyond."
+- **Beser Bay, sudul Gam - nu.** "beware of strong currents that occur
+  depending on the tides."
+
+**Deci ramine Gam, la Yenros** - de data asta pentru un motiv al lui, nu al
+meu. Un recif mai slab in care inoti calm bate un recif bun in care te
+chinui.
+
+**Regula: intreb ce poate si ce ii place inainte sa fac clasamentul, nu
+dupa.** Trei raspunsuri la rind au dat trei ordini diferite (coral, apa mica,
+curent) fiindca de fiecare data masura o alegeam eu. Pentru orice activitate
+fizica - inot, drumetie, urcat - intreb de la inceput cit de bine o face.
