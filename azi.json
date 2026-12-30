@@ -1,16 +1,16 @@
 {
- "generat": "2026-12-29 09:19",
- "de_la": "2026-12-28",
- "pana_la": "2026-12-29",
- "case_noi": 14,
- "case_trec": 3,
+ "generat": "2026-12-30 09:02",
+ "de_la": "2026-12-29",
+ "pana_la": "2026-12-30",
+ "case_noi": 1,
+ "case_trec": 0,
  "din_rezerva": true,
  "din_tot_lista": true,
  "masini_din_rezerva": true,
- "ap_noi": 0,
+ "ap_noi": 2,
  "ap_trec": 0,
  "ap_din_rezerva": false,
- "chirii_din": "2026-12-29",
+ "chirii_din": "2026-12-30",
  "apartamente": [
   {
    "alte": [
@@ -54,7 +54,7 @@
    "creat": "2024-08-22",
    "chirie": 350,
    "chirie_din": "oras",
-   "chirie_n": 63,
+   "chirie_n": 62,
    "chirie_mp": [
     31,
     41
@@ -95,7 +95,7 @@
    "creat": "2026-08-17",
    "chirie": 400,
    "chirie_din": "Centrul Istoric",
-   "chirie_n": 11,
+   "chirie_n": 12,
    "chirie_mp": [
     32,
     48
@@ -119,9 +119,9 @@
   {
    "nume": "Storia",
    "pentru": "case",
-   "cand": "2026-12-29 09:07",
+   "cand": "2026-12-30 08:53",
    "ce": "case și apartamente în orașul Sibiu, sub 250.000 €",
-   "gasite": 1270,
+   "gasite": 1275,
    "potrivite": 234,
    "stare": "azi",
    "veche": false
@@ -129,10 +129,10 @@
   {
    "nume": "Autovit",
    "pentru": "mașini",
-   "cand": "2026-12-29 09:08",
+   "cand": "2026-12-30 08:55",
    "ce": "2020+, sub 17500 €, sub 100000 km, toată țara",
-   "gasite": 2525,
-   "potrivite": 391,
+   "gasite": 2512,
+   "potrivite": 389,
    "stare": "azi",
    "veche": false
   }
@@ -159,7 +159,7 @@
   "https://www.azura-estate.ro/casa-vila-3-camere-de-vanzare-tiglari-sibiu-cp3236391/"
  ],
  "punctaje": {
-  "din": 16,
+  "din": 15,
   "case": {
    "IDJfcc": {
     "s": 82,
@@ -257,23 +257,15 @@
     "m": [],
     "aceeasi": "https://www.storia.ro/ro/oferta/cas-4-camere-guteria-sibiu-146-mp-teren-326-mp-IDI2JG"
    },
-   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-3-camere-275493759": {
-    "s": 62,
+   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-sub-arini-3-camere-276201301": {
+    "s": 60,
     "loc": 3,
     "top": 3,
     "m": []
    },
-   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-sub-arini-3-camere-276201301": {
-    "s": 60,
-    "loc": 4,
-    "top": null,
-    "m": [
-     "preț cu comision mai mare (−2 puncte)"
-    ]
-   },
    "https://www.facebook.com/groups/673147667311690/posts/1795097015116744/": {
     "s": 59,
-    "loc": 5,
+    "loc": 4,
     "top": null,
     "m": [
      "168 mp utili, peste 160 (−15 puncte)"
@@ -281,7 +273,7 @@
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-mobilata-2-camere-276147340": {
     "s": 59,
-    "loc": 6,
+    "loc": 5,
     "top": null,
     "m": [
      "curte ~104 mp, sub 150 (−18 puncte)"
@@ -289,7 +281,7 @@
    },
    "IDJAse": {
     "s": 56,
-    "loc": 7,
+    "loc": 6,
     "top": null,
     "m": [
      "66 mp utili, sub 70 (−11 puncte)",
@@ -298,7 +290,7 @@
    },
    "IDJAX3": {
     "s": 56,
-    "loc": 7,
+    "loc": 6,
     "top": null,
     "m": [
      "66 mp utili, sub 70 (−11 puncte)",
@@ -308,25 +300,23 @@
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-3-camere-262683078": {
     "s": 56,
-    "loc": 8,
+    "loc": 7,
     "top": null,
     "m": [
-     "preț pe metru, cu comision, mai mare: 2.678 €/mp (−5 puncte)",
-     "preț cu comision mai mare (−1 punct)"
+     "preț pe metru, cu comision, mai mare: 2.678 €/mp (−5 puncte)"
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-4-camere-271227357": {
     "s": 53,
-    "loc": 9,
+    "loc": 8,
     "top": null,
     "m": [
-     "curte ~725 mp, peste 450 (−12 puncte)",
-     "preț cu comision mai mare (−1 punct)"
+     "curte ~725 mp, peste 450 (−12 puncte)"
     ]
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-5-camere-248802588": {
     "s": 52,
-    "loc": 10,
+    "loc": 9,
     "top": null,
     "m": [
      "240 mp utili, peste 160 (−15 puncte)",
@@ -335,7 +325,7 @@
    },
    "https://www.imobiliare.ro/oferta/casa-de-vanzare-sibiu-lupeni-2-camere-276334039": {
     "s": 46,
-    "loc": 11,
+    "loc": 10,
     "top": null,
     "m": [
      "66 mp utili, sub 70 (−11 puncte)",
@@ -344,48 +334,44 @@
    },
    "IDEpQI": {
     "s": 44,
-    "loc": 12,
+    "loc": 11,
     "top": null,
     "m": [
      "50 mp utili, sub 70 (−11 puncte)",
-     "preț pe metru, cu comision, mai mare: 4.590 €/mp (−5 puncte)",
-     "preț cu comision mai mare (−2 puncte)"
+     "preț pe metru, cu comision, mai mare: 4.590 €/mp (−5 puncte)"
     ]
    },
    "https://www.maac.ro/casa-vila-2-camere-de-vanzare-piata-cluj-sibiu-cp2650412/": {
     "s": 44,
-    "loc": 13,
+    "loc": 12,
     "top": null,
     "m": [
      "50 mp utili, sub 70 (−11 puncte)",
-     "preț pe metru, cu comision, mai mare: 4.590 €/mp (−5 puncte)",
-     "preț cu comision mai mare (−2 puncte)"
+     "preț pe metru, cu comision, mai mare: 4.590 €/mp (−5 puncte)"
     ]
    },
    "IDJyVW": {
     "s": 32,
-    "loc": 14,
+    "loc": 13,
     "top": null,
     "m": [
      "curte ~133 mp, sub 150 (−18 puncte)",
-     "Cartierul Arhitecților: trafic și aglomerație (−15 puncte)",
-     "preț cu comision mai mare (−1 punct)"
+     "Cartierul Arhitecților: trafic și aglomerație (−15 puncte)"
     ]
    },
    "IDJyDD": {
     "s": 32,
-    "loc": 14,
+    "loc": 13,
     "top": null,
     "m": [
      "curte ~133 mp, sub 150 (−18 puncte)",
-     "Cartierul Arhitecților: trafic și aglomerație (−15 puncte)",
-     "preț cu comision mai mare (−1 punct)"
+     "Cartierul Arhitecților: trafic și aglomerație (−15 puncte)"
     ],
     "aceeasi": "https://www.storia.ro/ro/oferta/casa-mobilata-117-mp-utili-curte-proprie-arhitectilor-IDJyVW"
    },
    "IDFPwD": {
     "s": 31,
-    "loc": 15,
+    "loc": 14,
     "top": null,
     "m": [
      "curte ~112 mp, sub 150 (−18 puncte)",
@@ -395,12 +381,47 @@
    },
    "https://www.maac.ro/casa-vila-2-camere-de-vanzare-ultracentral-sibiu-cp2850584/": {
     "s": 31,
-    "loc": 16,
+    "loc": 15,
     "top": null,
     "m": [
      "curte ~112 mp, sub 150 (−18 puncte)",
      "55 mp utili, sub 70 (−11 puncte)",
      "preț pe metru, cu comision, mai mare: 2.392 €/mp (−3 puncte)"
+    ]
+   },
+   "IDJBAf": {
+    "s": 74,
+    "scoasa": true,
+    "m": [
+     "în afara orașului",
+     "două corpuri, duplex sau garsonieră"
+    ]
+   },
+   "IDJByP": {
+    "s": 45,
+    "scoasa": true,
+    "m": [
+     "curte comună",
+     "două corpuri, duplex sau garsonieră",
+     "curte ~61 mp, sub 100"
+    ]
+   },
+   "IDJtss": {
+    "s": 51,
+    "scoasa": true,
+    "m": [
+     "două corpuri, duplex sau garsonieră",
+     "peste 230.000 €",
+     "curte ~20 mp, sub 100"
+    ]
+   },
+   "IDJBrd": {
+    "s": 72,
+    "scoasa": true,
+    "m": [
+     "în afara orașului",
+     "nefinisată",
+     "două corpuri, duplex sau garsonieră"
     ]
    },
    "IDJBq9": {
@@ -501,15 +522,6 @@
      "clădire comună (apartament la casă sau etaj de vilă)",
      "nefinisată",
      "două corpuri, duplex sau garsonieră"
-    ]
-   },
-   "IDJtss": {
-    "s": 51,
-    "scoasa": true,
-    "m": [
-     "două corpuri, duplex sau garsonieră",
-     "peste 230.000 €",
-     "curte ~20 mp, sub 100"
     ]
    },
    "IDJzhO": {
@@ -677,7 +689,7 @@
     "m": [
      "curte comună",
      "două corpuri, duplex sau garsonieră",
-     "curte ~17 mp, sub 100"
+     "curte ~61 mp, sub 100"
     ]
    },
    "IDJtnC": {
@@ -786,7 +798,7 @@
     ]
    },
    "IDJoaz": {
-    "s": 71,
+    "s": 72,
     "scoasa": true,
     "m": [
      "în afara orașului",
@@ -975,14 +987,6 @@
      "e în lista ta de respinse"
     ]
    },
-   "IDJ2hG": {
-    "s": 64,
-    "scoasa": true,
-    "m": [
-     "în afara orașului",
-     "două corpuri, duplex sau garsonieră"
-    ]
-   },
    "IDJ1Aj": {
     "s": 36,
     "scoasa": true,
@@ -1117,13 +1121,6 @@
      "e în lista ta de respinse (în alt anunț al aceleiași case)"
     ]
    },
-   "IDIII7": {
-    "s": 42,
-    "scoasa": true,
-    "m": [
-     "curte ~85 mp, sub 100"
-    ]
-   },
    "IDIHFT": {
     "s": 64,
     "scoasa": true,
@@ -1139,7 +1136,7 @@
     ]
    },
    "IDIGFC": {
-    "s": 71,
+    "s": 72,
     "scoasa": true,
     "m": [
      "în afara orașului",
@@ -1438,14 +1435,6 @@
     "scoasa": true,
     "m": [
      "e în lista ta de respinse"
-    ]
-   },
-   "IDHLJz": {
-    "s": 54,
-    "scoasa": true,
-    "m": [
-     "curte comună",
-     "curte ~0 mp, sub 100"
     ]
    },
    "IDHKlr": {
@@ -2187,6 +2176,13 @@
    },
    "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-4-camere-275493806": {
     "s": 67,
+    "scoasa": true,
+    "m": [
+     "e în lista ta de respinse"
+    ]
+   },
+   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-3-camere-275493759": {
+    "s": 62,
     "scoasa": true,
     "m": [
      "e în lista ta de respinse"
@@ -3043,13 +3039,6 @@
      "peste 230.000 €"
     ]
    },
-   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-3-camere-276329415": {
-    "s": 65,
-    "scoasa": true,
-    "m": [
-     "e în lista ta de respinse"
-    ]
-   },
    "https://www.imobiliare.ro/oferta/duplex-de-vanzare-sibiu-turnisor-3-camere-276323168": {
     "s": 48,
     "scoasa": true,
@@ -3096,6 +3085,13 @@
      "anunțul nu scrie terenul"
     ]
    },
+   "https://www.facebook.com/groups/673147667311690/posts/1786721059287673/": {
+    "s": 58,
+    "scoasa": true,
+    "m": [
+     "anunțul nu scrie mp utili"
+    ]
+   },
    "https://www.facebook.com/groups/673147667311690/posts/1806458200647292/": {
     "s": 25,
     "scoasa": true,
@@ -3103,6 +3099,14 @@
      "două corpuri, duplex sau garsonieră",
      "peste 230.000 €",
      "anunțul nu scrie mp utili"
+    ]
+   },
+   "https://www.facebook.com/marketplace/item/1508396641399005/": {
+    "s": 27,
+    "scoasa": true,
+    "m": [
+     "anunțul nu scrie mp utili",
+     "anunțul nu scrie terenul"
     ]
    }
   }
@@ -3138,12 +3142,12 @@
      "creat": "2026-09-07"
     },
     {
-     "pret": 223700,
+     "pret": 223000,
      "url": "https://www.storia.ro/ro/oferta/casa-cu-4-camere-teren-325-mp-si-garaj-sibiu-gusterita-IDIRWD",
      "creat": "2026-10-13"
     },
     {
-     "pret": 223700,
+     "pret": 223000,
      "url": "https://www.storia.ro/ro/oferta/casa-individuala-noua-117-2-mp-utili-garaj-si-gradina-gusterita-IDIRWm",
      "creat": "2026-10-13"
     },
@@ -3156,11 +3160,6 @@
      "pret": 223700,
      "url": "https://www.storia.ro/ro/oferta/casa-individuala-renovata-4-camere-garaj-si-curte-proprie-gusterita-IDJht8",
      "creat": "2026-11-18"
-    },
-    {
-     "pret": 223700,
-     "url": "https://www.storia.ro/ro/oferta/casa-individuala-cu-4-camere-si-teren-300-mp-gusterita-sibiu-IDJibH",
-     "creat": "2026-11-19"
     },
     {
      "pret": 223700,
@@ -3212,20 +3211,20 @@
    "scor": 82
   },
   {
-   "pret": 170000,
-   "mpu": 80,
-   "curte": 264,
+   "pret": 225000,
+   "mpu": 104,
+   "curte": 218,
    "curte_sigura": false,
-   "teren": 320,
+   "teren": 291,
    "demisol": false,
-   "zona": "Lazaret",
-   "creat": "2026-10-17",
+   "zona": "Centrul Istoric",
+   "creat": "2026-11-13",
    "sursa": "imobiliare",
    "repostat": false,
    "alte": [],
-   "titlu": "Casa individuala de Vanzare in Sibiu, 80 mp utili, teren de 320 mp",
-   "url": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-3-camere-275493759",
-   "scor": 62
+   "titlu": "Casă individuală,aproape de Parcul Sub Arini|Teren 291 mp |Comision 0%",
+   "url": "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-sub-arini-3-camere-276201301",
+   "scor": 60
   }
  ],
  "masini": [
