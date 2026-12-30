@@ -11,7 +11,24 @@ Cere-i lui Mihai sa opreasca VPN-ul si nu rula scanarea pana nu iesi prin Digi.
 
 INAINTE de update.js, scoate cu browserul (Playwright) casele din cele doua
 surse care dau 403 la un GET si salveaza-le in tools/externe/. update.js le ia
-singur pe cele salvate azi:
+singur pe cele salvate azi.
+
+PASII a)-g) SUNT SCRISI IN tools/browser/ (2026-12-30, fusesera retastati in
+fiecare sesiune). browser_run_code_unsafe cu filename, apoi salvezi din window cu
+browser_evaluate si filename; ce salvezi si unde scrie in capul fiecarui fisier:
+ - tools/browser/olx.js: a) + d), ~1 minut
+ - tools/browser/imobiliare.js: e) + b), apoi 2-3 deschideri. Prima deschidere e
+   pentru casa imobiliare.ro din top care n-are poze vazute, nu pentru una noua
+   (2026-12-30: casa din Lazaret, locul 3, avea igrasie in poze). Pozele se
+   descarca apoi cu node de pe i.roamcdn.net, care nu da 403. Textul deschis se
+   ADAUGA la desc, nu il inlocuieste: cel mai lung bloc poate fi reclama agentiei
+ - tools/browser/facebook.js, apoi facebook-descrieri.js pana da ramase: 0
+   (~130 de anunturi in ~12 minute): c) + f)
+ - tools/browser/facebook-grup.js pana da gata: 8, apoi
+   node tools/browser/facebook-grup-proceseaza.js: g)
+Verifica numerele intoarse fata de raportul de ieri. Textele de mai jos explica
+de ce sunt scrise asa si ce faci cand un site s-a schimbat.
+Daca curl la ipinfo cere aprobare, deschide https://ipinfo.io/json cu browserul.
 
  a) OLX -> tools/externe/olx-raw.json
     browser_navigate la
@@ -171,12 +188,12 @@ singur pe cele salvate azi:
     2026-10-26, 2 cu mp scris) - daca nu merge, sari peste.
  g) Grup Facebook de case Sibiu -> tools/externe/facebook-grup-raw.json
     https://www.facebook.com/groups/673147667311690/
-    2026-12-29: browser_run_code_unsafe cu filename tools/externe/fb-grup.js
+    browser_run_code_unsafe cu filename tools/browser/facebook-grup.js
     (pagina + cele 7 cartiere, ~3 minute pe apel, il rulezi pana are gata: 8),
     apoi browser_evaluate "() => window.__fg" cu filename
-    tools/externe/fb-grup-brut.json si node tools/externe/fb-grup-proceseaza.js.
-    Doua scripturi sunt in tools/externe/ (nu in git): daca lipsesc, scrie-le din
-    nou dupa pasii de mai jos.
+    tools/externe/fb-grup-brut.json si node tools/browser/facebook-grup-proceseaza.js.
+    Numarul de postari variaza mult (485 pe 2026-12-29, 236 pe 2026-12-30):
+    conteaza sa fie citite cele de dupa rularea trecuta, uita-te la date.
     Mihai, 2026-12-26: "salveaza si locul asta de cautat". Acolo posteaza
     pagina "Listari case Sibiu"
     (https://www.facebook.com/groups/673147667311690/user/61565829146479/),
