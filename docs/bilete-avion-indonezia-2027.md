@@ -399,3 +399,56 @@ Garuda face același drum în trei ore. Cei 40 de euro costă o zi întreagă.
 - Traveloka pe 20 februarie s-a încărcat doar pe jumătate, și a dat 403 la prima încercare.
 - Site-ul Garuda nu s-a deschis, ca și data trecută.
 - Google Flights și Skyscanner, neverificate.
+
+## Zborul Lion Air de vineri dimineata: numarul si ce avion e (verificat 2026-12-30)
+
+Mihai: "zborul in care ajung dimineaat vineri de la lion vreau linkul la el si este
+cu avion max ?"
+
+**Zborul e `JT940`**, acelasi numar pe amindoua bucatile, citit de pe pagina de
+rezervare:
+
+| | |
+|---|---|
+| Joi 4 februarie, **21:30** | Jakarta CGK, terminalul 1B |
+| Vineri 5 februarie, **00:55** | ajunge la Makassar (UPG) |
+| escala | **1 h 45 min** |
+| Vineri 5 februarie, **02:40** | pleaca din Makassar |
+| Vineri 5 februarie, **06:00** | Sorong (Dominique Edward Osok) |
+
+6 h 30 min in total. Cabina 7 kg, cala **10 kg**. **4.506.909 Rp = 229 €** de
+persoana (verificat: cautarea cu 1 adult si cea cu 2 adulti dau aceeasi cifra, deci
+e pret de om), **458 € pentru amindoi** (2.450 lei). Curs: 1 € = 19.694,42 rupii,
+Banca Centrala Europeana, 29 decembrie 2026.
+
+Link: [tiket.com, 4 februarie 2027](https://www.tiket.com/id-id/flights/search?d=CGK&dType=AIRPORT&a=SOQ&aType=AIRPORT&class=economy&adult=2&child=0&infant=0&type=depart&date=2027-02-04&sort=cheapest)
+
+**Mai e un Lion Air care ajunge tot la 06:00**, la 22:00 din Jakarta, cu escala de
+numai 1 h 15 min, dar costa 4.715.909 Rp = **239 €** de om. Cu 10 € mai scump si cu
+30 de minute mai putin de siguranta la escala.
+
+### E avion MAX?
+
+**Nu am gasit nicaieri un MAX pe ruta asta, si o dovada e sigura.** Dar tipul de
+avion pentru o zi aflata la 13 luni distanta **nu e inca repartizat**, deci nimeni
+nu poate raspunde definitiv acum.
+
+Ce se stie:
+
+- **JT944**, acelasi drum Makassar - Sorong, dar ziua, e listat **Boeing 737-900**
+  (737-900ER). Nu e MAX.
+- Pe **JT941**, drumul invers Sorong - Makassar - Jakarta, avionul vazut e
+  **PK-LJR**, un **Boeing 737-8GP**, numar de serie 37292, **primul zbor in aprilie
+  2012**. **Un avion care a zburat prima oara in 2012 nu are cum sa fie MAX** -
+  primul MAX a zburat abia in 2016. Asta e dovada sigura.
+- Trip.com si flightmapper dau bucata Makassar - Sorong din `JT940` ca **737-800**.
+
+**Ce nu s-a putut lamuri:** daca Lion Air mai are vreun MAX 8 in flota in 2026.
+Wikipedia scrie ca toate au fost mutate la Batik Air Malaysia, dar cu eticheta
+"lipseste sursa", iar un MAX 9 (`PK-LSP`) apare ca oprit din februarie 2026.
+Planespotters, Airfleets si Flightera cer verificare de browser si nu s-au deschis.
+
+**Cum se verifica inainte de plecare:** tipul apare in rezervare la cumparare, si se
+vede pe Flightradar24 cu citeva zile inainte, cautind `JT940`. Daca iese MAX si nu
+vrei, alternativele care ajung tot vineri dimineata sint Sriwijaya Air (07:00, 187 €
+de om, **15 kg** cala) si Batik Air.
