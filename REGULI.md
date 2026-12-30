@@ -1649,3 +1649,46 @@ pensiune, si scrie asta.
 **Regula: cind cifra e despre un loc anume, punctul e locul acela, nu mijlocul
 insulei.** Un "mijloc de insula" luat dintr-un nomenclator poate fi oriunde pe
 ea, si la Gam era pe cealalta coasta.
+
+## Apa mica e ce vrea, nu un cusur (2026-12-30)
+
+Mihai: "imi place apa mica ca sa pot vedea bine la snorkeling e ok apa mica".
+
+Eu tocmai ii scrisesem invers - ca platoul turcoaz lat din jurul insulelor Kri
+si Arborek e un cusur, fiindca la reflux ramine fara apa. Gresit pe criteriul
+lui. Peste apa mica lumina ajunge la fund si se intoarce, deci culorile ies,
+iar coralul ii e sub nas. Toate locurile faimoase de snorkeling de aici sint
+platouri de apa mica.
+
+Doua lucruri verificate care lamuresc tot:
+
+- **Platourile au intre 2 si 6 metri**, nu citiva centimetri (adincimile din
+  cercetarea pe teren din decembrie 2025: "upper fore reef slope starting at
+  ~3-4m deep", "a majority of the reef flat is only 4-6m deep", "a ~2m deep
+  reef flat"). Deci se pluteste la trei-patru metri deasupra coralului.
+- **Mareea urca sub un metru, si apa e mare dimineata.** Luata pentru Gam,
+  5-12 februarie 2026, din datele de mediu marin (open-meteo marine): intre 64
+  cm si 1,34 m, in medie 91 cm; doua ape mari si doua ape mici pe zi; apa mare
+  intre 9 si 12 dimineata si pe la 21-22, apa mica intre 15 si 19 si pe la
+  3-5.
+
+Deci un platou de 4 m la flux are 3 m la reflux - se inoata la fel. Problema
+cu refluxul nu e platoul, ci **fisia dintre plaja si platou**, unde un metru
+devine zece centimetri. Un ponton trece peste ea, si de asta au toate
+pensiunile de pe Kri si Arborek pontoane lungi.
+
+**Pe criteriul asta clasamentul se schimba iar:**
+- **Arborek, nord:** platou lat, coral "in general bun si felurit" - singurul
+  laudat din toate cele 42 de locuri - dar curent "de la foarte puternic la
+  moderat", si cazarile sint mai toate in sud, unde coralul e "jalnic". In
+  nord sint Adefiro (59 €, 22 pareri) si Kombrof Dive (47 €, 4 pareri).
+- **Kri, nord:** platoul cel mai lat din toate, dar coralul degradat dupa
+  2024.
+- **Gam, la Yenros:** fisie ingusta, apa se adinceste repede. Apa cea mai
+  laudata si cel mai usor de intrat, dar **n-are platoul lat pe care il
+  cauta**.
+
+**Regula: inainte de a numi ceva un cusur, intreb daca e un cusur pentru el.**
+Am luat "apa mica" drept problema fiindca asa o tratau plingerile din pareri,
+fara sa ma intreb ce cauta el. Trei raspunsuri la rind au dat trei ordini
+diferite tocmai fiindca masura venea de la mine, nu de la el.
