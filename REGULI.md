@@ -1609,3 +1609,43 @@ Cursul folosit: 1 € = 19.694,42 rupii, publicat de Banca Centrala Europeana pe
 Un amanunt de stiut: o parere din 190 de pe pagina Yenros spune ca barcagiul
 baiuse si mesteca betel in timpul drumului. E una singura, dar la barca se
 poate cere alt om.
+
+## Culoarea apei pe harta din satelit arata adincimea, nu calitatea (2026-12-30)
+
+Mihai: "pe google maps gam nu pare sa fie inconjurata de apa nu arata asa
+bine", si apoi "pe celelalte pare apa mai albastra pe maps".
+
+Amindoua observatiile lui sint adevarate, si amindoua inseamna altceva decit
+par. Verificat pe imaginile din satelit, la aceeasi marime, pentru Yenros, Kri
+si Arborek.
+
+**Turcoazul deschis inseamna apa mica** peste nisip si corali, fiindca lumina
+ajunge la fund si se intoarce. Albastru inchis inseamna apa adinca. Deci
+platoul turcoaz lat din jurul insulelor Kri si Arborek e chiar apa mica -
+aceeasi care la reflux ramine fara apa. Lucrul care arata cel mai bine de sus
+e tocmai cel care te lasa pe uscat dimineata.
+
+Se potriveste cu tot restul:
+- Kri, coasta de nord, cercetarea din decembrie 2025: "a very wide, shallow
+  reef flat above a steeply sloping upper fore reef". Plingeri despre reflux:
+  Warahnus 13 din 158, Yenbuba 10 din 229, Turtle 9 din 210.
+- Arborek: insula are 600 pe 200 de metri, si toate pensiunile au pontoane
+  lungi. Kayafyof: nicio lauda de plaja din 73 de pareri.
+- Yenros: fisie ingusta turcoaz, apoi albastru inchis. O singura plingere din
+  190, si doua pareri spun anume ca se intra oricind - "it has two beaches,
+  which means multiple entry points during low tide, so you can hop in anytime
+  of day safely" si "coral reef accessible even at low tide".
+
+**Unde sta de fapt Yenros:** -0,4606 / 130,6911, pe virful de sud-est al
+insulei Gam, cu fata la strimtoare, la 1,4 km de Friwen. Nu intr-un golf.
+Golful Kabui e pe partea cealalta a insulei.
+
+**Si o greseala de-a mea, corectata:** socotisem distantele din "mijlocul
+insulei Gam", un punct luat de la OpenStreetMap linga Sawinggrai, care e la 30
+km de unde se doarme de fapt. Waisai-Gam nu e 21 km, ci **15 km de la feribot
+pina la Yenros**, iar Gam-Fam nu e 44, ci 49. Tabelul socoteste acum din
+pensiune, si scrie asta.
+
+**Regula: cind cifra e despre un loc anume, punctul e locul acela, nu mijlocul
+insulei.** Un "mijloc de insula" luat dintr-un nomenclator poate fi oriunde pe
+ea, si la Gam era pe cealalta coasta.
