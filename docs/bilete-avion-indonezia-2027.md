@@ -529,3 +529,48 @@ Pe celelalte variante, tipul scrie direct pe pagina de bilete:
 2026, iar sursele nu sint de acord intre ele pe cifre exacte. Tipul de avion pentru o
 zi aflata la 13 luni nu e repartizat oricum - se vede la cumparare si pe
 Flightradar24 cu citeva zile inainte.
+
+## Cele patru companii, pe siguranta (verificat 2026-12-30)
+
+Mihai a intrebat daca accidentul cu 737-500 a fost al Sriwijaya, si spunea "dar
+stiam ca era legat de max". Le amesteca, si e usor de amestecat: sint doua accidente
+diferite, la doua companii diferite.
+
+Din fisele Wikipedia ale celor doua accidente, citite direct:
+
+| | Lion Air `JT610` | Sriwijaya `SJ182` |
+|---|---|---|
+| Cind | 29 octombrie 2018 | 9 ianuarie 2021 |
+| Avionul | **Boeing 737 MAX 8**, `PK-LQP` | **Boeing 737-524** (un 737-500), `PK-CLC`, din 1994 |
+| Morti | **189** din 189 | **62** din 62 |
+| Cauza oficiala | pierderea controlului in zbor | *"manevrarea gresita a unei manete de gaze defecte, ducind la pierderea controlului"* |
+| Ruta | Jakarta - Pangkal Pinang | Jakarta - Pontianak |
+
+**Deci accidentul cu MAX a fost al Lion Air, nu al Sriwijaya.** Si e chiar accidentul
+care a dus la oprirea din zbor a tuturor MAX-urilor din lume.
+
+**Corectare la ce spusesem:** lasasem sa se inteleaga ca virsta avionului a provocat
+accidentul Sriwijaya. Cauza oficiala e alta - manevrarea gresita a unei manete de
+gaze defecte. Virsta avionului nu e in cauza oficiala.
+
+### Toate patru, pe acelasi cintar
+
+| Compania | Ultimul accident mortal | Nota AirlineRatings |
+|---|---|---|
+| **Garuda Indonesia** | 2007, Yogyakarta, 21 de morti (cel mai grav: 1997, 234 de morti) | **7 din 7** |
+| **Batik Air** | **niciunul** | 5 din 7 |
+| **Lion Air** | 2018, `JT610`, 189 de morti, Boeing 737 MAX 8 | - |
+| **Sriwijaya Air** | 2021, `SJ182`, 62 de morti, Boeing 737-500 | - |
+
+Batik pierde doua puncte pentru o intimplare din ianuarie 2024, cind amindoi pilotii
+unui Airbus A320 au adormit vreo 28 de minute; nimeni n-a patit nimic. Si pentru o
+ciocnire pe pista la Jakarta in 2016, tot fara morti.
+
+**De stiut:** notele si lista accidentelor vin de la AirlineRatings, o sursa
+secundara, iar datele difera intre surse. Fisele celor doua accidente sint insa
+citite direct de pe paginile lor.
+
+**Ce iese:** daca siguranta e criteriul, **Garuda si Batik sint cele doua curate** -
+si sint tocmai cele doua zboruri directe care ajung joi dimineata, la 540 € si 539 €
+pentru amindoi. Diferenta pina la Lion (458 €) e 82 €, iar pina la Sriwijaya (375 €)
+e 165 € - dar Sriwijaya va si face sa pierdeti o zi in Raja Ampat.
