@@ -1754,6 +1754,14 @@ Lion de miercuri, fara sa stiu asta. Linkul trimis de Mihai pe 30 decembrie arat
 
 **Regula:** la zborurile de noapte caut si ziua dinainte, iar inainte sa scriu ca cineva greseste intreb ce data si ce zbor a vazut.
 
+## Camera trebuie sa aiba ventilator (2026-12-30)
+
+Mihai: *"conteaza pentru noi parea cu caldura sa avem ventilator"*.
+
+**Regula:** la orice pensiune fara aer conditionat caut in pareri si pe pagina ei doua lucruri: daca are ventilator
+si pina la ce ora e curent electric. Daca nu e sigur, intra ca intrebare in cerere. O pensiune despre care scrie ca
+nu are ventilator coboara sub cele care au.
+
 ## O nota se scrie cu scara ei: "4,78 din 5", nu "4,78 din 9 note" (2026-12-30)
 
 Mihai: *"cum adica din 9 note ?"*, *"ca are 62 de reviews"*.
