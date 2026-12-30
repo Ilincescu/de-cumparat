@@ -591,3 +591,15 @@ e 165 € - dar Sriwijaya va si face sa pierdeti o zi in Raja Ampat.
 | Garuda, joi 4, 00:10, ajunge joi 4, 06:20, 23 kg | 540 € | nu apare |
 | Batik, joi 4, 00:30, ajunge joi 4, 06:30, 20 kg | 2 x 5.302.880 Rp = 539 € | 570 € |
 | Lion, joi 4, 21:30, ajunge vineri 5, 06:00, 10 kg | 458 € | 510 € |
+
+### Kayak, citit pe 30 decembrie 2026, pentru doi (1 € = 1,0662 $)
+
+| Zborul | Kayak |
+|---|---|
+| Garuda, joi 4, 00:10, direct | 592 $ = 555 € |
+| Batik, joi 4, 00:30, direct | 599 $ = 562 € |
+| Lion, miercuri 3, 21:30 | 505 $ = 474 € |
+| Garuda, miercuri 3, 00:10, direct | 584 $ = 548 € |
+| Sriwijaya, joi 4, 22:15 | 408 $ = 383 € |
+
+Linkul Booking trimis de Mihai: Batik ID7797, joi 4, 00:30 - 06:30, 20 kg, 292,97 $ de persoana.

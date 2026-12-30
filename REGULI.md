@@ -1748,10 +1748,17 @@ si Tapor Aikos erau trecute dublu fata de celelalte (dus-intors linga dus): toat
 ## Un pret gasit de Raluca se cauta pe ziua ei, nu pe a planului (2026-12-30)
 
 Mihai: *"ce mi-a zis raluca despre avion pe booking de fapt era miercuri pe 3 februarie , poti compara miercuri cu joi ?"*.
-Scrisesem ca Raluca nu are dreptate, dupa ce cautasem numai 4 februarie. Zborul ei pleaca miercuri 3 la 21:30
-si ajunge tot joi dimineata, cu 48 de euro sub Garuda.
+Scrisesem ca Raluca nu are dreptate, dupa ce cautasem numai 4 februarie. Apoi am scris ca zborul ei e
+Lion de miercuri, fara sa stiu asta. Linkul trimis de Mihai pe 30 decembrie arata Batik, joi 4, 00:30, direct,
+293 $ de persoana.
 
 **Regula:** la zborurile de noapte caut si ziua dinainte, iar inainte sa scriu ca cineva greseste intreb ce data si ce zbor a vazut.
+
+## O nota se scrie cu scara ei: "4,78 din 5", nu "4,78 din 9 note" (2026-12-30)
+
+Mihai: *"cum adica din 9 note ?"*, *"ca are 62 de reviews"*.
+
+**Regula:** scriu media din 5, cite note intra in ea si din ce ani, apoi cite pareri are pensiunea in total.
 
 ## Mihai nu e inotator bun, deci curentul bate coralul (2026-12-30)
 
