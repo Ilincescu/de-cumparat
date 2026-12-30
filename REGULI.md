@@ -1575,3 +1575,37 @@ loc:
 diferite au dat trei ordini diferite (procentul din pareri, coralul pe teren,
 apa in sine), si eu i le-am dat pe rind ca si cum fiecare ar fi raspunsul.
 Criteriul lui a fost tot timpul apa.
+
+## Gam ramine baza, si cazarea se alege dupa apa (2026-12-30)
+
+Mihai: "Da, refac planul" - cu Gam ca baza principala, dupa ce masura s-a
+mutat de pe coral pe apa.
+
+Ce s-a schimbat in plan:
+
+- **Gam 5-11 februarie: Yenros in locul lui Yenbainus.** Yenros are 190 de
+  pareri scrise cu 17 laude de plaja si 9 de apa limpede, si o singura
+  plingere de reflux - cea mai laudata apa din tot arhipelagul. 50 € pe
+  noapte, 300 € pe sase nopti, si barca de la Waisai 500.000 de rupii barca
+  intreaga pina la cinci oameni, adica 25 €, cea mai ieftina dintre toate.
+  Yenbainus costa 399 € si 30 € barca, cu 36 de pareri si niciuna despre
+  plaja. Deci Yenros costa 104 € mai putin si are apa mai buna.
+  Februarie e liber in calendarul ei, citit pe 29 decembrie.
+- **Totalul a scazut de la 1.251 € la 1.147 €.**
+- **Pe Fam ramine ce e tinut, dar cu semn de intrebare.** Gloria Dive e
+  rezervata pe 11-14 (SRA-84665), iar reciful ei e tocmai cel pe care
+  cercetarea din decembrie 2025 il descrie "de obicei complet devastat", din
+  cauza unei fose septice deschise pe plaja. Alternativa cu apa cea mai buna
+  de pe Fam e Raja Ampat Sunrise: 74 de pareri, zero plingeri, 10 laude de
+  plaja, 59 € pe noapte, februarie liber in calendar citit pe 30 decembrie.
+  **Nu am schimbat nimic** - e o rezervare tinuta, si anularea e hotarirea
+  lui.
+- Zilele au ramas cum erau, fiindca forma lor o dau orarele vaselor si ale
+  avioanelor, nu alegerea cazarii.
+
+Cursul folosit: 1 € = 19.694,42 rupii, publicat de Banca Centrala Europeana pe
+29 decembrie 2026.
+
+Un amanunt de stiut: o parere din 190 de pe pagina Yenros spune ca barcagiul
+baiuse si mesteca betel in timpul drumului. E una singura, dar la barca se
+poate cere alt om.
