@@ -617,3 +617,15 @@ rupii (94 €) de om; la renuntare inapoi cel mult 3.446.872 rupii (175 €) de 
 
 Intoarcerea pe 21 februarie fara Boeing: Batik Sorong 11:25 - Jakarta 13:15 (A320, 5.253.000 de om), apoi Garuda A330
 19:05 - 22:05 (1.365.220 de om) = 672 € pentru doi, fata de 353 € directul Garuda cu Boeing 737-800.
+
+### Batik ID7797 pe mai multe site-uri (30 decembrie 2026, pe la 17:00, pentru doi)
+
+| Site | Pret |
+|---|---|
+| tiket.com | 10.605.760 rupii = 539 €; 10.640.760 = 540 € la plata cu cardul |
+| Traveloka | 5.302.900 de om = 539 €; pasul de plata nedeschis |
+| Trip.com | 567 € |
+| Booking | 550-570 € |
+| Kayak | 562 € |
+| Site-ul Batik | necitit: verificare anti-robot, si trimite la Batik Malaysia |
+| BookCabin (grupul Lion, din care face parte Batik) | "Penerbangan Tidak Tersedia", niciun zbor afisat pe 4 februarie |
