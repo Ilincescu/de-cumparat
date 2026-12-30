@@ -1,0 +1,217 @@
+{
+ "citit": "2026-12-30",
+ "sursa": "https://www.rafsreefbrief.com",
+ "nota": "Curentul si limpezimea apei, masurate loc cu loc in decembrie 2025 de cei doi care au inotat acolo. Zonele neacoperite: Gam, Friwen, Misool, Wayag.",
+ "zone": {
+  "Dampier est (Kri, Mansuar, Yenbuba)": {
+   "locuri": [
+    {
+     "loc": "Cape Mansuar Site One",
+     "apa": "Currents were strong to moderate & visibility was always high.",
+     "limpede": true,
+     "curentTare": true
+    },
+    {
+     "loc": "Cape Kri",
+     "apa": "Currents were only moderate (though this seems to be a rare occurrence) and visibility was always high.",
+     "limpede": true,
+     "curentTare": false
+    },
+    {
+     "loc": "Otdima",
+     "apa": "Currents were very strong & visibility was very high.",
+     "limpede": true,
+     "curentTare": true
+    },
+    {
+     "loc": "Site Five",
+     "apa": "Currents were moderate to low and visibility fluctuated from high to low.",
+     "limpede": false,
+     "curentTare": false
+    },
+    {
+     "loc": "Site Seven",
+     "apa": "Currents were from very strong to mild and visibility was always high except in the wave area towards the start.",
+     "limpede": true,
+     "curentTare": true
+    },
+    {
+     "loc": "Site Eight",
+     "apa": "Currents were always moderate with decent wave activity and visibility was very high until the end of the site.",
+     "limpede": true,
+     "curentTare": false
+    },
+    {
+     "loc": "Kri North",
+     "apa": "Currents were from strong to non-existent & visibility was high.",
+     "limpede": true,
+     "curentTare": true
+    },
+    {
+     "loc": "Sorido Bay",
+     "apa": "Currents were strong at the start, but the west end of the bay had no currents and moderate visibility.",
+     "limpede": false,
+     "curentTare": true
+    },
+    {
+     "loc": "Kri South",
+     "apa": "Currents were strong to moderate and visibility was always high except for the logging area & end of the site.",
+     "limpede": true,
+     "curentTare": true
+    },
+    {
+     "loc": "Site Twelve",
+     "apa": "Currents were non-existent and visibility was generally moderate on the slopes but abysmal in the reef flat.",
+     "limpede": false,
+     "curentTare": false
+    },
+    {
+     "loc": "Data Yenbuba to Cape Mansuar",
+     "apa": "Currents were strong only at the cape's tip and visibility was usually high except at the latter half of the second section.",
+     "limpede": false,
+     "curentTare": true
+    }
+   ],
+   "limpedeMereu": 7,
+   "din": 11
+  },
+  "Dampier vest (Arborek, Sawandarek)": {
+   "locuri": [
+    {
+     "loc": "Twelve Site Thirteen Site One",
+     "apa": "Currents were from very strong to moderate and visbility was almost always very high.",
+     "limpede": false,
+     "curentTare": true
+    },
+    {
+     "loc": "Site Two",
+     "apa": "Currents were from very strong to mild & visibility was always high.",
+     "limpede": true,
+     "curentTare": true
+    },
+    {
+     "loc": "Sawandarek Jetty",
+     "apa": "Currents were mild to nonexistent and visibility was always high below the surface.",
+     "limpede": true,
+     "curentTare": false
+    },
+    {
+     "loc": "North Arborek",
+     "apa": "Currents were very strong to moderate & visibility was very high until the last dozen meters.",
+     "limpede": true,
+     "curentTare": true
+    },
+    {
+     "loc": "Southwest Arborek",
+     "apa": "Currents were strong to moderate & visibility was high.",
+     "limpede": true,
+     "curentTare": true
+    },
+    {
+     "loc": "South Bunibah",
+     "apa": "Currents were from moderate to low and visibility was only ever okay.",
+     "limpede": false,
+     "curentTare": false
+    },
+    {
+     "loc": "Site Eight",
+     "apa": "Currents were weak and visibility was very high.",
+     "limpede": true,
+     "curentTare": false
+    },
+    {
+     "loc": "Site Ten",
+     "apa": "Currents were strong in the north and minor to the south with very high visibility until the end of the site.",
+     "limpede": true,
+     "curentTare": true
+    },
+    {
+     "loc": "Site Twelve",
+     "apa": "Currents were non-existent and visibility was okay.",
+     "limpede": false,
+     "curentTare": false
+    },
+    {
+     "loc": "Site Thirteen",
+     "apa": "Currents were from very strong to moderate & visibility from average to very high.",
+     "limpede": false,
+     "curentTare": true
+    }
+   ],
+   "limpedeMereu": 6,
+   "din": 10
+  },
+  "Fam si Piaynemo": {
+   "locuri": [
+    {
+     "loc": "Melissa's Garden",
+     "apa": "Currents were moderate to strong, and visibility low to high.",
+     "limpede": false,
+     "curentTare": true
+    },
+    {
+     "loc": "Site Five",
+     "apa": "Currents were from very strong to strong and visibility fluctuated between very high & low.",
+     "limpede": false,
+     "curentTare": true
+    },
+    {
+     "loc": "Site Six",
+     "apa": "Currents were mild and visibility was very high.",
+     "limpede": true,
+     "curentTare": false
+    },
+    {
+     "loc": "Site Seven",
+     "apa": "Currents were from very strong to mild and visibility fluctuated between high & non-existent.",
+     "limpede": false,
+     "curentTare": true
+    },
+    {
+     "loc": "Site Eight",
+     "apa": "Currents were moderate and visibility ranged from poor to very high.",
+     "limpede": false,
+     "curentTare": false
+    },
+    {
+     "loc": "Piaynemo Lagoon",
+     "apa": "Currents were non-existent & visibility was always high.",
+     "limpede": true,
+     "curentTare": false
+    },
+    {
+     "loc": "Site Eleven",
+     "apa": "Currents were moderate to very strong & visibility ranged from poor to very high.",
+     "limpede": false,
+     "curentTare": true
+    },
+    {
+     "loc": "Piaynemo West",
+     "apa": "Currents were mild (though wavy) & visibility was moderate to low.",
+     "limpede": false,
+     "curentTare": false
+    },
+    {
+     "loc": "Site Thirteen",
+     "apa": "Currents were moderate & visibility ranged from moderate to high.",
+     "limpede": false,
+     "curentTare": false
+    },
+    {
+     "loc": "Site Fourteen",
+     "apa": "Currents were light to nonexistent and visibility was generally moderate.",
+     "limpede": false,
+     "curentTare": false
+    },
+    {
+     "loc": "Site Fifteen",
+     "apa": "Currents were moderate to non-existent and visibility was generally high.",
+     "limpede": false,
+     "curentTare": false
+    }
+   ],
+   "limpedeMereu": 2,
+   "din": 11
+  }
+ }
+}

@@ -1942,3 +1942,57 @@ si ce nota a dat.** Un citat scos dintr-o parere pozitiva si pus intr-un
 paragraf negativ spune altceva decit a vrut omul. Si verific data fata de
 celelalte surse din acelasi argument - aici luam o parere din 2023 ca sa
 intaresc o cercetare din 2025.
+
+## Parerile se salveaza local si se numara, nu se citesc de fiecare data (2026-12-30)
+
+Mihai: "salveaza parerile comentariile local sa poti sa le analizezi mai bine",
+apoi "de peste tot".
+
+Facut: **`tools/raja-ampat/pareri.js`** - corpusul si analiza pe zone. Fisierul:
+`tools/snapshots/raja-ampat-pareri-toate.json`, 6.329 de pareri despre 85 de
+pensiuni, 5,8 MB. Pasii din browser: `tools/browser/pareri-cazari.md`.
+
+Unealta tine intr-un singur loc **harta zonelor** (ce pensiune e pe ce insula) si
+**vorbele care aprind fiecare masura** (curent tare, curent slab, apa limpede, apa
+tulbure, coral bun, coral stricat, reflux greu, intri usor), ca sa se vada din ce
+iese fiecare numar.
+
+**Clasamentul zonelor dupa apa** (la suta de pareri; scor = limpede + fara curent
+- tulbure - cu curent - reflux greu):
+
+| Zona | Pareri | Limpede | Curent | Scor |
+|---|---|---|---|---|
+| **Gam est** (Yenros, Yengkris) | 274 | **3,3** | **0** | **+2,6** |
+| Mansuar | 277 | 1,8 | 1,1 | +2,1 |
+| Batanta | 191 | 1,0 | 0 | +2,1 |
+| Linga Waisai | 285 | 0,7 | 0 | +1,0 |
+| Gam | 203 | 1,0 | 1,5 | +0,5 |
+| Friwen | 123 | 0,8 | 2,4 | -0,8 |
+| Birie | 287 | 1,0 | 2,1 | -1,1 |
+| **Kri** | **1.535** | **0,2** | 1,3 | **-1,4** |
+| **Arborek** | 461 | **0** | 0,7 | -1,4 |
+| **Fam si Piaynemo** | 377 | 1,1 | **2,7** | -1,6 |
+| Gam sud | 1.124 | 0,9 | 2,2 | -1,9 |
+| Rufas | 293 | 0 | 2,0 | -3,3 |
+
+**Gam est iese prima si nu la mustata.** Kri are de cinci ori mai multe pareri si
+tocmai de aceea conteaza ca aproape nimeni nu scrie acolo ca apa e limpede: nu e
+lipsa de date, e lipsa de laude. **Pe Arborek, zero pareri din 461 lauda
+limpezimea.**
+
+**Si masuratoarea spune la fel despre Fam** (din
+`raja-ampat-apa-masurata-2026-12-30.json`, luata loc cu loc din cercetarea de pe
+teren): Dampier est 7 locuri din 11 cu apa mereu limpede, Dampier vest 6 din 10,
+**Fam doar 2 din 11**. Conteaza, fiindca sint trei nopti pe Fam, 11-14 februarie.
+Masuratoarea nu acopera Gam, Friwen, Misool si Wayag.
+
+**Ce stie corpusul ca nu e in regula cu el:** 6.312 din 6.329 de pareri sint tot de
+pe site-ul asociatiei. De pe Google am apucat 17, de la cinci pensiuni. Booking nu
+se poate citi automat (raspunde 202 cu pagina goala) si oricum n-are pensiunile din
+top. Deci numerele compara zonele intre ele cinstit - toate din aceeasi sursa - dar
+**nu sint inca o verificare din afara**.
+
+**Regula: cind cercetez ceva cu mai mult de citeva zeci de texte, le salvez intr-un
+corpus si scriu unealta care le numara**, cu harta si cuvintele cheie la vedere in
+ea. Altfel fiecare intrebare noua a lui ma pune sa recitesc paginile, si de fiecare
+data iese alt clasament fiindca masura o aleg din nou.
