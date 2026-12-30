@@ -1,0 +1,84 @@
+{
+ "citit": "2026-12-30",
+ "sursa": "Google Maps",
+ "nota": "note din 5, citite din pagina fiecarui loc",
+ "cazari": [
+  {
+   "nume": "Sawedi",
+   "zona": "sudul Mansuar",
+   "google": 4.7,
+   "pareriGoogle": 9,
+   "pareriAsociatie": 64
+  },
+  {
+   "nume": "Yenros",
+   "zona": "estul Gam",
+   "google": 4.4,
+   "pareriGoogle": 42,
+   "pareriAsociatie": 190
+  },
+  {
+   "nume": "Korain",
+   "zona": "Friwen",
+   "google": 4.4,
+   "pareriGoogle": 7,
+   "pareriAsociatie": 25
+  },
+  {
+   "nume": "Kayafyof",
+   "zona": "Arborek",
+   "google": 4.4,
+   "pareriGoogle": 76,
+   "pareriAsociatie": 73
+  },
+  {
+   "nume": "Arborek Homestay and Diving",
+   "zona": "Arborek",
+   "google": 4.4,
+   "pareriGoogle": 139,
+   "pareriAsociatie": 40
+  },
+  {
+   "nume": "Happy Homestay",
+   "zona": "Arborek",
+   "google": 4.9,
+   "pareriGoogle": 57,
+   "pareriAsociatie": null
+  },
+  {
+   "nume": "Warahnus",
+   "zona": "nordul Kri",
+   "google": 4.4,
+   "pareriGoogle": 118,
+   "pareriAsociatie": 158
+  },
+  {
+   "nume": "Yenkoranu",
+   "zona": "nordul Kri",
+   "google": 4.2,
+   "pareriGoogle": 148,
+   "pareriAsociatie": null
+  },
+  {
+   "nume": "Junior",
+   "zona": "nordul Kri",
+   "google": 4.2,
+   "pareriGoogle": 37,
+   "pareriAsociatie": 41
+  },
+  {
+   "nume": "Bin Meos",
+   "zona": "nordul Kri",
+   "google": 3.9,
+   "pareriGoogle": 11,
+   "pareriAsociatie": 25
+  },
+  {
+   "nume": "Tanjung Mansuar",
+   "zona": "capul Mansuar",
+   "google": 3.7,
+   "pareriGoogle": 19,
+   "pareriAsociatie": 83
+  }
+ ]
+}

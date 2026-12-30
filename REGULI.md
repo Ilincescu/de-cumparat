@@ -1864,3 +1864,81 @@ Verificat cu Nominatim pe 2026-12-30.
 A trebuit sa intrebe de doua ori ("nu doar kri, sau mansuar ? sau altele") ca sa
 ma uit la toate zonele. Daca am datele pentru 85 de pensiuni, tabelul le
 cuprinde pe toate de prima data.
+
+## O singura sursa nu e o verificare (2026-12-30)
+
+Mihai: "ai cautat la comentarii doar de pe site nu si de pe booking ?"
+
+Da, doar de pe site-ul asociatiei. Tot clasamentul - numarul de pareri,
+plingerile de curent, laudele - venea de acolo. Asociatia tine pensiunile
+alea, deci arata parerile despre propriii ei membri.
+
+**Pe Booking aproape ca nu sint.** Din cele 133 de cazari citite pe 27
+decembrie, niciuna din top nu e acolo: Yenros, Korain, Junior, Kayafyof,
+Sawedi, Tanjung Mansuar, Kordiris, Mandarin. Sint pensiuni de familie, se vind
+direct. Doar patru au pareri pe Booking: Beser Bay 8,4 din 139, Nyandetor 8,1
+din 10, Yenanas 8,5 din 4, Yendebabo 7,5 din 4.
+
+**Google Maps e a doua sursa adevarata** (citit 2026-12-30, note din 5):
+
+| Pensiunea | Google | Pareri Google | Pareri asociatie |
+|---|---|---|---|
+| Sawedi | 4,7 | 9 | 64 |
+| Yenros | 4,4 | 42 | 190 |
+| Korain (Friwen) | 4,4 | 7 | 25 |
+| Kayafyof (Arborek) | 4,4 | 76 | 73 |
+| Arborek Homestay and Diving | 4,4 | 139 | 40 |
+| **Happy Homestay (Arborek)** | **4,9** | 57 | **nu e la asociatie** |
+| Warahnus (Kri) | 4,4 | 118 | 158 |
+| **Yenkoranu (Kri)** | 4,2 | 148 | **nu e la asociatie** |
+| Junior (Kri) | 4,2 | 37 | 41 |
+| Bin Meos (Kri) | 3,9 | 11 | 25 |
+| **Tanjung Mansuar** | **3,7** | 19 | 83 |
+
+**Ce spune Google si nu spune asociatia, despre Yenros:**
+
+- **Reciful chiar din fata nu e cel bun.** Parere de 4 stele, aprilie 2026:
+  "Reciful de corali din fata unitatii de cazare nu este foarte frumos, dar pe
+  dreapta spre Yengkris coralii sint frumosi." Si: "Atentie la reflux, nu
+  exista niciun debarcader pe care sa poti intra/iesi din apa." **Asta bate
+  parerea de pe site-ul asociatiei care spunea ca sint doua plaje si se poate
+  intra oricind.**
+- **O plingere grea despre gazda, noiembrie 2026**, o stea, "EVITATI YENROS":
+  pretul barcii cerut 800K, apoi 500K, si in final tot 800K platiti; o oprire
+  de snorkeling platita si nefacuta. O a doua parere, de 4 stele, spune la fel:
+  "Am platit pentru o oprire de snorkeling in peretele Friwen in drum spre Kri,
+  dar nu ne-au oprit."
+- In apararea lui: 5 stele, aprilie 2026, "Reciful este mic, dar totusi
+  grozav."
+
+**Tanjung Mansuar iesise prima la scanarea mea pe parerile asociatiei. Pe
+Google are 3,7 - cea mai mica nota din toate.**
+
+**Regula: inainte de orice clasament, caut locurile pe cel putin doua surse
+neinrudite** - site-ul care le vinde si unul care nu (Google Maps, Booking,
+Tripadvisor) - si scriu in tabel cite pareri sint pe fiecare. Daca una din
+surse nu le are, o spun. Un loc care e bun pe amindoua e altceva decit unul
+bun doar pe site-ul propriei asociatii.
+
+## Un citat se verifica de cine e si din ce an (2026-12-30)
+
+Mihai: "acel comentariu cu 'reciful din apa mica e in cea mai mare parte
+distrus sau in refacere' e despre toata zona din kri si de cand este ti-am zis
+ca nu inseamna ca e pentru tot ca nu e asa sigur"
+
+Scrisesem pe pagina ca **cercetarea de pe teren** spune asta. Nu cercetarea:
+**e parerea unui singur oaspete**, Wouter si Fleur, **28 februarie 2023**, de
+la Delvin. Si e dintr-o parere de zece stele care recomanda locul: "The
+housereef is reasonably good. It has parts with good healthy reef and parts
+where the reef is (partly) destroyed. Nevertheless there were loads of fishes
+and therefore worth snorkling."
+
+Omul scrie **"as in many places around Kri and Mansuar"** - "in multe locuri",
+nu "peste tot". Si e din februarie 2023, deci **dinainte de albirea din 2024**:
+mai veche decit cercetarea pe teren, nu mai noua.
+
+**Regula: inainte sa pun un citat intr-un argument, scriu cine l-a scris, cind,
+si ce nota a dat.** Un citat scos dintr-o parere pozitiva si pus intr-un
+paragraf negativ spune altceva decit a vrut omul. Si verific data fata de
+celelalte surse din acelasi argument - aici luam o parere din 2023 ca sa
+intaresc o cercetare din 2025.
