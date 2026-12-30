@@ -629,3 +629,5 @@ Intoarcerea pe 21 februarie fara Boeing: Batik Sorong 11:25 - Jakarta 13:15 (A32
 | Kayak | 562 € |
 | Site-ul Batik | necitit: verificare anti-robot, si trimite la Batik Malaysia |
 | BookCabin (grupul Lion, din care face parte Batik) | "Penerbangan Tidak Tersedia", niciun zbor afisat pe 4 februarie |
+
+**Platit pe 30 decembrie 2026, pe tiket.com:** Batik ID7797, 540 € pentru doi. Codul de rezervare nu intra in repo.

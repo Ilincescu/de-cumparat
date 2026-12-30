@@ -2135,6 +2135,9 @@ Mihai, dupa ce a aflat ca Garuda zboara cu Boeing 737-800: *"nu e okay cu boeing
 Garuda din sectiunea urmatoare. **Regula:** la orice zbor propus scriu tipul avionului, nu numai compania si pretul.
 Zborul Sorong - Bali din 21 februarie e tot Boeing la singurul direct (Garuda); daca nu-l vrea nici acolo nu a spus inca.
 
+**Platit pe 30 decembrie 2026.** Mihai: *"am platit biletul pe tiket.com gata"*. La plata scria 10.640.760 rupii = 540 euro.
+Biletul de dus nu se mai compara si nu se mai propune altul. Despre intoarcere a zis: *"nu ma intereseaza intoarcerea acum"*.
+
 ## Zborul spre Sorong: cel de joi dimineata (2026-12-30)
 
 Mihai, pe 30 decembrie: "ca si concluzie mergem cu zborul de joi, sa ajungem joi
