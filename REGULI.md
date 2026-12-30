@@ -1692,3 +1692,45 @@ pensiunile de pe Kri si Arborek pontoane lungi.
 Am luat "apa mica" drept problema fiindca asa o tratau plingerile din pareri,
 fara sa ma intreb ce cauta el. Trei raspunsuri la rind au dat trei ordini
 diferite tocmai fiindca masura venea de la mine, nu de la el.
+
+## Un "e degradat" se desface pe bucati, nu se repeta (2026-12-30)
+
+Mihai: "degradat, boală și mortalitate recentă in kri poate e numai pe o
+anumite zona, de unde stii tu ca este peste tot ?"
+
+Pusesem in tabel "degradat" pentru tot Kri, dintr-o singura sectiune citita -
+coasta de nord. Verificat: sint patru laturi cercetate in zile diferite, nu
+una.
+
+- **Coasta de nord, 26 decembrie:** degradat, boala, mortalitate recenta, o
+  mica invazie de stele-coroana-de-spini. "there was a lot of devastation
+  here."
+- **Coasta de sud, 26 decembrie:** "Live hard coral cover is generally very
+  low with the site dominated mostly by rubble & recently deceased colonies."
+  Au inotat aproape doi kilometri. Acolo scrie ca abia atunci s-a convins
+  "that every corner of Kri has been damaged since the events of 2024",
+  dupa ce au inotat "praying it would at some point reveal a hidden refuge".
+- **Golful Sorido, capatul de est, 26 decembrie:** "quite degraded", cu boala,
+  Drupella si cianobacterii.
+- **Capul Kri, virful de est, 24 decembrie:** "severely degraded conditions on
+  the terrace & in the shallows. Active morality, bleaching, and disease are
+  everywhere."
+
+**Ce nu stim, si unde se poate sa greseasca:**
+- Un om, o saptamina, 23-27 decembrie 2025. Pina in februarie 2027 trec 14
+  luni, si coralul isi revine.
+- Spune singur ca nu e cercetare stiintifica si ca observatiile sint valabile
+  doar in clipa aceea.
+- **A ascuns anume unde sint recifurile bune.** Patru dintre cele 13 locuri
+  l-au impresionat (Site Five, Six, Seven, Eight) si le-a lasat fara nume si
+  fara coordonate: "Some sites may have their names, coordinates, and maps
+  censored if the corals are deemed too vulnerable to be shared with the
+  public."
+- Oaspetii nu spun acelasi lucru: la Delvin, pe coasta de nord, iunie 2026 -
+  "the house reef is stunning and personally I think one of the most beautiful
+  of Kri".
+
+**Regula: cind scriu un verdict pe o insula intreaga, desfac mai intii sursa
+pe bucati si spun ce acopera fiecare.** "Degradat" pus pe tot Kri dintr-o
+singura sectiune citita e o generalizare pe care el a prins-o imediat. Si
+spun ce NU acopera sursa, nu doar ce acopera.
