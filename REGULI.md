@@ -2127,6 +2127,14 @@ surse sau de la una singura; sint despre lucrul intrebat sau despre altceva cu a
 cuvint; si s-au intimplat acolo unde conteaza sau in alta parte. Daca nu pot pune
 citatul linga afirmatie, afirmatia nu se publica.
 
+## Fara Boeing: spre Sorong se zboara cu Batik (2026-12-30)
+
+Mihai, dupa ce a aflat ca Garuda zboara cu Boeing 737-800: *"nu e okay cu boeing vreau cu celalalt zbor"*.
+
+**Hotarare:** Batik ID7797, joi 4 februarie, 00:30 - 06:30, Airbus A320, 20 kg, 539 euro pentru amindoi. Inlocuieste
+Garuda din sectiunea urmatoare. **Regula:** la orice zbor propus scriu tipul avionului, nu numai compania si pretul.
+Zborul Sorong - Bali din 21 februarie e tot Boeing la singurul direct (Garuda); daca nu-l vrea nici acolo nu a spus inca.
+
 ## Zborul spre Sorong: cel de joi dimineata (2026-12-30)
 
 Mihai, pe 30 decembrie: "ca si concluzie mergem cu zborul de joi, sa ajungem joi

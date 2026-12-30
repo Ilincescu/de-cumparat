@@ -603,3 +603,12 @@ e 165 € - dar Sriwijaya va si face sa pierdeti o zi in Raja Ampat.
 | Sriwijaya, joi 4, 22:15 | 408 $ = 383 € |
 
 Linkul Booking trimis de Mihai: Batik ID7797, joi 4, 00:30 - 06:30, 20 kg, 292,97 $ de persoana.
+
+## Ales Batik, fara Boeing (30 decembrie 2026)
+
+Mihai: "nu e okay cu boeing vreau cu celalalt zbor". Batik ID7797, Airbus A320 pe tiket.com si pe flightmapper.
+5.302.880 rupii de om = 269 €, 539 € pentru doi. Terminal 2D, 7 kg cabina, 20 kg cala. Schimbare o singura data, 1.856.008
+rupii (94 €) de om; la renuntare inapoi cel mult 3.446.872 rupii (175 €) de om.
+
+Intoarcerea pe 21 februarie fara Boeing: Batik Sorong 11:25 - Jakarta 13:15 (A320, 5.253.000 de om), apoi Garuda A330
+19:05 - 22:05 (1.365.220 de om) = 672 € pentru doi, fata de 353 € directul Garuda cu Boeing 737-800.
