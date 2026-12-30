@@ -2059,3 +2059,46 @@ numarat ca observatie ("Dugong Homestay" = dugong vazut, scotea Batanta prima cu
 52,9% animale mari din 85 de pareri) - acum `faraNume()` il scoate din text inainte
 de numaratoare. Si Yenbuba e **pe Kri**, nu pe Mansuar - asociatia o scrie in titlul
 paginii ei; scosesem gresit 228 de pareri din Kri.
+
+## Numaratoarea de cuvinte alege locul gresit. Se citesc propozitiile (2026-12-30)
+
+Intr-o singura zi, aceeasi greseala de trei ori, si de fiecare data Mihai a fost cel
+care a prins-o, intrebind "de ce" pina cind m-am uitat.
+
+1. **Am numarat laudele pentru apa limpede pe zone.** Gam est iesea de 16 ori peste
+   Kri. Dar 9 din cele 11 pareri erau de la **o singura pensiune**, Yenros. Nu era o
+   diferenta intre zone, ci intre pensiuni.
+2. **Am numarat plingerile despre curent.** Kri avea 12, Gam est zero. Citind cele 60
+   de propozitii despre curent de pe Kri, **aproape toate sint despre scufundari cu
+   butelie, cu instructor, la locuri de scufundari** - nu despre intratul in apa de
+   pe plaja, care e tot ce il intereseaza pe Mihai.
+3. **Am numarat animalele mari pe pensiuni.** Tanjung Mansuar iesea prima din toata
+   comparatia, 14 pareri din 82. Citind propozitiile: **animalele alea sint vazute in
+   iesirile cu barca**, iar oaspetii scriu chiar ca reciful din fata pensiunii e
+   "saracacios". Numaratoarea nu face diferenta intre ce vezi de pe plaja si ce vezi
+   la o ora cu barca.
+
+Si cuvintele insele mint: la cazarile de pe Kri, majoritatea propozitiilor care
+contin "water" sint despre **apa de la dus si apa de baut** ("apa de la dus de multe
+ori nu curge"), nu despre mare.
+
+**Regula: o numaratoare de cuvinte e buna doar ca sa aleg ce sa citesc, niciodata ca
+sa dau un verdict.** Inainte sa recomand un loc pe baza unui numar, citesc
+propozitiile din care s-a facut numarul si verific trei lucruri: vin de la mai multe
+surse sau de la una singura; sint despre lucrul intrebat sau despre altceva cu acelasi
+cuvint; si s-au intimplat acolo unde conteaza sau in alta parte. Daca nu pot pune
+citatul linga afirmatie, afirmatia nu se publica.
+
+## Zborul spre Sorong: cel de joi dimineata (2026-12-30)
+
+Mihai, pe 30 decembrie: "ca si concluzie mergem cu zborul de joi, sa ajungem joi
+dimineata". Deci **Garuda, direct, 540 euro pentru amindoi, 23 kg cala de om**,
+aterizare joi 4 februarie la 06:20.
+
+Cel de noapte cu Sriwijaya era 375 euro, cu 165 mai ieftin, dar ajungea vineri
+dimineata si lua o zi din calatorie. Ziua cistigata se duce pe prima oprire, care are
+acum sapte nopti in loc de sase.
+
+Despre avioane el a intrebat anume de MAX. Niciuna din cele patru variante nu e MAX:
+Garuda si Lion zboara 737-800, Batik zboara Airbus A320, iar Sriwijaya n-a avut
+niciodata MAX. Accidentul cu MAX a fost al Lion Air, JT610 din 2018.
