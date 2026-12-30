@@ -2102,3 +2102,30 @@ acum sapte nopti in loc de sase.
 Despre avioane el a intrebat anume de MAX. Niciuna din cele patru variante nu e MAX:
 Garuda si Lion zboara 737-800, Batik zboara Airbus A320, iar Sriwijaya n-a avut
 niciodata MAX. Accidentul cu MAX a fost al Lion Air, JT610 din 2018.
+
+## Daca citesc, citesc tot. Altfel aleg eu raspunsul (2026-12-30, aceeasi zi)
+
+Regula de mai sus zice sa citesc propozitiile in loc sa numar cuvinte. Am facut-o,
+si am gresit in celalalt fel.
+
+Despre Tanjung Mansuar am citit **primele cinci propozitii** pe care mi le-a scos
+scriptul, am vazut doua care spuneau ca reciful din fata e slab, si am scris pe
+pagina ca e "saracacios". Mihai a intrebat: "stai ca inainte ziceai ca pe mansuar era
+o pensiune cu review-uri f bune legata de pesti de ce nu acolo ?"
+
+Le-am citit atunci pe toate cele 69 care pomenesc reciful. **Paisprezece spun ca e
+bun, opt ca nu e.** Alesesem opt, si pe celelalte paisprezece nu le vazusem niciodata,
+fiindca scriptul imi arata `.slice(0,5)`. Printre ele erau exact lucrurile care
+conteaza pentru el: trepte de beton care coboara in mare, deci se intra la orice
+maree, si singura parere din toata cercetarea care spune pe fata ca reciful e "bun
+pentru incepatori".
+
+**Regula: cind trec de la numarat la citit, citesc toate propozitiile, nu primele
+cite imi incap pe ecran, si le numar pe cele pro si pe cele contra inainte sa scriu
+un verdict.** Un `slice(0,5)` intr-un script de cautare e o alegere pe care o face
+scriptul in locul meu, si o alegere ascunsa. Daca sint prea multe ca sa le citesc pe
+toate, asta se scrie in raspuns, nu se trece sub tacere.
+
+Si cind o parere e foarte proasta, **caut raspunsul gazdei** sub ea. Aici il lamurea
+pe tot: reciful de linga mal e stricat de o furtuna, iar partea buna incepe mai
+incolo. Nici parerea, nici respingerea mea nu spuneau asta.
