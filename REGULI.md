@@ -1996,3 +1996,31 @@ top. Deci numerele compara zonele intre ele cinstit - toate din aceeasi sursa - 
 corpus si scriu unealta care le numara**, cu harta si cuvintele cheie la vedere in
 ea. Altfel fiecare intrebare noua a lui ma pune sa recitesc paginile, si de fiecare
 data iese alt clasament fiindca masura o aleg din nou.
+
+## Sursa se da pe nume si pe link, iar doua cintare la aceeasi intrebare e greseala (2026-12-30)
+
+Mihai: "vreau sa imi arati articolele sau sursele pentru O cercetare de pe teren din
+decembrie 2025 ... de ce nu arata ok in kri, ca din comentarii unii spun ca e chiar fain".
+
+**Sursa cercetarii de recif:** https://www.rafsreefbrief.com/eastdampierstrait -
+"East Dampier Strait 2025 Coral Condition Report", scris de Sophia si Rafael pe
+rafsreefbrief.com. **Nu e al asociatiei StayRajaAmpat**, cum scrisesem. Conta,
+fiindca il trimiteam sa caute unde nu exista. Cele patru bucati de Kri sint
+sectiunile Cape Kri (24 dec), Kri North, Sorido Bay si Kri South (26 dec 2025).
+
+**Ce am gasit numarind, si ce ma contrazice:** din 1.298 de pareri despre pensiunile
+de pe Kri, 19,8% lauda pestii si doar 2,4% lauda coralul - de aici vine "e chiar
+fain", oamenii nu se uita la starea coralului. **Dar** plingerile despre coral nu au
+crescut dupa 2024: 1,1% in 2025 si **zero din 182 in 2026**, iar o parere din 31 mai
+2026 zice "recifurile de corali sint in stare foarte buna si bine pastrate".
+
+**Greseala de fond: doua cintare la aceeasi intrebare.** Pentru Gam m-am bazat pe ce
+scriu oaspetii ("din 190 de pareri niciuna nu se plinge de curent"); pentru Kri am
+dat la o parte ce scriu oaspetii si am tinut cu cercetarea. Nu se poate si una si
+alta. **Regula: cind o sursa imi convine si alta nu, verific intii daca le judec cu
+aceeasi masura. Daca nu, concluzia e a masurii, nu a datelor.**
+
+Pe acelasi cintar, curentul: Kri 12 avertismente din 1.298 (0,9%), Gam est 0 din 250.
+La 250 de pareri, 0,9% ar da vreo doua - deci zero in loc de doua **e un semn slab,
+nu o dovada**. Am prezentat-o mai tare decit e.
+
