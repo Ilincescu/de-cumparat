@@ -634,6 +634,22 @@ function indexeazaGrupuri(toate) {
     if (!primul) dupaText.set(t, x);
     else if (primul.pret === x.pret || (primul.mpu && primul.mpu === x.mpu)) uneste(dupaUrl.get(primul.url), dupaUrl.get(x.url), dupaUrl);
   });
+  // Un anunt din alta sursa n-are descriere, deci nu poate fi prins dupa text. Acelasi pret,
+  // aceiasi mp utili si acelasi teren, la metru, ca un anunt Storia e aceeasi casa, orice
+  // cartier ar scrie. Casa de langa Sub Arini (225.000 €, 104 mp, teren 291) a urcat pe
+  // locul 3 de pe imobiliare.ro ("Centrul Istoric"), desi cele trei anunturi Storia ale ei
+  // ("Centrul Civic") scriu demisol (2026-12-30). Terenurile rotunde (300, 350) le sar:
+  // acolo cele trei cifre se pot potrivi si la doua case diferite.
+  const cifre = x => {
+    const mpu = x.mpuAnunt || x.mpu, teren = x.terenAnunt || x.teren;
+    return x.pret && mpu && teren && teren !== mpu && teren % 50 ? [x.pret, Math.round(mpu), teren].join('|') : null;
+  };
+  const storiaDupaCifre = new Map();
+  toate.filter(x => !x.sursa && cifre(x)).forEach(x => { if (!storiaDupaCifre.has(cifre(x))) storiaDupaCifre.set(cifre(x), x); });
+  toate.filter(x => x.sursa).forEach(x => {
+    const s = storiaDupaCifre.get(cifre(x));
+    if (s) uneste(dupaUrl.get(s.url), dupaUrl.get(x.url), dupaUrl);
+  });
   return dupaUrl;
 }
 
@@ -834,14 +850,25 @@ function caseExterne() {
     let t = dupaU.get(o.dup);
     for (let i = 0; t && t.dup && i < 5; i++) t = dupaU.get(t.dup);
     if (!t) return;
-    if (o.dm) t.dm = true;
-    if (o.d2) t.d2 = true;
+    // toate intrarile cu acelasi link: o dublura poate trimite la propriul link (2026-12-30)
+    lista.filter(a => a.u === t.u && a.p === t.p).forEach(a => { if (o.dm) a.dm = true; if (o.d2) a.d2 = true; });
   });
+  // Copia de pe Storia, chiar stearsa, a ramas in arhiva.json cu descrierea intreaga. Casa din
+  // Turnisor (85.000 €, 80 mp, teren 160) a ajuns pe locul 3 de pe imobiliare.ro, fara text, la
+  // doua zile dupa ce anuntul Storia care scria "curte comuna cu inca 2 proprietari" disparuse
+  // (2026-12-30). Potrivire la metru pe pret, mp si teren; terenurile rotunde le sar.
+  const textArhiva = new Map();
+  try {
+    const a = JSON.parse(fs.readFileSync(path.join(RADACINA, 'arhiva.json'), 'utf8')).anunturi;
+    (Array.isArray(a) ? a : Object.values(a)).filter(o => o.tip === 'casa' && o.sursa === 'storia' && o.descriere && o.mp && o.teren % 50 && o.teren !== o.mp)
+      .forEach(o => (o.preturi || []).forEach(p => textArhiva.set([p.p, Math.round(o.mp), o.teren].join('|'), o.descriere)));
+  } catch (e) { console.error('ATENTIE: arhiva.json nu se poate citi, casele din alte surse raman fara text: ' + e.message); }
+  const dinArhiva = o => textArhiva.get([o.p, Math.round(o.a || 0), nr(/teren\s*(\d+)/i, o.g)].join('|')) || '';
   return lista
     .filter(o => o.k === 'casa' && o.src && o.src !== 'storia' && !o.mort && !o.dup && !o.af && o.p && o.u)
     .map(o => ({
       // dm = demisol in textul intreg, citit de surse-case.js (Selimbar, Bujorului, 2026-12-16)
-      tip: 'casa', sursa: o.src, titlu: o.t, descriere: (o.g || '') + (o.dm ? ' demisol' : ''), pret: o.p, mpu: o.a || null,
+      tip: 'casa', sursa: o.src, titlu: o.t, descriere: ((o.g || '') + (o.dm ? ' demisol' : '') + ' ' + dinArhiva(o)).trim(), pret: o.p, mpu: o.a || null,
       camere: o.r || null, zona: o.z, url: o.u, creat: o.d,
       // d2 = duplex sau case insiruite, din textul intreg citit de surse-case.js. Fara el,
       // duplexul din Gusterita (imobiliare 275785753) a stat pe locul 5 (2026-12-11).
@@ -853,6 +880,7 @@ const toateCasele = azi.filter(x => x.tip === 'casa').concat(caseExterne());
 toateCasele.forEach(x => {
   const c = CORECTII.get(idAnunt(x.url));
   if (!c) return;
+  x.mpuAnunt = x.mpu; x.terenAnunt = x.teren; // cifrele din anunt, pentru potrivirea dintre surse
   if (c.mpu) x.mpu = c.mpu;
   if (c.teren) x.teren = c.teren;
   if (c.zona) x.zona = c.zona;

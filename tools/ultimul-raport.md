@@ -1,32 +1,48 @@
-# Raport 29 dec 2026
+# Raport 30 dec 2026
 
-**Reluare completa de pe laptop.** Iesire prin Digi (AS8708). Ieri esuasera push-ul si doi pasi din browser (chiriile de pe Facebook si grupul de case); azi au mers toate, `tools/ultima-rulare.json` nu mai are nimic esuat.
+**Rulare completa de pe laptop.** Iesire prin Digi (AS8708). `update.js` a mers pana la capat, `tools/ultima-rulare.json` nu are nimic esuat. Un singur lucru a ramas neverificat: pozele casei de pe locul 3 (vezi mai jos).
 
 **Din browser:**
-- OLX case: 12 anunturi OLX, toate cu descriere (ca ieri).
-- OLX chirii 2 camere: 67 de anunturi (55 cu mp scris), 1 fara pret; pagina 17 a fost iar pagina 1.
-- imobiliare.ro chirii 2 camere: 603 anunturi (cat scrie in titlu), 21 de pagini, pagina 22 a dat 404. 3 fara pret.
-- imobiliare.ro case: toate cele 25 de pagini, 726 de anunturi (cat scrie in titlu), marcat `complet: true`; 279 pana in 250.000 €. Dupa 22 + 25 de pagini au mers 2 deschideri, apoi 403.
-- Facebook case (cu cont): 32 de anunturi din Sibiu, 21 cu descriere (cele din Talmaciu, Selimbar, Sura Mica, Cristian si alte comune n-au mai fost deschise).
-- Facebook chirii: 98 de anunturi de 2 camere din Sibiu, toate 98 cu descriere.
-- Grupul de case de pe Facebook: pagina "Listari case Sibiu" plus cautarea pe cele 7 cartiere, 485 de postari diferite, 103 de vanzare sub 250.000 €. Nicio casa noua din oras care sa treaca filtrele.
+- OLX case: 14 anunturi OLX, toate cu descriere.
+- OLX chirii 2 camere: 66 de anunturi (53 cu mp scris), 1 fara pret; pagina 17 a fost iar pagina 1.
+- imobiliare.ro chirii 2 camere: 610 anunturi (cat scrie in titlu), pagina 22 a dat 404. 2 fara pret, 1 fara mp.
+- imobiliare.ro case: 724 de anunturi (cat scrie in titlu), marcat `complet: true`; 279 pana in 250.000 €. Au mers 3 deschideri, apoi 403 pana la final.
+- Facebook case (cu cont): 33 de anunturi; cele din comune n-au fost deschise. Chirii: 111. Nicio descriere goala la cele deschise.
+- Grupul de case de pe Facebook: 236 de postari diferite (ieri 485), 53 de vanzare sub 250.000 €, 12 cu link propriu. Nicio postare mai noua de 28 decembrie.
 
-**Capcana 1: locul 3 era in Daia, nu in Sibiu.** Casa de 205.000 € (https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-est-mobilata-5-camere-272475635) aparea ca "Est Sibiu". Aceeasi casa pe Marketplace (https://www.facebook.com/marketplace/item/1178459897871317/) si in grup (https://www.facebook.com/groups/673147667311690/posts/1800408684585577/): ansamblul Bavaria, "Daia, Sibiu", "la cateva minute de Sibiu, in directia Agnita". Acelasi pret, teren 372 mp, 5 camere. Pusa in `tools/corectii.json` cu zona Daia; `tools/azi.js` citeste acum si zona corectata cand cauta localitati din afara orasului.
+**Capcane prinse, toate pe locul 3, una dupa alta:**
+1. Lazaret, 170.000 € (https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-3-camere-275493759), casa ramasa ieri cu pozele nevazute: igrasie pe hol, tencuiala cazuta, mucegai in bucatarie, sobe. 12 din 19 poze vazute. Respinsa.
+2. Sub Arini, 225.000 € (https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-sub-arini-3-camere-276201301): copiile de pe Storia spun demisol si 52 mp reali, nu 104. Iesita.
+3. Selimbar, 182.900 € (https://www.facebook.com/groups/673147667311690/posts/1795097015116744/): triplex, intrat de doua ori. Iesit, dublura stearsa.
+4. Turnisor, 85.000 € (https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-turnisor-mobilata-2-camere-276147340): copia stearsa de pe Storia spunea "Curte comună cu încă 2 proprietari". Iesita.
+5. Lupeni, 66 mp, 180.000 € (https://www.storia.ro/ro/oferta/casa-2-camere-cu-gradina-si-pivnita-lupeni-sibiu-IDJAse): parterul e curat, dar in pivnita tencuiala e cazuta pana la caramida si peretii au pete jos (pozele 14, 15, 16 din 17, toate vazute). Respinsa, cu tot cu copia de pe imobiliare.ro.
 
-**Capcana 2: urmatorul loc 3 era casa din Gusterita pe care ati vazut-o.** Casa de 165.000 € (https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-gusterita-4-camere-275493806): din 1971, teren 503 mp, deschidere la 2 strazi, "in curte mai exista o camera si o debara". E aceeasi proprietate ca IDJguC / IDJgsz, respinsa pe 11 decembrie (doua corpuri). Potrivirea automata n-a prins-o, fiindca aici scrie 95 mp si 165.000 €. Adaugata in `tools/respinse.json`.
+**Reparat in `tools/azi.js`:** un anunt de pe alt site se leaga acum de cel de pe Storia cand pretul, suprafata si terenul sunt identice, chiar daca e scris alt cartier; asa trec pe el demisolul si curtea comuna. Se citeste si descrierea arhivata a copiilor sterse.
 
-**Capcana 3: urmatorul loc 3 avea demisol.** Casa din Tiglari de 179.000 € (https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-3-camere-275859785) are "29 mp utili la demisol" (bucatarie de vara si pivnita), scris pe site-ul agentiei Azura si pe copiile ei. Copia de pe imobiliare.ro avea semnul de demisol, dar era marcata ca dublura, iar `tools/azi.js` sarea dublurile cu tot cu semn. Acum semnul trece pe anuntul la care trimite dublura.
+**Liste:** case 389 (389 ieri; una stearsa ca dublura dupa rulare), apartamente 487 -> 488, masini 1.628, biciclete 25.
 
-**Liste:** case 369 -> 389, apartamente 483 -> 487, masini 1.615, biciclete 25.
+**Noi si disparute pe Storia:** 15 anunturi noi, toate apartamente. 12 disparute: 9 apartamente si 3 case (duplex Sura Mare 215.000 €, proiect de reabilitare in centru 199.000 €, Lazaret 4 camere cu garaj 209.900 €).
+
+**Preturi schimbate:**
+- Gusterita, Celibidache 4, doua dintre copii: 223.700 -> 223.000 € (https://www.storia.ro/ro/oferta/casa-cu-4-camere-teren-325-mp-si-garaj-sibiu-gusterita-IDIRWD). Cel mai mic pret ramane 222.900 €.
+- Apartament la parter, Centrala: 97.000 -> 95.000 €.
+- Apartament Vasile Aaron: 108.800 -> 107.990 €.
+- Apartament ultracentral: 98.900 -> 98.700 €.
+- Inca doua anunturi cu diferente de 1 €.
 
 **Top case:**
 1. Gusterita, Celibidache 4 (vizionata pe 9.12), 104 mp utili, 222.900 € - https://www.storia.ro/ro/oferta/cas-de-vnzare-n-guteria-4-camere-curte-grdin-garaj-IDJfcc
 2. Gusterita, langa Oltetului, 146 mp, teren 326 mp, 199.000 € - https://www.storia.ro/ro/oferta/cas-4-camere-guteria-sibiu-146-mp-teren-326-mp-IDI2JG
-3. Lazaret, 80 mp, teren 320 mp, 170.000 € (imobiliare.ro, Virtual Imobiliare) - https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-lazaret-3-camere-275493759 . **Poze nevazute:** imobiliare.ro da 403, iar copia de pe Storia (IDH24t) e stearsa, fara poze arhivate. In Lazaret mai e o casa cu acelasi teren de 320 mp, 110 mp, "duplex, mansarda la rosu, 2 locuinte", la 185.000-188.000 € (de ex. https://www.storia.ro/ro/oferta/casa-4-camere-pivnita-curte-individuala-zona-lazaret-IDFLM6). Daca e aceeasi casa, pica la doua corpuri si nefinisata. Nedovedit: de comparat pozele cand imobiliare.ro raspunde.
+3. Tiglari, zona Record, 80 mp, 363 mp teren, 210.000 € - https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-3-camere-262683078 . **Poze nevazute, descriere necitita:** imobiliare.ro a dat 403 de doua ori, la 9 minute distanta, si nu exista copie in arhiva sau pe Storia. Titlul spune "2 intrari, anexa", deci pot fi doua corpuri: de deschis din browserul obisnuit inainte de orice telefon.
 
-**Top apartamente (acelasi ca ieri, pozele vazute in zilele trecute):**
+**Top apartamente (acelasi ca ieri, pozele vazute in zilele trecute, nu azi):**
 1. Tiglari / Lacul lui Binder, 40 mp, 65.000 € - https://www.storia.ro/ro/oferta/apartament-2-camere-zona-lacul-lui-binder-IDIp0J
 2. Lazaret, 36 mp, 54.000 € - https://www.storia.ro/ro/oferta/apartament-2-camere-zona-lazaret-IDBcBD
 3. Centrul Istoric / Piata Cibin, 40 mp, 76.000 € - https://www.storia.ro/ro/oferta/apartament-in-sibiu-15-min-distanta-de-centru-pivnita-comision-0-IDIeUv
 
-**Top masini:** MG HS 2024, 58.000 km, 15.499 € (Satu Mare); Mitsubishi ASX 2023, 26.223 km, 16.251 € (Pitesti); Suzuki S-Cross 2025, 76.724 km, 16.920 € (Brasov).
+**Top masini (acelasi ca ieri):**
+- MG HS 2024, 58.000 km, 15.499 € (Satu Mare) - https://www.autovit.ro/autoturisme/anunt/mg-hs-ver-1-5t-gdi-aut-comfort-ID7HR8NW.html
+- Mitsubishi ASX 2023, 26.223 km, 16.251 € (Pitesti) - https://www.autovit.ro/autoturisme/anunt/mitsubishi-asx-ID7HRcph.html
+- Suzuki S-Cross 2025, 76.724 km, 16.920 € (Brasov) - https://www.autovit.ro/autoturisme/anunt/suzuki-sx4-s-cross-ver-1-4-boosterjet-mhev-cool-ID7HRcis.html
+
+**Ramas de rezolvat:** 10 postari din grupul de Facebook n-au link propriu, trimit la pagina grupului.

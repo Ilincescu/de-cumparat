@@ -17,6 +17,15 @@ for (const { txt, l } of Object.values(brut.posts)) {
   const prev = map.get(key);
   if (!prev || body.length > prev.desc.length) map.set(key, { u: l || (prev && prev.u) || null, data, desc: body });
 }
+// Aceeasi postare, citita scurt in lista si intreaga in cautare, are doua texte: raman cu cel
+// lung. Triplexul din Selimbar a intrat de doua ori si copia fara text a ajuns pe locul 3 (2026-12-30).
+const dupaLink = new Map();
+for (const [k, x] of map) {
+  if (!x.u) continue;
+  const p = dupaLink.get(x.u);
+  if (!p) { dupaLink.set(x.u, k); continue; }
+  if (map.get(p).desc.length >= x.desc.length) map.delete(k); else { map.delete(p); dupaLink.set(x.u, k); }
+}
 const nr = s => +s.replace(/[^\d]/g, '');
 const out = [];
 for (const x of map.values()) {
