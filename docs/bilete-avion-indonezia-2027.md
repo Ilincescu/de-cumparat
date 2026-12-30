@@ -560,7 +560,12 @@ gaze defecte. Virsta avionului nu e in cauza oficiala.
 | **Garuda Indonesia** | 2007, Yogyakarta, 21 de morti (cel mai grav: 1997, 234 de morti) | **7 din 7** |
 | **Batik Air** | **niciunul** | 5 din 7 |
 | **Lion Air** | 2018, `JT610`, 189 de morti, Boeing 737 MAX 8 | - |
-| **Sriwijaya Air** | 2021, `SJ182`, 62 de morti, Boeing 737-500 | - |
+| **Sriwijaya Air** | 2021, `SJ182`, 62 de morti, Boeing 737-500 | **2 din 7** ([pagina lor](https://www.airlineratings.com/airlines/sriwijaya-air-and-nam-air/safety), citita 2026-12-30) |
+
+**Intretinerea la Sriwijaya:** raportul final despre SJ182 spune ca defectul la manetele automate de gaze fusese
+trecut de 65 de ori in jurnalul avionului, din 2013, si era tot nerezolvat ([Al Jazeera, 2022](https://www.aljazeera.com/news/2022/11/10/technical-fault-pilot-error-to-blame-for-indonesian-air-crash)).
+Deci cauza n-a fost numai manevrarea gresita. Sriwijaya nu e in registrul IOSA; Batik si Garuda sint
+([AirlineRatings, 10 iulie 2026](https://www.airlineratings.com/articles/which-airline-is-the-safest-in-indonesia)).
 
 Batik pierde doua puncte pentru o intimplare din ianuarie 2024, cind amindoi pilotii
 unui Airbus A320 au adormit vreo 28 de minute; nimeni n-a patit nimic. Si pentru o
