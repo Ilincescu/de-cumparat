@@ -1,7 +1,7 @@
 {
  "citit": "2026-12-30",
  "sursa": "booking.com, cautare Kri Island Raja Ampat, 4-11 februarie 2027, doi adulti, EUR",
- "de_stiut": "Din cele 26 de pensiuni de pe Kri si Mansuar doar 7 sint pe Booking. Delvin, Warahnus, Kri Guesthouse, Erens si Moana nu sint deloc. Preturile sint din contul lui Mihai, deci cu reducerile Genius. Booking vinde si Mambetron si Yenkoranu, pe care asociatia le-a scos pentru ca nu indeplinesc standardele.",
+ "de_stiut": "In cautarea asta au aparut sapte pensiuni de pe Kri si Mansuar. Ca o pensiune nu apare aici nu dovedeste ca nu e pe Booking: Imuri nu a aparut, desi are pagina acolo (vezi snapshotul din 27 decembrie). Booking vinde si Mambetron, pe care asociatia a scos-o fiindca nu indeplineste standardele.",
  "cazari": [
   {
    "nume": "Moria",
@@ -77,5 +77,5 @@
    "minus": "Se loger a Mansuar et Kri est plus cher que dans le reste de Raja Ampat"
   }
  ],
- "ce_nu_se_stie": "Niciuna dintre cele cinci recomandate nu e pe Booking, deci nu au nota de acolo. TripAdvisor si Agoda nu le au separat."
+ "ce_nu_se_stie": "Pe Delvin, Warahnus, Kri Guesthouse, Erens si Moana nu le-am vazut in cautare; nu am cautat fiecare nume in parte. TripAdvisor si Agoda nu au fost cautate."
 }

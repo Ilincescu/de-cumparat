@@ -2130,6 +2130,9 @@ Si cind o parere e foarte proasta, **caut raspunsul gazdei** sub ea. Aici il lam
 pe tot: reciful de linga mal e stricat de o furtuna, iar partea buna incepe mai
 incolo. Nici parerea, nici respingerea mea nu spuneau asta.
 
+**Corectare, aceeasi zi:** cifrele "paisprezece" si "opt" si treptele de beton nu sint despre
+Tanjung Mansuar. Vezi "Parerea de pe pagina unui loc poate fi despre alt loc", mai jos. Regula ramine.
+
 ---
 
 ## Lista pe care o fac eu din etichete nu e lista. Fiecare lucru isi spune singur unde e (2026-12-30)
@@ -2160,7 +2163,7 @@ Mihai: *"poate unele pensiuni sunt mai noi si de asta au pareri mai putine dar p
 mai faine"*.
 
 Avea dreptate. Clasasem dupa numarul de pareri si lasasem sase pensiuni complet pe dinafara
-fiindca n-aveau niciuna in ce strinsesem eu. Citite paginile lor: Moana are sase pareri,
+fiindca n-aveau niciuna in ce strinsesem eu. Citite paginile lor: Moana are cinci pareri,
 toate bune, sta linga pontonul Sawandarek - locul pe care oaspetii altor pensiuni il numesc
 cel mai bun la care au facut snorkel - si costa 65 de euro. N-o avusesem in nicio comparatie.
 
@@ -2172,5 +2175,25 @@ Si verific pe Booking: Moria are acolo 28 de pareri, nu 10, iar Nyanderos are 4 
 site-ul asociatiei n-are niciuna.
 
 Si inca ceva gasit acolo: **Booking vinde si pensiuni pe care asociatia le-a scos** cu
-scrisul "pensiunea nu indeplineste standardele" (Mambetron, Yenkoranu). Booking nu verifica
+scrisul "pensiunea nu indeplineste standardele" (Mambetron). Booking nu verifica
 nimic; asociatia verifica.
+
+---
+
+## Parerea de pe pagina unui loc poate fi despre alt loc (2026-12-30, aceeasi zi)
+
+Mihai: *"sigur si pe celelalte insule nu ai gresit ?"* Gresisem, si pe cea despre care eram cel mai sigur.
+
+Pe site-ul asociatiei, pagina lui Tanjung Mansuar arata si parerile lui Meos Ambower, o pensiune de
+pe alta insula: 55 de pareri copiate, fata de 26 ale ei. Treptele de beton care coboara in mare si
+"bun pentru incepatori" erau despre Meos Ambower. Le publicasem ca motiv sa doarma la Tanjung Mansuar,
+unde reciful din fata e de fapt slab. La fel erau amestecate inca patru perechi de pagini.
+
+**Regula: inainte sa citez o parere, verific ca e despre locul acela.** Caut acelasi text si pe alte
+pagini. Daca apare de doua ori, originalul e cel cu numarul comentariului mai mare, potrivit cu data lui.
+Pentru Raja Ampat o face `tools/raja-ampat/pareri-curate.js`; citatele se iau numai din fisierul lui.
+
+**Si nu scriu "singura", "niciuna" sau "nimeni" fara o cautare in toate datele, facuta in acelasi pas.**
+Scrisesem ca Delvin e singura cu o propozitie despre inotatori obisnuiti, si taiasem fraza urmatoare din
+aceeasi parere: "incepatorii sa-si puna labe". La fel, media stelelor ascunde plingerile: multi scriu
+fara sa dea stele, deci plingerile se cauta in text.

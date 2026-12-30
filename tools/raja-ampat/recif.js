@@ -6,7 +6,10 @@
 //      veneau de fapt de la o singura pensiune.
 //   2. Am trecut la citit, dar am citit primele cinci propozitii pe care mi le
 //      scotea un slice(0,5), am vazut doua proaste si am scris ca reciful e
-//      "saracacios". Citite toate 69: paisprezece spuneau ca e bun, opt ca nu e.
+//      "saracacios", fara sa le fi citit pe celelalte.
+//   3. Pagina aceea amesteca parerile a doua pensiuni. Acum citesc doar datele
+//      facute de pareri-curate.js, care se ruleaza inainte.
+// Numarul de propozitii gasite NU inseamna propozitii bune: prinde si hamacul de pe plaja.
 //
 // De-aia unealta asta NU taie nimic si NU da verdict. Scoate fiecare propozitie,
 // grupata pe pensiune, impartita in trei gramezi: despre reciful de acasa, despre
@@ -15,29 +18,24 @@
 // Folosire:
 //   node tools/raja-ampat/recif.js kri
 //   node tools/raja-ampat/recif.js mansuar
+//   node tools/raja-ampat/recif.js gam
 //   node tools/raja-ampat/recif.js kri --json fisier.json
 
 const fs = require('fs');
-const path = require('path');
 
 // Sub atitea pareri nu se poate clasa nimic, dar nici nu se trece tacut peste.
 const PRAG_TINERE = 15;
 
-const CORPUS = 'tools/snapshots/raja-ampat-pareri-toate.json';
-const PRETURI = 'tools/snapshots/raja-ampat-recif-2026-12-27.json';
+// Facut de pareri-curate.js: fara copiile altei pensiuni si fara raspunsurile asociatiei.
+const CORPUS = 'tools/snapshots/raja-ampat-pareri-curate-2026-12-30.json';
 
-// Insula fiecarei pensiuni, citita din titlul paginii ei de pe site-ul asociatiei
-// ("... accommodation on Kri Island"), nu din etichetele snapshotului, care puneau
-// Sawedi pe "South coast" si amestecau insulele. Verificat pe 2026-12-30.
-// Ransiwor si Blacktip sint pe Pulau Ransiwor, Merpati pe Pulau Merpati - insule
-// separate, nu Mansuar. Mambetron si Yenkoranu sint scoase de asociatie
-// ("Homestay does not meet standards"), deci nu sint variante.
-const INSULE = {
-  kri: ['Bin Meos', 'Bongso', 'Brar', 'Byuk Beya', 'Delvin', 'Firdas',
-        'Gibran Divers', 'Iko', 'Junior', 'Kri Guesthouse', 'Lukson',
-        'Lumba Lumba', 'Mangkur Kodon', 'Moria', 'Turtle', 'Warahnus', 'Yenbuba'],
-  mansuar: ['Dorey', 'Erens', 'Imuri', 'Moana', 'Napoleon Sawandarek',
-            'Nyanderos', 'Nyandesner', 'Sawedi', 'Tanjung Mansuar'],
+// Cite pensiuni are fiecare insula, citit pe 2026-12-30 din harta site-ului
+// (accommodation-sitemap.xml, 159 de pagini) si insula fiecareia din pagina ei.
+const PE_INSULA = {
+  Gam: 30, Batanta: 19, Kri: 17, Pam: 13, Waigeo: 11, Arborek: 11, Fam: 10,
+  Mansuar: 9, 'Yef Kabu': 9, Manyaifun: 5, Friwen: 4, Birie: 3,
+  Ransiwor: 2, Piaynemo: 2, Pambemuk: 2, Kabui: 2, Yanggelo: 2,
+  Ayau: 1, Boni: 1, Waisai: 1, 'Yefnabi Mkun': 1, Mutus: 1, Meos: 1, Dayan: 1, Merpati: 1,
 };
 
 // Reciful de acasa: unde se intra in apa de pe plaja, fara barca si fara sa platesti.
@@ -45,44 +43,35 @@ const ACASA = /(house ?reef|home ?reef|housereef|reef (right )?in front|in front
 // Iesirile: ce se vede cu barca, la ore distanta. Nu se amesteca cu reciful de acasa.
 const BARCA = /(trip|tour|excursion|boat ride|took us to|piaynemo|manta (point|ridge|sandy)|melissa|arborek|cape kri|day out)/i;
 // Curentul: conteaza fiindca Mihai nu e inotator bun.
-const CURENT = /\bcurrent/i;
+const CURENT = /\bcurrents?\b(?! (water|prices?|electricity))/i;
 
 function propozitii(text) {
-  return (text || '').split(/(?<=[.!?])\s+/).map(s => s.trim()).filter(s => s.length > 12 && s.length < 260);
+  return (text || '').split(/(?<=[.!?])\s+/).map(s => s.trim()).filter(s => s.length > 12);
 }
 
 function main() {
   const insula = (process.argv[2] || '').toLowerCase();
-  if (!INSULE[insula]) {
-    console.error('Spune insula: kri sau mansuar.');
+  if (insula === 'insule') {
+    for (const [i, n] of Object.entries(PE_INSULA)) console.log(String(n).padStart(3) + '  ' + i);
+    console.log('---  ' + Object.values(PE_INSULA).reduce((a, b) => a + b, 0) + ' in total');
+    return;
+  }
+  const cazari = JSON.parse(fs.readFileSync(CORPUS, 'utf8')).cazari.filter(c => c.insula === insula);
+  if (!cazari.length) {
+    console.error('Spune insula: kri, mansuar sau gam (sau "insule" pentru cite are fiecare).');
     process.exit(1);
   }
-  const P = JSON.parse(fs.readFileSync(CORPUS, 'utf8'));
-  const lista = Array.isArray(P) ? P : (P.pareri || P.toate || []);
-  const pret = {};
-  try {
-    for (const x of JSON.parse(fs.readFileSync(PRETURI, 'utf8')).cazari) pret[x.nume] = x.euroPeNoapte;
-  } catch (e) { /* preturile sint un plus, nu o conditie */ }
-
-  const rezultat = [];
-  for (const nume of INSULE[insula]) {
-    const pareri = lista.filter(x => (x.cazare || '').toLowerCase().includes(nume.toLowerCase()));
-    const cheiePret = Object.keys(pret).find(k => k.toLowerCase().includes(nume.toLowerCase()));
+  const rezultat = cazari.map(c => {
     const acasa = [], barca = [], curent = [];
-    for (const p of pareri) {
-      for (const s of propozitii(p.text)) {
-        // O propozitie despre o iesire nu spune nimic despre reciful de acasa,
-        // chiar daca pomeneste "reef". Asta e greseala din 30 decembrie.
-        if (CURENT.test(s)) curent.push(s);
-        if (ACASA.test(s) && !BARCA.test(s)) acasa.push(s);
-        else if (BARCA.test(s)) barca.push(s);
-      }
+    for (const p of c.pareri) for (const s of propozitii(p.text)) {
+      if (CURENT.test(s)) curent.push(s);
+      if (ACASA.test(s) && !BARCA.test(s)) acasa.push(s);
+      else if (BARCA.test(s)) barca.push(s);
     }
-    rezultat.push({
-      nume, pareri: pareri.length, euroPeNoapte: pret[cheiePret] || null,
-      acasa, barca, curent,
-    });
-  }
+    const stele = c.pareri.map(p => p.stele).filter(Boolean);
+    return { nume: c.nume, slug: c.slug, pareri: c.pareri.length, stele: stele.length ? +(stele.reduce((x, y) => x + y, 0) / stele.length).toFixed(1) : null,
+      cuStele: stele.length, etichetaRecif: c.etichetaRecif, inchisa: c.inchisa, euroPeNoapte: c.euroPeNoapte, acasa, barca, curent };
+  });
 
   const iJson = process.argv.indexOf('--json');
   if (iJson > -1 && process.argv[iJson + 1]) {
@@ -115,10 +104,10 @@ function main() {
     console.log('      (prima "parere" e anuntul asociatiei, cu data) si daca are la Features');
     console.log('      eticheta "Good house reef". Eticheta e a asociatiei, deci nu depinde de');
     console.log('      citi oaspeti au scris.');
-    console.log('   2. Booking, care are alte pareri decit asociatia: Moria avea acolo 28, nu 10,');
+    console.log('   2. Booking, care are alte pareri decit asociatia: Moria avea acolo 28,');
     console.log('      iar Nyanderos 4 desi pe site-ul asociatiei n-avea niciuna.');
     console.log('      ATENTIE: Booking vinde si pensiuni pe care asociatia le-a scos pentru ca');
-    console.log('      nu indeplinesc standardele (Mambetron, Yenkoranu). Verifica pe asociatie.');
+    console.log('      nu indeplinesc standardele (Mambetron). Verifica pe asociatie.');
   }
 }
 
