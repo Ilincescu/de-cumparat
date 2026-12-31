@@ -2268,7 +2268,10 @@ Intii parerile (nota, cite, cit de noi, ce scriu rau), locurile libere abia la u
 ## Gam si Kri dupa pareri (2026-12-31)
 
 Mihai: *"modifica ambele si cea de pe gam si cea de pe kri"*, dupa ce i-am recomandat Tapor Aikos in locul lui Yenanas si Paparisa in locul lui Lumba Lumba.
-- Gam 4-8 februarie: Tapor Aikos, 204 euro, barca Waisai 51 euro, barca spre Kri 41 euro (lista lor 2026-2027).
+- Gam 4-8 februarie: Tapor Aikos, 200 euro, barca Waisai 51 euro, barca spre Kri 41 euro (lista lor 2026-2027).
 - Kri 8-11 februarie: Paparisa e plina pe 9 si 10 februarie (calendarul ei, citit pe 31 decembrie). Pina alege altceva, ramine Lumba Lumba.
 
 **Regula:** compar dupa pareri, dar inainte sa recomand o schimbare citesc si calendarul ei. Paparisa i-am recomandat-o fara sa ma uit, si nu se putea lua.
+
+Mihai, despre calendare: *"nu stiu cat de mult sa am incredere in acel calendar daca nu arata corect cateodata"*.
+Calendarul e numai un indiciu, si al Paparisei era actualizat ultima data pe 22 decembrie. Scriu mereu "apare plina" sau "apare libera in calendar", cu data; sigur e numai raspunsul gazdei.
