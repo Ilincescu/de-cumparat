@@ -2318,7 +2318,14 @@ Libere in calendar in toate noptile de 8, 9 si 10 februarie 2027: 16. Nota asoci
 
 Parerile de pe Google sint citite una cite una numai la Lumba Lumba, Lukson, Delvin, Warahnus si, in parte, la Junior; la rest am luat nota si numarul.
 
-**Concluzie, dupa toate sursele (`docs/raja-ampat-pareri-toate-sursele.md`):** Turtle are cele mai bune note pe site-ul asociatiei, pe Google si pe Booking. Pe nord, Byuk Beya, daca gazda confirma ventilatorul. Pe pagina ramine Lumba Lumba pina alege Mihai.
+**Concluzie, dupa toate sursele (`docs/raja-ampat-pareri-toate-sursele.md`):** Turtle are cele mai bune note pe site-ul asociatiei, pe Google si pe Booking. Pe nord, Byuk Beya, daca gazda confirma ventilatorul. Mihai, 2026-12-31, dupa ce le-a vazut pe amindoua: *"nu pare diferenta mare intre ele"*. Ramine Lumba Lumba, mai ieftina cu 90 de euro.
+
+## Cererea la Lumba Lumba e trimisa (2026-12-31)
+
+Mihai: *"vreau sa trimiti request sa intrebi dar cu email-ul si cu numarul de whatsapp a lui Raluca"*. Trimisa pe site-ul asociatiei, pe numele Ralucai: 8-11 februarie 2027, o camera, doi adulti, 194 de euro. Site-ul a confirmat trimiterea; gazda n-a raspuns inca. Datele ei si numarul cererii stau numai in memorie, repo-ul e public.
+- Formularul n-are loc pentru mesaj: intrebarile (ventilator, curent, barca) se pun separat, prin formularul de contact al asociatiei.
+- Linkul de plata vine pe e-mail si tine 48 de ore; neplatita, cererea cade singura.
+- Formularele completate in panoul din aplicatie se golesc cind panoul se inchide: le recitesc inainte sa spun ca sint completate.
 
 Mihai: *"de ce nu revie-urile toate de pe site-ul ramja si de pe booking si google tot ce ai impreuna"*. **Regula:** nu compar pensiunile dintr-o singura sursa. Pun alaturi asociatia, Google si Booking, cu numarul de note, si caut pagina de pe Booking dupa numele pensiunii, fiindca lista de cautare le ascunde pe cele fara camere libere.
 
