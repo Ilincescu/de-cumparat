@@ -2268,10 +2268,22 @@ Intii parerile (nota, cite, cit de noi, ce scriu rau), locurile libere abia la u
 ## Gam si Kri dupa pareri (2026-12-31)
 
 Mihai: *"modifica ambele si cea de pe gam si cea de pe kri"*, dupa ce i-am recomandat Tapor Aikos in locul lui Yenanas si Paparisa in locul lui Lumba Lumba.
-- Gam 4-8 februarie: Tapor Aikos, 200 euro, barca Waisai 51 euro, barca spre Kri 41 euro (lista lor 2026-2027).
+- **Gam: anulat in aceeasi zi, ramine Yenanas, vezi "Apa bate nota" mai jos.** Fusese Tapor Aikos, 200 euro, barca Waisai 51 euro, barca spre Kri 41 euro (lista lor 2026-2027).
 - Kri 8-11 februarie: Paparisa e plina pe 9 si 10 februarie (calendarul ei, citit pe 31 decembrie). Pina alege altceva, ramine Lumba Lumba.
 
 **Regula:** compar dupa pareri, dar inainte sa recomand o schimbare citesc si calendarul ei. Paparisa i-am recomandat-o fara sa ma uit, si nu se putea lua.
 
 Mihai, despre calendare: *"nu stiu cat de mult sa am incredere in acel calendar daca nu arata corect cateodata"*.
 Calendarul e numai un indiciu, si al Paparisei era actualizat ultima data pe 22 decembrie. Scriu mereu "apare plina" sau "apare libera in calendar", cu data; sigur e numai raspunsul gazdei.
+
+## Apa bate nota (2026-12-31)
+
+Mihai: *"pai de ce trebuie sa te tot verific sa nu faci greseli, nu zicea ca e mai bine in gam est si legat de apa"*, apoi *"deci tot yenanas ramanea cea mai buna vad"*.
+Ii recomandasem Tapor Aikos dupa note si ventilator, desi pagina noastra spunea deja ca pe sudul insulei Gam curentul e tare la reflux.
+Lista ramine: Yenanas (Gam est) 4-8 februarie, daca gazda confirma ventilatorul; Tapor Aikos e rezerva.
+
+**Regula, inainte de orice recomandare de a schimba o cazare:**
+1. Recitesc in `detalii-plan.html` si aici de ce a fost aleasa cea veche.
+2. Compar in ordinea asta: apa din fata casei (curent, reflux, recif), ventilatorul, locul si barcile, abia apoi notele.
+3. Daca varianta noua pierde la apa, o spun in prima propozitie si nu o recomand pe baza notelor.
+4. Verific calendarul ei.
