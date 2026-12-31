@@ -26,6 +26,10 @@ browser_evaluate si filename; ce salvezi si unde scrie in capul fiecarui fisier:
    (~130 de anunturi in ~12 minute): c) + f)
  - tools/browser/facebook-grup.js pana da gata: 8, apoi
    node tools/browser/facebook-grup-proceseaza.js: g)
+ - tools/browser/publi24.js: doar daca update.js scrie "publi24: EROARE ... 403"
+   (2026-12-31); importul e in capul fisierului, apoi pasii de la publica.js incolo
+ - postarile "FARA LINK" scrise de facebook-grup-proceseaza.js se compara de mana
+   cu date.json: nu intra singure
 Verifica numerele intoarse fata de raportul de ieri. Textele de mai jos explica
 de ce sunt scrise asa si ce faci cand un site s-a schimbat.
 Daca curl la ipinfo cere aprobare, deschide https://ipinfo.io/json cu browserul.

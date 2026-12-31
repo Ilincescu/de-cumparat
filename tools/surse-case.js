@@ -67,7 +67,8 @@ function inFormaListei(x, zone) {
   const t = fara(text);
   const zona = zone.find(z => t.includes(fara(z)));
   const teren = nr(/teren\D{0,12}(\d{2,4})\s*m/i, text);
-  const curte = nr(/curte\D{0,12}(\d{2,4})\s*m/i, text);
+  // "singur in curte, 363 mp teren" e terenul intreg, nu curtea (Tiglari, locul 3, 2026-12-31)
+  const curte = nr(/curte\D{0,12}(\d{2,4})\s*m(?!\S*\s+(?:de\s+)?teren)/i, text);
   return {
     k: x.k || 'casa',
     p: x.pret,

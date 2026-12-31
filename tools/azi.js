@@ -104,7 +104,7 @@ const NR = '(?:aproximativ|aprox\\.?|cca\\.?|~)?\\s*(\\d{2,4})\\s*(?:mp|m2|m²)'
 // Doar curtea si gradina, niciodata "teren". "Suprafata teren: 133 mp" e tot
 // lotul, cu casa pe el: la Moara de Scoarta amprenta ocupa 70 din cei 133, si
 // eu raportam 133 mp de curte pentru o alee betonata de trei metri latime.
-const GRADINA = new RegExp(`(?:curte|gr[aă]din[aă])\\s*(?:proprie|individual[aă]|liber[aă])?\\s*(?:de|:|,)?\\s*${NR}`, 'i');
+const GRADINA = new RegExp(`(?:curte|gr[aă]din[aă])\\s*(?:proprie|individual[aă]|liber[aă])?\\s*(?:de|:|,)?\\s*${NR}(?!\\s*(?:de\\s+)?teren)`, 'i');
 // "o curte de 133 mp din care aproximativ 90 mp reprezinta curtea libera": GRADINA
 // ia 133, adica lotul cu casa pe el, si casa trecea de minimul de 100 mp de curte
 // cu 90 mp reali. Casa din Arhitectilor a stat asa pe locul 1 (Mihai, 2026-12-12:

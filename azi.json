@@ -1,8 +1,8 @@
 {
- "generat": "2026-12-31 10:49",
+ "generat": "2026-12-31 10:51",
  "de_la": "2026-12-30",
  "pana_la": "2026-12-31",
- "case_noi": 3,
+ "case_noi": 14,
  "case_trec": 0,
  "din_rezerva": true,
  "din_tot_lista": true,
@@ -156,10 +156,11 @@
   "https://www.storia.ro/ro/oferta/cas-individual-p-1-137-mp-utili-4-camere-acces-auto-zona-lac-IDHZPP",
   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-tiglari-mobilata-3-camere-275859785",
   "https://www.azura-estate.ro/casa-vila-3-camere-de-vanzare-tiglari-sibiu-cp3236391/",
-  "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-mobilata-3-camere-274166061"
+  "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-mobilata-3-camere-274166061",
+  "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-sub-arini-3-camere-276201301"
  ],
  "punctaje": {
-  "din": 9,
+  "din": 8,
   "case": {
    "IDJfcc": {
     "s": 82,
@@ -299,27 +300,28 @@
     ],
     "aceeasi": "https://www.storia.ro/ro/oferta/casa-individual-teren-328-mp-piaa-cluj-IDEpQI"
    },
-   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-sub-arini-3-camere-276201301": {
-    "s": 44,
-    "loc": 7,
-    "top": null,
-    "m": [
-     "52 mp utili, sub 70 (−11 puncte)",
-     "preț cu comision mai mare (−1 punct)"
-    ]
-   },
    "IDJyVW": {
     "s": 32,
-    "loc": 8,
+    "loc": 7,
     "top": null,
     "m": [
      "curte ~133 mp, sub 150 (−18 puncte)",
      "Cartierul Arhitecților: trafic și aglomerație (−15 puncte)"
     ]
    },
+   "https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/case-vile/anunt/casa-moderna-cu-4-camere-complet-mobilata-si-utilata-cartierul-arhitectilor/7e2h6503195370931idi87302h4fd44f.html": {
+    "s": 32,
+    "loc": 7,
+    "top": null,
+    "m": [
+     "curte ~133 mp, sub 150 (−18 puncte)",
+     "Cartierul Arhitecților: trafic și aglomerație (−15 puncte)"
+    ],
+    "aceeasi": "https://www.storia.ro/ro/oferta/casa-mobilata-117-mp-utili-curte-proprie-arhitectilor-IDJyVW"
+   },
    "IDJyDD": {
     "s": 32,
-    "loc": 8,
+    "loc": 7,
     "top": null,
     "m": [
      "curte ~133 mp, sub 150 (−18 puncte)",
@@ -329,7 +331,7 @@
    },
    "IDFPwD": {
     "s": 31,
-    "loc": 9,
+    "loc": 8,
     "top": null,
     "m": [
      "curte ~112 mp, sub 150 (−18 puncte)",
@@ -338,7 +340,7 @@
    },
    "https://www.maac.ro/casa-vila-2-camere-de-vanzare-ultracentral-sibiu-cp2850584/": {
     "s": 31,
-    "loc": 9,
+    "loc": 8,
     "top": null,
     "m": [
      "curte ~112 mp, sub 150 (−18 puncte)",
@@ -1695,6 +1697,7 @@
     "s": 62,
     "scoasa": true,
     "m": [
+     "e în lista ta de respinse",
      "curte comună"
     ]
    },
@@ -2785,6 +2788,13 @@
      "două corpuri, duplex sau garsonieră"
     ]
    },
+   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-sub-arini-3-camere-276201301": {
+    "s": 44,
+    "scoasa": true,
+    "m": [
+     "are demisol"
+    ]
+   },
    "https://lajumate.ro/ad/casa-noua-120mp-teren-100mp-zona-gusterita-17052070": {
     "s": 45,
     "scoasa": true,
@@ -3145,6 +3155,87 @@
      "anunțul nu scrie mp utili",
      "anunțul nu scrie terenul"
     ]
+   },
+   "https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/casa-de-vacanta/anunt/casa-in-mediul-rural-teren/51057gh6igii72851iideg57i179d4id.html": {
+    "s": 33,
+    "scoasa": true,
+    "m": [
+     "anunțul nu scrie mp utili",
+     "anunțul nu scrie terenul"
+    ]
+   },
+   "https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/case-vile/anunt/casa-2-camere-de-vanzare-lazaret-sibiu/5fe37gfiege673531g51d07id54g0h5g.html": {
+    "s": 31,
+    "scoasa": true,
+    "m": [
+     "anunțul nu scrie mp utili",
+     "anunțul nu scrie terenul"
+    ]
+   },
+   "https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/case-vile/anunt/cas-259-tip-duplex-2-camere-113-mp-zona-semaforului-sibiu/6he830dig46e7eii11i752gd2f5299g7.html": {
+    "s": 29,
+    "scoasa": true,
+    "m": [
+     "două corpuri, duplex sau garsonieră",
+     "anunțul nu scrie mp utili",
+     "anunțul nu scrie terenul"
+    ]
+   },
+   "https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/case-vile/anunt/casa-cu-3-camere-2-bai-3-locuri-de-parcare-si-190-mp-teren-in-selimbar/hih41e20f92i7208eh9f24i1h96936id.html": {
+    "s": 27,
+    "scoasa": true,
+    "m": [
+     "două corpuri, duplex sau garsonieră",
+     "anunțul nu scrie mp utili",
+     "anunțul nu scrie terenul"
+    ]
+   },
+   "https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/case-vile/anunt/casa-tip-duplex-3-camere-curte-libera-134-mp-in-zona-selimbar-sibiu/gd81ie81id057i9ie7f33hh2611gf715.html": {
+    "s": 27,
+    "scoasa": true,
+    "m": [
+     "două corpuri, duplex sau garsonieră",
+     "anunțul nu scrie mp utili"
+    ]
+   },
+   "https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/case-vile/anunt/casa-moderna-cu-4-camere-2-bai-si-curte-proprie-in-zona-arhitectilor/di95h15ef4187h372g99eh2h5d668717.html": {
+    "s": 12,
+    "scoasa": true,
+    "m": [
+     "două corpuri, duplex sau garsonieră",
+     "anunțul nu scrie mp utili",
+     "anunțul nu scrie terenul"
+    ]
+   },
+   "https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/case-vile/anunt/casa-cu-4-camere-de-vanzare-in-selimbar/6ih0189d04ef7d2f2749d6dfd3f934fe.html": {
+    "s": 26,
+    "scoasa": true,
+    "m": [
+     "anunțul nu scrie mp utili",
+     "anunțul nu scrie terenul"
+    ]
+   },
+   "https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/vila/anunt/casa-cu-4-camere-2-bai-si-teren-de-230-mp-selimbar/8de51f7e0h937109eid0g886i024ee19.html": {
+    "s": 44,
+    "scoasa": true,
+    "m": [
+     "peste 230.000 €"
+    ]
+   },
+   "https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/case-vile/anunt/casa-individuala-cu-5-camere-teren-420-mp-zona-selimbar-din-sibiu/3h4f35i7e7h976h5d5ff02id50045d75.html": {
+    "s": 43,
+    "scoasa": true,
+    "m": [
+     "peste 230.000 €",
+     "anunțul nu scrie mp utili"
+    ]
+   },
+   "https://www.publi24.ro/anunturi/imobiliare/de-vanzare/case/case-vile/anunt/casa-cu-5-camere-si-gradina-de-415-mp-din-selimbar-in-sibiu/4451h279113f7h94df0ii752f0hd7ig7.html": {
+    "s": 70,
+    "scoasa": true,
+    "m": [
+     "peste 230.000 €"
+    ]
    }
   }
  },
@@ -3250,9 +3341,9 @@
   {
    "pret": 210000,
    "mpu": 80,
-   "curte": 363,
-   "curte_sigura": true,
-   "teren": null,
+   "curte": 307,
+   "curte_sigura": false,
+   "teren": 363,
    "demisol": false,
    "zona": "Tiglari",
    "creat": "2026-10-17",
@@ -3266,17 +3357,6 @@
  ],
  "masini": [
   {
-   "pret": 16990,
-   "model": "Mitsubishi ASX 1.3 6MT MHEV Intense StyleCold",
-   "an": 2025,
-   "km": 27746,
-   "zona": "Ilfov",
-   "warn": null,
-   "url": "https://www.autovit.ro/autoturisme/anunt/mitsubishi-asx-ver-1-3-6mt-mhev-intense-stylecold-ID7HR5T4.html",
-   "scor": 71,
-   "nou": false
-  },
-  {
    "pret": 14000,
    "model": "MG ZS 1.0 T-GDi 6MT Exclusive",
    "an": 2024,
@@ -3288,14 +3368,25 @@
    "nou": false
   },
   {
-   "pret": 17000,
-   "model": "MG ZS",
+   "pret": 15499,
+   "model": "MG HS 1.5T-GDI Aut. Comfort",
    "an": 2024,
-   "km": 14900,
-   "zona": "Valea Lupului",
+   "km": 58000,
+   "zona": "Satu Mare",
    "warn": null,
-   "url": "https://www.autovit.ro/autoturisme/anunt/mg-zs-ID7HR4V1.html",
-   "scor": 67,
+   "url": "https://www.autovit.ro/autoturisme/anunt/mg-hs-ver-1-5t-gdi-aut-comfort-ID7HR8NW.html",
+   "scor": 56,
+   "nou": false
+  },
+  {
+   "pret": 16251,
+   "model": "Mitsubishi ASX",
+   "an": 2023,
+   "km": 26223,
+   "zona": "Pitesti",
+   "warn": null,
+   "url": "https://www.autovit.ro/autoturisme/anunt/mitsubishi-asx-ID7HRcph.html",
+   "scor": 56,
    "nou": false
   }
  ]

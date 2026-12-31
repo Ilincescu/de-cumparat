@@ -39,4 +39,12 @@ for (const x of map.values()) {
   out.push({ u: x.u || 'https://www.facebook.com/groups/673147667311690/', t, p: p + ' €', loc: 'Sibiu', data: x.data, desc: x.desc });
 }
 fs.writeFileSync(path.join(dir, 'facebook-grup-raw.json'), JSON.stringify({ n: out.length, citit: new Date().toISOString().slice(0, 10), postari: map.size, out }));
+// Fara link propriu toate au adresa grupului, iar surse-case.js le crede deja vazute. Cele din
+// ultima saptamana se compara de mana cu date.json; linkul se cauta in listari.ro/sitemap.xml
+// (casa de 225.000 € din Terezian nu era nicaieri in lista, 2026-12-31).
+const LUNI = ['ianuarie', 'februarie', 'martie', 'aprilie', 'mai', 'iunie', 'iulie', 'august', 'septembrie', 'octombrie', 'noiembrie', 'decembrie'];
+for (const x of out.filter(o => o.u.endsWith('690/'))) {
+  const m = x.data.toLowerCase().match(/(\d+) (\S+) (20\d\d)/);
+  if (m && Date.now() - new Date(+m[3], LUNI.indexOf(m[2]), +m[1]) < 8 * 864e5) console.log('FARA LINK', x.p, '|', x.data, '|', x.desc.replace(/\s+/g, ' ').slice(0, 160));
+}
 console.log('postari unice', map.size, 'de vanzare sub 250.000 €', out.length, 'cu link', out.filter(x => !x.u.endsWith('690/')).length);
