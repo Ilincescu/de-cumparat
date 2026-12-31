@@ -1,16 +1,16 @@
 {
- "generat": "2026-12-30 09:15",
- "de_la": "2026-12-29",
- "pana_la": "2026-12-30",
- "case_noi": 1,
+ "generat": "2026-12-31 10:49",
+ "de_la": "2026-12-30",
+ "pana_la": "2026-12-31",
+ "case_noi": 3,
  "case_trec": 0,
  "din_rezerva": true,
  "din_tot_lista": true,
  "masini_din_rezerva": true,
- "ap_noi": 2,
+ "ap_noi": 0,
  "ap_trec": 0,
  "ap_din_rezerva": false,
- "chirii_din": "2026-12-30",
+ "chirii_din": "2026-12-31",
  "apartamente": [
   {
    "alte": [
@@ -54,7 +54,7 @@
    "creat": "2024-08-22",
    "chirie": 350,
    "chirie_din": "oras",
-   "chirie_n": 62,
+   "chirie_n": 60,
    "chirie_mp": [
     31,
     41
@@ -95,7 +95,7 @@
    "creat": "2026-08-17",
    "chirie": 400,
    "chirie_din": "Centrul Istoric",
-   "chirie_n": 12,
+   "chirie_n": 11,
    "chirie_mp": [
     32,
     48
@@ -119,20 +119,20 @@
   {
    "nume": "Storia",
    "pentru": "case",
-   "cand": "2026-12-30 08:53",
+   "cand": "2026-12-31 10:40",
    "ce": "case și apartamente în orașul Sibiu, sub 250.000 €",
-   "gasite": 1275,
-   "potrivite": 234,
+   "gasite": 1292,
+   "potrivite": 239,
    "stare": "azi",
    "veche": false
   },
   {
    "nume": "Autovit",
    "pentru": "mașini",
-   "cand": "2026-12-30 08:55",
+   "cand": "2026-12-31 10:42",
    "ce": "2020+, sub 17500 €, sub 100000 km, toată țara",
-   "gasite": 2512,
-   "potrivite": 389,
+   "gasite": 2489,
+   "potrivite": 390,
    "stare": "azi",
    "veche": false
   }
@@ -145,7 +145,6 @@
   "https://www.storia.ro/ro/oferta/cas-individuala-aproape-de-parcul-sub-ariniteren-291-mp-comision-0-IDJrjM",
   "https://www.storia.ro/ro/oferta/cas-individual-zona-centralateren-291-mp-comision-0-IDJmCl",
   "https://www.storia.ro/ro/oferta/cas-individual-aproape-de-parcul-sub-ariniteren-291-mp-comision-0-IDJc6a",
-  "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-sub-arini-3-camere-276201301",
   "https://www.storia.ro/ro/oferta/casa-individuala-de-vanzare-cu-5-camere-pe-strada-bujorului-selimbar-IDJpKM",
   "https://www.storia.ro/ro/oferta/casa-individuala-cu-5-camere-cu-teren-de-190-mp-in-terezian-IDJdQS",
   "https://www.storia.ro/ro/oferta/cas-3-camere-decomandate-garaj-cartier-reia-IDIzJj",
@@ -160,7 +159,7 @@
   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-terezian-mobilata-3-camere-274166061"
  ],
  "punctaje": {
-  "din": 8,
+  "din": 9,
   "case": {
    "IDJfcc": {
     "s": 82,
@@ -300,9 +299,18 @@
     ],
     "aceeasi": "https://www.storia.ro/ro/oferta/casa-individual-teren-328-mp-piaa-cluj-IDEpQI"
    },
+   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-sub-arini-3-camere-276201301": {
+    "s": 44,
+    "loc": 7,
+    "top": null,
+    "m": [
+     "52 mp utili, sub 70 (−11 puncte)",
+     "preț cu comision mai mare (−1 punct)"
+    ]
+   },
    "IDJyVW": {
     "s": 32,
-    "loc": 7,
+    "loc": 8,
     "top": null,
     "m": [
      "curte ~133 mp, sub 150 (−18 puncte)",
@@ -311,7 +319,7 @@
    },
    "IDJyDD": {
     "s": 32,
-    "loc": 7,
+    "loc": 8,
     "top": null,
     "m": [
      "curte ~133 mp, sub 150 (−18 puncte)",
@@ -321,7 +329,7 @@
    },
    "IDFPwD": {
     "s": 31,
-    "loc": 8,
+    "loc": 9,
     "top": null,
     "m": [
      "curte ~112 mp, sub 150 (−18 puncte)",
@@ -330,13 +338,44 @@
    },
    "https://www.maac.ro/casa-vila-2-camere-de-vanzare-ultracentral-sibiu-cp2850584/": {
     "s": 31,
-    "loc": 8,
+    "loc": 9,
     "top": null,
     "m": [
      "curte ~112 mp, sub 150 (−18 puncte)",
      "55 mp utili, sub 70 (−11 puncte)"
     ],
     "aceeasi": "https://www.storia.ro/ro/oferta/cas-cu-curte-n-sibiu-ultracentral-82-mp-IDFPwD"
+   },
+   "IDJBRb": {
+    "s": 67,
+    "scoasa": true,
+    "m": [
+     "două corpuri, duplex sau garsonieră (în alt anunț al aceleiași case)"
+    ]
+   },
+   "IDJBQz": {
+    "s": 52,
+    "scoasa": true,
+    "m": [
+     "nefinisată"
+    ]
+   },
+   "IDJBN3": {
+    "s": 54,
+    "scoasa": true,
+    "m": [
+     "curte comună",
+     "curte ~0 mp, sub 100"
+    ]
+   },
+   "IDJBH7": {
+    "s": 50,
+    "scoasa": true,
+    "m": [
+     "în afara orașului",
+     "nefinisată",
+     "două corpuri, duplex sau garsonieră"
+    ]
    },
    "IDJBAf": {
     "s": 74,
@@ -816,7 +855,7 @@
     ]
    },
    "IDJjHD": {
-    "s": 49,
+    "s": 50,
     "scoasa": true,
     "m": [
      "în afara orașului",
@@ -935,19 +974,26 @@
      "peste 230.000 €"
     ]
    },
-   "IDJ4OV": {
-    "s": 43,
-    "scoasa": true,
-    "m": [
-     "sub 50 mp utili",
-     "curte ~0 mp, sub 100"
-    ]
-   },
    "IDJ2LV": {
     "s": 69,
     "scoasa": true,
     "m": [
      "e în lista ta de respinse"
+    ]
+   },
+   "IDJ2FY": {
+    "s": 54,
+    "scoasa": true,
+    "m": [
+     "curte comună",
+     "peste 230.000 €"
+    ]
+   },
+   "IDJ2Ez": {
+    "s": 59,
+    "scoasa": true,
+    "m": [
+     "curte comună"
     ]
    },
    "IDJ1Aj": {
@@ -987,6 +1033,13 @@
     "m": [
      "nefinisată",
      "două corpuri, duplex sau garsonieră"
+    ]
+   },
+   "IDIXfm": {
+    "s": 58,
+    "scoasa": true,
+    "m": [
+     "clădire comună (apartament la casă sau etaj de vilă)"
     ]
    },
    "IDIV1U": {
@@ -1369,14 +1422,6 @@
     "scoasa": true,
     "m": [
      "are demisol"
-    ]
-   },
-   "IDHUrq": {
-    "s": 37,
-    "scoasa": true,
-    "m": [
-     "peste 230.000 €",
-     "curte ~81 mp, sub 100"
     ]
    },
    "IDHSIf": {
@@ -2740,13 +2785,6 @@
      "două corpuri, duplex sau garsonieră"
     ]
    },
-   "https://www.imobiliare.ro/oferta/casa-individuala-de-vanzare-sibiu-sub-arini-3-camere-276201301": {
-    "s": 44,
-    "scoasa": true,
-    "m": [
-     "are demisol"
-    ]
-   },
    "https://lajumate.ro/ad/casa-noua-120mp-teren-100mp-zona-gusterita-17052070": {
     "s": 45,
     "scoasa": true,
@@ -2870,6 +2908,14 @@
     "m": [
      "două corpuri, duplex sau garsonieră",
      "anunțul nu scrie mp utili",
+     "anunțul nu scrie terenul"
+    ]
+   },
+   "https://www.maac.ro/casa-vila-2-camere-de-vanzare-central-sibiu-cp3512292/": {
+    "s": 31,
+    "scoasa": true,
+    "m": [
+     "sub 50 mp utili",
      "anunțul nu scrie terenul"
     ]
    },
@@ -3143,7 +3189,7 @@
      "creat": "2026-10-13"
     },
     {
-     "pret": 223700,
+     "pret": 223000,
      "url": "https://www.storia.ro/ro/oferta/casa-individuala-in-sibiu-110-mpu-teren-325-mp-4-camere-garaj-IDJ2iU",
      "creat": "2026-10-28"
     },
@@ -3220,36 +3266,36 @@
  ],
  "masini": [
   {
-   "pret": 15499,
-   "model": "MG HS 1.5T-GDI Aut. Comfort",
-   "an": 2024,
-   "km": 58000,
-   "zona": "Satu Mare",
-   "warn": null,
-   "url": "https://www.autovit.ro/autoturisme/anunt/mg-hs-ver-1-5t-gdi-aut-comfort-ID7HR8NW.html",
-   "scor": 56,
-   "nou": false
-  },
-  {
-   "pret": 16251,
-   "model": "Mitsubishi ASX",
-   "an": 2023,
-   "km": 26223,
-   "zona": "Pitesti",
-   "warn": null,
-   "url": "https://www.autovit.ro/autoturisme/anunt/mitsubishi-asx-ID7HRcph.html",
-   "scor": 56,
-   "nou": false
-  },
-  {
-   "pret": 16920,
-   "model": "Suzuki S-Cross 1.4 Boosterjet MHEV Cool",
+   "pret": 16990,
+   "model": "Mitsubishi ASX 1.3 6MT MHEV Intense StyleCold",
    "an": 2025,
-   "km": 76724,
-   "zona": "Brasov",
+   "km": 27746,
+   "zona": "Ilfov",
    "warn": null,
-   "url": "https://www.autovit.ro/autoturisme/anunt/suzuki-sx4-s-cross-ver-1-4-boosterjet-mhev-cool-ID7HRcis.html",
-   "scor": 56,
+   "url": "https://www.autovit.ro/autoturisme/anunt/mitsubishi-asx-ver-1-3-6mt-mhev-intense-stylecold-ID7HR5T4.html",
+   "scor": 71,
+   "nou": false
+  },
+  {
+   "pret": 14000,
+   "model": "MG ZS 1.0 T-GDi 6MT Exclusive",
+   "an": 2024,
+   "km": 21200,
+   "zona": "Iasi",
+   "warn": null,
+   "url": "https://www.autovit.ro/autoturisme/anunt/mg-zs-ver-1-0-t-gdi-6mt-exclusive-ID7HRflg.html",
+   "scor": 69,
+   "nou": false
+  },
+  {
+   "pret": 17000,
+   "model": "MG ZS",
+   "an": 2024,
+   "km": 14900,
+   "zona": "Valea Lupului",
+   "warn": null,
+   "url": "https://www.autovit.ro/autoturisme/anunt/mg-zs-ID7HR4V1.html",
+   "scor": 67,
    "nou": false
   }
  ]
