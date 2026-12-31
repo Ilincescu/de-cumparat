@@ -231,6 +231,70 @@
    "pareriGoogle": 20,
    "pareriAsociatie": null,
    "citit": "2026-12-31"
+  },
+  {
+   "nume": "Moria",
+   "zona": "nordul Kri",
+   "google": 3.9,
+   "pareriGoogle": 20,
+   "pareriAsociatie": null,
+   "citit": "2026-12-31"
+  },
+  {
+   "nume": "Firdas",
+   "zona": "sudul Kri",
+   "google": 4.1,
+   "pareriGoogle": 26,
+   "pareriAsociatie": null,
+   "citit": "2026-12-31"
+  },
+  {
+   "nume": "Bongso",
+   "zona": "vestul Kri",
+   "google": 4.1,
+   "pareriGoogle": 33,
+   "pareriAsociatie": null,
+   "citit": "2026-12-31"
+  },
+  {
+   "nume": "Ransiwor",
+   "zona": "Ransiwor, linga Kri",
+   "google": 4.3,
+   "pareriGoogle": 33,
+   "pareriAsociatie": null,
+   "citit": "2026-12-31"
+  },
+  {
+   "nume": "Iko",
+   "zona": "vestul Kri",
+   "google": 4.2,
+   "pareriGoogle": 13,
+   "pareriAsociatie": null,
+   "citit": "2026-12-31"
+  },
+  {
+   "nume": "Mangkur Kodon",
+   "zona": "vestul Kri",
+   "google": 4.2,
+   "pareriGoogle": 48,
+   "pareriAsociatie": null,
+   "citit": "2026-12-31"
+  },
+  {
+   "nume": "Gibran Homestay",
+   "zona": "sudul Kri",
+   "google": 4.2,
+   "pareriGoogle": 64,
+   "pareriAsociatie": null,
+   "citit": "2026-12-31"
+  },
+  {
+   "nume": "Blacktip",
+   "zona": "Ransiwor, linga Kri",
+   "google": 3.2,
+   "pareriGoogle": 5,
+   "pareriAsociatie": null,
+   "citit": "2026-12-31"
   }
  ]
 }

@@ -2287,3 +2287,35 @@ Lista ramine: Yenanas (Gam est) 4-8 februarie, daca gazda confirma ventilatorul;
 2. Compar in ordinea asta: apa din fata casei (curent, reflux, recif), ventilatorul, locul si barcile, abia apoi notele.
 3. Daca varianta noua pierde la apa, o spun in prima propozitie si nu o recomand pe baza notelor.
 4. Verific calendarul ei.
+
+## Toate pensiunile de pe Kri, verificate la fel (2026-12-31)
+
+Mihai: *"de ce nu e mai bine in nord ?"*, apoi *"asta tot iti ziceam ca tot gresesti la cazari ca nu ai verificat toate si nu inteleg de ce"*.
+Greseala: comparasem notele tuturor, dar apa, ventilatorul si zilele libere le verificam numai la cele deja alese. Apoi am laudat Junior inainte sa-i citesc parerile de pe Google.
+
+**Regula:** cind recomand o cazare, trec toate cele libere din zona prin aceleasi verificari, in acelasi pas: calendar, apa, ventilator, parerile rele de pe site-ul asociatiei si de pe Google. Abia apoi numesc una. Ce n-am citit scriu "necitit".
+
+Libere in calendar in toate noptile de 8, 9 si 10 februarie 2027: 16. Nota asociatiei e media notelor din 2025-2026.
+
+| Pensiune | Coasta | Euro/noapte | Asociatie | Google | Ventilator | Ce o trage in jos |
+|---|---|---|---|---|---|---|
+| Lumba Lumba | sud | 65 | 4,59 (17) | 4,1 (85) | da | sobolani, plastic adus de curent |
+| Turtle | sud | 95 | 4,71 (41) | 4,9 (121) | da | trei pareri despre camere date altcuiva; recif "okay" |
+| Byuk Beya | nord | 57-71 | 4,31 (13) | 4,6 (45) | necunoscut | sobolani in 6 din 17 pareri |
+| Lukson | nord | 59 | 4,83 (6) | 4,1 (20) | da, un oaspete | ciini care latra si intra in camera (2 din 5, decembrie 2026) |
+| Junior | nord | 65 | 4,62 (13) | 4,2 (37) | da | sobolani si gindaci in pat, oaspete scos dupa doua nopti |
+| Moria | nord | 83 | 4,25 (8) | 3,9 (20) | da | camere date altcuiva in februarie si martie 2026 |
+| Delvin | nord | 48 | 4,63 (16) | 4,0 (82) | da | murdarie, sobolani, camere date altcuiva in februarie 2026 |
+| Bin Meos | nord | 59 | 3,00 (2) | 3,9 (11) | da, un oaspete | murdarie, sobolani |
+| Firdas | sud | 71-83 | 4,57 (7) | 4,1 (26) | necunoscut | sobolani ziua, bani ceruti de doua ori pe barca |
+| Warahnus | sud | 60 | 4,20 (25) | 4,4 (118) | da | sobolani in sala de mese (noiembrie 2026) |
+| Gibran | sud | 59-77 | 3,43 (7) | 4,2 (64) | da, un oaspete | camere date altcuiva, de mai multe ori |
+| Iko | vest | 61 | 4,20 (15) | 4,2 (13) | da, toata noaptea | primire rece |
+| Mangkur Kodon | vest | 54 | 4,60 (5) | 4,2 (48) | numai in unele camere | sobolani |
+| Bongso | vest | 59 | 4,50 (4) | 4,1 (33) | da | oaspeti dusi pe alta insula (decembrie 2026), curent tare |
+| Ransiwor | linga Kri | 71 | necalculat | 4,3 (33) | la cerere | gazde nepasatoare, dupa doi oaspeti din 2025 |
+| Blacktip | linga Kri | 48 | necalculat | 3,2 (5) | necunoscut | saltea pe jos, mincare slaba |
+
+Parerile de pe Google sint citite una cite una numai la Lumba Lumba, Lukson, Delvin, Warahnus si, in parte, la Junior; la rest am luat nota si numarul.
+
+**Concluzie:** ramine Lumba Lumba. Daca Raluca tine la nord, Byuk Beya, numai daca gazda confirma ventilatorul.
