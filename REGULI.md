@@ -2303,7 +2303,7 @@ Libere in calendar in toate noptile de 8, 9 si 10 februarie 2027: 16. Nota asoci
 | Turtle | sud | 95 | 4,71 (41) | 4,9 (121) | da | trei pareri despre camere date altcuiva; recif "okay" |
 | Byuk Beya | nord | 57-71 | 4,31 (13) | 4,6 (45) | necunoscut | sobolani in 6 din 17 pareri |
 | Lukson | nord | 59 | 4,83 (6) | 4,1 (20) | da, un oaspete | ciini care latra si intra in camera (2 din 5, decembrie 2026) |
-| Junior | nord | 65 | 4,62 (13) | 4,2 (37) | da | sobolani si gindaci in pat, oaspete scos dupa doua nopti |
+| Junior | nord | 65 | 4,62 (13) | 4,2 (37) | da | gazde reci (Google, decembrie 2026), baie comuna; sobolani in pat si un oaspete scos dupa doua nopti, dar "a year ago" pe Google; in decembrie 2026 un oaspete scrie ca n-a vazut niciunul |
 | Moria | nord | 83 | 4,25 (8) | 3,9 (20) | da | camere date altcuiva in februarie si martie 2026 |
 | Delvin | nord | 48 | 4,63 (16) | 4,0 (82) | da | murdarie, sobolani, camere date altcuiva in februarie 2026 |
 | Bin Meos | nord | 59 | 3,00 (2) | 3,9 (11) | da, un oaspete | murdarie, sobolani |
@@ -2318,4 +2318,6 @@ Libere in calendar in toate noptile de 8, 9 si 10 februarie 2027: 16. Nota asoci
 
 Parerile de pe Google sint citite una cite una numai la Lumba Lumba, Lukson, Delvin, Warahnus si, in parte, la Junior; la rest am luat nota si numarul.
 
-**Concluzie:** ramine Lumba Lumba. Daca Raluca tine la nord, Byuk Beya, numai daca gazda confirma ventilatorul.
+**Concluzie:** ramine Lumba Lumba. Daca Raluca tine la nord, Junior: ventilator confirmat, recif laudat, fara sobolani in parerea din decembrie 2026.
+
+Mihai: *"cand a fost la junior ..."*. Scrisesem plingerile fara data, desi erau vechi de peste un an. **Regula:** orice plingere poarta data ei, iar cele recente cintaresc mai mult decit cele vechi.
