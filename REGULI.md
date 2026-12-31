@@ -2258,3 +2258,9 @@ Cererile le trimite el. Calendarele se citesc din nou cu `node tools/raja-ampat/
 Mihai: *"si legat de Lumba Lumba nu este in partea de nord la kir"*. La verificare a iesit ca Warahnus, data de mine ca varianta pe nord, e tot pe sud.
 Coasta scrie in linia de sus a paginii de pe stayrajaampat.com (Kri » South coast / North coast). Se citeste de acolo inainte de a o scrie.
 Pe nord: Bin Meos, Delvin, Junior, Byuk Beya, Lukson, Brar, Moria. Pe sud: Lumba Lumba, Warahnus, Turtle.
+
+## Compararea pensiunilor se face pe toate, dupa pareri (2026-12-31)
+
+Mihai: *"sigur ai verificat toate pensiunile din aceste zone acum ca zici ca ai omis"* si *"nu sa verifici locurile libere ci review-urile care sunt mai bune"*.
+Lista vine din doua surse: site-ul asociatiei si Google Maps. Kalma, Paparisa, Eddo si Seahorse sint numai pe Google si lipseau din toate topurile.
+Intii parerile (nota, cite, cit de noi, ce scriu rau), locurile libere abia la urma.

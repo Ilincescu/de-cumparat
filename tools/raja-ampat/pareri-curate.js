@@ -8,7 +8,9 @@
 // (250240). Deci din doua texte la fel se pastreaza cel cu numarul mai mare.
 // Se scot si comentariile asociatiei ("Stay Raja Ampat"), care nu sint pareri.
 //
-// Rulare: node tools/raja-ampat/pareri-curate.js
+// Rulare: node tools/raja-ampat/pareri-curate.js          Kri, Mansuar si Gam
+//         node tools/raja-ampat/pareri-curate.js --fam    Fam si cele care lipseau din listele de mai sus,
+//         in fisier separat (Mihai, 2026-12-31: "nu sa verifici locurile libere ci review-urile care sunt mai bune")
 const fs = require('fs');
 
 // Repo-ul e public: telefoanele si adresele de e-mail din pareri nu se salveaza.
@@ -20,10 +22,12 @@ const M="dorey-homestay erens-guest-house imuri-homestay moana-homestay napoleon
 const G="miguel-homestay papuani-homestay raja-ampat-holidays-homestay warfanin-homestay yenwar-homestay anno-homestay efenli-arnes-homestay korbekwan-homestay nyanse-homestay yenanas-paradise-homestay yenbainus-homestay yendebabo-homestay walking-shark-guest-house mandarin-homestay coconut-homestay tapor-aikos-homestay indos-dive-homestay yenros-homestay wobbegong-homestay binn-betew-homestay shady-sea-raja-ampat corepen-dive-homestay yengkris-homestay aldy-homestay kordiris-dive-homestay wainay-homestay avinsea-homestay beser-bay-homestay koridek-homestay raja-ampat-dive-homestay".split(' ');
 // Numai ca sa se prinda copiile, nu intra in rezultat.
 const X = ['meos-ambower-homestay', 'ransiwor-homestay'];
-const IESIRE = 'tools/snapshots/raja-ampat-pareri-curate-2026-12-30.json';
+const FAM = process.argv.includes('--fam');
+const F = 'raja-ampat-sunrise saukabu rosye fam saubaryam mandarou senja tara-fudin mares marlina tanjung-mefiyai fam-wall meos-ambower lagoon yenmankankan rufas seagrass mioskor aibaf-pam-dive irene gloria-dive ormandira naviza kasumasa wesano ransiwor blacktip raja-ampat-diva mesly merpati'.split(' ').map(s => s + '-homestay');
+const IESIRE = FAM ? 'tools/snapshots/raja-ampat-pareri-curate-fam-2026-12-31.json' : 'tools/snapshots/raja-ampat-pareri-curate-2026-12-30.json';
 const cur = t => t.replace(/<br\s*\/?>|<\/p>/g, '\n').replace(/<[^>]+>/g, ' ').replace(/&#8217;|&#039;|&rsquo;/g, "'").replace(/&#822[01];|&quot;/g, '"').replace(/&amp;/g, '&').replace(/&#?\w+;/g, ' ').replace(/[ \t]+/g, ' ').trim();
 (async () => {
-  const q = [...K.map(s => ['kri', s]), ...M.map(s => ['mansuar', s]), ...G.map(s => ['gam', s]), ...X.map(s => ['alta', s])];
+  const q = [...K.map(s => ['kri', s]), ...M.map(s => ['mansuar', s]), ...G.map(s => ['gam', s]), ...(FAM ? F.map(s => ['fam', s]) : X.map(s => ['alta', s]))];
   const out = [];
   const lucru = async () => {
     while (q.length) {
@@ -57,7 +61,7 @@ const cur = t => t.replace(/<br\s*\/?>|<\/p>/g, '\n').replace(/<[^>]+>/g, ' ').r
     o.pareri = o.pareri.filter(p => !(max[cheie(p)] > p.id) && p.autor !== 'Stay Raja Ampat').map(({ autor, ...r }) => r);
     o.scoaseAsociatie = n - o.scoaseCopii - o.pareri.length;
   }
-  const r = out.filter(o => o.insula !== 'alta').sort((a, b) => a.slug < b.slug ? -1 : 1);
+  const r = out.filter(o => FAM ? o.insula === 'fam' : o.insula !== 'alta').sort((a, b) => a.slug < b.slug ? -1 : 1);
   fs.writeFileSync(IESIRE, JSON.stringify({ citit: new Date().toISOString().slice(0, 10), sursa: 'paginile pensiunilor de pe stayrajaampat.com', cazari: r }, null, 1));
   console.log('scris ' + IESIRE + ', ' + r.length + ' pensiuni, ' + r.reduce((a, o) => a + o.pareri.length, 0) + ' pareri');
 })();

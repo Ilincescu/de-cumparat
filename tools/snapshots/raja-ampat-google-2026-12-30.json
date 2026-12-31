@@ -127,6 +127,110 @@
    "pareriGoogle": 20,
    "pareriAsociatie": 30,
    "citit": "2026-12-31"
+  },
+  {
+   "nume": "Kalma",
+   "zona": "nordul Kri",
+   "google": 5,
+   "pareriGoogle": 91,
+   "pareriAsociatie": null,
+   "citit": "2026-12-31"
+  },
+  {
+   "nume": "Paparisa",
+   "zona": "nordul Kri",
+   "google": 4.8,
+   "pareriGoogle": 105,
+   "pareriAsociatie": null,
+   "citit": "2026-12-31"
+  },
+  {
+   "nume": "Eddo",
+   "zona": "capul Mansuar",
+   "google": 4.9,
+   "pareriGoogle": 30,
+   "pareriAsociatie": null,
+   "citit": "2026-12-31"
+  },
+  {
+   "nume": "Seahorse",
+   "zona": "nordul Mansuar",
+   "google": 5,
+   "pareriGoogle": 26,
+   "pareriAsociatie": null,
+   "citit": "2026-12-31"
+  },
+  {
+   "nume": "Mansuar Raja Ampat Bungalows",
+   "zona": "capul Mansuar",
+   "google": 4.8,
+   "pareriGoogle": 69,
+   "pareriAsociatie": null,
+   "citit": "2026-12-31"
+  },
+  {
+   "nume": "Turtle",
+   "zona": "sudul Kri",
+   "google": 4.9,
+   "pareriGoogle": 121,
+   "pareriAsociatie": null,
+   "citit": "2026-12-31"
+  },
+  {
+   "nume": "Yenbuba",
+   "zona": "capul Mansuar",
+   "google": 4.7,
+   "pareriGoogle": 179,
+   "pareriAsociatie": null,
+   "citit": "2026-12-31"
+  },
+  {
+   "nume": "Brar",
+   "zona": "nordul Kri",
+   "google": 4.8,
+   "pareriGoogle": 24,
+   "pareriAsociatie": null,
+   "citit": "2026-12-31"
+  },
+  {
+   "nume": "Byuk Beya",
+   "zona": "nordul Kri",
+   "google": 4.6,
+   "pareriGoogle": 45,
+   "pareriAsociatie": null,
+   "citit": "2026-12-31"
+  },
+  {
+   "nume": "Corepen",
+   "zona": "estul Gam",
+   "google": 4.9,
+   "pareriGoogle": 108,
+   "pareriAsociatie": null,
+   "citit": "2026-12-31"
+  },
+  {
+   "nume": "Beser Bay",
+   "zona": "sudul Gam",
+   "google": 4.8,
+   "pareriGoogle": 51,
+   "pareriAsociatie": null,
+   "citit": "2026-12-31"
+  },
+  {
+   "nume": "Moana",
+   "zona": "sudul Mansuar",
+   "google": 5,
+   "pareriGoogle": 3,
+   "pareriAsociatie": null,
+   "citit": "2026-12-31"
+  },
+  {
+   "nume": "Senja",
+   "zona": "Pam (Fam)",
+   "google": 5,
+   "pareriGoogle": 20,
+   "pareriAsociatie": null,
+   "citit": "2026-12-31"
   }
  ]
 }
