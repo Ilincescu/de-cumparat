@@ -47,7 +47,7 @@
   },
   {
    "nume": "Warahnus",
-   "zona": "nordul Kri",
+   "zona": "sudul Kri",
    "google": 4.4,
    "pareriGoogle": 118,
    "pareriAsociatie": 158
@@ -79,6 +79,46 @@
    "google": 3.7,
    "pareriGoogle": 19,
    "pareriAsociatie": 83
+  },
+  {
+   "nume": "Yenanas Paradise",
+   "zona": "estul Gam",
+   "google": 4.3,
+   "pareriGoogle": 24,
+   "pareriAsociatie": 60,
+   "citit": "2026-12-31"
+  },
+  {
+   "nume": "Tapor Aikos",
+   "zona": "sudul Gam",
+   "google": 4.5,
+   "pareriGoogle": 25,
+   "pareriAsociatie": 36,
+   "citit": "2026-12-31"
+  },
+  {
+   "nume": "Lumba Lumba",
+   "zona": "sudul Kri",
+   "google": 4.1,
+   "pareriGoogle": 85,
+   "pareriAsociatie": 280,
+   "citit": "2026-12-31"
+  },
+  {
+   "nume": "Mares",
+   "zona": "Pam (Fam)",
+   "google": 5,
+   "pareriGoogle": 8,
+   "pareriAsociatie": null,
+   "citit": "2026-12-31"
+  },
+  {
+   "nume": "Delvin",
+   "zona": "nordul Kri",
+   "google": 4,
+   "pareriGoogle": 82,
+   "pareriAsociatie": 91,
+   "citit": "2026-12-31"
   }
  ]
 }

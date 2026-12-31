@@ -2252,3 +2252,9 @@ fara sa dea stele, deci plingerile se cauta in text.
 Mihai: *"Da, lista asta"*, la lista: Yenanas Paradise 4-8 februarie, Lumba Lumba 8-11, Mares 11-14, Sawedi 14-16.
 Inlocuieste Brar (plina in noaptea de 8 februarie) si Gloria Dive (termenul de plata a trecut pe 29 decembrie).
 Cererile le trimite el. Calendarele se citesc din nou cu `node tools/raja-ampat/calendare.js` inainte de fiecare cerere.
+
+## Pe ce coasta e o pensiune se citeste din pagina ei (2026-12-31)
+
+Mihai: *"si legat de Lumba Lumba nu este in partea de nord la kir"*. La verificare a iesit ca Warahnus, data de mine ca varianta pe nord, e tot pe sud.
+Coasta scrie in linia de sus a paginii de pe stayrajaampat.com (Kri » South coast / North coast). Se citeste de acolo inainte de a o scrie.
+Pe nord: Bin Meos, Delvin, Junior, Byuk Beya, Lukson, Brar, Moria. Pe sud: Lumba Lumba, Warahnus, Turtle.
