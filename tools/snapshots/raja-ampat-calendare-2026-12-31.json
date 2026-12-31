@@ -1,5 +1,5 @@
 {
- "citit": "2026-12-31T07:58:18.995Z",
+ "citit": "2026-12-31T09:21:22.922Z",
  "luna": "2027-02",
  "nota": "zile[8] = camere libere in noaptea 8 spre 9",
  "necitite": [],
@@ -130,7 +130,7 @@
    "camere": [
     {
      "tip": "Over water Bungalow",
-     "euroPeNoapte": 50,
+     "euroPeNoapte": 51,
      "total": 6,
      "libereToatePerioada": 6,
      "zile": {
@@ -175,7 +175,7 @@
    "camere": [
     {
      "tip": "Over water Bungalow",
-     "euroPeNoapte": 67,
+     "euroPeNoapte": 68,
      "total": 4,
      "libereToatePerioada": 4,
      "zile": {
@@ -265,7 +265,7 @@
    "camere": [
     {
      "tip": "On beach Bungalow",
-     "euroPeNoapte": 47,
+     "euroPeNoapte": 48,
      "total": 5,
      "libereToatePerioada": 0,
      "zile": {
@@ -355,7 +355,7 @@
    "camere": [
     {
      "tip": "On beach Ensuite bungalow",
-     "euroPeNoapte": 59,
+     "euroPeNoapte": 60,
      "total": 6,
      "libereToatePerioada": 3,
      "zile": {
@@ -391,7 +391,7 @@
     },
     {
      "tip": "On land Tree house",
-     "euroPeNoapte": 59,
+     "euroPeNoapte": 60,
      "total": 1,
      "libereToatePerioada": 1,
      "zile": {
@@ -436,7 +436,7 @@
    "camere": [
     {
      "tip": "Over water Bungalow",
-     "euroPeNoapte": 47,
+     "euroPeNoapte": 48,
      "total": 5,
      "libereToatePerioada": 5,
      "zile": {
@@ -472,7 +472,7 @@
     },
     {
      "tip": "On beach Ensuite bungalow",
-     "euroPeNoapte": 47,
+     "euroPeNoapte": 48,
      "total": 3,
      "libereToatePerioada": 3,
      "zile": {
@@ -517,19 +517,19 @@
    "camere": [
     {
      "tip": "On land Ensuite bungalow",
-     "euroPeNoapte": 94,
+     "euroPeNoapte": 95,
      "total": 10,
-     "libereToatePerioada": 5,
+     "libereToatePerioada": 4,
      "zile": {
       "1": 10,
       "2": 9,
       "3": 9,
-      "4": 7,
-      "5": 7,
-      "6": 6,
-      "7": 5,
-      "8": 5,
-      "9": 5,
+      "4": 6,
+      "5": 6,
+      "6": 5,
+      "7": 4,
+      "8": 4,
+      "9": 4,
       "10": 5,
       "11": 7,
       "12": 8,
@@ -545,10 +545,10 @@
       "22": 7,
       "23": 7,
       "24": 7,
-      "25": 7,
-      "26": 9,
-      "27": 9,
-      "28": 9
+      "25": 6,
+      "26": 8,
+      "27": 8,
+      "28": 8
      }
     }
    ]
@@ -689,6 +689,249 @@
    ]
   },
   {
+   "insula": "kri",
+   "sosire": 8,
+   "plecare": 11,
+   "slug": "lukson-homestay",
+   "url": "https://www.stayrajaampat.com/accommodation/lukson-homestay/",
+   "camere": [
+    {
+     "tip": "On beach Ensuite bungalow",
+     "euroPeNoapte": 59,
+     "total": 4,
+     "libereToatePerioada": 2,
+     "zile": {
+      "1": 0,
+      "2": 4,
+      "3": 4,
+      "4": 4,
+      "5": 4,
+      "6": 4,
+      "7": 3,
+      "8": 2,
+      "9": 2,
+      "10": 2,
+      "11": 2,
+      "12": 1,
+      "13": 2,
+      "14": 3,
+      "15": 2,
+      "16": 2,
+      "17": 3,
+      "18": 3,
+      "19": 4,
+      "20": 4,
+      "21": 3,
+      "22": 3,
+      "23": 3,
+      "24": 3,
+      "25": 3,
+      "26": 3,
+      "27": 4,
+      "28": 4
+     }
+    }
+   ]
+  },
+  {
+   "insula": "kri",
+   "sosire": 8,
+   "plecare": 11,
+   "slug": "byuk-beya-homestay",
+   "url": "https://www.stayrajaampat.com/accommodation/byuk-beya-homestay/",
+   "camere": [
+    {
+     "tip": "Over water Bungalow",
+     "euroPeNoapte": 57,
+     "total": 1,
+     "libereToatePerioada": 1,
+     "zile": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 1,
+      "10": 1,
+      "11": 1,
+      "12": 1,
+      "13": 1,
+      "14": 1,
+      "15": 1,
+      "16": 1,
+      "17": 1,
+      "18": 1,
+      "19": 1,
+      "20": 1,
+      "21": 1,
+      "22": 1,
+      "23": 1,
+      "24": 1,
+      "25": 1,
+      "26": 1,
+      "27": 1,
+      "28": 1
+     }
+    },
+    {
+     "tip": "On beach Ensuite bungalow",
+     "euroPeNoapte": 71,
+     "total": 3,
+     "libereToatePerioada": 3,
+     "zile": {
+      "1": 3,
+      "2": 3,
+      "3": 3,
+      "4": 3,
+      "5": 3,
+      "6": 3,
+      "7": 3,
+      "8": 3,
+      "9": 3,
+      "10": 3,
+      "11": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 3,
+      "17": 3,
+      "18": 3,
+      "19": 3,
+      "20": 3,
+      "21": 3,
+      "22": 3,
+      "23": 2,
+      "24": 3,
+      "25": 3,
+      "26": 3,
+      "27": 3,
+      "28": 3
+     }
+    },
+    {
+     "tip": "On beach Bungalow",
+     "euroPeNoapte": 57,
+     "total": 1,
+     "libereToatePerioada": 1,
+     "zile": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 1,
+      "10": 1,
+      "11": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 1,
+      "17": 1,
+      "18": 1,
+      "19": 1,
+      "20": 1,
+      "21": 1,
+      "22": 1,
+      "23": 1,
+      "24": 1,
+      "25": 1,
+      "26": 1,
+      "27": 1,
+      "28": 1
+     }
+    }
+   ]
+  },
+  {
+   "insula": "kri",
+   "sosire": 8,
+   "plecare": 11,
+   "slug": "moria-homestay",
+   "url": "https://www.stayrajaampat.com/accommodation/moria-homestay/",
+   "camere": [
+    {
+     "tip": "On beach Ensuite bungalow",
+     "euroPeNoapte": 65,
+     "total": 3,
+     "libereToatePerioada": 0,
+     "zile": {
+      "1": 2,
+      "2": 3,
+      "3": 2,
+      "4": 2,
+      "5": 0,
+      "6": 1,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 2,
+      "11": 2,
+      "12": 2,
+      "13": 3,
+      "14": 3,
+      "15": 3,
+      "16": 3,
+      "17": 3,
+      "18": 3,
+      "19": 3,
+      "20": 2,
+      "21": 3,
+      "22": 3,
+      "23": 3,
+      "24": 3,
+      "25": 3,
+      "26": 3,
+      "27": 3,
+      "28": 3
+     }
+    },
+    {
+     "tip": "On beach Special Ensuite bungalow",
+     "euroPeNoapte": 83,
+     "total": 2,
+     "libereToatePerioada": 2,
+     "zile": {
+      "1": 2,
+      "2": 2,
+      "3": 2,
+      "4": 2,
+      "5": 2,
+      "6": 2,
+      "7": 2,
+      "8": 2,
+      "9": 2,
+      "10": 2,
+      "11": 2,
+      "12": 2,
+      "13": 2,
+      "14": 2,
+      "15": 2,
+      "16": 2,
+      "17": 2,
+      "18": 2,
+      "19": 2,
+      "20": 2,
+      "21": 2,
+      "22": 2,
+      "23": 2,
+      "24": 2,
+      "25": 1,
+      "26": 1,
+      "27": 2,
+      "28": 2
+     }
+    }
+   ]
+  },
+  {
    "insula": "fam",
    "sosire": 11,
    "plecare": 14,
@@ -742,7 +985,7 @@
    "camere": [
     {
      "tip": "On land Ensuite bungalow",
-     "euroPeNoapte": 53,
+     "euroPeNoapte": 54,
      "total": 3,
      "libereToatePerioada": 3,
      "zile": {
@@ -778,7 +1021,7 @@
     },
     {
      "tip": "Over water Bungalow",
-     "euroPeNoapte": 47,
+     "euroPeNoapte": 48,
      "total": 1,
      "libereToatePerioada": 1,
      "zile": {
@@ -823,7 +1066,7 @@
    "camere": [
     {
      "tip": "Over water Bungalow",
-     "euroPeNoapte": 53,
+     "euroPeNoapte": 54,
      "total": 6,
      "libereToatePerioada": 5,
      "zile": {
@@ -1120,7 +1363,7 @@
    "camere": [
     {
      "tip": "Over water Bungalow",
-     "euroPeNoapte": 53,
+     "euroPeNoapte": 54,
      "total": 1,
      "libereToatePerioada": 0,
      "zile": {
@@ -1156,7 +1399,7 @@
     },
     {
      "tip": "Over water Room in a bungalow",
-     "euroPeNoapte": 53,
+     "euroPeNoapte": 54,
      "total": 2,
      "libereToatePerioada": 1,
      "zile": {
@@ -1201,7 +1444,7 @@
    "camere": [
     {
      "tip": "On beach Bungalow",
-     "euroPeNoapte": 47,
+     "euroPeNoapte": 48,
      "total": 2,
      "libereToatePerioada": 0,
      "zile": {

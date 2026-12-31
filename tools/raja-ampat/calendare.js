@@ -16,7 +16,7 @@ const fs = require('fs');
 const AN = 2027, LUNA = 2;
 const LISTA = [
   ['gam', 4, 8, 'yenanas-paradise-homestay tapor-aikos-homestay yenbainus-homestay efenli-arnes-homestay'],
-  ['kri', 8, 11, 'brar-homestay lumba-lumba-guesthouse warahnus-dive-homestay delvin-homestay turtle-homestay kri-guesthouse bin-meos-homestay junior-homestay'],
+  ['kri', 8, 11, 'brar-homestay lumba-lumba-guesthouse warahnus-dive-homestay delvin-homestay turtle-homestay kri-guesthouse bin-meos-homestay junior-homestay lukson-homestay byuk-beya-homestay moria-homestay'],
   ['fam', 11, 14, 'gloria-dive-homestay saubaryam-homestay mares-homestay raja-ampat-sunrise-homestay tanjung-mefiyai-homestay rosye-homestay aibaf-pam-dive-homestay fam-wall-homestay naviza-homestay wesano-homestay'],
   ['mansuar', 14, 16, 'sawedi-homestay'],
 ].flatMap(([insula, sosire, plecare, s]) => s.split(' ').map(slug => ({ insula, sosire, plecare, slug })));
