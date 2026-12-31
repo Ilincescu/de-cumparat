@@ -1,0 +1,146 @@
+{
+  "citit": "2026-12-31",
+  "sursa": "paginile de pe booking.com, neautentificat",
+  "cazari": [
+    {
+      "nume": "Turtle",
+      "unde": "sud",
+      "notaBooking": "8,9 (219)",
+      "liber": "nimic",
+      "url": "https://www.booking.com/hotel/id/turtle-homestay.en-gb.html"
+    },
+    {
+      "nume": "Lumba Lumba",
+      "unde": "sud",
+      "notaBooking": "7,4 (14)",
+      "liber": "nimic",
+      "url": "https://www.booking.com/hotel/id/lumba-lumba-homestay.en-gb.html"
+    },
+    {
+      "nume": "Byuk Beya",
+      "unde": "nord",
+      "notaBooking": "8,1 (94)",
+      "liber": "nimic",
+      "url": "https://www.booking.com/hotel/id/byuk-beya-homestay.en-gb.html"
+    },
+    {
+      "nume": "Warahnus",
+      "unde": "sud",
+      "notaBooking": "8,1 (154)",
+      "liber": "nimic",
+      "url": "https://www.booking.com/hotel/id/warahnus-dive-homestay.en-gb.html"
+    },
+    {
+      "nume": "Delvin",
+      "unde": "nord",
+      "notaBooking": "-",
+      "liber": "-",
+      "url": null
+    },
+    {
+      "nume": "Lukson",
+      "unde": "nord",
+      "notaBooking": "10 (2)",
+      "liber": "275 euro, numai mic dejun",
+      "url": "https://www.booking.com/hotel/id/lukson-adventure.en-gb.html"
+    },
+    {
+      "nume": "Junior",
+      "unde": "nord",
+      "notaBooking": "-",
+      "liber": "-",
+      "url": null
+    },
+    {
+      "nume": "Firdas",
+      "unde": "sud",
+      "notaBooking": "7,6 (105)",
+      "liber": "nimic",
+      "url": "https://www.booking.com/hotel/id/firdas-bungalows.en-gb.html"
+    },
+    {
+      "nume": "Moria",
+      "unde": "nord",
+      "notaBooking": "7,6 (28)",
+      "liber": "nimic",
+      "url": "https://www.booking.com/hotel/id/moria-homestay.en-gb.html"
+    },
+    {
+      "nume": "Bongso",
+      "unde": "vest",
+      "notaBooking": "-",
+      "liber": "-",
+      "url": null
+    },
+    {
+      "nume": "Iko",
+      "unde": "vest",
+      "notaBooking": "-",
+      "liber": "-",
+      "url": null
+    },
+    {
+      "nume": "Mangkur Kodon",
+      "unde": "vest",
+      "notaBooking": "-",
+      "liber": "-",
+      "url": null
+    },
+    {
+      "nume": "Gibran",
+      "unde": "sud",
+      "notaBooking": "-",
+      "liber": "-",
+      "url": null
+    },
+    {
+      "nume": "Ransiwor",
+      "unde": "linga Kri",
+      "notaBooking": "fara nota",
+      "liber": "237 euro",
+      "url": "https://www.booking.com/hotel/id/ransiwor-homestay-pulau-mansuar.en-gb.html"
+    },
+    {
+      "nume": "Bin Meos",
+      "unde": "nord",
+      "notaBooking": "-",
+      "liber": "-",
+      "url": null
+    },
+    {
+      "nume": "Blacktip",
+      "unde": "linga Kri",
+      "notaBooking": "-",
+      "liber": "-",
+      "url": null
+    },
+    {
+      "nume": "Yenanas",
+      "unde": "Gam est",
+      "notaBooking": "8,5 (4)",
+      "liber": "220 euro pentru doi, trei mese, anulare gratuita pina pe 2 februarie",
+      "url": "https://www.booking.com/hotel/id/yenanas-paradise-homestay.en-gb.html"
+    },
+    {
+      "nume": "Tapor Aikos",
+      "unde": "Gam sud",
+      "notaBooking": "8,3 (20)",
+      "liber": "149 euro, totul inclus, nerambursabil",
+      "url": "https://www.booking.com/hotel/id/homestay-taporaikos.en-gb.html"
+    },
+    {
+      "nume": "Mares",
+      "unde": "Fam",
+      "notaBooking": "9,3 (94)",
+      "liber": "nimic",
+      "url": "https://www.booking.com/hotel/id/mares-homestay.en-gb.html"
+    },
+    {
+      "nume": "Sawedi",
+      "unde": "Mansuar",
+      "notaBooking": "fara nota",
+      "liber": "133 euro pentru doi, numai mic dejun",
+      "url": "https://www.booking.com/hotel/id/sawedi-homestay.en-gb.html"
+    }
+  ]
+}

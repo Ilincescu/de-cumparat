@@ -2318,6 +2318,8 @@ Libere in calendar in toate noptile de 8, 9 si 10 februarie 2027: 16. Nota asoci
 
 Parerile de pe Google sint citite una cite una numai la Lumba Lumba, Lukson, Delvin, Warahnus si, in parte, la Junior; la rest am luat nota si numarul.
 
-**Concluzie:** ramine Lumba Lumba. Daca Raluca tine la nord, Junior: ventilator confirmat, recif laudat, fara sobolani in parerea din decembrie 2026.
+**Concluzie, dupa toate sursele (`docs/raja-ampat-pareri-toate-sursele.md`):** Turtle are cele mai bune note pe site-ul asociatiei, pe Google si pe Booking. Pe nord, Byuk Beya, daca gazda confirma ventilatorul. Pe pagina ramine Lumba Lumba pina alege Mihai.
+
+Mihai: *"de ce nu revie-urile toate de pe site-ul ramja si de pe booking si google tot ce ai impreuna"*. **Regula:** nu compar pensiunile dintr-o singura sursa. Pun alaturi asociatia, Google si Booking, cu numarul de note, si caut pagina de pe Booking dupa numele pensiunii, fiindca lista de cautare le ascunde pe cele fara camere libere.
 
 Mihai: *"cand a fost la junior ..."*. Scrisesem plingerile fara data, desi erau vechi de peste un an. **Regula:** orice plingere poarta data ei, iar cele recente cintaresc mai mult decit cele vechi.
