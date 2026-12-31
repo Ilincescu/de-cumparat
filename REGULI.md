@@ -2249,7 +2249,7 @@ fara sa dea stele, deci plingerile se cauta in text.
 
 ## Lista de cazari din Raja Ampat, aleasa de Mihai (2026-12-31)
 
-Mihai: *"Da, lista asta"*, la lista: Yenanas Paradise 4-8 februarie, Lumba Lumba 8-11, Mares 11-14, Sawedi 14-16.
+**Schimbata in aceeasi zi pentru Gam, vezi "Gam si Kri dupa pareri" mai jos.** Mihai: *"Da, lista asta"*, la lista: Yenanas Paradise 4-8 februarie, Lumba Lumba 8-11, Mares 11-14, Sawedi 14-16.
 Inlocuieste Brar (plina in noaptea de 8 februarie) si Gloria Dive (termenul de plata a trecut pe 29 decembrie).
 Cererile le trimite el. Calendarele se citesc din nou cu `node tools/raja-ampat/calendare.js` inainte de fiecare cerere.
 
@@ -2264,3 +2264,11 @@ Pe nord: Bin Meos, Delvin, Junior, Byuk Beya, Lukson, Brar, Moria. Pe sud: Lumba
 Mihai: *"sigur ai verificat toate pensiunile din aceste zone acum ca zici ca ai omis"* si *"nu sa verifici locurile libere ci review-urile care sunt mai bune"*.
 Lista vine din doua surse: site-ul asociatiei si Google Maps. Kalma, Paparisa, Eddo si Seahorse sint numai pe Google si lipseau din toate topurile.
 Intii parerile (nota, cite, cit de noi, ce scriu rau), locurile libere abia la urma.
+
+## Gam si Kri dupa pareri (2026-12-31)
+
+Mihai: *"modifica ambele si cea de pe gam si cea de pe kri"*, dupa ce i-am recomandat Tapor Aikos in locul lui Yenanas si Paparisa in locul lui Lumba Lumba.
+- Gam 4-8 februarie: Tapor Aikos, 204 euro, barca Waisai 51 euro, barca spre Kri 41 euro (lista lor 2026-2027).
+- Kri 8-11 februarie: Paparisa e plina pe 9 si 10 februarie (calendarul ei, citit pe 31 decembrie). Pina alege altceva, ramine Lumba Lumba.
+
+**Regula:** compar dupa pareri, dar inainte sa recomand o schimbare citesc si calendarul ei. Paparisa i-am recomandat-o fara sa ma uit, si nu se putea lua.
