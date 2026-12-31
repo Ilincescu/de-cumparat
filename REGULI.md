@@ -2246,3 +2246,9 @@ Pentru Raja Ampat o face `tools/raja-ampat/pareri-curate.js`; citatele se iau nu
 Scrisesem ca Delvin e singura cu o propozitie despre inotatori obisnuiti, si taiasem fraza urmatoare din
 aceeasi parere: "incepatorii sa-si puna labe". La fel, media stelelor ascunde plingerile: multi scriu
 fara sa dea stele, deci plingerile se cauta in text.
+
+## Lista de cazari din Raja Ampat, aleasa de Mihai (2026-12-31)
+
+Mihai: *"Da, lista asta"*, la lista: Yenanas Paradise 4-8 februarie, Lumba Lumba 8-11, Mares 11-14, Sawedi 14-16.
+Inlocuieste Brar (plina in noaptea de 8 februarie) si Gloria Dive (termenul de plata a trecut pe 29 decembrie).
+Cererile le trimite el. Calendarele se citesc din nou cu `node tools/raja-ampat/calendare.js` inainte de fiecare cerere.
