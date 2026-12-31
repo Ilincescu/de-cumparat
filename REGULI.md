@@ -2323,6 +2323,7 @@ Parerile de pe Google sint citite una cite una numai la Lumba Lumba, Lukson, Del
 ## Cererea la Lumba Lumba e trimisa (2026-12-31)
 
 Mihai: *"vreau sa trimiti request sa intrebi dar cu email-ul si cu numarul de whatsapp a lui Raluca"*. Trimisa pe site-ul asociatiei, pe numele Ralucai: 8-11 februarie 2027, o camera, doi adulti, 194 de euro. Site-ul a confirmat trimiterea; gazda n-a raspuns inca. Datele ei si numarul cererii stau numai in memorie, repo-ul e public.
+- Mihai, dupa ce cererea plecase: *"ai trimis deja ?"*, *"nu trimite"*. Nu mai trimit nicio cerere fara un da al lui, spus pentru cererea aceea. Daca o pastreaza pe cea de la Lumba Lumba ramine de aflat; neplatita, cade singura.
 - Formularul n-are loc pentru mesaj: intrebarile (ventilator, curent, barca) se pun separat, prin formularul de contact al asociatiei.
 - Linkul de plata vine pe e-mail si tine 48 de ore; neplatita, cererea cade singura.
 - Formularele completate in panoul din aplicatie se golesc cind panoul se inchide: le recitesc inainte sa spun ca sint completate.
