@@ -1,0 +1,93 @@
+{
+ "cautat": "2027-01-01",
+ "intrebarea": "Mihai, 2027-01-01: \"nu mie clar care e cea mai buna, ai gasit ceva review-uri pe google maps sau undeva legat de cazarile din misool ?\"",
+ "sursa": "Google Maps, citit din Chrome; Google scrie \"acum o luna\", nu data exacta",
+ "pensiuni": [
+  {
+   "nume": "Binyomat",
+   "unde": "insula de linga satul Yellu, 5 minute cu barca",
+   "nota": 5,
+   "note": 11,
+   "bune": [
+    "recif chiar la ponton, testoase (acum o luna)",
+    "camera comoda, apa mereu, mincare multa (acum 4 saptamini, 3 nopti)",
+    "bungalouri cu baie proprie, ventilator, plase de tintari curate (acum 10 luni)",
+    "un oaspete s-a intors dupa trei zile la alta pensiune (acum 10 luni)"
+   ],
+   "slabe": [
+    "trebuie plasa de tintari (acum 4 saptamini)",
+    "doi oameni scriu ca nu gasesc un contact (acum 11 luni si acum o luna)"
+   ],
+   "grup_facebook": "un calator o numeste cea mai buna de pe Misool, acum 8 saptamini",
+   "pret": null
+  },
+  {
+   "nume": "Berdikari",
+   "unde": "in satul Yellu, la 100 m de port",
+   "nota": 4.6,
+   "note": 35,
+   "bune": [
+    "aer conditionat si curent toata ziua, camere curate, mincare buna (mai multe, acum 4 saptamini si acum o luna)",
+    "barca 2.000.000 de rupii pe zi, camera 1.000.000 pe noapte (acum o luna)"
+   ],
+   "slabe": [
+    "acum o saptamina: pret de barca nespus clar, apoi 4.000.000 ceruti pentru doua zile si amenintare cu datul afara",
+    "o maimuta tinuta in lant la intrare (patru pareri, cea mai noua de acum o saptamina)",
+    "nu scrie nimeni de recif la pensiune"
+   ]
+  },
+  {
+   "nume": "Nada",
+   "unde": "in satul Yellu",
+   "nota": 4.3,
+   "note": 3,
+   "bune": [],
+   "slabe": [
+    "nicio parere scrisa de un oaspete despre sedere"
+   ]
+  },
+  {
+   "nume": "Yalapale",
+   "unde": "Harapan Jaya",
+   "nota": 4.6,
+   "note": 37,
+   "bune": [],
+   "slabe": [
+    "textul parerilor nu s-a incarcat"
+   ],
+   "blog": "theworldtravelguy.com, iulie 2025: a stat doua nopti, personal amabil, mai multe insecte decit la altele, nu ar fi prima lui alegere"
+  },
+  {
+   "nume": "Harfat Jaya",
+   "nota": 4.3,
+   "note": 43,
+   "slabe": [
+    "textul parerilor nu s-a incarcat"
+   ]
+  },
+  {
+   "nume": "Wayaplyan",
+   "nota": 4.4,
+   "note": 8,
+   "slabe": [
+    "textul parerilor nu s-a citit"
+   ]
+  },
+  {
+   "nume": "Lalelkai",
+   "nota": 3.7,
+   "note": 61,
+   "slabe": [
+    "textul parerilor nu s-a citit"
+   ]
+  },
+  {
+   "nume": "Soasiu",
+   "nota": null,
+   "note": 0,
+   "slabe": [
+    "nu apare pe Google Maps si in cautarile facute nu a iesit nicio pagina care sa o numeasca"
+   ]
+  }
+ ]
+}
