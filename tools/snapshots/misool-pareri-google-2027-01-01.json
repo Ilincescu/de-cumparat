@@ -88,6 +88,105 @@
    "slabe": [
     "nu apare pe Google Maps si in cautarile facute nu a iesit nicio pagina care sa o numeasca"
    ]
+  },
+  {
+   "nume": "Dayef (pe harta \"Da home stay\")",
+   "unde": "insula ei, la sud-vest de Yellu",
+   "nota": 5,
+   "note": 6,
+   "bune": [
+    "mincare foarte buna, loc frumos, bungalou linistit (acum 2 luni, patru oameni, 4 zile de scufundari)",
+    "plaja, bungalou mare, cea mai buna mincare de pe Misool (acum un an)"
+   ],
+   "slabe": [
+    "nimeni nu scrie de ventilator sau de reciful de la casa"
+   ],
+   "pret": null
+  },
+  {
+   "nume": "Yamnini",
+   "unde": "linga Yapap, circa 45 de minute de Yellu",
+   "nota": 3.8,
+   "note": 26,
+   "bune": [
+    "cea mai buna pensiune din tot drumul, sari in apa de pe ponton si la reflux (acum o saptamina)",
+    "loc superb, caiac, ventilator (acum 11 luni)"
+   ],
+   "slabe": [
+    "plosnite, preturi schimbate dupa sosire, un angajat agresiv (doua pareri, acum 9 luni)",
+    "rezervari peste numarul de camere (acum un an)"
+   ]
+  },
+  {
+   "nume": "Nut Tonton",
+   "unde": "insula Papas",
+   "nota": 4.4,
+   "note": 39,
+   "bune": [
+    "excursii bine organizate, camere curate (acum 10 luni)"
+   ],
+   "slabe": [
+    "scufundari anulate cu o seara inainte (acum o saptamina)",
+    "mincare rece, cu furnici (acum 3 luni)",
+    "gindaci in baie (acum 9 luni)"
+   ]
+  },
+  {
+   "nume": "Panun Paradise",
+   "unde": "insula Efna",
+   "nota": 4.3,
+   "note": 42,
+   "bune": [
+    "insula foarte frumoasa, mincare buna (acum 9 luni)"
+   ],
+   "slabe": [
+    "1.700.000 de rupii pe noapte si conducere slaba (acum 8 luni)",
+    "costuri ascunse (acum 9 luni)"
+   ]
+  },
+  {
+   "nume": "Yefgag",
+   "unde": "insula de linga Yellu",
+   "nota": 4.4,
+   "note": 10,
+   "bune": [
+    "mincare buna, snorkeling in fata (acum 9 luni)"
+   ],
+   "slabe": [
+    "mult coral mort (acum 6 ani)",
+    "restul parerilor scrise sint vechi de 7-8 ani"
+   ]
+  },
+  {
+   "nume": "Yapap",
+   "nota": 4.4,
+   "note": 55,
+   "slabe": [
+    "plina in februarie 2027"
+   ]
   }
- ]
+ ],
+ "completare": "Mihai, 2027-01-01: \"doar acestea sunt ? par cam putine\" si \"de ce ai aratat doar astea ?\". Cautat pe Google Maps in sapte locuri din jurul insulei, cu patru cuvinte; lista poate sa nu aiba tot",
+ "altele_pe_harta": {
+  "Falafya Cottage": "5,0 din 3",
+  "Falafya Homestay": "5,0 din 1",
+  "Senara": "5,0 din 1",
+  "Cottage Harfat Jaya": "4,1 din 7",
+  "Misool Paradise": "5,0 din 5, fara nicio parere despre sedere",
+  "Bamdi": "3,0 din 2",
+  "Fatanon": "1,0 din 1",
+  "Shifah": "fara note",
+  "Yaganan Kin Stay": "5,0 din 1",
+  "Teras Kayu JenLinglinta": "5,0 din 5, necitita",
+  "Heldanta": "4,0 din 2",
+  "Penginapan Izzah": "fara note",
+  "Dapunlol": "5,0 din 6, pareri necitite",
+  "Nadinnggal (Folley)": "5,0 din 1",
+  "Ibu Erna (Folley)": "5,0 din 2",
+  "Misool Resort": "4,9 din 120"
+ },
+ "booking": {
+  "zile": "17-19 februarie 2027",
+  "rezultat": "doar doua: Panun Paradise, indisponibila, si Nuttonton Homes, cu o camera libera; pentru satele Yellu si Harapan Jaya zero rezultate"
+ }
 }
