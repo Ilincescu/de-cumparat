@@ -51,9 +51,16 @@
    "unde": "Harapan Jaya",
    "nota": 4.6,
    "note": 37,
-   "bune": [],
+   "bune": [
+    "bungalou deasupra apei, cu plasa de tintari, aer conditionat si ventilator; recif cu multi pesti chiar sub bungalouri, baie comuna (acum o luna, 4/5)",
+    "sari in apa de pe veranda din spate; unele camere au doar ventilator, altele aer conditionat (acum o luna, 5/5)",
+    "trei nopti, baie proprie, familie prietenoasa, mincare buna (acum 11 luni, 5/5)",
+    "aerul conditionat raceste bine; curent si internet intre 18 si 6 (acum un an, 4/5)"
+   ],
    "slabe": [
-    "textul parerilor nu s-a incarcat"
+    "o femeie care a calatorit singura: un capitan de barca a tot atins-o fara motiv, sobolan in toaleta, furnici, ghid fara experienta, reciful casei nu merita (acum un an, 1/5)",
+    "insecte in camera si furnici in sala de mese (acum un an)",
+    "costuri spuse abia pe barca (acum 4 ani)"
    ],
    "blog": "theworldtravelguy.com, iulie 2025: a stat doua nopti, personal amabil, mai multe insecte decit la altele, nu ar fi prima lui alegere"
   },
@@ -62,7 +69,11 @@
    "nota": 4.3,
    "note": 43,
    "slabe": [
-    "textul parerilor nu s-a incarcat"
+    "mincare slaba, rezervare incurcata, pete de motorina pe drum (acum 8-9 ani)",
+    "nicio parere despre o sedere din ultimii 7 ani in cele 20 citite"
+   ],
+   "bune": [
+    "mai multe pareri bune, dar de acum 7-9 ani"
    ]
   },
   {
@@ -70,7 +81,10 @@
    "nota": 4.4,
    "note": 8,
    "slabe": [
-    "textul parerilor nu s-a citit"
+    "rezervare anulata in seara plecarii cu vasul, cearta pe banii de transfer (acum 9 luni, 1/5)"
+   ],
+   "bune": [
+    "mincare foarte buna, liniste (acum 9 luni)"
    ]
   },
   {
@@ -78,7 +92,11 @@
    "nota": 3.7,
    "note": 61,
    "slabe": [
-    "textul parerilor nu s-a citit"
+    "circa 120 de euro pe noapte pentru camere foarte simple, curent doar 18-6 (acum o saptamina)",
+    "murdar si darapanat (acum 9 luni, acum 6 luni, si mai multe de acum 2 ani)"
+   ],
+   "bune": [
+    "scufundari foarte bune, mincare multa (acum o saptamina)"
    ]
   },
   {
@@ -188,5 +206,7 @@
  "booking": {
   "zile": "17-19 februarie 2027",
   "rezultat": "doar doua: Panun Paradise, indisponibila, si Nuttonton Homes, cu o camera libera; pentru satele Yellu si Harapan Jaya zero rezultate"
- }
+ },
+ "vas": "Un oaspete de la Lalelkai, acum o saptamina: vasul merge o data pe saptamina in fiecare sens, cu schimbari dese si imprevizibile de program",
+ "reincercare": "Mihai, 2027-01-01: \"si doar asa putine optiuni snut ?\". Textul parerilor de la Yalapale, Harfat Jaya, Wayaplyan si Lalelkai s-a incarcat dupa derularea listei de pareri"
 }
