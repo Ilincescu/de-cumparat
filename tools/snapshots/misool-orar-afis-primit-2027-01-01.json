@@ -1,0 +1,41 @@
+{
+  "data_citirii": "2027-01-01",
+  "sursa": "Poza primita de Mihai si pusa in conversatie pe 1 ianuarie 2027; fara link direct",
+  "ce_e": "Afis FERRY'S SCHEDULE (2026), Sorong - Misool, cu sigla Futuristico Tony. Scrie pe el: FOR TRAVELER USE ONLY, NOT AN OFFICIAL E-FLYER. Nu are data.",
+  "curse": [
+    {
+      "vas": "KM Fajar Indah II",
+      "spre": "Misool",
+      "pleaca": "marti 22:00, Pelabuhan Rakyat",
+      "ajunge": "miercuri 07:00, Yellu"
+    },
+    {
+      "vas": "KM Fajar Indah II",
+      "spre": "Sorong",
+      "pleaca": "vineri 07:00, Yellu",
+      "ajunge": "vineri 16:00, Pelabuhan Rakyat"
+    },
+    {
+      "vas": "KM Terubuk",
+      "spre": "Misool",
+      "pleaca": "luni 18:00, Pelabuhan Rakyat",
+      "ajunge": "marti 04:00, Folley"
+    },
+    {
+      "vas": "KM Terubuk",
+      "spre": "Sorong",
+      "pleaca": "marti 22:00, Folley",
+      "ajunge": "miercuri 08:00, Pelabuhan Rakyat"
+    }
+  ],
+  "preturi_idr": {
+    "fajar_localnic": 250000,
+    "fajar_turist": 350000,
+    "fajar_cabina_aer_conditionat": 600000,
+    "terubuk_de_om": 86000,
+    "terubuk_pat": 400000,
+    "terubuk_cabina": 1000000
+  },
+  "nota": "KM Terubuk: ANNUAL MAINTENANCE ON FEBRUARY. Persoanele de contact sint pe afis, numerele stau numai in memorie.",
+  "ce_contrazice": "Orarul pe 21-31 decembrie 2026, al aceluiasi autor, da Fajar Indah marti 17:00 si intors vineri 08:00. Zilele sint aceleasi, orele nu. De confirmat cu vasul."
+}

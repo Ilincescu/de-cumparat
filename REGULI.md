@@ -2332,6 +2332,8 @@ Mihai: *"vreau sa trimiti request sa intrebi dar cu email-ul si cu numarul de wh
 - Linkul de plata vine pe e-mail si tine 48 de ore; neplatita, cererea cade singura.
 - Formularele completate in panoul din aplicatie se golesc cind panoul se inchide: le recitesc inainte sa spun ca sint completate.
 
+Mihai, 2027-01-01, cu poza unui afis de vase: *"am primit asta acum si niste poze"*. Afisul (neoficial, fara data) scrie ca Terubuk, feribotul de stat, e in revizia anuala in februarie. Deci nu mai propun intrarea pe Misool luni 15 si nici trei nopti acolo; ramin Fajar Indah marti 16 si vineri 19. Ora de plecare e 17:00 intr-un orar si 22:00 in celalalt: de confirmat cu vasul, iar pina atunci se ajunge in port inainte de 16:00. Datele: tools/snapshots/misool-orar-afis-primit-2027-01-01.json.
+
 Mihai: *"de ce nu revie-urile toate de pe site-ul ramja si de pe booking si google tot ce ai impreuna"*. **Regula:** nu compar pensiunile dintr-o singura sursa. Pun alaturi asociatia, Google si Booking, cu numarul de note, si caut pagina de pe Booking dupa numele pensiunii, fiindca lista de cautare le ascunde pe cele fara camere libere.
 
 Mihai: *"cand a fost la junior ..."*. Scrisesem plingerile fara data, desi erau vechi de peste un an. **Regula:** orice plingere poarta data ei, iar cele recente cintaresc mai mult decit cele vechi.
