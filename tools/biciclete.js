@@ -30,11 +30,20 @@ const CADRU_MIN = 55;
 const CADRU_MAX = 58;
 
 // Ce merita spus inainte de drum. Fiecare regula s-a nascut dintr-un anunt real.
+//
+// 2027-01-02, dupa ce Mihai a comparat Focus Culebro din Sibiu cu Pinarello din
+// Deva ("cea din Sibiu are roti micute ... vreau asa cu roti mai mari"): roata e
+// aceeasi la amandoua, 28 toli. Ce se vede e janta joasa si cadrul clasic cu tub
+// orizontal al cursierei vechi. Deci cele vintage primesc avertisment de aspect,
+// nu doar de piese.
 function avertisment(b) {
   const t = (b.t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   if (/grave|gravel/.test(t)) return 'Titlul zice "grave/gravel" - cere poze, gravel-ul nu intra in criterii';
-  if (/vintage|retro|colectie|reynolds|otel|clasic/.test(t)) return 'Cadru vechi de otel - greu si cu piese greu de inlocuit; cere anul si poze cu grupa';
+  if (/vintage|retro|colectie|reynolds|otel|clasic|neo-?retro/.test(t)) return 'Cursiera veche: janta joasa si cadru cu tub orizontal, de aceea rotile par mici in poze. Mihai vrea cadru compact si janta cu profil inalt';
   if (typeof b.cm === 'number' && (b.cm < CADRU_MIN || b.cm > CADRU_MAX)) return `Cadrul de ${b.cm} cm e in afara intervalului 55-58`;
+  // 58 e capatul de sus: vanzatorii il dau pentru 1,85-1,93 m, peste cei 180-181
+  // ai lui Mihai. Pinarello FP Due scrie exact asta in anunt.
+  if (b.cm === CADRU_MAX) return 'Cadrul de 58 cm e capatul de sus - vanzatorii il dau pentru 1,85-1,93 m; de incercat inainte';
   if (b.cm === 'XL' && /\b6[0-9]\b/.test(t)) return 'XL aici inseamna peste 60 cm - prea mare';
   if (b.cm === 'XL') return 'XL poate fi 58-61 cm - cere cifra exacta a cadrului';
   if (b.cm === 'L') return 'L poate fi 54-57 cm - cere cifra exacta a cadrului';
