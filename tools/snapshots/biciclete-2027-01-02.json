@@ -1,0 +1,33 @@
+{
+  "sursa": "olx",
+  "citit": "2027-01-02",
+  "cum": "cautarea 'cursiera' pe olx.ro, filtrata sub 4000 lei, toate cele 18 pagini citite din browser (OLX raspunde 'Houston, avem o problema' la curl pe listare, dar paginile de anunt se citesc normal)",
+  "citite_brut": 688,
+  "cursiere_intregi": 272,
+  "anunturi": [
+    { "t": "Cursieră Triban RC 120 Disc – mărimea L", "p": 1300, "cm": "L", "z": "Piatra Neamt", "u": "https://www.olx.ro/d/oferta/cursiera-triban-rc-120-disc-marimea-l-IDlcYo0.html" },
+    { "t": "Orbea Air - cursiera otel Reynolds 500 TT.54 ST.55, 11,37 kg, 2x7 SIS", "p": 1200, "cm": 55, "z": "Bucuresti, Sectorul 1", "u": "https://www.olx.ro/d/oferta/orbea-air-cursiera-otel-reynolds-500-tt-54-st-55-11-37kg-2x7-sis-IDklkTN.html" },
+    { "t": "Cursiera vintage Olympia 55 cm - Campagnolo, Nervar, 3TTT", "p": 1600, "cm": 55, "z": "Bucuresti, Sectorul 2", "u": "https://www.olx.ro/d/oferta/cursiera-vintage-olympia-55-cm-campagniolo-nervar-3ttt-IDkZ2TA.html" },
+    { "t": "Cursiera Rauler THRON Shimano Dura-Ace 56", "p": 2399, "cm": 56, "z": "Ramnicu Valcea", "u": "https://www.olx.ro/d/oferta/cursiera-rauler-thron-shimano-dura-ace-56-IDkMupS.html" },
+    { "t": "vand cursiera noua triban RC 120 GRAVE XL", "p": 1800, "cm": "XL", "z": "Drobeta-Turnu Severin", "u": "https://www.olx.ro/d/oferta/vand-cursiera-noua-triban-rc-120-grave-xl-IDlcxRh.html" },
+    { "t": "Wheeler R-1 din TITAN MARIME 56 bicicleta ROAD prototip, Shimano Dura-Ace / Ultegra", "p": 3200, "cm": 56, "z": "Ploiesti", "u": "https://www.olx.ro/d/oferta/wheeler-r-1-din-titan-marime-56-IDkLDWm.html" },
+    { "t": "Bicicletă Cursieră Fuji sportif 1.3 XL 61 2020", "p": 2600, "cm": "XL", "z": "Timisoara", "u": "https://www.olx.ro/d/oferta/bicicleta-cursiera-fuji-sportif-1-3-xl-61-2020-IDl3H0I.html" },
+    { "t": "Bicicletă de șosea Carrera Zelos LTD 14 – Mărime L, 14 viteze", "p": 600, "cm": "L", "z": "Dej", "u": "https://www.olx.ro/d/oferta/bicicleta-de-sosea-carrera-zelos-ltd-14-marime-l-14-viteze-999-lei-negociabil-IDkNzDM.html" },
+    { "t": "Cursiera Giant XL", "p": 1420, "cm": "XL", "z": "Constanta", "u": "https://www.olx.ro/d/oferta/cursiera-giant-xl-IDlchl4.html" },
+    { "t": "Cursieră Carbon Pinarello FP Due – Mărime 58 (XL) – Shimano 10v", "p": 3750, "cm": 58, "z": "Deva", "u": "https://www.olx.ro/d/oferta/cursiera-carbon-pinarello-fp-due-marime-58-xl-shimano-10-IDl8etX.html" },
+    { "t": "Vând cursieră Stevens – Mărime 56 cm (L) – Full Shimano Ultegra", "p": 1500, "cm": 56, "z": "Ardeoani", "u": "https://www.olx.ro/d/oferta/vand-cursiera-stevens-marime-56-cm-l-full-shimano-ultegra-IDlc6Mz.html" },
+    { "t": "Cursiera carbon Ultegra Nakamura Century Team, 55 cm", "p": 3000, "cm": 55, "z": "Dobroesti", "u": "https://www.olx.ro/d/oferta/cursiera-carbon-ultegra-nakamura-century-teamm-55cm-IDkgGov.html" },
+    { "t": "Peugeot Galibier – cursiera otel Reynolds 501 TT.58 ST.58 L, 10,99 kg, 2x7 indexed", "p": 1400, "cm": 58, "z": "Bucuresti, Sectorul 1", "u": "https://www.olx.ro/d/oferta/peugeot-galibier-cursiera-otel-reynolds-501-tt-58-st-58-l-10-99kg-2x7-indexed-IDlbEl9.html" },
+    { "t": "Focus Culebro Carbon Shimano Ultegra, cursiera marimea L", "p": 800, "cm": "L", "z": "Sibiu", "u": "https://www.olx.ro/d/oferta/focus-culebro-carbon-shimano-ultegra-cursiera-marimea-l-IDlbEdR.html" },
+    { "t": "Cursieră Stevens SCF 2 Carbon – Shimano Ultegra – mărimea 58 cm", "p": 2800, "cm": 58, "z": "Satu Mare", "u": "https://www.olx.ro/d/oferta/cursiera-stevens-scf-2-carbon-shimano-ultegra-marimea-58-cm-IDkUb20.html" },
+    { "t": "Continental by Marquer cursiera otel TT.54 ST.55, 10,82 kg, 7s indexed", "p": 1100, "cm": 55, "z": "Bucuresti, Sectorul 1", "u": "https://www.olx.ro/d/oferta/continental-by-marquer-cursiera-otel-tt-54-st-55-10-82kg-7s-indexed-IDk1NFv.html" },
+    { "t": "Vând cursieră Decathlon Competition 2 – Mărimea 55, echipare Campagnolo", "p": 2000, "cm": 55, "z": "Livezeni", "u": "https://www.olx.ro/d/oferta/vand-cursiera-decathlon-competition-2-marimea-55-echipare-campagnolo-IDlb8RN.html" },
+    { "t": "Cursieră B'Twin Triban 500 mărimea 57 – Shimano Sora 3x9", "p": 950, "cm": 57, "z": "Alba Iulia", "u": "https://www.olx.ro/d/oferta/cursiera-btwin-triban-500-marimea-57-shimano-sora-3x9-IDkRcRn.html" },
+    { "t": "Bicicleta Cursiera BH Prisma 7.5 - Carbon - Marime XL", "p": 3300, "cm": "XL", "z": "Baia Mare", "u": "https://www.olx.ro/d/oferta/bicicleta-cursiera-bh-prisma-7-5-carbon-marime-xl-IDl1ljj.html" },
+    { "t": "Cursieră Neo-Retro Peugeot Forban (Mărimea 57.5)", "p": 750, "cm": 57, "z": "Deva", "u": "https://www.olx.ro/d/oferta/cursiera-neo-retro-peugeot-forban-marimea-57-5-impecabila-1-IDl3OKV.html" },
+    { "t": "Bicicletă cursieră carbon de colectie, handmade USA, marime L 58", "p": 3000, "cm": 58, "z": "Oradea", "u": "https://www.olx.ro/d/oferta/bicicleta-cursiera-carbon-de-colectie-impecabila-de-strada-sprint-uri-marime-l-58-handmade-usa-IDl0PtV.html" },
+    { "t": "Batavus Competition – cursiera otel Reynolds 531 TT.57,5 ST.57,5, 10,77 kg, 2x7 SIS", "p": 1400, "cm": 57, "z": "Bucuresti, Sectorul 1", "u": "https://www.olx.ro/d/oferta/batavus-competition-cursiera-otel-reynolds-531-tt57-5-st57-5-10-77kg-2x7-sis-IDkPUZX.html" },
+    { "t": "Cursiera Merida Scultura 300 XL", "p": 2500, "cm": "XL", "z": "Bragadiru", "u": "https://www.olx.ro/d/oferta/cursiera-merida-scultura-300-xl-IDkXY37.html" }
+  ],
+  "nota": "Cele 249 de cursiere intregi fara marime in titlu nu sunt aici: marimea se afla doar deschizand fiecare anunt. Facebook Marketplace n-a fost citit - cere cont, iar extensia din Chrome nu era pornita."
+}

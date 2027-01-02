@@ -13,7 +13,7 @@ INAINTE de update.js, scoate cu browserul (Playwright) casele din cele doua
 surse care dau 403 la un GET si salveaza-le in tools/externe/. update.js le ia
 singur pe cele salvate azi.
 
-PASII a)-g) SUNT SCRISI IN tools/browser/ (2026-12-30, fusesera retastati in
+PASII a)-h) SUNT SCRISI IN tools/browser/ (2026-12-30, fusesera retastati in
 fiecare sesiune). browser_run_code_unsafe cu filename, apoi salvezi din window cu
 browser_evaluate si filename; ce salvezi si unde scrie in capul fiecarui fisier:
  - tools/browser/olx.js: a) + d), ~1 minut
@@ -236,9 +236,27 @@ Daca curl la ipinfo cere aprobare, deschide https://ipinfo.io/json cu browserul.
     orice buton "Vezi mai mult": unul dintr-un reel a schimbat pagina si a
     pierdut tot ce stransesem - sari peste butoanele cu a[href] sau video in
     jurul lor.
+ h) Cursiere pe OLX -> tools/externe/biciclete-raw.json
+    https://www.olx.ro/oferte/q-cursiera/?search%5Bfilter_float_price%3Ato%5D=4000
+    plus &search%5Border%5D=created_at%3Adesc si &page=N pentru fiecare pagina
+    (18 pagini, ~690 de anunturi pe 2027-01-02). Refuza "Acceptă toate" la
+    cookie-uri: "Acceptă necesare". Din fiecare [data-cy="l-card"] iei h4/h6,
+    [data-testid="ad-price"], [data-testid="location-date"] si linkul fara query.
+    Aduna in sessionStorage intre pagini - window se goleste la fiecare navigare.
+    Pastreaza doar cursierele intregi cu marimea scrisa in titlu (55-58 cm sau
+    L/XL): din 688 au ramas 23 pe 2027-01-02. Scoate piesele - "Roti bicicleta
+    cursiera" si "Sa cursiera carbon" au trecut de filtru pentru ca regula cauta
+    "roat" si "sa" fara diacritice, iar titlurile aveau "Roți" si "Șa".
+    Apoi node tools/biciclete.js --scrie (il cheama si update.js).
+    De ce exista pasul: pe 2027-01-02 Mihai a intrebat de ce par moarte
+    anunturile de biciclete. Erau citite ultima data pe 16 octombrie 2026 -
+    nimic nu le mai cauta, fiindca update.js doar le numara.
+    Listarea OLX raspunde "Houston, avem o problema" la orice cerere fara
+    browser, dar paginile de anunt se citesc cu un User-Agent de Chrome: de
+    aceea verificarea anunturilor vechi (410 = sters) e in script, nu aici.
 
 Daca Playwright nu raspunde (browser_navigate sta fara raspuns), nu mai
-incerca: o singura incercare, apoi treci la update.js fara a)-g).
+incerca: o singura incercare, apoi treci la update.js fara a)-h).
 Celelalte surse tot trebuie publicate (2026-10-18: doua incercari x 30 min).
 
 RELUARE: update.js scrie in tools/ultima-rulare.json ce a esuat (esuate) si
@@ -254,7 +272,7 @@ programata "de-cumparat: actualizare zilnica din cloud". Ea citeste Storia,
 Autovit, publi24, lajumate, agentiile, licitatiile, ANAF si OLX. Din cloud
 imobiliare.ro da 403 si Facebook cere login, asa ca laptopul le completeaza.
 Cand update-zilnic.ps1 te porneste cu "DOAR BROWSER:" in fata acestui text:
- - fa pasii din browser a)-g) ca de obicei, si OLX. tools/externe/ nu e in git,
+ - fa pasii din browser a)-h) ca de obicei, si OLX. tools/externe/ nu e in git,
    deci ce a scos cloud-ul nu e aici, iar chiriile de azi trebuie sa fie toate
    in acelasi fisier;
  - in loc de node tools/update.js, ruleaza node tools/update.js --doar-browser.

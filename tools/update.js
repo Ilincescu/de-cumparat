@@ -55,7 +55,10 @@ function ruleaza(comanda, argumente, optional = false) {
 const DIN_BROWSER = ['olx-raw.json', 'imobiliare-raw.json', 'facebook-raw.json', 'olx-chirii.json', 'imobiliare-chirii.json', 'facebook-chirii.json',
   // Grupul de case de pe Facebook (pasul g), cerut de Mihai pe 2026-12-26:
   // "salveaza si locul asta de cautat". Cere cont, deci il aduce laptopul.
-  'facebook-grup-raw.json'];
+  'facebook-grup-raw.json',
+  // Cursierele de pe OLX (pasul h). OLX raspunde "Houston, avem o problema" la
+  // listare pentru orice cerere fara browser, desi paginile de anunt se citesc.
+  'biciclete-raw.json'];
 function scrieStare() {
   const dir = path.join(RADACINA, 'tools', 'externe');
   const lipsa = DIN_BROWSER.filter(f => {
@@ -122,6 +125,11 @@ function numara() {
   ruleaza('node', ['tools/urmarire-chirii.js'], true);
   // Inainte de clasament, nu dupa: altfel ajunge in el un anunt deja sters.
   if (!DOAR_BROWSER) ruleaza('node', ['tools/scan.js', 'linkuri', '--scrie'], true);
+  // Bicicletele aveau date din 16 octombrie cand Mihai a intrebat, pe 2 ianuarie,
+  // de ce par moarte anunturile: nimic nu le mai cauta, fiindca aici erau doar
+  // numarate. Scriptul isi verifica singur anunturile vechi pe paginile lor, deci
+  // se cheama in fiecare zi, si cand browserul n-a apucat sa aduca lista noua.
+  ruleaza('node', ['tools/biciclete.js', '--scrie'], true);
   ruleaza('node', ['tools/publica.js', '--scrie']);
   ruleaza('node', ['tools/curata.js', '--scrie']);
   ruleaza('node', ['tools/marcheaza-dubluri.js', '--scrie']);
