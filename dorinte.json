@@ -1,5 +1,5 @@
 {
- "actualizat": "2026-12-31",
+ "actualizat": "2027-01-02",
  "grupuri": [
   {
    "id": "ford-verde",
@@ -92,6 +92,17 @@
     },
     {
      "m": "MG EHS 1.5T-GDI Luxury",
+     "an": 2022,
+     "km": 153403,
+     "cp": 258,
+     "f": "Hibrid Plug-In",
+     "p": 14980,
+     "z": "Satu Mare",
+     "u": "https://www.autovit.ro/autoturisme/anunt/mg-ehs-ver-1-5t-gdi-luxury-ID7HR7V9.html",
+     "d": "2027-01-02"
+    },
+    {
+     "m": "MG EHS 1.5T-GDI Luxury",
      "an": 2021,
      "km": 142180,
      "cp": 258,
@@ -122,17 +133,6 @@
      "z": "Satu Mare",
      "u": "https://www.autovit.ro/autoturisme/anunt/mg-ehs-ver-1-5t-gdi-luxury-ID7HRefk.html",
      "d": "2026-12-23"
-    },
-    {
-     "m": "MG EHS 1.5T-GDI Luxury",
-     "an": 2021,
-     "km": 92701,
-     "cp": 258,
-     "f": "Hibrid Plug-In",
-     "p": 16990,
-     "z": "Satu Mare",
-     "u": "https://www.autovit.ro/autoturisme/anunt/mg-ehs-ver-1-5t-gdi-luxury-ID7HQZs5.html",
-     "d": "2026-12-02"
     }
    ]
   }
