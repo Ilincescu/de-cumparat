@@ -50,12 +50,17 @@ function avertisment(b) {
   return null;
 }
 
-function material(t) {
-  const s = (t || '').toLowerCase();
-  if (/carbon/.test(s)) return 'carbon';
+// "Carbon" in titlu nu inseamna cadru de carbon: Focus Culebro se dadea asa, si
+// in descriere scria "Furca din carbon" peste un cadru de aluminiu (2027-01-02).
+// De aceea cistiga ce scrie explicit in fisierul brut, citit din descriere.
+function material(b) {
+  if (b.mat) return b.mat;
+  const s = (b.t || '').toLowerCase();
   if (/titan/.test(s)) return 'titan';
   if (/otel|reynolds|cromoly|crmo/i.test(s)) return 'otel';
+  if (/cadru carbon|full ?carbon|carbon asimetric|vollcarbon/.test(s)) return 'carbon';
   if (/alu/.test(s)) return 'aluminiu';
+  if (/carbon/.test(s)) return null;              // ambiguu: poate fi doar furca
   return null;
 }
 
@@ -75,25 +80,38 @@ const lista = JSON.parse(fs.readFileSync(LISTA, 'utf8'));
 const deAzi = brut.citit === AZI;
 if (!deAzi) console.log(`atentie: ${path.basename(BRUT)} e din ${brut.citit}, nu de azi`);
 
-const vechi = new Map(lista.biciclete.map(b => [b.u, b]));
+// Cheia e id-ul de la capatul linkului, nu linkul intreg: OLX rescrie titlul din
+// adresa cand vanzatorul il schimba, si acelasi anunt intra de doua ori. Exact asa
+// a pais Rauler Thron pe 2027-01-02: ".../cursiera-rauler-thron-dura-ace-56-IDkMupS"
+// in octombrie, ".../cursiera-rauler-thron-shimano-dura-ace-56-IDkMupS" acum, doua
+// randuri cu 2000 si 2399 lei. E aceeasi regula ca la case (REGULI.md, "Acelasi
+// imobil apare la preturi diferite").
+const id = u => (String(u).match(/-(ID[A-Za-z0-9]+)\.html/) || [, u])[1];
+
+const vechi = new Map(lista.biciclete.map(b => [id(b.u), b]));
 const gasiteAzi = new Set();
 let noi = 0, schimbatePret = 0, inviate = 0;
 
 for (const b of brut.anunturi) {
   if (!b.u || typeof b.p !== 'number' || b.p > PLAFON) continue;
-  gasiteAzi.add(b.u);
-  const e = vechi.get(b.u);
+  gasiteAzi.add(id(b.u));
+  const e = vechi.get(id(b.u));
   if (e) {
     if (e.p !== b.p) { console.log(`  pret: ${e.t} ${e.p} -> ${b.p} lei`); e.p = b.p; schimbatePret++; }
     if (e.mort) { delete e.mort; delete e.mort_din; inviate++; console.log(`  inviat: ${e.t}`); }
+    e.u = b.u;                                    // linkul de azi, cu titlul curent
     e.d = brut.citit;
     e.warn = avertisment(b);
+    // Ce s-a citit din descriere bate ce era ghicit din titlu: asa s-a indreptat
+    // Focus Culebro, trecut drept carbon cind cadrul lui e de aluminiu.
+    if (b.mat) e.mat = b.mat;
+    if (b.cm != null) { e.cm = typeof b.cm === 'number' ? b.cm : null; e.sz = marime(b.cm); }
   } else {
-    vechi.set(b.u, {
+    vechi.set(id(b.u), {
       t: b.t, p: b.p,
       cm: typeof b.cm === 'number' ? b.cm : null,
       sz: marime(b.cm),
-      grp: grupa(b.t), mat: material(b.t),
+      grp: grupa(b.t), mat: material(b),
       z: b.z, src: brut.sursa, u: b.u,
       warn: avertisment(b), d: brut.citit,
     });
@@ -118,7 +136,7 @@ async function maiTraieste(u) {
 }
 
 async function marcheazaMortii() {
-  const deVerificat = [...vechi.values()].filter(b => !b.mort && !gasiteAzi.has(b.u) && /olx\.ro/.test(b.u));
+  const deVerificat = [...vechi.values()].filter(b => !b.mort && !gasiteAzi.has(id(b.u)) && /olx\.ro/.test(b.u));
   let murite = 0, neclare = 0;
   for (const b of deVerificat) {
     const viu = await maiTraieste(b.u);

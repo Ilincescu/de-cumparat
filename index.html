@@ -831,8 +831,12 @@
         if(o.grp) chips.push(o.grp);
         if(o.mat) chips.push(o.mat);
         if(o.jante) chips.push("jante "+o.jante+" mm");
+        if(o.an) chips.push(o.an);
         chips.push(o.src==="facebook"?"Facebook":"OLX");
         if(fitsMe(o)) badge='<span class="chip fit">mărimea ta</span>';
+        // Cit se cere in mod normal pentru acelasi model, din tools/biciclete-referinta.json
+        if(o.ref) badge+='<span class="chip '+(o.verdict&&o.verdict.indexOf("ieftin")===0?"fit":"")+'">'+
+          o.verdict+" · normal "+nr(o.ref[0])+"–"+nr(o.ref[1])+" RON</span>";
       }else if(isCar()){
         head=o.m;
         chips.push(o.an); chips.push(nr(o.km)+" km"); chips.push(o.cp+" CP"); chips.push(o.f);

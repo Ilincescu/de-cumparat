@@ -37,12 +37,20 @@
    "cm": null,
    "sz": "L",
    "grp": "Ultegra",
-   "mat": "carbon",
+   "mat": "aluminiu",
    "z": "Sibiu",
    "src": "olx",
    "u": "https://www.olx.ro/d/oferta/focus-culebro-carbon-shimano-ultegra-cursiera-marimea-l-IDlbEdR.html",
    "warn": "L poate fi 54-57 cm - cere cifra exacta a cadrului",
-   "d": "2027-01-02"
+   "d": "2027-01-02",
+   "ref": [
+    2140,
+    2900
+   ],
+   "verdict": "ieftin, dar de reparat",
+   "de_ce": "Un alt Culebro cu Ultegra se cere 2.900 lei in Romania, iar un SL 1.0 din 2013 costa 400 € in Germania. Pretul mic vine de la schimbatorul spate stricat: unul folosit costa 145 lei, unul nou 382 lei, plus manopera.",
+   "de_intrebat": "Cadrul e de ALUMINIU, nu carbon - doar furca e de carbon. Intreaba cite pinioane are (10 si 11 viteze nu se schimba intre ele) si daca urechea de cadru e indoita.",
+   "an": "gama vinduta intre 2008 si 2013"
   },
   {
    "t": "Cursieră B'Twin Triban 500 mărimea 57 – Shimano Sora 3x9",
@@ -55,7 +63,14 @@
    "src": "olx",
    "u": "https://www.olx.ro/d/oferta/cursiera-btwin-triban-500-marimea-57-shimano-sora-3x9-IDkRcRn.html",
    "warn": null,
-   "d": "2027-01-02"
+   "d": "2027-01-02",
+   "ref": [
+    1000,
+    1100
+   ],
+   "verdict": "corect",
+   "de_ce": "Acelasi model se cere 1.000-1.100 lei in Romania. E bicicleta de intrare in gama Decathlon, cu grupa Sora.",
+   "an": "nespus"
   },
   {
    "t": "Continental by Marquer cursiera otel TT.54 ST.55, 10,82 kg, 7s indexed",
@@ -100,12 +115,12 @@
    "t": "Look clasica, cadru carbon, Shimano 600, marime 55",
    "p": 1350,
    "cm": 55,
-   "sz": null,
+   "sz": "L",
    "grp": "Shimano 600",
    "mat": "carbon",
    "z": "Targu Mures",
    "u": "https://www.olx.ro/d/oferta/cursiera-look-carbon-IDktnWd.html",
-   "warn": "Echipare vintage, nu expediaza",
+   "warn": "Cursiera veche: janta joasa si cadru cu tub orizontal, de aceea rotile par mici in poze. Mihai vrea cadru compact si janta cu profil inalt",
    "src": "olx",
    "d": "2027-01-02"
   },
@@ -154,12 +169,19 @@
    "cm": 56,
    "sz": "L",
    "grp": "Ultegra",
-   "mat": null,
+   "mat": "aluminiu",
    "z": "Ardeoani",
    "src": "olx",
    "u": "https://www.olx.ro/d/oferta/vand-cursiera-stevens-marime-56-cm-l-full-shimano-ultegra-IDlc6Mz.html",
    "warn": null,
-   "d": "2027-01-02"
+   "d": "2027-01-02",
+   "ref": [
+    1900,
+    2400
+   ],
+   "verdict": "ieftin",
+   "de_ce": "Acelasi model la marimea 56 se cere in Germania intre 355 si 449 €, adica 1.900-2.400 lei. Cadrul e de aluminiu cu furca de carbon, iar grupa Ultegra e completa si declarata functionala.",
+   "an": "nespus; dupa grupa 2x10, circa 2009-2013"
   },
   {
    "t": "Cursiera vintage Olympia 55 cm - Campagnolo, Nervar, 3TTT",
@@ -188,19 +210,6 @@
    "d": "2027-01-02"
   },
   {
-   "t": "Rauler Thron",
-   "p": 2000,
-   "cm": 56,
-   "sz": "L",
-   "grp": "Shimano Dura-Ace",
-   "mat": null,
-   "z": "Ramnicu Valcea",
-   "src": "olx",
-   "u": "https://www.olx.ro/d/oferta/cursiera-rauler-thron-dura-ace-56-IDkMupS.html",
-   "warn": "Probabil cadru vintage de otel - cere anul si poze cu grupa",
-   "d": "2027-01-02"
-  },
-  {
    "t": "Vând cursieră Decathlon Competition 2 – Mărimea 55, echipare Campagnolo",
    "p": 2000,
    "cm": 55,
@@ -211,7 +220,14 @@
    "src": "olx",
    "u": "https://www.olx.ro/d/oferta/vand-cursiera-decathlon-competition-2-marimea-55-echipare-campagnolo-IDlb8RN.html",
    "warn": null,
-   "d": "2027-01-02"
+   "d": "2027-01-02",
+   "ref": [
+    1500,
+    2300
+   ],
+   "verdict": "scump",
+   "de_ce": "Un Decathlon Penta Pro cu aceeasi grupa Campagnolo Centaur se cere 2.299 lei, iar Stevens-ul de 1.500 lei are Ultegra completa si e mai nou. Cadrul e vechi, cu cabluri la vedere.",
+   "an": "nelamurit; din poze pare de pe la 2000"
   },
   {
    "t": "Cursiera Rauler THRON Shimano Dura-Ace 56",
@@ -224,7 +240,34 @@
    "src": "olx",
    "u": "https://www.olx.ro/d/oferta/cursiera-rauler-thron-shimano-dura-ace-56-IDkMupS.html",
    "warn": null,
-   "d": "2027-01-02"
+   "d": "2027-01-02",
+   "ref": [
+    1230,
+    4550
+   ],
+   "verdict": "corect",
+   "de_ce": "Rauler se cere in Germania intre 230 si 850 €, in Italia 350-550 €. Marca e facuta de fratii Gozzi, care au construit cadre si pentru Colnago - apreciata de pasionati, dar nu de prim rang.",
+   "an": "grupa Dura-Ace 7700 s-a facut intre 1996 si circa 2003"
+  },
+  {
+   "t": "Felt F5, full carbon",
+   "p": 2450,
+   "cm": 56,
+   "sz": "L",
+   "grp": "Shimano 105",
+   "mat": "carbon",
+   "z": "Cluj-Napoca",
+   "src": "olx",
+   "u": "https://www.olx.ro/d/oferta/cursiera-felt-f5-full-carbon-cadru-56-shimano-105-IDkpnZD.html",
+   "warn": null,
+   "d": "2027-01-02",
+   "ref": [
+    2710,
+    2940
+   ],
+   "verdict": "putin sub pret",
+   "de_ce": "Acelasi model la 56 se cere in Germania 507-550 €, adica 2.710-2.940 lei. Cerea 2.850 lei in octombrie si cere 2.450 acum.",
+   "an": "2014 sau mai vechi (din 2015 gama era pe 11 viteze)"
   },
   {
    "t": "Cursiera Merida Scultura 300 XL",
@@ -256,27 +299,21 @@
    "t": "Stevens SCF 2, carbon",
    "p": 2800,
    "cm": 58,
-   "sz": "L",
+   "sz": "XL",
    "grp": "Shimano Ultegra",
    "mat": "carbon",
    "z": "Satu Mare",
    "src": "olx",
    "u": "https://www.olx.ro/d/oferta/cursiera-stevens-scf-2-carbon-shimano-ultegra-marimea-58-cm-IDkUb20.html",
    "warn": "Cadrul de 58 cm e capatul de sus - vanzatorii il dau pentru 1,85-1,93 m; de incercat inainte",
-   "d": "2027-01-02"
-  },
-  {
-   "t": "Felt F5, full carbon",
-   "p": 2850,
-   "cm": 56,
-   "sz": "L",
-   "grp": "Shimano 105",
-   "mat": "carbon",
-   "z": "Cluj-Napoca",
-   "src": "olx",
-   "u": "https://www.olx.ro/d/oferta/cursiera-felt-f5-full-carbon-cadru-56-shimano-105-IDkpnZD.html",
-   "warn": null,
-   "d": "2027-01-02"
+   "d": "2027-01-02",
+   "ref": [
+    2400,
+    4810
+   ],
+   "verdict": "corect",
+   "de_ce": "Acelasi model se cere in Germania intre 449 si 900 €. Are peste 15 ani, trei foi in fata si frine pe janta, iar anuntul recunoaste urme de utilizare.",
+   "an": "circa 2008-2010"
   },
   {
    "t": "Merida Scultura 200 Disc, model 2025, 100 km rulati, cu factura",
@@ -302,7 +339,14 @@
    "src": "olx",
    "u": "https://www.olx.ro/d/oferta/cursiera-carbon-ultegra-nakamura-century-teamm-55cm-IDkgGov.html",
    "warn": null,
-   "d": "2027-01-02"
+   "d": "2027-01-02",
+   "ref": [
+    2200,
+    3210
+   ],
+   "verdict": "corect",
+   "de_ce": "Alte cursiere de carbon cu Ultegra se cer in Romania de la 2.200 lei (Accent, Giant). Nakamura e marca proprie a lantului Intersport, deci se revinde mai greu decit o marca de biciclete.",
+   "an": "nelamurit - numele s-a folosit pe biciclete diferite"
   },
   {
    "t": "Bicicletă cursieră carbon de colectie, handmade USA, marime L 58",
@@ -328,7 +372,15 @@
    "src": "olx",
    "u": "https://www.olx.ro/d/oferta/wheeler-r-1-din-titan-marime-56-IDkLDWm.html",
    "warn": null,
-   "d": "2027-01-02"
+   "d": "2027-01-02",
+   "ref": [
+    4800,
+    6580
+   ],
+   "verdict": "ieftin",
+   "de_ce": "Titanul vechi se cere in Olanda intre 900 si 1.200 € la biciclete asemanatoare, iar acelasi model apare la 1.230 € in Germania. Marca e putin cautata, de aici pretul mic.",
+   "de_intrebat": "Anuntul zice roti Campagnolo cu caseta Dura-Ace - de verificat ca se potrivesc. Cere poze cu sudurile.",
+   "an": "circa 2000"
   },
   {
    "t": "Giant Defy, furca carbon, roti Mavic Ksyrium, sa Brooks Cambium",
@@ -367,7 +419,15 @@
    "src": "olx",
    "u": "https://www.olx.ro/d/oferta/cursiera-carbon-pinarello-fp-due-marime-58-xl-shimano-10-IDl8etX.html",
    "warn": "Cadrul de 58 cm e capatul de sus - vanzatorii il dau pentru 1,85-1,93 m; de incercat inainte",
-   "d": "2027-01-02"
+   "d": "2027-01-02",
+   "ref": [
+    3100,
+    3740
+   ],
+   "verdict": "corect spre scump",
+   "de_ce": "Acelasi model se cere in Olanda si Belgia intre 580 si 699 €, adica 3.100-3.740 lei. Grupa e 105 pe 10 viteze si rotile R500 sint de baza.",
+   "de_intrebat": "Vinzatorul il da pentru 1,85-1,93 m, peste cei 180-181 cm ai lui Mihai.",
+   "an": "2012-2013"
   },
   {
    "t": "Cursiera ciclocross Voodoo, frane pe disc",
@@ -643,5 +703,14 @@
    "mort": true,
    "mort_din": "2027-01-02"
   }
- ]
+ ],
+ "referinte": {
+  "citit": "2027-01-02",
+  "curs": {
+   "eur_ron": 5.349,
+   "data": "2026-12-31",
+   "sursa": "https://api.frankfurter.app/latest?from=EUR&to=RON"
+  },
+  "cum": "Pentru fiecare model s-a cautat ce se cere acum pe piata second-hand pentru acelasi model: OLX Romania, kleinanzeigen.de, marktplaats.nl, subito.it, buycycle. Sunt preturi CERUTE, nu de vanzare - nimeni nu publica pretul la care s-a vandut. Preturile din Germania si Olanda sunt mai mici decit cele din Romania pentru acelasi model, deci un anunt romanesc la nivelul celor de acolo e deja bun."
+ }
 }

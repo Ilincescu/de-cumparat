@@ -1,0 +1,131 @@
+{
+  "citit": "2027-01-02",
+  "curs": { "eur_ron": 5.349, "data": "2026-12-31", "sursa": "https://api.frankfurter.app/latest?from=EUR&to=RON" },
+  "cum": "Pentru fiecare model s-a cautat ce se cere acum pe piata second-hand pentru acelasi model: OLX Romania, kleinanzeigen.de, marktplaats.nl, subito.it, buycycle. Sunt preturi CERUTE, nu de vanzare - nimeni nu publica pretul la care s-a vandut. Preturile din Germania si Olanda sunt mai mici decit cele din Romania pentru acelasi model, deci un anunt romanesc la nivelul celor de acolo e deja bun.",
+  "modele": {
+    "IDkLDWm": {
+      "model": "Wheeler R-1, cadru de titan",
+      "an": "circa 2000",
+      "nou": "4.800 CHF (circa 5.210 €)",
+      "ref_lei": [4800, 6580],
+      "verdict": "ieftin",
+      "de_ce": "Titanul vechi se cere in Olanda intre 900 si 1.200 € la biciclete asemanatoare, iar acelasi model apare la 1.230 € in Germania. Marca e putin cautata, de aici pretul mic.",
+      "de_intrebat": "Anuntul zice roti Campagnolo cu caseta Dura-Ace - de verificat ca se potrivesc. Cere poze cu sudurile.",
+      "surse": [
+        "https://buycycle.com/en-de/product/titanium-r-1-prototype6a5680de13d86-68606",
+        "https://www.marktplaats.com/v/fietsen-en-brommers/fietsen-racefietsen/m2443409193-litespeed-tuscany-titanium-racefiets-57-cm"
+      ]
+    },
+    "IDlbEdR": {
+      "model": "Focus Culebro, Sibiu",
+      "an": "gama vinduta intre 2008 si 2013",
+      "nou": "1.499 € in 2008 cu SRAM Rival; 1.999 USD in 2010 cu Ultegra",
+      "ref_lei": [2140, 2900],
+      "verdict": "ieftin, dar de reparat",
+      "de_ce": "Un alt Culebro cu Ultegra se cere 2.900 lei in Romania, iar un SL 1.0 din 2013 costa 400 € in Germania. Pretul mic vine de la schimbatorul spate stricat: unul folosit costa 145 lei, unul nou 382 lei, plus manopera.",
+      "de_intrebat": "Cadrul e de ALUMINIU, nu carbon - doar furca e de carbon. Intreaba cite pinioane are (10 si 11 viteze nu se schimba intre ele) si daca urechea de cadru e indoita.",
+      "surse": [
+        "https://www.olx.ro/d/oferta/cursiera-focus-culebro-IDkOMOq.html",
+        "https://roadbikeaction.com/rba-review-focus-culebro/",
+        "https://www.olx.ro/d/oferta/schimbator-spate-shimano-ultegra-rd-6700-10-viteze-IDlcMgB.html"
+      ]
+    },
+    "IDlc6Mz": {
+      "model": "Stevens Aspin, Ardeoani",
+      "an": "nespus; dupa grupa 2x10, circa 2009-2013",
+      "nou": "nu s-a gasit pentru anii aceia",
+      "ref_lei": [1900, 2400],
+      "verdict": "ieftin",
+      "de_ce": "Acelasi model la marimea 56 se cere in Germania intre 355 si 449 €, adica 1.900-2.400 lei. Cadrul e de aluminiu cu furca de carbon, iar grupa Ultegra e completa si declarata functionala.",
+      "surse": [
+        "https://www.kleinanzeigen.de/s-anzeige/stevens-aspin-rennrad-shimano-ultegra-aluminium-56-cm/3577063581-217-7853",
+        "https://www.kleinanzeigen.de/s-anzeige/stevens-aspin-rennrad-rh-56-ultegra-mavic-cosmic-elite-9-2/3609955421-217-2459"
+      ]
+    },
+    "IDkpnZD": {
+      "model": "Felt F5, Cluj-Napoca",
+      "an": "2014 sau mai vechi (din 2015 gama era pe 11 viteze)",
+      "nou": "1.499 € in 2015",
+      "ref_lei": [2710, 2940],
+      "verdict": "putin sub pret",
+      "de_ce": "Acelasi model la 56 se cere in Germania 507-550 €, adica 2.710-2.940 lei. Cerea 2.850 lei in octombrie si cere 2.450 acum.",
+      "surse": [
+        "https://www.kleinanzeigen.de/s-anzeige/felt-f5-rennrad-rh-56/3603282034-217-7493",
+        "https://www.kleinanzeigen.de/s-anzeige/felt-f5-carbon-rennrad-56-cm-campagnolo-zonda/3547337296-217-6444"
+      ]
+    },
+    "IDkRcRn": {
+      "model": "B'Twin Triban 500, Alba Iulia",
+      "an": "nespus",
+      "nou": "nu s-a gasit pentru aceasta versiune",
+      "ref_lei": [1000, 1100],
+      "verdict": "corect",
+      "de_ce": "Acelasi model se cere 1.000-1.100 lei in Romania. E bicicleta de intrare in gama Decathlon, cu grupa Sora.",
+      "surse": [
+        "https://www.olx.ro/d/oferta/bicicleta-btwin-triban-500-IDkY0Hq.html",
+        "https://www.olx.ro/d/oferta/bicicleta-btwin-triban-500-IDigYQ9.html"
+      ]
+    },
+    "IDkUb20": {
+      "model": "Stevens SCF 2, Satu Mare",
+      "an": "circa 2008-2010",
+      "nou": "1.999 € in 2008",
+      "ref_lei": [2400, 4810],
+      "verdict": "corect",
+      "de_ce": "Acelasi model se cere in Germania intre 449 si 900 €. Are peste 15 ani, trei foi in fata si frine pe janta, iar anuntul recunoaste urme de utilizare.",
+      "surse": [
+        "https://www.kleinanzeigen.de/s-anzeige/stevens-scf-2-carbon-rennrad-rahmengroesse-56-cm/3598745615-230-8552",
+        "https://www.kleinanzeigen.de/s-anzeige/stevens-scf-2-carbon-rennrad-mavic-fsa/3534940352-230-8620"
+      ]
+    },
+    "IDkMupS": {
+      "model": "Rauler Thron",
+      "an": "grupa Dura-Ace 7700 s-a facut intre 1996 si circa 2003",
+      "nou": "nu s-a gasit",
+      "ref_lei": [1230, 4550],
+      "verdict": "corect",
+      "de_ce": "Rauler se cere in Germania intre 230 si 850 €, in Italia 350-550 €. Marca e facuta de fratii Gozzi, care au construit cadre si pentru Colnago - apreciata de pasionati, dar nu de prim rang.",
+      "surse": [
+        "https://www.kleinanzeigen.de/s-anzeige/rauler-special-l-eroica-rennrad-rh61-huret-generalueberholt/3582470164-217-6442",
+        "https://www.subito.it/biciclette/bici-da-corsa-rauler-modena-610809632.htm"
+      ]
+    },
+    "IDkgGov": {
+      "model": "Nakamura Century Team, Dobroesti",
+      "an": "nelamurit - numele s-a folosit pe biciclete diferite",
+      "nou": "2.999 € pentru versiunea din 2012, care avea alta grupa",
+      "ref_lei": [2200, 3210],
+      "verdict": "corect",
+      "de_ce": "Alte cursiere de carbon cu Ultegra se cer in Romania de la 2.200 lei (Accent, Giant). Nakamura e marca proprie a lantului Intersport, deci se revinde mai greu decit o marca de biciclete.",
+      "surse": [
+        "https://www.olx.ro/d/oferta/cursiera-full-carbon-accent-echipare-shimano-ultegra-IDkZIHQ.html",
+        "https://www.olx.ro/d/oferta/cursiera-carbon-giant-scr-c4-marime-m-transmisie-2x11-ultegra-105-roti-fulcrum-cx-IDjkMVD.html"
+      ]
+    },
+    "IDl8etX": {
+      "model": "Pinarello FP Due, Deva",
+      "an": "2012-2013",
+      "nou": "circa 2.315 €",
+      "ref_lei": [3100, 3740],
+      "verdict": "corect spre scump",
+      "de_ce": "Acelasi model se cere in Olanda si Belgia intre 580 si 699 €, adica 3.100-3.740 lei. Grupa e 105 pe 10 viteze si rotile R500 sint de baza.",
+      "de_intrebat": "Vinzatorul il da pentru 1,85-1,93 m, peste cei 180-181 cm ai lui Mihai.",
+      "surse": [
+        "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/overige-hobby-en-vrije-tijd/m2457283383-pinarello-fp-due-size-56",
+        "https://www.theproscloset.com/products/pinarello-fp-due-road-bike-2013-55cm"
+      ]
+    },
+    "IDlb8RN": {
+      "model": "Decathlon Competition 2, Livezeni",
+      "an": "nelamurit; din poze pare de pe la 2000",
+      "nou": "nu s-a gasit",
+      "ref_lei": [1500, 2300],
+      "verdict": "scump",
+      "de_ce": "Un Decathlon Penta Pro cu aceeasi grupa Campagnolo Centaur se cere 2.299 lei, iar Stevens-ul de 1.500 lei are Ultegra completa si e mai nou. Cadrul e vechi, cu cabluri la vedere.",
+      "surse": [
+        "https://www.olx.ro/d/oferta/cursiera-decathlon-racing-cycle-penta-pro-campagnolo-centaur-3x10v-unic-proprietar-ca-noua-IDkUViJ.html"
+      ]
+    }
+  },
+  "nu_s_a_gasit": "Anul exact si pretul nou pentru Stevens Aspin, Rauler Thron, Triban 500 si Decathlon Competition 2. bikemarket.ro nu a raspuns, buycycle si leboncoin au refuzat citirea."
+}
