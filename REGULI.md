@@ -247,6 +247,23 @@ două case cu același punctaj nu înseamnă nimic și nu o prezint ca pe o aleg
 `docs/masini-modele.md`. Peste 20% sub piață nu intră în top (suspect: momeală sau avarie);
 semnul ⚡ cere cel puțin 20% sub mediana anunțurilor asemănătoare, deci cele două praguri
 nu sunt la fel. Înainte să propun o mașină, o trec prin aceste reguli.
+**„Cât e sub piață” se calculează într-un singur loc, `valori-piata.js`, și spune din câte anunțuri**
+(2027-01-02, „cum calculezi cat este sub piata”). Prețul normal al unei mașini iese dintr-o dreaptă prin
+prețurile cerute pentru același model, cu vârsta și kilometrii ei; `res` e cât e sub sau peste. Trei lucruri
+hotărâte atunci, după ce le-am verificat pe date:
+
+- **Referința ține și anunțurile șterse.** Sunt tot prețuri cerute, din ultimele luni. Cu ele, lista de
+  comparație urcă de la 620 la 1.595 de mașini, iar un Kia Sportage are 42 de anunțuri în spate, nu 13.
+- **Ies preluările de leasing și licitațiile ANAF**, unde prețul afișat e doar avansul. Un Ford Puma din
+  2025 stătea la 6.000 € și trăgea în jos tot modelul. Nu intră nici în referință, nici în top.
+- **Procentul se scrie cu numărul de anunțuri lângă el** — „din 42 de anunțuri de Kia Sportage”. Un
+  procent singur nu se poate cântări: 42 de mașini e o cifră, 3 mașini rare e o părere. Când modelul are
+  sub 8 anunțuri, cardul spune că se amestecă cu media tuturor mașinilor.
+
+Calculul stătea scris de două ori, la fel, în `index.html` și `top-masini.html`, iar anul era scris 2026
+în cod — din 1 ianuarie 2027 toate mașinile ieșeau cu un an mai tinere. Acum e un singur fișier, citit de
+amândouă paginile, și anul se ia din ceas.
+
 **La un anunț de mașină cer întâi VIN-ul și proveniența, apoi merg** (2026-12-11, Sportage din Lugoj): „dacă e înmatriculată în România” și „de când o are”; o diferență mică de kilometraj între poză și anunț nu se ridică („diferența mare de km nu merită asta”). Detalii în `docs/masini-modele.md`, secțiunea 6.
 
 **Localitatea scrisă în titlu bate pinul de pe hartă** (2026-12-12: „ce e cu casa de
